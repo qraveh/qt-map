@@ -1758,6 +1758,24 @@
    },
    "records": [
     {
+     "key": "erasure_miss",
+     "num": 0.0089,
+     "unit": "dimensionless",
+     "text": "false positives similar; both limited by the ~0.8% separation error",
+     "scope": "typical (false negatives per discrete check, 0.89(3)%)",
+     "date": "Apr 2026",
+     "url": "https://arxiv.org/abs/2604.16292"
+    },
+    {
+     "key": "err_1q",
+     "num": 7.2e-05,
+     "unit": "dimensionless",
+     "text": "with continuous parallel erasure checks; 6.5e-5 without them, an overhead below 1e-5",
+     "scope": "best (median residual per X90 gate, 5 days of 1Q randomized benchmarking, post-selected on no detected erasure; the 2.6e-3 erasure per X90 counted apart)",
+     "date": "Apr 2026",
+     "url": "https://arxiv.org/html/2604.16292v1"
+    },
+    {
      "key": "qnd",
      "num": 0.9994,
      "unit": "fraction",
@@ -1765,6 +1783,15 @@
      "scope": "best (residual logical error 6.0e-4 per erasure check)",
      "date": "Apr 2026",
      "url": "https://arxiv.org/html/2604.16292v1"
+    },
+    {
+     "key": "t_erasure_check",
+     "num": 4.96e-07,
+     "unit": "s",
+     "text": "no active depletion: the resonator rings down by itself",
+     "scope": "best (whole check: the 496 ns integration window, a 384 ns probe pulse plus 112 ns of ring-down)",
+     "date": "Apr 2026",
+     "url": "https://arxiv.org/abs/2604.16292"
     }
    ],
    "codes": [
@@ -7030,6 +7057,15 @@
      "url": "https://arxiv.org/abs/2408.13687"
     },
     {
+     "key": "t2q",
+     "num": 4.2e-08,
+     "unit": "s",
+     "text": "tunable-coupler CZ, the gate alone (SI Sec. I)",
+     "scope": "typical (CZ; 37 ns on the 72-qubit chip)",
+     "date": "Dec 2024",
+     "url": "https://arxiv.org/abs/2408.13687"
+    },
+    {
      "key": "t_decode",
      "num": 6.3e-05,
      "unit": "s",
@@ -9555,6 +9591,15 @@
      "scope": "typical",
      "date": "2025",
      "url": "https://postquantum.com/industry-news/ibm-heron-r3-pittsburgh/"
+    },
+    {
+     "key": "t_meas",
+     "num": 2.6e-06,
+     "unit": "s",
+     "text": "~2.6 us against 88 ns for gates (Methods IV.C); a longer final MEASURE and a shorter mid-circuit MEASURE 2 are used",
+     "scope": "typical (ibm_pittsburgh; which of the two measure pulses is not stated)",
+     "date": "Apr 2026",
+     "url": "https://arxiv.org/abs/2604.14296"
     }
    ],
    "codes": [
@@ -14278,6 +14323,15 @@
      "scope": "best-of-line (logical error per round, selection-free)",
      "date": "Jul 2026",
      "url": "https://arxiv.org/html/2607.06718v1"
+    },
+    {
+     "key": "reset_err_mid",
+     "num": 0.013,
+     "unit": "dimensionless",
+     "text": "averaged over initial states g, e, f and storage photon numbers 0, 2 and 4",
+     "scope": "typical (auxiliary-transmon reset, 800 ns, closing every 2.5 us QEC round)",
+     "date": "Jul 2026",
+     "url": "https://arxiv.org/abs/2607.06718"
     },
     {
      "key": "spam",
@@ -21024,6 +21078,15 @@
    },
    "records": [
     {
+     "key": "erasure_miss",
+     "num": 0.0069,
+     "unit": "dimensionless",
+     "text": "false positives (0.22 +/- 0.02)%; averaged over prepared leakage states |1> and |3>",
+     "scope": "best (false negatives per parity check, (0.69 +/- 0.03)%)",
+     "date": "Jan 2026",
+     "url": "https://arxiv.org/abs/2601.21616"
+    },
+    {
      "key": "qnd",
      "num": 0.993,
      "unit": "fraction",
@@ -21047,6 +21110,15 @@
      "unit": "s",
      "text": "",
      "scope": "best-of-line (logical)",
+     "date": "Jan 2026",
+     "url": "https://arxiv.org/abs/2601.21616"
+    },
+    {
+     "key": "t_erasure_check",
+     "num": 1.1e-06,
+     "unit": "s",
+     "text": "whether the ~800 ns delay for the readout resonator to relax is counted is not said",
+     "scope": "typical (derived: cycle 13.0 us minus interval 11.9 us, as the paper defines the check)",
      "date": "Jan 2026",
      "url": "https://arxiv.org/abs/2601.21616"
     }
@@ -24603,6 +24675,15 @@
      "scope": "best (logical lifetime, one code per the abstract)",
      "date": "Sep 2026",
      "url": "https://arxiv.org/abs/2606.06455"
+    },
+    {
+     "key": "t_cycle",
+     "num": 0.06341,
+     "unit": "s",
+     "text": "arXiv v2 of 14 Sep 2026, App. H Table VI; the other seven codes 35.06-85.71 ms",
+     "scope": "typical (GB[[26,2,5]]; the six-cycle run divided by six)",
+     "date": "Sep 2026",
+     "url": "https://arxiv.org/abs/2606.06455"
     }
    ],
    "codes": [
@@ -27106,6 +27187,15 @@
     ]
    },
    "records": [
+    {
+     "key": "err_1q",
+     "num": 2.9e-05,
+     "unit": "dimensionless",
+     "text": "two-qubit gate error 1.15(5)e-3 beside it",
+     "scope": "typical (after the 2024 upgrades; protocol not stated)",
+     "date": "Sep 2024",
+     "url": "https://arxiv.org/abs/2409.04628"
+    },
     {
      "key": "lines_per_qubit",
      "num": 4.8,
@@ -30538,6 +30628,24 @@
      "scope": "typical",
      "date": "Oct 2021",
      "url": "https://www.nature.com/articles/s41586-021-03928-y"
+    },
+    {
+     "key": "t2q",
+     "num": 0.000225,
+     "unit": "s",
+     "text": "amplitude-modulated gate in a static 15-ion chain, no transport",
+     "scope": "typical (Mølmer-Sørensen XX gate; gates run one at a time)",
+     "date": "Sep 2020",
+     "url": "https://arxiv.org/abs/2009.11482"
+    },
+    {
+     "key": "t_meas",
+     "num": 0.0001,
+     "unit": "s",
+     "text": "threshold at more than one photon in a detection window of typically 100 us",
+     "scope": "typical (detection window of the end-of-circuit readout; no mid-circuit measurement)",
+     "date": "Sep 2020",
+     "url": "https://arxiv.org/abs/2009.11482"
     }
    ],
    "codes": [
@@ -32324,6 +32432,15 @@
      "scope": "best (below-threshold factor)",
      "date": "Nov 2025",
      "url": "https://www.nature.com/articles/s41586-025-09848-5"
+    },
+    {
+     "key": "t_cycle",
+     "num": 0.00445,
+     "unit": "s",
+     "text": "no imaging or reset inside the round: used ancilla blocks are parked in storage and fresh ones brought in",
+     "scope": "typical (d=5 surface-code round: 4 x 0.47 ms of gates and 2.57 ms of ancilla transport)",
+     "date": "Jun 2025",
+     "url": "https://arxiv.org/abs/2506.20661"
     }
    ],
    "codes": [
@@ -35347,6 +35464,15 @@
      "scope": "best (fraction of CZ errors converted to erasures)",
      "date": "Jun 2026",
      "url": "https://arxiv.org/html/2506.13724"
+    },
+    {
+     "key": "t_erasure_check",
+     "num": 2e-05,
+     "unit": "s",
+     "text": "detection fidelity ~0.99 in 20 us; a 25 ms latency follows before the next waveform step",
+     "scope": "typical (399 nm imaging exposure only)",
+     "date": "Jun 2026",
+     "url": "https://arxiv.org/abs/2506.13724"
     }
    ],
    "codes": [
@@ -36062,6 +36188,15 @@
      "url": "https://www.quera.com/gemini"
     },
     {
+     "key": "err_1q",
+     "num": 0.00022,
+     "unit": "dimensionless",
+     "text": "the global drive illuminates the whole array",
+     "scope": "typical (global rotation, 99.978(1)% by randomized benchmarking; addressed 1.9e-3)",
+     "date": "Dec 2024",
+     "url": "https://arxiv.org/abs/2412.15165"
+    },
+    {
      "key": "err_2q_parallel",
      "num": 0.008,
      "unit": "dimensionless",
@@ -36069,6 +36204,15 @@
      "scope": "typical with 20 pairs active",
      "date": "2025",
      "url": "https://www.quera.com/gemini"
+    },
+    {
+     "key": "magic_inject_err",
+     "num": 0.011,
+     "unit": "dimensionless",
+     "text": "injected logical states: d=3 94.1% raw, 95.1% error-corrected; d=5 92.5%",
+     "scope": "typical (physical magic state before encoding, 98.9 +/- 0.1%)",
+     "date": "Dec 2024",
+     "url": "https://arxiv.org/abs/2412.15165"
     },
     {
      "key": "rate",
@@ -40754,6 +40898,15 @@
     ]
    },
    "records": [
+    {
+     "key": "photon_loss_path",
+     "num": 0.96,
+     "unit": "fraction",
+     "text": "whether measured end to end or summed from the loss budget is not said",
+     "scope": "typical (about 14 dB from squeezed-state synthesis to detection in the QPU)",
+     "date": "Jan 2025",
+     "url": "https://www.nature.com/articles/s41586-024-08406-9"
+    },
     {
      "key": "rate",
      "num": 1000000.0,

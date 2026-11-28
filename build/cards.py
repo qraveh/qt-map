@@ -334,16 +334,18 @@ def _rec_val(L, r, machine):
     if num is None: return '<span class="empty">%s</span>' % esc(T(L, 'not published', 'не опубликовано', 'לא פורסם'))
     if unit == 's': return fmt_t(js_log10(num))
     if unit == 'Hz': return to_exponential(num, 1) + ' Hz'
+    if unit == 'dB': return js_str(float(to_precision(num, 3))) + ' dB'   # gkp_squeezing (28 Nov 2026): a level in decibels, printed with its unit on every card
     if unit == 'count': return js_str(num)
     v = to_exponential(num, 2) if (num < 0.01 or num > 1e4) else js_str(float(to_precision(num, 3)))
     return v + (' ' + esc(unit) if machine and unit and unit not in PLAIN_UNITS else '')
 
 
 def _records(L, recs, machine=False):
-    rk, out = V.get('RECKEYS') or {}, []
+    rk, rd, out = V.get('RECKEYS') or {}, V.get('RECDEF') or {}, []   # RECDEF: a key's definition, the label's tooltip (keys of 28 Nov 2026)
     for r in recs:
         d = [esc(r.get('text')), esc(r.get('date')), '<a href="%s" target="_blank" rel="noopener">%s</a>' % (ea(r.get('url')), esc(T(L, 'source', 'источник', 'מקור')))]
-        out.append('<div class="def"><div><span class="k">%s</span> → <b>%s</b> <span class="empty">· %s</span></div><div class="d">%s%s%s</div></div>' % (
+        out.append('<div class="def"><div><span class="k"%s>%s</span> → <b>%s</b> <span class="empty">· %s</span></div><div class="d">%s%s%s</div></div>' % (
+            (' title="%s"' % ea(T(L, *rd[r['key']]))) if rd.get(r['key']) else '',
             esc(T(L, *(rk.get(r['key']) or (r['key'],)))), _rec_val(L, r, machine), esc(T(L, *regvocab.SCOPE.get(r.get('scope') or '', (r.get('scope') or '',) * 2))),
             ' · '.join(x for x in d if x or not machine), (' [%s]' % esc(r.get('tag'))) if r.get('tag') or not machine else '',
             (' <span class="empty" title="%s">ⓘ</span>' % ea(r['note'])) if r.get('note') else ''))

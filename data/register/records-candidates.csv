@@ -6,6 +6,7 @@ err_2q_parallel,1.52e-3,dimensionless,best (median CZ),Jul 2025,ibm-heron-r3,htt
 spam,1.3e-2,dimensionless,typical (median readout error),Jul 2025,ibm-heron-r3,https://postquantum.com/industry-news/ibm-heron-r3-pittsburgh/,
 t2,3.5e-4,s,typical,2025,ibm-heron-r3,https://postquantum.com/industry-news/ibm-heron-r3-pittsburgh/,
 accept,5.9e-4,fraction,best (spacetime detection code),Jul 2026,ibm-heron-r3,"https://newsroom.ibm.com/2026-07-30-ibm-and-the-university-of-chicago-demonstrate-quantum-advantage,-establishing-trusted-quantum-computation-on-logical-circuits","2,051 accepted samples in 16.1 min of QPU time"
+t_meas,2.6e-6,s,typical (ibm_pittsburgh; which of the two measure pulses is not stated),Apr 2026,ibm-heron-r3,https://arxiv.org/abs/2604.14296,~2.6 us against 88 ns for gates (Methods IV.C); a longer final MEASURE and a shorter mid-circuit MEASURE 2 are used
 accept,3.628e-1,fraction,best (magic-state injection),2026,ibm-heron-r2,https://www.nature.com/articles/s41598-026-40381-1,
 degree,2.3,neighbours,"typical (heavy-hex mean, max 3)",2024,ibm-heron-r2,https://www.ibm.com/quantum/blog/heavy-hex-lattice,
 t_reset,2.5e-8,s,best (effective T1 on demand),Aug 2026,ibm-nighthawk-r2,https://www.ibm.com/quantum/blog/nighthawk-r2,high-dynamic-range coupler to a cold bath
@@ -34,6 +35,7 @@ accept,8e-2,fraction,best (magic-state cultivation),Dec 2025,google-willow,https
 magic_cost,1e-4,dimensionless,best (T-state error at 8% acceptance),Dec 2025,google-willow,https://arxiv.org/abs/2512.13908,~2 extra cultivation rounds + 3 QEC cycles
 spread,4e1,ratio,best (narrowing of the cycle-error distribution after Snake optimisation),Mar 2024,google-willow,https://www.nature.com/articles/s41467-024-46623-y,
 crosstalk,5.5e-4,dimensionless,"typical (fitted component of the error budget, not a direct measurement)",Dec 2024,google-willow,https://arxiv.org/abs/2408.13687,
+t2q,4.2e-8,s,typical (CZ; 37 ns on the 72-qubit chip),Dec 2024,google-willow,https://arxiv.org/abs/2408.13687,"tunable-coupler CZ, the gate alone (SI Sec. I)"
 err_2q_parallel,3.8e-3,dimensionless,typical (99.62% parallel 2Q),Mar 2025,ustc-zuchongzhi-3.0,https://www.eurekalert.org/news-releases/1076296,
 t1q,2.8e-8,s,best,Mar 2025,ustc-zuchongzhi-3.0,https://www.eurekalert.org/news-releases/1076296,
 t1,7.2e-5,s,typical,Mar 2025,ustc-zuchongzhi-3.0,https://www.eurekalert.org/news-releases/1076296,
@@ -76,7 +78,9 @@ t2,2.7e-5,s,"typical (phase-flip time, 27-33 us)",Feb 2025,aws-ocelot,https://ww
 idle_err_round,1.75e-2,dimensionless,"typical (d=3; d=5 gives 1.65e-2, so Lambda ~1.06)",Feb 2025,aws-ocelot,https://www.nature.com/articles/s41586-025-08642-7,the only published two-distance bosonic-concatenated result
 err_2q_parallel,9.6e-2,dimensionless,"typical (CX phase-flip per cycle; bit-flip 3.5e-3, bias >25)",Feb 2025,aws-ocelot,https://www.nature.com/articles/s41586-025-08642-7,
 qnd,9.994e-1,fraction,best (residual logical error 6.0e-4 per erasure check),Apr 2026,aws-dualrail,https://arxiv.org/html/2604.16292v1,erasure check in 384 ns
-err_1q,7.2e-5,dimensionless,best (single-qubit gate error with parallel erasure detection; filed as 2Q until 26 Sep 2026),Apr 2026,aws-dualrail,https://arxiv.org/html/2604.16292v1,"with continuous parallel erasure detection, overhead <1e-5"
+err_1q,7.2e-5,dimensionless,"best (median residual per X90 gate, 5 days of 1Q randomized benchmarking, post-selected on no detected erasure; the 2.6e-3 erasure per X90 counted apart)",Apr 2026,aws-dualrail,https://arxiv.org/html/2604.16292v1,"with continuous parallel erasure checks; 6.5e-5 without them, an overhead below 1e-5"
+t_erasure_check,4.96e-7,s,"best (whole check: the 496 ns integration window, a 384 ns probe pulse plus 112 ns of ring-down)",Apr 2026,aws-dualrail,https://arxiv.org/abs/2604.16292,no active depletion: the resonator rings down by itself
+erasure_miss,8.9e-3,dimensionless,"typical (false negatives per discrete check, 0.89(3)%)",Apr 2026,aws-dualrail,https://arxiv.org/abs/2604.16292,false positives similar; both limited by the ~0.8% separation error
 t_bitflip,3.6e3,s,"cat bit-flip time at photon number 11 (the protected axis of a cat qubit, not a T1; the top of the quoted interval)",Sep 2025,aliceandbob-helium-2,https://alice-bob.com/newsroom/alice-bob-surpasses-bit-flip-stability-record,"33-60 min, 95% CI, company release; phase-flip time at the same point is not published"
 t1,4.3e2,s,"best-2024 (Boson 4, transmon-free)",May 2024,aliceandbob-boson-4,https://alice-bob.com/newsroom/alice-bob-surpasses-bit-flip-stability-record,
 t1q,2.65e-8,s,typical (Z gate at 94.2% fidelity),Sep 2025,aliceandbob-helium-2,https://alice-bob.com/newsroom/alice-bob-surpasses-bit-flip-stability-record,
@@ -85,6 +89,7 @@ idle_err_round,8.1e-3,dimensionless,"best-of-line (logical error per round, sele
 accept,2.4e-1,fraction,"typical (cardinal states, 24-39%; 16% for magic states)",Jul 2026,nordquantique-gkp,https://arxiv.org/html/2607.06718v1,
 t1,3.6e-4,s,best-of-line (storage mode),Jul 2026,nordquantique-gkp,https://arxiv.org/html/2607.06718v1,
 t2,6.4e-4,s,best-of-line (storage mode),Jul 2026,nordquantique-gkp,https://arxiv.org/html/2607.06718v1,
+reset_err_mid,1.3e-2,dimensionless,"typical (auxiliary-transmon reset, 800 ns, closing every 2.5 us QEC round)",Jul 2026,nordquantique-gkp,https://arxiv.org/abs/2607.06718,"averaged over initial states g, e, f and storage photon numbers 0, 2 and 4"
 d2_layers,3.2e1,cycles,best (consecutive QEC cycles with no measurable decay),May 2025,nordquantique-tesseract,https://arxiv.org/html/2607.06718v1,12.6% of runs discarded per round
 accept,8.74e-1,fraction,"per round (12.6% discard, Tesseract)",Oct 2025,nordquantique-tesseract,https://arxiv.org/html/2607.06718v1,
 err_2q_parallel,2.9e-4,dimensionless,"best-of-line (post-selected CZ infidelity; erasure ~5e-3 per gate, bit-flip ~1e-6)",Aug 2026,qci-seeker-8,https://www.nature.com/articles/s41586-026-10822-y,
@@ -93,9 +98,12 @@ qnd,9.0e-1,fraction,best (erasure detection efficiency),2024,qci-seeker-8,https:
 t1,6.2e-3,s,best-of-line (logical),Jan 2026,sustc-biased-erasure,https://arxiv.org/abs/2601.21616,
 t2,3.1e-3,s,best-of-line (logical),Jan 2026,sustc-biased-erasure,https://arxiv.org/abs/2601.21616,
 qnd,9.93e-1,fraction,best (leakage-to-erasure conversion),Jan 2026,sustc-biased-erasure,https://arxiv.org/abs/2601.21616,
+t_erasure_check,1.1e-6,s,"typical (derived: cycle 13.0 us minus interval 11.9 us, as the paper defines the check)",Jan 2026,sustc-biased-erasure,https://arxiv.org/abs/2601.21616,whether the ~800 ns delay for the readout resonator to relax is counted is not said
+erasure_miss,6.9e-3,dimensionless,"best (false negatives per parity check, (0.69 +/- 0.03)%)",Jan 2026,sustc-biased-erasure,https://arxiv.org/abs/2601.21616,false positives (0.22 +/- 0.02)%; averaged over prepared leakage states |1> and |3>
 spam,3e-3,dimensionless,"typical (Azure emulator parameter, not a device median)",Feb 2026,quantinuum-h1,https://learn.microsoft.com/en-us/azure/quantum/provider-quantinuum,
 lines_per_qubit,10,lines/qubit,typical,2025,quantinuum-h1,https://postquantum.com/quantum-computing/quantinuum-helios-architecture/,the highest of the H-series
 lines_per_qubit,4.8,lines/qubit,typical,2025,quantinuum-h2,https://postquantum.com/quantum-computing/quantinuum-helios-architecture/,
+err_1q,2.9e-5,dimensionless,typical (after the 2024 upgrades; protocol not stated),Sep 2024,quantinuum-h2,https://arxiv.org/abs/2409.04628,two-qubit gate error 1.15(5)e-3 beside it
 spam,3.3e-4,dimensionless,best,Jun 2026,quantinuum-helios,https://www.nature.com/articles/s41586-026-10676-4,a secondary analysis gives 4.8e-4
 lines_per_qubit,2.79,lines/qubit,typical (273 voltages / 98 qubits),Nov 2025,quantinuum-helios,https://postquantum.com/quantum-computing/quantinuum-helios-architecture/,"1,228 trap electrodes"
 t_move_layer,5.5e-2,s,typical (average time per circuit layer),Jun 2026,quantinuum-helios,https://www.nature.com/articles/s41586-026-10676-4,~5e4x a superconducting 1.1 us cycle; not re-fetched
@@ -109,6 +117,7 @@ t2,1,s,typical,2024,ionq-forte,https://www.ionq.com/quantum-systems/forte,
 err_2q_parallel,1e-4,dimensionless,best (99.99% two-qubit fidelity),Oct 2025,ionq-oxford-quartet,https://www.oxionics.com/announcements/ionq-achieves-landmark-result-setting-new-world-record-in-quantum-computing-performance/,"a hero-pair record, not a system median"
 t2,3.95,s,"best (logical lifetime, one code per the abstract)",Sep 2026,ionq-ba133-qldpc-testbed,https://arxiv.org/abs/2606.06455,physical baseline on the same device 3.84 ± 0.48 s (= 3 T₂*; arXiv version of 14 Sep 2026; 3.3 ± 0.9 s in June)
 accept,2.5e-1,fraction,typical for the larger codes (~75% rejection),Jun 2026,ionq-ba133-qldpc-testbed,https://arxiv.org/abs/2606.06455,
+t_cycle,6.341e-2,s,"typical (GB[[26,2,5]]; the six-cycle run divided by six)",Sep 2026,ionq-ba133-qldpc-testbed,https://arxiv.org/abs/2606.06455,"arXiv v2 of 14 Sep 2026, App. H Table VI; the other seven codes 35.06-85.71 ms"
 magic_cost,4.0e7,Toffoli,"blueprint, not measured (ECDLP-256 end to end)",Sep 2026,ionq-superion-256,https://arxiv.org/abs/2609.05625,"19,397 physical ions, 25.7 days, 63% success"
 crosstalk,1.0e-2,dimensionless,typical (nearest neighbour),2025,aqt-ibex-q1,https://www.aqt.eu/products/ibex-q1/,not re-fetched
 rate,5.6,circuits/s,"typical (>20,000 circuits per hour)",2025,aqt-ibex-q1,https://www.aqt.eu/products/ibex-q1/,
@@ -116,14 +125,19 @@ rate,2.424e3,transfers/s,best (inter-module ion transfer),2026,universal-quantum
 yield,1,fraction,best (qubit-loss infidelity 7e-8 per inter-module transfer),2026,universal-quantum-iqpu,https://www.quantumway.org/post/universal-quantum-microwave-trapped-ion-chips-modular-scaling-funding-and-2026-2030-roadmap-for,
 spam,6e-3,dimensionless,typical,Oct 2021,umd-duke-ion,https://www.nature.com/articles/s41586-021-03928-y,
 rate,2.5e2,per s,"best (remote ion-ion Bell pairs, 94-97% fidelity)",2024,umd-duke-ion,https://arxiv.org/abs/2404.16167,against a requirement of at least 1e4 per second
+t2q,2.25e-4,s,typical (Mølmer-Sørensen XX gate; gates run one at a time),Sep 2020,umd-duke-ion,https://arxiv.org/abs/2009.11482,"amplitude-modulated gate in a static 15-ion chain, no transport"
+t_meas,1e-4,s,typical (detection window of the end-of-circuit readout; no mid-circuit measurement),Sep 2020,umd-duke-ion,https://arxiv.org/abs/2009.11482,threshold at more than one photon in a detection window of typically 100 us
 degree,511,neighbours,best (power-law all-to-all in a 2-D crystal),May 2024,tsinghua-512-ion,https://www.nature.com/articles/s41586-024-07459-0,
 spam,3e-3,dimensionless,typical,2025,quera-gemini,https://www.quera.com/gemini,
 err_2q_parallel,8e-3,dimensionless,typical with 20 pairs active,2025,quera-gemini,https://www.quera.com/gemini,
 rate,1,shots/s,typical (repetition rate),2025,quera-gemini,https://www.quera.com/gemini,
 degree,259,neighbours,best (all-to-all by rearrangement),2025,quera-gemini,https://www.quera.com/gemini,
+err_1q,2.2e-4,dimensionless,"typical (global rotation, 99.978(1)% by randomized benchmarking; addressed 1.9e-3)",Dec 2024,quera-gemini,https://arxiv.org/abs/2412.15165,the global drive illuminates the whole array
+magic_inject_err,1.1e-2,dimensionless,"typical (physical magic state before encoding, 98.9 +/- 0.1%)",Dec 2024,quera-gemini,https://arxiv.org/abs/2412.15165,"injected logical states: d=3 94.1% raw, 95.1% error-corrected; d=5 92.5%"
 idle_err_round,6.2e-3,dimensionless,typical (per round at d=5; ~1e-3 on loss-free shots),Nov 2025,harvard-448,https://www.nature.com/articles/s41586-025-09848-5,
 spread,2.14,ratio,best (below-threshold factor),Nov 2025,harvard-448,https://www.nature.com/articles/s41586-025-09848-5,
 d2_layers,2.7e1,layers,best (deepest logical circuit),Nov 2025,harvard-448,https://www.nature.com/articles/s41586-025-09848-5,
+t_cycle,4.45e-3,s,typical (d=5 surface-code round: 4 x 0.47 ms of gates and 2.57 ms of ancilla transport),Jun 2025,harvard-448,https://arxiv.org/abs/2506.20661,no imaging or reset inside the round: used ancilla blocks are parked in storage and fresh ones brought in
 rate,3e5,atoms/s,best (reload into tweezers),Sep 2025,harvard-continuous-3000,https://www.nature.com/articles/s41586-025-09596-6,"30,000 initialised qubits per second"
 t_move_layer,6e-2,s,"typical (defect-free 2,024-atom array assembly)",Sep 2025,harvard-continuous-3000,https://www.nature.com/articles/s41586-025-09596-6,
 t2,4e1,s,"best (Gen-1 87Sr nuclear spin, 2021 — not the Gen-2 171Yb array)",2021,atom-computing-phoenix,https://www.nextbigfuture.com/2023/10/atom-computing-first-to-exceed-1000-qubits-with-1180-qubit-neutral-atom-quantum-computer.html,
@@ -134,12 +148,14 @@ t2,1e-1,s,typical (upper end of 10-100 ms for a clock qubit),2026,planqc-maqcs,h
 t2,1.26e1,s,best (largest-array coherence),Sep 2025,caltech-6100,https://www.caltech.edu/about/news/caltech-team-sets-record-with-6100-qubit-array,
 leak_rate,3.8e-1,fraction,best (fraction of CZ errors converted to erasures),Jun 2026,princeton-yb-erasure,https://arxiv.org/html/2506.13724,threshold rises from 0.94% to 1.45%
 accept,1,fraction,best (the 1.9(4)x decoding gain is unconditional),Jun 2026,princeton-yb-erasure,https://arxiv.org/html/2506.13724,the post-selected 3.6(1)x is not the architecturally relevant number
+t_erasure_check,2e-5,s,typical (399 nm imaging exposure only),Jun 2026,princeton-yb-erasure,https://arxiv.org/abs/2506.13724,detection fidelity ~0.99 in 20 us; a 25 ms latency follows before the next waveform step
 spam,2.0e-4,dimensionless,"best (SPAM error, 99.98 +- 0.01%)",Feb 2025,psiquantum-omega,https://www.psiquantum.com/news-import/omega,
 crosstalk,1.0e-5,dimensionless,best (1 - interferometer fidelity 99.999%),Feb 2025,psiquantum-omega,https://www.psiquantum.com/news-import/omega,
 yield,9.34e-1,fraction,typical (median on-chip SNSPD efficiency),Feb 2025,psiquantum-omega,https://www.psiquantum.com/news-import/omega,supersedes the 98.9% figure sometimes quoted
 t_decode,1e-6,s,best (real-time decoding at the 1 MHz clock),Jan 2025,xanadu-aurora,https://www.nature.com/articles/s41586-024-08406-9,the only in-loop decoder in photonics
 t_ff,1e-6,s,typical (one clock cycle),Jan 2025,xanadu-aurora,https://www.nature.com/articles/s41586-024-08406-9,
 rate,1e6,Hz,typical (clock),Jan 2025,xanadu-aurora,https://www.nature.com/articles/s41586-024-08406-9,
+photon_loss_path,9.6e-1,fraction,typical (about 14 dB from squeezed-state synthesis to detection in the QPU),Jan 2025,xanadu-aurora,https://www.nature.com/articles/s41586-024-08406-9,whether measured end to end or summed from the loss budget is not said
 err_2q_parallel,6.2e-2,dimensionless,"typical (1 - 0.938, Ascella)",Jun 2023,quandela-belenos,https://arxiv.org/abs/2306.00874,
 rate,3.9e4,Hz,best (1 / 25.6 us sampling rate),May 2026,ustc-jiuzhang4,https://www.nature.com/articles/s41586-026-10523-6,
 yield,5.1e-1,fraction,typical (overall system efficiency),May 2026,ustc-jiuzhang4,https://www.nature.com/articles/s41586-026-10523-6,

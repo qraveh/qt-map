@@ -1,10 +1,10 @@
 {
  "date": "2026-11-28",
- "source": "the editor's words of 28 Nov 2026 in the project: «Поправь в Атласе и задеплой.» (19:36 UTC, on the QEC project's ATLAS_PROPOSAL_20261128) and «принимаю твои предложения» (19:48 UTC: the two new machines in this update, the three [[10,2,3]] rows linked by notes without a new id, Part B as a separate ticket) — cloud thread, ticket 20261128-2; review R2 (data/reviews/R2-2026-11-28.json)",
+ "source": "the editor's words of 28 Nov 2026 in the project: «Поправь в Атласе и задеплой.» (19:36 UTC, on the QEC project's ATLAS_PROPOSAL_20261128) and «принимаю твои предложения» (19:48 UTC: the two new machines in this update, the three [[10,2,3]] rows linked by notes without a new id, Part B as a separate ticket) — cloud thread, ticket 20261128-2; review R2 (data/reviews/R2-2026-11-28.json); Part B of the same proposal (the fifteen record keys with their definitions and first values), on the same words — cloud thread, ticket 20261128-3",
  "changelog": {
-  "en": "Two machines join the register: Oxford's two-node trapped-ion network, which acts on its error checks across an optical link while it runs — the fifth machine to do so, which moves hypothesis H4 from not supported to partly supported — and ETH Zurich's 41-qubit chip, which teleported a logical qubit by lattice surgery. Many existing machine records were checked against their papers and corrected: figures as printed, with how they were measured.",
-  "ru": "В реестр добавлены две машины: двухузловая сеть на ионах в ловушках из Оксфорда, которая во время прогона действует по результатам проверки ошибок через оптическую связь, — пятая такая машина, и с ней гипотеза H4 из «не подтверждена» становится «подтверждена частично», — и 41-кубитный чип ETH Zurich, где логический кубит телепортирован решёточной хирургией. Многие записи о машинах сверены с их статьями и исправлены: числа такие, как напечатаны, и сказано, как они измерены.",
-  "he": "שתי מכונות נוספו למרשם: רשת היונים הלכודים בת שני הצמתים של אוקספורד, שפועלת לפי בדיקות השגיאה שלה דרך קישור אופטי תוך כדי הריצה — המכונה החמישית שעושה זאת, ובזכותה השערה H4 עוברת מ\"אינה נתמכת\" ל\"נתמכת חלקית\" — והשבב בן 41 הקיוביטים של ETH ציריך, שבו קיוביט לוגי הועבר בטלפורטציה בניתוח סריג. רשומות רבות של מכונות נבדקו מול המאמרים שלהן ותוקנו: המספרים כפי שפורסמו, ואיך נמדדו."
+  "en": "Two machines join the register: Oxford's two-node trapped-ion network, which acts on its error checks across an optical link while it runs — the fifth machine to do so, which moves hypothesis H4 from not supported to partly supported — and ETH Zurich's 41-qubit chip, which teleported a logical qubit by lattice surgery. Many existing machine records were checked against their papers and corrected: figures as printed, with how they were measured. Fifteen new kinds of record describe what error correction asks of the hardware — single-qubit gate error, two-qubit gate and measurement times, the measured syndrome-cycle time, erasure checks and more. Each is defined on the page (hover over its name), and the first values come from the papers.",
+  "ru": "В реестр добавлены две машины: двухузловая сеть на ионах в ловушках из Оксфорда, которая во время прогона действует по результатам проверки ошибок через оптическую связь, — пятая такая машина, и с ней гипотеза H4 из «не подтверждена» становится «подтверждена частично», — и 41-кубитный чип ETH Zurich, где логический кубит телепортирован решёточной хирургией. Многие записи о машинах сверены с их статьями и исправлены: числа такие, как напечатаны, и сказано, как они измерены. Пятнадцать новых видов записей описывают, чего коррекция ошибок требует от железа, — ошибка однокубитного вентиля, время двухкубитного вентиля и измерения, измеренная длительность цикла синдрома, проверки на стирание и другие. У каждого вида есть определение (наведите на название), а первые значения взяты из статей.",
+  "he": "שתי מכונות נוספו למרשם: רשת היונים הלכודים בת שני הצמתים של אוקספורד, שפועלת לפי בדיקות השגיאה שלה דרך קישור אופטי תוך כדי הריצה — המכונה החמישית שעושה זאת, ובזכותה השערה H4 עוברת מ\"אינה נתמכת\" ל\"נתמכת חלקית\" — והשבב בן 41 הקיוביטים של ETH ציריך, שבו קיוביט לוגי הועבר בטלפורטציה בניתוח סריג. רשומות רבות של מכונות נבדקו מול המאמרים שלהן ותוקנו: המספרים כפי שפורסמו, ואיך נמדדו. חמישה עשר סוגים חדשים של רשומות מתארים מה תיקון שגיאות דורש מהחומרה — שגיאת שער 1Q, זמני שער 2Q ומדידה, הזמן הנמדד של סבב סינדרום, בדיקות מחיקה ועוד. לכל סוג יש הגדרה בדף (בריחוף מעל שמו), והערכים הראשונים לקוחים מהמאמרים."
  },
  "items": [
   {
@@ -966,6 +966,1137 @@
    },
    "note": "The external review ATLAS_PROPOSAL_20261128 (the QEC project's cross-check of the register against its own database, Part A: 27 findings) is filed as review R2: every finding with its verdict, class and disposition. Part B (13 proposed record keys for the rules of the QEC slice that have no Atlas key) is a separate ticket. Applied on the editor's words of 28 Nov 2026: «Поправь в Атласе и задеплой.» and «принимаю твои предложения».",
    "sources": []
+  },
+  {
+   "kind": "add",
+   "subject": {
+    "type": "map",
+    "id": "RECKEYS"
+   },
+   "fields": {
+    "keys": "err_1q, t2q, err_2q_undetected, err_2q_bias_pf, t_meas, fusion_fail, pair_meas_err, t_erasure_check, erasure_miss, t_cycle, photon_loss_path, gkp_squeezing, magic_inject_err (the proposal's B.1); meas_err_mid, reset_err_mid (B.2)",
+    "definitions": "RECDEF: the unit, what one value is counted per, what it includes and what it leaves out — data/graph_data.py (English, Russian) and data/i18n/graph_he.json vocab.RECDEF (Hebrew)",
+    "count": "46 keys"
+   },
+   "old": {
+    "count": "31 keys"
+   },
+   "sources": [],
+   "note": "Part B of ATLAS_PROPOSAL_20261128: the quantities the QEC project's 27 rules ask of the hardware that had no Atlas key. One key, one meaning: the mid-circuit ancilla measurement and reset have keys of their own beside spam and reset_err, the erasure check its own beside t_meas, the undetected part of a 2Q error its own beside err_2q_parallel. Applied on the editor's words of 28 Nov 2026, «Поправь в Атласе и задеплой.» and «принимаю твои предложения»."
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "generator",
+    "id": "records"
+   },
+   "fields": {
+    "cards": "the name of a quantity that has a definition carries it as its tooltip on the technology and machine cards (build/cards.py, build/map_js.py); a value in dB is printed with its unit",
+    "§7.9": "a paragraph and the table «Definitions of the quantities» list the defined keys with their definitions in each language (build/make_sections.py)",
+    "§7.10": "the closing paragraph names, from the data, the clock terms that joined and the keys no machine publishes, instead of a typed list (build/make_sections.py)"
+   }
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "technology",
+    "id": "transmon"
+   },
+   "fields": {
+    "record": {
+     "key": "err_1q",
+     "num": 0.00062,
+     "unit": "fraction",
+     "scope": "typical",
+     "date": "2024-08"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2408.13687"
+   ],
+   "note": "Part B, first value of a new key: Google 72-qubit Willow processor: single-qubit gate error 6.2e-4, the processor mean in its d=5 surface-code error budget (SI Table S4, 'SQ gates') (Supplementary Information Sec. IV.A.3, Table S4; arXiv v1).",
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2408.13687",
+     "quote": "«SQ gates 6.2×10^-4 … TABLE S4. Error budget calculation for (Λ3/5)^-1 using device parameters from the 72-qubit processor when decoding with correlated matching.» (Supplementary Information Sec. IV.A.3, Table S4; arXiv v1)"
+    }
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "technology",
+    "id": "g_tc"
+   },
+   "fields": {
+    "record": {
+     "key": "t2q",
+     "num": 4.2e-08,
+     "unit": "s",
+     "scope": "typical",
+     "date": "2024-08"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2408.13687"
+   ],
+   "note": "Part B, first value of a new key: Google Willow, 105-qubit processor: 'Our CZ gates are performed in 42 ns on the 105-qubit processor, and 37 ns on the 72-qubit processor' (Supplementary Information Sec. I 'Gates and Readout'; arXiv v1).",
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2408.13687",
+     "quote": "«We implement our entangling operations using CZ gates. Our CZ gates are performed in 42 ns on the 105-qubit processor, and 37 ns on the 72-qubit processor.» (Supplementary Information Sec. I 'Gates and Readout'; arXiv v1)"
+    }
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "technology",
+    "id": "g_ms"
+   },
+   "fields": {
+    "record": {
+     "key": "t2q",
+     "num": 0.000225,
+     "unit": "s",
+     "scope": "typical",
+     "date": "2020-09"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2009.11482"
+   ],
+   "note": "Part B, first value of a new key: UMD/Duke 15-ion 171Yb+ chain: Mølmer-Sørensen XX gate, 'Gate durations are 225 us'; two-qubit gates are run one at a time (Methods, 'Native ion-trap two-qubit gates'; SI Fig. S5; arXiv v2).",
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2009.11482",
+     "quote": "«The native two-qubit operation is the XX(θ) Ising gate, implemented via a Mølmer-Sørensen interaction … Gate durations are 225 μs. To avoid unwanted couplings, we run two-qubit gates sequentially.» (Methods, 'Native ion-trap two-qubit gates'; SI Fig. S5; arXiv v2)"
+    }
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "technology",
+    "id": "g_ms"
+   },
+   "fields": {
+    "record": {
+     "key": "err_1q",
+     "num": 2.9e-05,
+     "unit": "fraction",
+     "scope": "typical",
+     "date": "2024-09"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2409.04628"
+   ],
+   "note": "Part B, first value of a new key: Quantinuum H2 (56 qubits): 'single-qubit gate error 2.9(4) x 10-5' after upgrades to the two-qubit gate laser and to transport and cooling (Sec. III.A 'Quantum computers H1 and H2'; arXiv v2).",
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2409.04628",
+     "quote": "«improvements were made to the H2 two-qubit gate laser, and the transport and cooling times were further optimized resulting in the following error parameters: two-qubit gate error 1.15(5) × 10−3, single-qubit gate error 2.9(4) × 10−5» (Sec. III.A 'Quantum computers H1 and H2'; arXiv v2)"
+    }
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "technology",
+    "id": "alkali"
+   },
+   "fields": {
+    "record": {
+     "key": "err_1q",
+     "num": 0.00022,
+     "unit": "fraction",
+     "scope": "typical",
+     "date": "2024-12"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2412.15165"
+   ],
+   "note": "Part B, first value of a new key: QuEra Gemini-class 87Rb array: global single-qubit gate fidelity 99.978(1)% by randomized benchmarking, error 2.2e-4; the addressed gate 99.81(2)%, 1.9e-3 (Methods, 'Error model' and 'System overview'; arXiv v1).",
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2412.15165",
+     "quote": "«We use randomized benchmarking (RB) to calibrate and benchmark single- and two-qubit gates. We measure a global (local) amplitude robust single-qubit gate fidelity of 99.978(1)% (99.81(2)%).» (Methods, 'Error model' and 'System overview'; arXiv v1)"
+    }
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "technology",
+    "id": "code_surface"
+   },
+   "fields": {
+    "record": {
+     "key": "t_cycle",
+     "num": 1.1e-06,
+     "unit": "s",
+     "scope": "typical",
+     "date": "2024-08"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2408.13687"
+   ],
+   "note": "Part B, first value of a new key: Google 72-qubit Willow processor, d=5 surface code with real-time decoding: 'the processor's fast 1.1 us cycle duration' (Abstract; Sec. V 'Real-time decoding'; Fig. 2a; arXiv v1).",
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2408.13687",
+     "quote": "«we can maintain below-threshold operation on the 72-qubit processor even when decoding in real time, meeting the strict timing requirements imposed by the processor's fast 1.1 μs cycle duration.» (Abstract; Sec. V 'Real-time decoding'; Fig. 2a; arXiv v1)"
+    }
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "technology",
+    "id": "code_surface"
+   },
+   "fields": {
+    "record": {
+     "key": "t_cycle",
+     "num": 0.00445,
+     "unit": "s",
+     "scope": "typical",
+     "date": "2025-06"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2506.20661"
+   ],
+   "note": "Part B, first value of a new key: Harvard/MIT/QuEra 448-atom 87Rb processor, d=5 surface code: 'each QEC round was 4.45 ms' - 0.47 ms between gates and 2.57 ms moving the ancilla atoms (Methods (circuit timing; 'Surface code'); Fig. 2; arXiv v1).",
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2506.20661",
+     "quote": "«In the repeated surface code experiments in Figure 2, each QEC round was 4.45 ms. This originated from 0.47 ms time between gates, and a total of 2.57 ms from moving the ancilla atoms» (Methods (circuit timing; 'Surface code'); Fig. 2; arXiv v1)"
+    }
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "technology",
+    "id": "code_qldpc"
+   },
+   "fields": {
+    "record": {
+     "key": "t_cycle",
+     "num": 0.06341,
+     "unit": "s",
+     "scope": "typical",
+     "date": "2026-09"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2606.06455"
+   ],
+   "note": "Part B, first value of a new key: IonQ 40-ion 133Ba+ chain, generalized-bicycle GB[[26,2,5]] code: cycle time 63.41 ms, the six-cycle memory run divided by six (App. H, Table VI) (Appendix H 'Syndrome Circuit Duration', Table VI; arXiv v2).",
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2606.06455",
+     "quote": "«We define the cycle time T_cycle for each code to be the duration of the longest memory experiment for that code (i.e., that of n_SEC = 6), divided by six. … GB[[26, 2, 5]] 63.41» (Appendix H 'Syndrome Circuit Duration', Table VI; arXiv v2)"
+    }
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "technology",
+    "id": "ro_disp"
+   },
+   "fields": {
+    "record": {
+     "key": "t_meas",
+     "num": 6e-07,
+     "unit": "s",
+     "scope": "typical",
+     "date": "2024-12"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2412.14256"
+   ],
+   "note": "Part B, first value of a new key: Google 72-qubit Willow processor: 'The readout protocol, including cavity depletion time, lasts for 600 ns', followed by a 160-ns multi-level reset (Supplemental Information App. B 'Device and Experimental Setup'; Sec. II; arXiv v1).",
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2412.14256",
+     "quote": "«The readout protocol, including cavity depletion time, lasts for 600 ns. Following readout, we perform a 160-ns multi-level reset … We implement this logical qubit on the 72-qubit Willow processor first introduced in Ref. 12» (Supplemental Information App. B 'Device and Experimental Setup'; Sec. II; arXiv v1)"
+    }
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "technology",
+    "id": "ro_disp"
+   },
+   "fields": {
+    "record": {
+     "key": "t_meas",
+     "num": 2.6e-06,
+     "unit": "s",
+     "scope": "typical",
+     "date": "2026-04"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2604.14296"
+   ],
+   "note": "Part B, first value of a new key: IBM ibm_pittsburgh (Heron r3, 156 qubits): measurements take ~2.6 us against 88 ns for gates, as the paper's noise model notes (Methods Sec. IV.C (and IV.D for the two measure pulses); arXiv v2).",
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2604.14296",
+     "quote": "«because measurements take substantially longer than gates (≈ 2.6 μs .v. 88 ns), qubits that idle during a measurement layer may experience higher noise than the reported ID error rate» (Methods Sec. IV.C (and IV.D for the two measure pulses); arXiv v2)"
+    }
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "technology",
+    "id": "ro_disp"
+   },
+   "fields": {
+    "record": {
+     "key": "meas_err_mid",
+     "num": 0.008,
+     "unit": "fraction",
+     "scope": "typical",
+     "date": "2024-08"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2408.13687"
+   ],
+   "note": "Part B, first value of a new key: Google 72-qubit Willow processor: 'Readout' error 0.8e-2 in its d=5 surface-code error budget (SI Table S4), an average identification error of the mid-circuit readout (Supplementary Information Table S4; Fig. 1b caption; arXiv v1).",
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2408.13687",
+     "quote": "«Readout 0.8×10^-2 … [Table S4, device parameters from the 72-qubit processor]; Fig. 1b: 'Blue: Average identification error for measurement.'» (Supplementary Information Table S4; Fig. 1b caption; arXiv v1)"
+    }
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "technology",
+    "id": "ro_disp"
+   },
+   "fields": {
+    "record": {
+     "key": "reset_err_mid",
+     "num": 0.0015,
+     "unit": "fraction",
+     "scope": "typical",
+     "date": "2024-08"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2408.13687"
+   ],
+   "note": "Part B, first value of a new key: Google 72-qubit Willow processor: reset error 1.5e-3 of the measure qubits' multi-level reset each cycle, the processor mean in its d=5 error budget (SI Table S4) (Supplementary Information Table S4; Sec. III; arXiv v1).",
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2408.13687",
+     "quote": "«Reset 1.5×10^-3 … [Table S4, 72-qubit processor]; 'During logical qubit operation, we remove leakage from measure qubits using multi-level reset.'» (Supplementary Information Table S4; Sec. III; arXiv v1)"
+    }
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "technology",
+    "id": "ro_disp"
+   },
+   "fields": {
+    "record": {
+     "key": "reset_err_mid",
+     "num": 0.013,
+     "unit": "fraction",
+     "scope": "typical",
+     "date": "2026-07"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2607.06718"
+   ],
+   "note": "Part B, first value of a new key: Nord Quantique GKP device: auxiliary-transmon reset error 1.3(4)e-2 per reset, 800 ns (pi_ef pulse plus f0g1 drive), closing every 2.5 us QEC round (Sec. II.B.2; Appendix A3; arXiv v1).",
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2607.06718",
+     "quote": "«The reset error is defined by ϵ_reset = 1/3 Σ_k∈{g,e,f} (1 − p_g|k) … The averaged reset error obtained experimentally is ϵ̄_reset = 1.3(4) × 10−2.» (Sec. II.B.2; Appendix A3; arXiv v1)"
+    }
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "technology",
+    "id": "ro_fluor"
+   },
+   "fields": {
+    "record": {
+     "key": "t_meas",
+     "num": 0.0001,
+     "unit": "s",
+     "scope": "typical",
+     "date": "2020-09"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2009.11482"
+   ],
+   "note": "Part B, first value of a new key: UMD/Duke 15-ion 171Yb+ chain: state detection thresholds the photons counted in a detection window of typically 100 us, at the end of the circuit (Methods, 'Experimental implementation'; p. 3; arXiv v2).",
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2009.11482",
+     "quote": "«Dark/bright states are mapped to |0〉/|1〉 states by setting a threshold at > 1 photon detected within a detection window (typically 100 μs). … our system does not currently support intermediate measurements» (Methods, 'Experimental implementation'; p. 3; arXiv v2)"
+    }
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "technology",
+    "id": "ro_img"
+   },
+   "fields": {
+    "record": {
+     "key": "meas_err_mid",
+     "num": 0.003,
+     "unit": "fraction",
+     "scope": "typical",
+     "date": "2025-06"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2506.09936"
+   ],
+   "note": "Part B, first value of a new key: Atom Computing 171Yb, 128-site register: mid-circuit image distinguishability error 0.003 (0.0003 for regular imaging), repeated up to 41 rounds (Table I, Appendix B 'MCM sequence'; Sec. II; arXiv v1).",
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2506.09936",
+     "quote": "«TABLE I. Errors and loss during regular and MCM imaging. … Distinguishability error 0.0003 0.003 … For MCM images, we compromise state distinguishability slightly by reducing the number of imaging photons scattered in order to reduce atom loss.» (Table I, Appendix B 'MCM sequence'; Sec. II; arXiv v1)"
+    }
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "technology",
+    "id": "ro_erasure"
+   },
+   "fields": {
+    "record": {
+     "key": "t_erasure_check",
+     "num": 2e-05,
+     "unit": "s",
+     "scope": "typical",
+     "date": "2026-06"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2506.13724"
+   ],
+   "note": "Part B, first value of a new key: Princeton metastable 171Yb array: mid-circuit erasure detection on the 399 nm 1S0-1P1 transition, 'a detection fidelity of ~0.99 in 20 us' (Methods 'Experimental implementation' and 'Real-time AOD waveform generation'; arXiv v2 (23 Jun 2026)).",
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2506.13724",
+     "quote": "«For the mid-circuit erasure detection, we use the 1S0 → 1P1 transition at 399 nm, achieving a detection fidelity of ≈ 0.99 in 20 μs at the expense of heating the atom out of the optical dipole trap.» (Methods 'Experimental implementation' and 'Real-time AOD waveform generation'; arXiv v2 (23 Jun 2026))"
+    }
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "technology",
+    "id": "ro_erasure"
+   },
+   "fields": {
+    "record": {
+     "key": "t_erasure_check",
+     "num": 4.96e-07,
+     "unit": "s",
+     "scope": "best",
+     "date": "2026-04"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2604.16292"
+   ],
+   "note": "Part B, first value of a new key: AWS transmon dual-rail qubit: a 384 ns probe pulse on the symmetric readout resonator and a 496 ns integration window that includes 112 ns of passive ring-down (Sec. III; Appendix D; arXiv v1).",
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2604.16292",
+     "quote": "«The calibrated erasure readout consists of a 384 ns square microwave pulse applied to the SRO, and a 496 ns long integration window which includes 112 ns (∼ 8.7/κ) of signal during the passive ringdown of the SRO.» (Sec. III; Appendix D; arXiv v1)"
+    }
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "technology",
+    "id": "ro_erasure"
+   },
+   "fields": {
+    "record": {
+     "key": "t_erasure_check",
+     "num": 1.1e-06,
+     "unit": "s",
+     "scope": "typical",
+     "date": "2026-01"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2601.21616"
+   ],
+   "note": "Part B, first value of a new key: SUSTech 0-2 biased-erasure cavity qubit: erasure check of about 1.1 us, derived as the cycle T = 13.0 us minus the interval tau = 11.9 us, as the paper defines it (Methods 'Missed-erasure probability'; p. 4; Suppl. Sec. I-B; arXiv v1 (derived: 13.0 − 11.9 = 1.1 μs)).",
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2601.21616",
+     "quote": "«Here T_check = T − τ denotes the duration of each erasure check. … at a fixed repetitive interval τ = 11.9 μs (with a single cycle duration T = 13.0 μs)» (Methods 'Missed-erasure probability'; p. 4; Suppl. Sec. I-B; arXiv v1 (derived: 13.0 − 11.9 = 1.1 μs))"
+    }
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "technology",
+    "id": "ro_erasure"
+   },
+   "fields": {
+    "record": {
+     "key": "erasure_miss",
+     "num": 0.0089,
+     "unit": "fraction",
+     "scope": "typical",
+     "date": "2026-04"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2604.16292"
+   ],
+   "note": "Part B, first value of a new key: AWS transmon dual-rail qubit: leakage detected by checks every 5 Cliffords 'with low false-negative error of 0.89(3)%' per check; false positives similar (Appendix E; Sec. III; Fig. 5(c); arXiv v1).",
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2604.16292",
+     "quote": "«The frequent checks allow leakage events to be detected almost immediately with low false-negative error of 0.89(3)%. … We find that the false-positive and false-negative probabilities are similar to (and likely limited by) the separation error of ∼ 0.8%.» (Appendix E; Sec. III; Fig. 5(c); arXiv v1)"
+    }
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "technology",
+    "id": "ro_erasure"
+   },
+   "fields": {
+    "record": {
+     "key": "erasure_miss",
+     "num": 0.0069,
+     "unit": "fraction",
+     "scope": "best",
+     "date": "2026-01"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2601.21616"
+   ],
+   "note": "Part B, first value of a new key: SUSTech 0-2 biased-erasure cavity qubit: false-negative error '(0.69 +/- 0.03)% on average' per parity check; false positives (0.22 +/- 0.02)% (Fig. 2d caption and p. 4; arXiv v1).",
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2601.21616",
+     "quote": "«False-negative error (failing to detect an actual erasure) is measured to be (0.69 ± 0.03)% on average, indicating that more than 99.3% of leakage events are successfully converted into erasures.» (Fig. 2d caption and p. 4; arXiv v1)"
+    }
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "technology",
+    "id": "g_bos"
+   },
+   "fields": {
+    "record": {
+     "key": "err_2q_undetected",
+     "num": 0.0003,
+     "unit": "fraction",
+     "scope": "best",
+     "date": "2025-03"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2503.10935"
+   ],
+   "note": "Part B, first value of a new key: Quantum Circuits dual-rail cavity qubits, SWAP-Wait-SWAP CZ (~500 ns): 'a postselected infidelity of 0.03% per gate'; erasure 0.53(2)% per CZ (Sec. II (Fig. 2c inset); arXiv v2).",
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2503.10935",
+     "quote": "«our data shows a linear decrease in fidelity and purity out to N = 15 repeated gates, from which we extract a postselected infidelity of 0.03% per gate. … we extract a total erasure probability per CZ gate of 0.53(2)%.» (Sec. II (Fig. 2c inset); arXiv v2)"
+    }
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "technology",
+    "id": "g_catcnot"
+   },
+   "fields": {
+    "record": {
+     "key": "err_2q_bias_pf",
+     "num": null,
+     "unit": "fraction",
+     "scope": "theory",
+     "date": "2026-07"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2607.22852"
+   ],
+   "note": "Part B, first value of a new key: No experimental bias-preserving cat-cat CNOT exists - only a July-2026 theory proposal - so no phase-flip error per gate can be quoted (the node's own null records (err_2q_parallel, crosstalk) on the same source)."
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "technology",
+    "id": "code_magic"
+   },
+   "fields": {
+    "record": {
+     "key": "magic_inject_err",
+     "num": 0.011,
+     "unit": "fraction",
+     "scope": "typical",
+     "date": "2024-12"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2412.15165"
+   ],
+   "note": "Part B, first value of a new key: QuEra Gemini-class 87Rb processor: physical magic-state fidelity 98.9 +/- 0.1% before encoding (a local single-qubit rotation), error 1.1e-2 per state (Main text, 'Arbitrary logical state encoding'; arXiv v1).",
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2412.15165",
+     "quote": "«The error-detected state fidelity is close to the original physical magic state fidelity of 98.9+0.1−0.1%, indicating that most of the added errors during the encoding process will also trigger syndromes.» (Main text, 'Arbitrary logical state encoding'; arXiv v1)"
+    }
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "technology",
+    "id": "squeezed"
+   },
+   "fields": {
+    "record": {
+     "key": "photon_loss_path",
+     "num": 0.96,
+     "unit": "fraction",
+     "scope": "typical",
+     "date": "2025-01"
+    }
+   },
+   "sources": [
+    "https://www.nature.com/articles/s41586-024-08406-9"
+   ],
+   "note": "Part B, first value of a new key: Xanadu Aurora: 'optical losses of about 14 dB from the synthesis of the squeezed states to their ultimate detection in the QPU', i.e. about 96% loss (Results and Discussion; Nature 638, 912 (2025), read in the published version (no arXiv version found)).",
+   "evidence": [
+    {
+     "url": "https://www.nature.com/articles/s41586-024-08406-9",
+     "quote": "«Despite the high optical losses of about 14 dB from the synthesis of the squeezed states to their ultimate detection in the QPU, these variances are persistently below the vacuum noise level» (Results and Discussion; Nature 638, 912 (2025), read in the published version (no arXiv version found))"
+    }
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "technology",
+    "id": "ro_disp"
+   },
+   "fields": {
+    "record note (reset_err, 2018-01, ETH)": "Single-qubit ETH demo. Google's 72-qubit processor gives 1.5e-3 for the mid-circuit reset of its measure qubits (the mid-circuit key); IBM publishes no reset error for its processors."
+   },
+   "old": {
+    "record note (reset_err, 2018-01, ETH)": "Single-qubit ETH demo; Google and IBM publish no separate reset error for their processors."
+   },
+   "sources": [
+    "https://arxiv.org/abs/2408.13687"
+   ],
+   "note": "Google's 72-qubit processor does publish a reset error, 1.5e-3 per multi-level reset of its measure qubits in the d=5 error budget (SI Table S4); the note said it did not. The value is filed under reset_err_mid."
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "google-willow"
+   },
+   "fields": {
+    "record": {
+     "key": "t2q",
+     "num": "4.2e-8",
+     "unit": "s",
+     "scope": "typical (CZ; 37 ns on the 72-qubit chip)",
+     "date": "Dec 2024"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2408.13687"
+   ],
+   "note": "Part B, first value of a new key on the machine the source names; tunable-coupler CZ, the gate alone (SI Sec. I)."
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "ibm-heron-r3"
+   },
+   "fields": {
+    "record": {
+     "key": "t_meas",
+     "num": "2.6e-6",
+     "unit": "s",
+     "scope": "typical (ibm_pittsburgh; which of the two measure pulses is not stated)",
+     "date": "Apr 2026"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2604.14296"
+   ],
+   "note": "Part B, first value of a new key on the machine the source names; ~2.6 us against 88 ns for gates (Methods IV.C); a longer final MEASURE and a shorter mid-circuit MEASURE 2 are used."
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "harvard-448"
+   },
+   "fields": {
+    "record": {
+     "key": "t_cycle",
+     "num": "4.45e-3",
+     "unit": "s",
+     "scope": "typical (d=5 surface-code round: 4 x 0.47 ms of gates and 2.57 ms of ancilla transport)",
+     "date": "Jun 2025"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2506.20661"
+   ],
+   "note": "Part B, first value of a new key on the machine the source names; no imaging or reset inside the round: used ancilla blocks are parked in storage and fresh ones brought in."
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "princeton-yb-erasure"
+   },
+   "fields": {
+    "record": {
+     "key": "t_erasure_check",
+     "num": "2e-5",
+     "unit": "s",
+     "scope": "typical (399 nm imaging exposure only)",
+     "date": "Jun 2026"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2506.13724"
+   ],
+   "note": "Part B, first value of a new key on the machine the source names; detection fidelity ~0.99 in 20 us; a 25 ms latency follows before the next waveform step."
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "quantinuum-h2"
+   },
+   "fields": {
+    "record": {
+     "key": "err_1q",
+     "num": "2.9e-5",
+     "unit": "dimensionless",
+     "scope": "typical (after the 2024 upgrades; protocol not stated)",
+     "date": "Sep 2024"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2409.04628"
+   ],
+   "note": "Part B, first value of a new key on the machine the source names; two-qubit gate error 1.15(5)e-3 beside it."
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "umd-duke-ion"
+   },
+   "fields": {
+    "record": {
+     "key": "t2q",
+     "num": "2.25e-4",
+     "unit": "s",
+     "scope": "typical (Mølmer-Sørensen XX gate; gates run one at a time)",
+     "date": "Sep 2020"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2009.11482"
+   ],
+   "note": "Part B, first value of a new key on the machine the source names; amplitude-modulated gate in a static 15-ion chain, no transport."
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "umd-duke-ion"
+   },
+   "fields": {
+    "record": {
+     "key": "t_meas",
+     "num": "1e-4",
+     "unit": "s",
+     "scope": "typical (detection window of the end-of-circuit readout; no mid-circuit measurement)",
+     "date": "Sep 2020"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2009.11482"
+   ],
+   "note": "Part B, first value of a new key on the machine the source names; threshold at more than one photon in a detection window of typically 100 us."
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "ionq-ba133-qldpc-testbed"
+   },
+   "fields": {
+    "record": {
+     "key": "t_cycle",
+     "num": "6.341e-2",
+     "unit": "s",
+     "scope": "typical (GB[[26,2,5]]; the six-cycle run divided by six)",
+     "date": "Sep 2026"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2606.06455"
+   ],
+   "note": "Part B, first value of a new key on the machine the source names; arXiv v2 of 14 Sep 2026, App. H Table VI; the other seven codes 35.06-85.71 ms."
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "quera-gemini"
+   },
+   "fields": {
+    "record": {
+     "key": "err_1q",
+     "num": "2.2e-4",
+     "unit": "dimensionless",
+     "scope": "typical (global rotation, 99.978(1)% by randomized benchmarking; addressed 1.9e-3)",
+     "date": "Dec 2024"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2412.15165"
+   ],
+   "note": "Part B, first value of a new key on the machine the source names; the global drive illuminates the whole array."
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "quera-gemini"
+   },
+   "fields": {
+    "record": {
+     "key": "magic_inject_err",
+     "num": "1.1e-2",
+     "unit": "dimensionless",
+     "scope": "typical (physical magic state before encoding, 98.9 +/- 0.1%)",
+     "date": "Dec 2024"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2412.15165"
+   ],
+   "note": "Part B, first value of a new key on the machine the source names; injected logical states: d=3 94.1% raw, 95.1% error-corrected; d=5 92.5%."
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "aws-dualrail"
+   },
+   "fields": {
+    "record": {
+     "key": "t_erasure_check",
+     "num": "4.96e-7",
+     "unit": "s",
+     "scope": "best (whole check: the 496 ns integration window, a 384 ns probe pulse plus 112 ns of ring-down)",
+     "date": "Apr 2026"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2604.16292"
+   ],
+   "note": "Part B, first value of a new key on the machine the source names; no active depletion: the resonator rings down by itself."
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "aws-dualrail"
+   },
+   "fields": {
+    "record": {
+     "key": "erasure_miss",
+     "num": "8.9e-3",
+     "unit": "dimensionless",
+     "scope": "typical (false negatives per discrete check, 0.89(3)%)",
+     "date": "Apr 2026"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2604.16292"
+   ],
+   "note": "Part B, first value of a new key on the machine the source names; false positives similar; both limited by the ~0.8% separation error."
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "sustc-biased-erasure"
+   },
+   "fields": {
+    "record": {
+     "key": "t_erasure_check",
+     "num": "1.1e-6",
+     "unit": "s",
+     "scope": "typical (derived: cycle 13.0 us minus interval 11.9 us, as the paper defines the check)",
+     "date": "Jan 2026"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2601.21616"
+   ],
+   "note": "Part B, first value of a new key on the machine the source names; whether the ~800 ns delay for the readout resonator to relax is counted is not said."
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "sustc-biased-erasure"
+   },
+   "fields": {
+    "record": {
+     "key": "erasure_miss",
+     "num": "6.9e-3",
+     "unit": "dimensionless",
+     "scope": "best (false negatives per parity check, (0.69 +/- 0.03)%)",
+     "date": "Jan 2026"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2601.21616"
+   ],
+   "note": "Part B, first value of a new key on the machine the source names; false positives (0.22 +/- 0.02)%; averaged over prepared leakage states |1> and |3>."
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "nordquantique-gkp"
+   },
+   "fields": {
+    "record": {
+     "key": "reset_err_mid",
+     "num": "1.3e-2",
+     "unit": "dimensionless",
+     "scope": "typical (auxiliary-transmon reset, 800 ns, closing every 2.5 us QEC round)",
+     "date": "Jul 2026"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2607.06718"
+   ],
+   "note": "Part B, first value of a new key on the machine the source names; averaged over initial states g, e, f and storage photon numbers 0, 2 and 4."
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "xanadu-aurora"
+   },
+   "fields": {
+    "record": {
+     "key": "photon_loss_path",
+     "num": "9.6e-1",
+     "unit": "fraction",
+     "scope": "typical (about 14 dB from squeezed-state synthesis to detection in the QPU)",
+     "date": "Jan 2025"
+    }
+   },
+   "sources": [
+    "https://www.nature.com/articles/s41586-024-08406-9"
+   ],
+   "note": "Part B, first value of a new key on the machine the source names; whether measured end to end or summed from the loss budget is not said."
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "aws-dualrail"
+   },
+   "fields": {
+    "record err_1q scope": "best (median residual per X90 gate, 5 days of 1Q randomized benchmarking, post-selected on no detected erasure; the 2.6e-3 erasure per X90 counted apart)",
+    "record err_1q note": "with continuous parallel erasure checks; 6.5e-5 without them, an overhead below 1e-5"
+   },
+   "old": {
+    "record err_1q scope": "best (single-qubit gate error with parallel erasure detection; filed as 2Q until 26 Sep 2026)",
+    "record err_1q note": "with continuous parallel erasure detection, overhead <1e-5"
+   },
+   "sources": [
+    "https://arxiv.org/abs/2604.16292"
+   ],
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2604.16292",
+     "quote": "«The residual error distributions with and without parallel erasure checks have similar median values of 7.2 × 10−5 and 6.5 × 10−5, respectively. … we postselect on shots where no erasure is detected in any integration window.» (Sec. V, Fig. 5(f); arXiv v1)"
+    }
+   ],
+   "note": "Part B: the row was filed under a key the Atlas did not have, so no card showed it; with err_1q it becomes visible, and its scope now says what the 7.2e-5 is (a median of the post-selected residual error per X90 over 5 days) instead of the history of its filing."
+  },
+  {
+   "kind": "statement",
+   "subject": {
+    "type": "machine",
+    "id": "ibm-heron-r3"
+   },
+   "fields": {
+    "event": "not filed: t2q"
+   },
+   "sources": [
+    "https://arxiv.org/abs/2604.14296"
+   ],
+   "note": "Part B, considered and not filed: arXiv:2604.14296 contrasts «measurements … (≈ 2.6 μs .v. 88 ns)» with «gates» in a noise-model remark and never names 88 ns as the two-qubit (CZ) gate time, so it is not filed as t2q; the 2.6 μs is filed as t_meas with its caveat."
+  },
+  {
+   "kind": "statement",
+   "subject": {
+    "type": "machine",
+    "id": "princeton-yb-erasure"
+   },
+   "fields": {
+    "event": "not filed: erasure_miss"
+   },
+   "sources": [
+    "https://arxiv.org/abs/2506.13724"
+   ],
+   "note": "Part B, considered and not filed: arXiv:2506.13724 v2 prints ϵ_ed,FN = 0.014 (with ϵ_ed,FP = 0.014) only as a parameter of its stabilizer simulation (Methods), with no calibration, data or uncertainty, and not among the benchmarked parameters of Extended Data Table I; a model input is not a measured miss rate."
+  },
+  {
+   "kind": "statement",
+   "subject": {
+    "type": "machine",
+    "id": "quantinuum-h2"
+   },
+   "fields": {
+    "event": "not filed: meas_err_mid, reset_err_mid"
+   },
+   "sources": [
+    "https://arxiv.org/abs/2610.39067"
+   ],
+   "note": "Part B, considered and not filed: arXiv:2610.39067 Table VII gives H2-2 a measurement and a reset error of (9.4 × 10−4)/2 each — the authors' equal split of one vendor validation figure, used as the input of their noise model, not measured in that work."
+  },
+  {
+   "kind": "statement",
+   "subject": {
+    "type": "technology",
+    "id": "enc_gkp"
+   },
+   "fields": {
+    "event": "not filed: gkp_squeezing"
+   },
+   "sources": [
+    "https://arxiv.org/abs/2607.06718"
+   ],
+   "note": "Part B, considered and not filed: Nord Quantique (arXiv:2607.06718) prints the target envelope Δ = 0.38 (n̄ ≈ 2.96), a design setting, and no measured effective squeezing in dB; its «9 dB» is the presqueezed starting vacuum. −20·log10(0.38) = 8.4 dB is a conversion the paper does not make; the key waits for a printed value."
+  },
+  {
+   "kind": "statement",
+   "subject": {
+    "type": "technology",
+    "id": "photon"
+   },
+   "fields": {
+    "event": "not filed: photon_loss_path (PsiQuantum)"
+   },
+   "sources": [
+    "https://arxiv.org/abs/2404.17570"
+   ],
+   "note": "Part B, considered and not filed: PsiQuantum's platform paper (arXiv:2404.17570 v1) prints no whole-path loss; the nearest figure is a maximum Klyshko (heralding) efficiency of ~26% in one on-chip interference circuit without switches or delays (~74% loss per heralded photon, derived). The Nature version was not read (nature.com refused automated fetches)."
+  },
+  {
+   "kind": "statement",
+   "subject": {
+    "type": "technology",
+    "id": "g_fusion"
+   },
+   "fields": {
+    "event": "not filed: fusion_fail"
+   },
+   "sources": [
+    "https://arxiv.org/abs/2404.17570"
+   ],
+   "note": "Part B, considered and not filed: arXiv:2404.17570 v1 prints no fusion success or failure probability; its 99.22(12)% Bell-state fidelity counts only the runs with a photon in each detector pair and does not account for loss — an error within accepted fusions, not a failure rate. The supplement was «to be published at a later date»; the Nature version was not read."
+  },
+  {
+   "kind": "statement",
+   "subject": {
+    "type": "technology",
+    "id": "ro_erasure"
+   },
+   "fields": {
+    "event": "not filed: the separation error as erasure_miss"
+   },
+   "sources": [
+    "https://arxiv.org/abs/2604.16292"
+   ],
+   "note": "Part B: AWS's separation error ε_sep = 0.8% (Sec. III) limits the false positives and negatives but is not itself a miss rate; the false-negative error the paper prints, 0.89(3)% per check (App. E), is filed instead."
+  },
+  {
+   "kind": "statement",
+   "subject": {
+    "type": "map",
+    "id": "pair_meas_err"
+   },
+   "fields": {
+    "event": "not filed"
+   },
+   "sources": [],
+   "note": "Part B: the proposal's only candidate, the tetron's parity-measurement error of about 1%, is a single-qubit parity measurement on one device and stays under spam; no native two-qubit Pauli measurement is filed."
+  },
+  {
+   "kind": "doubt",
+   "subject": {
+    "type": "map",
+    "id": "RECKEYS"
+   },
+   "fields": {
+    "field": "follow-up"
+   },
+   "sources": [],
+   "note": "Left for later tickets: Part B.3 of the proposal (empty records of existing keys on the technologies of the QEC slice's architectures); definitions for the 31 older keys; the machines.csv text columns t_2q and t_meas, which now have keys of their own; and the t1 records of squeezed and photon that hold component losses (declared proxies, which a loss-per-component key would replace)."
   }
  ]
 }

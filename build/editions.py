@@ -180,6 +180,14 @@ def changelog_missing():
 
 ERRATA = {
  '2026.09': [
+  ('2026-11-28', "the QEC project's ATLAS_PROPOSAL_20261128 Part B and the editor's words of 28 Nov 2026 (cloud thread, ticket 20261128-3; data/changes/2026-11-28.json)",
+   'Fifteen record keys for what error correction asks of the hardware and the Atlas had no key for: the 1Q gate error, the 2Q gate time, the undetected part of a 2Q gate error after erasure checks, '
+   'the phase-flip error of a bias-preserving 2Q gate, the measurement time, the fusion failure probability, the native two-qubit parity-measurement error, the erasure-check time and its missed-erasure fraction, '
+   'the measured syndrome-cycle time, the photon loss on the whole path, the GKP-state squeezing, the raw magic-state error, and the mid-circuit ancilla measurement and reset errors. '
+   'Each has a written definition — its unit, what one value is counted per, what it includes and leaves out — in English, Russian and Hebrew: §7.9 prints them as a table, and the cards show each as the tooltip of the quantity\'s name. '
+   'Twenty-four technology records and sixteen machine records carry the first values, each read at its paper and filed as printed, with what it includes (Willow\'s 42 ns CZ and 600 ns readout, the 1.1 µs and 4.45 ms surface-code rounds, AWS\'s 496 ns erasure check, Aurora\'s 14 dB path loss among them); '
+   'model inputs, derived conversions and figures the papers do not print are recorded in the ledger as considered and not filed. AWS\'s 1Q row, filed earlier under a key the Atlas did not have, now shows, with what its 7.2e-5 is. '
+   'Machines\' 2Q gate and measurement times now join the comparison with their architecture\'s clock in §7.10. No hypothesis, forecast or frontier changes.'),
   ('2026-11-28', "the QEC project's cross-check of the machine register against the papers, ATLAS_PROPOSAL_20261128 Part A, filed as review R2, and the editor's words of 28 Nov 2026 (cloud thread, ticket 20261128-2; data/changes/2026-11-28.json; data/reviews/R2-2026-11-28.json)",
    'Two machines join the register on the editor\'s word: the University of Oxford\'s two-node trapped-ion network, where a [[2,1,1]] repetition code ran across an optical link and the remote parity was acted on in real time, and ETH Zurich\'s 41-qubit transmon chip, which merged two distance-3 surface codes by lattice surgery and teleported a logical qubit. '
    'Twenty-five corrections from the review, each read at the cited paper: figures as printed, with their uncertainty and how they were measured — among them Helix\'s 32 ancillas, Helios\'s 94-qubit GHZ fidelity and its SPAM figure with its source, and the 99.9995% traced to the colour-code memory behind it; '

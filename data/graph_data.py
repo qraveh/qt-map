@@ -1069,7 +1069,52 @@ RECKEYS={"t1":("T1 relaxation","T1-релаксация"),"parity_life":("parity
  "d2_layers":("2Q layers per syndrome round","слоёв двухкубитных вентилей за раунд синдрома"),"d1_layers":("1Q layers per round","слоёв однокубитных вентилей за раунд"),"rate":("code rate k/n","скорость кода k/n"),"accept":("acceptance fraction","доля принятых"),
  "magic_rate":("magic states per round per factory","магических состояний за раунд на фабрику"),"magic_cost":("qubit·rounds per magic state","кубит·раундов на магическое состояние"),
  "t_decode":("decode latency per round","задержка декодирования за раунд"),"yield":("device yield","выход годных"),"spread":("parameter spread","разброс параметров"),
- "reload_flux":("initialised qubits delivered to the array per second, sustained","инициализированных кубитов в массив в секунду, устойчиво"),"t_trap":("trap lifetime of a stored atom, vacuum- or tweezer-limited","время жизни атома в ловушке, ограниченное вакуумом или пинцетом")}
+ "reload_flux":("initialised qubits delivered to the array per second, sustained","инициализированных кубитов в массив в секунду, устойчиво"),"t_trap":("trap lifetime of a stored atom, vacuum- or tweezer-limited","время жизни атома в ловушке, ограниченное вакуумом или пинцетом"),
+ # the quantities an error-correction scheme asks of the hardware that had no key (the QEC project's ATLAS_PROPOSAL_20261128, Part B; the editor's word of 28 Nov 2026); each is defined in RECDEF below
+ "err_1q":("1Q gate error","ошибка однокубитного вентиля"),"t2q":("2Q gate time","время двухкубитного вентиля"),
+ "err_2q_undetected":("undetected 2Q gate error (left after erasure checks)","необнаруженная ошибка двухкубитного вентиля (остаток после проверок на стирание)"),
+ "err_2q_bias_pf":("phase-flip error of a bias-preserving 2Q gate","ошибка переворота фазы двухкубитного вентиля, сохраняющего смещение"),
+ "t_meas":("measurement time","время измерения"),"fusion_fail":("fusion failure probability","вероятность неудачи слияния"),
+ "pair_meas_err":("native two-qubit parity-measurement error","ошибка нативного измерения двухкубитной чётности"),
+ "t_erasure_check":("erasure-check time","время проверки на стирание"),"erasure_miss":("missed-erasure fraction (false negatives)","доля пропущенных стираний (ложноотрицательных)"),
+ "t_cycle":("measured syndrome-cycle time","измеренная длительность цикла синдрома"),
+ "photon_loss_path":("photon loss on the whole path, source to detector","потеря фотона на всём пути от источника до детектора"),
+ "gkp_squeezing":("GKP-state squeezing","сжатие GKP-состояния"),"magic_inject_err":("raw (injected) magic-state error","ошибка сырого (введённого) магического состояния"),
+ "meas_err_mid":("mid-circuit ancilla measurement error","ошибка внутрисхемного измерения анциллы"),"reset_err_mid":("mid-circuit ancilla reset error","ошибка внутрисхемного сброса анциллы")}
+# A key's definition — its unit, what one value is counted per, what it includes and what it leaves out (the manual's rule: a new field gets its
+# definition in the same commit). Written for the keys added on 28 Nov 2026; a key without an entry is defined by its label. Hebrew: data/i18n/graph_he.json.
+RECDEF={
+ "err_1q":("Error probability of one physical single-qubit gate, usually from randomized benchmarking; dimensionless, per gate. It includes leakage when the method counts it and leaves out state preparation, measurement and idling between gates. The record says whether the rotation is global or addressed and whether neighbouring qubits were driven at the same time.",
+           "Вероятность ошибки одного физического однокубитного вентиля, обычно по рандомизированному бенчмаркингу; безразмерная, на вентиль. Включает утечку, если метод её учитывает; не включает подготовку, измерение и простой между вентилями. Запись говорит, глобальный это поворот или адресный и работали ли одновременно соседние кубиты."),
+ "t2q":("Duration of one physical two-qubit gate, in seconds, per gate. Carrier transport is a quantity of its own (transport per gate layer or per round) and is left out, as are buffers unless the source counts them; the record says which.",
+        "Длительность одного физического двухкубитного вентиля, в секундах, на вентиль. Перенос носителей — отдельная величина (транспорт на слой вентилей или на раунд) и сюда не входит, как и буферы, если источник их не включает; запись говорит, что включено."),
+ "err_2q_undetected":("Probability, per two-qubit gate, of an error that the erasure or leakage check does not flag — the residual Pauli error after post-selection on erasures; dimensionless. The flagged erasures are left out: their fraction is a figure of its own. The gate's total error only bounds this one from above.",
+                      "Вероятность, на двухкубитный вентиль, ошибки, которую проверка на стирание или утечку не замечает, — остаточная паулиевская ошибка после отбора по стираниям; безразмерная. Замеченные стирания не входят: их доля — отдельное число. Полная ошибка вентиля лишь ограничивает эту величину сверху."),
+ "err_2q_bias_pf":("Probability, per gate, of a phase flip — every channel that ends in a Z error — in a two-qubit gate between noise-biased qubits that keeps the bias, such as a CNOT between cat qubits. The total error of a gate that does not keep the bias does not stand in for it.",
+                   "Вероятность, на вентиль, переворота фазы — по всем каналам, ведущим к ошибке Z, — в двухкубитном вентиле между кубитами со смещённым шумом, который сохраняет смещение, например в CNOT между кошачьими кубитами. Полная ошибка вентиля, не сохраняющего смещение, её не заменяет."),
+ "t_meas":("Duration of one qubit measurement inside a circuit, in seconds, per measurement — for superconducting qubits with the resonator's depletion where the source includes it. A part alone (the readout pulse, one exposure, the detection window) is recorded as that part.",
+           "Длительность одного измерения кубита внутри схемы, в секундах, на измерение — у сверхпроводниковых кубитов вместе с опустошением резонатора, если источник его включает. Отдельная часть (только импульс считывания, одна экспозиция, окно регистрации) записывается как эта часть."),
+ "fusion_fail":("Probability that one fusion — a joint measurement of two photonic qubits — does not give the intended outcome, per fusion. Photon loss is left out: it is the photon-loss figure. A measurement on another platform does not stand in for a fusion.",
+                "Вероятность того, что одно слияние — совместное измерение двух фотонных кубитов — не даёт нужного исхода, на слияние. Потеря фотона не входит: это отдельная величина. Измерение на другой платформе слиянием не служит."),
+ "pair_meas_err":("Probability of a wrong outcome of one native measurement of a two-qubit Pauli operator, made without an ancilla or two-qubit gates, per measurement.",
+                  "Вероятность ошибочного исхода одного нативного измерения двухкубитного оператора Паули, без анциллы и двухкубитных вентилей, на измерение."),
+ "t_erasure_check":("Duration of one check, inside a circuit, for a carrier that has left the qubit's two levels (an erasure), in seconds, per check; the record says whether the resonator's depletion or the integration window is included.",
+                    "Длительность одной проверки внутри схемы на выход носителя из двух уровней кубита (стирание), в секундах, на проверку; запись говорит, входит ли опустошение резонатора или окно интегрирования."),
+ "erasure_miss":("Probability that a check misses an erasure that has happened (a false negative), per check, kept apart from false alarms and from the error the check itself causes. The check's discrimination error is related to it but is a different figure.",
+                 "Вероятность того, что проверка пропустит произошедшее стирание (ложноотрицательный исход), на проверку, отдельно от ложных срабатываний и от ошибки, которую вносит сама проверка. Ошибка различения проверки связана с ней, но это другое число."),
+ "t_cycle":("Measured time of one full syndrome-extraction cycle (round) of a named scheme on a named machine, in seconds, per cycle: the gates, the carriers' transport, and the ancillas' measurement and reset. Decoding and idle time the experiment adds are left out unless the record says otherwise. It is the measured counterpart of the derived round t_round.",
+            "Измеренное время одного полного цикла (раунда) извлечения синдрома названной схемы на названной машине, в секундах, на цикл: вентили, перенос носителей, измерение и сброс анцилл. Декодирование и простой, добавленный опытом, не входят, если запись не говорит иного. Это измеренный двойник выведенного раунда t_round."),
+ "photon_loss_path":("Probability that a photon is lost on its whole path from the source to the detector — source, waveguides, switches, delays and detector — per photon. The detector's inefficiency alone is one part of it.",
+                     "Вероятность потерять фотон на всём пути от источника до детектора — источник, волноводы, коммутаторы, задержки и детектор, — на фотон. Неэффективность одного детектора — лишь часть этой величины."),
+ "gkp_squeezing":("Effective squeezing of a prepared GKP grid state, in decibels, per state (per mode); the gap to a requirement is a difference in decibels.",
+                  "Эффективное сжатие приготовленного решёточного GKP-состояния, в децибелах, на состояние (на моду); разрыв с требованием — разность в децибелах."),
+ "magic_inject_err":("Error of a magic state right after it is prepared on a physical qubit or injected into a code, before any distillation or cultivation, per state.",
+                     "Ошибка магического состояния сразу после приготовления на физическом кубите или ввода в код, до дистилляции и культивации, на состояние."),
+ "meas_err_mid":("Probability of a wrong outcome of one ancilla measurement inside a circuit, in an error-correction cycle, per measurement and without state preparation; the record says whether the measurement is repeated and with which reset. It differs from the SPAM error, which joins preparation with a measurement that is usually the circuit's last.",
+                 "Вероятность ошибочного исхода одного измерения анциллы внутри схемы, в цикле коррекции, на измерение и без подготовки; запись говорит, повторное ли это измерение и с каким сбросом. Отличается от ошибки SPAM, которая соединяет подготовку с измерением, обычно последним в схеме."),
+ "reset_err_mid":("Probability that an ancilla is not in the intended state after a reset inside a circuit — or is lost, for atoms reset by replacement — per reset. It differs from the reset error of a stand-alone reset demonstration.",
+                  "Вероятность того, что анцилла после сброса внутри схемы не в нужном состоянии — или потеряна, у атомов со сбросом заменой, — на сброс. Отличается от ошибки сброса в отдельной демонстрации сброса.")}
+assert set(RECDEF) <= set(RECKEYS), sorted(set(RECDEF) - set(RECKEYS))
 for n in NODES: n["records"]=[]
 for r in RECORDS:
     assert r["node"] in NODE, r["node"]; assert r["key"] in RECKEYS, r["key"]
@@ -1228,7 +1273,7 @@ def compute():
         p["clock_limiter"]=p["round"]["limiter"]
     # defines edges flattened
     defines=[dict(type="defines",src=n["id"],dst=d["out"],metric=d["metric"],value=d["value"],date=d["date"],url=d["url"]) for n in NODES for d in n["defines"]]
-    return dict(layers=[dict(n=l[0],id=l[1],en=l[2],ru=l[3]) for l in LAYERS],vocab=dict(AFF={('%g'%k):v for k,v in AFF.items()},DET=DET,MECH=MECH,MOB=MOB,MOD=MOD,PLACE=PLACE,ERR=ERR,FAB=FAB,STATUS=STATUS,OUT=OUT,OFFDIAG=OFFDIAG_RULES,CONSTAT=CONSTAT,RECKEYS=RECKEYS,EDGE_KIND=EDGE_KIND,GROUP_LABEL=GROUP_LABEL),
+    return dict(layers=[dict(n=l[0],id=l[1],en=l[2],ru=l[3]) for l in LAYERS],vocab=dict(AFF={('%g'%k):v for k,v in AFF.items()},DET=DET,MECH=MECH,MOB=MOB,MOD=MOD,PLACE=PLACE,ERR=ERR,FAB=FAB,STATUS=STATUS,OUT=OUT,OFFDIAG=OFFDIAG_RULES,CONSTAT=CONSTAT,RECKEYS=RECKEYS,RECDEF=RECDEF,EDGE_KIND=EDGE_KIND,GROUP_LABEL=GROUP_LABEL),
                 nodes=NODES,paths=PATHS,edges=EDGES+defines,empty_status=empty,empty_slots=empty_slots)
 
 if __name__=="__main__":
