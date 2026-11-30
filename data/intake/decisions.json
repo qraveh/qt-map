@@ -757,6 +757,19 @@
    "until": "weekly brief pass",
    "reason": "a note for the technology's brief (three languages), in the weekly pass"
   },
+  "42289b96a8928ff0": {
+   "file": "register-amendment-candidates.csv",
+   "date": "2026-11-30",
+   "by": "intake-run",
+   "decision": "applied",
+   "change": "data/changes/2026-11-30.json#0",
+   "verified": {
+    "url": "https://www.quera.com/press-releases/quera-computing-and-lawrence-berkeley-national-laboratory-publish-nature-study-of-quantum-dynamics-on-up-to-180-qubits",
+    "quote_found": true,
+    "checked": "2026-11-30"
+   },
+   "reason": "a register figure with the owner's own words"
+  },
   "42f87dbc82560056": {
    "file": "amendment-candidates.csv",
    "date": "2026-11-19",
@@ -1215,6 +1228,14 @@
   "709b2283fafb008a": {
    "file": "amendment-candidates.csv",
    "date": "2026-11-24",
+   "by": "intake-run",
+   "decision": "deferred",
+   "until": "weekly brief pass",
+   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+  },
+  "70cef94326ff85a8": {
+   "file": "amendment-candidates.csv",
+   "date": "2026-11-30",
    "by": "intake-run",
    "decision": "deferred",
    "until": "weekly brief pass",
@@ -1843,6 +1864,14 @@
    "decision": "rejected",
    "reason": "rule (c), descriptor rejected: arXiv:2611.14358 (preprint of APS 10.1103/3fwq-zn71, read 26 Nov 2026) confirms the figures (145/600 ns one fluxon per period; 68 ns packets; 16.9-27 ns quadrature pair at 40.85-65.41 GHz clocks) but every result is a multilevel simulation — no device was measured; the Atlas's descriptor of ct_sfq states demonstrated control, so a simulated regime split does not change what the station is. A theory pointer may go into the brief in the weekly pass."
   },
+  "ba4e8e990f560461": {
+   "file": "amendment-candidates.csv",
+   "date": "2026-11-30",
+   "by": "intake-run",
+   "decision": "deferred",
+   "until": "weekly brief pass",
+   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+  },
   "bc168e0c8165522d": {
    "file": "register-amendment-candidates.csv",
    "date": "2026-11-19",
@@ -2052,6 +2081,19 @@
     "checked": "2026-10-12"
    },
    "reason": "a register figure with the owner's own words"
+  },
+  "cf64f5db7ee559ac": {
+   "file": "org-event-candidates.csv",
+   "date": "2026-11-30",
+   "by": "intake-run",
+   "decision": "applied",
+   "change": "data/changes/2026-11-30.json#1",
+   "verified": {
+    "url": "https://www.diraq.com/newsdesk/diraq-finalizes-38m-chips-rampd-award-with-us-department-of-commerce-to-support-silicon-based-quantum-computingnbsp",
+    "quote_found": true,
+    "checked": "2026-11-30"
+   },
+   "reason": "an organisation event, recorded as a change-ledger statement"
   },
   "cf88dacbea79f788": {
    "file": "amendment-candidates.csv",
@@ -2561,6 +2603,15 @@
    "decided": {
     "deferred": 4,
     "rejected": 1
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "manifest_updated": "2026-11-30T02:33:12Z",
+   "ticket": "20261130-1",
+   "decided": {
+    "applied": 2,
+    "deferred": 2
    }
   }
  ],

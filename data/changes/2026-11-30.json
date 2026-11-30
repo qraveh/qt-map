@@ -1,0 +1,44 @@
+{
+ "date": "2026-11-30",
+ "source": "digest intake of the issues of 26–30 Nov 2026 (cloud intake run, ticket 20261130-1; read through the Drive copy of qnews-intake: the device bridge brought no folders)",
+ "changelog": {
+  "en": "From the news: QuEra's Aquila study of quantum dynamics on up to 180 qubits, run with NERSC's Perlmutter, is now published in Nature; Diraq finalised its CHIPS research award of up to $38 million with the U.S. Department of Commerce.",
+  "ru": "Из новостей: исследование квантовой динамики на QuEra Aquila — до 180 кубитов, вместе с суперкомпьютером Perlmutter в NERSC — опубликовано в Nature; Diraq окончательно оформила грант CHIPS на исследования — до 38 млн долларов от Министерства торговли США.",
+  "he": "מהחדשות: המחקר של QuEra על דינמיקה קוונטית ב-Aquila, עד 180 קיוביטים יחד עם מחשב העל Perlmutter של NERSC, פורסם ב-Nature; Diraq השלימה את מענק המחקר CHIPS שלה, עד 38 מיליון דולר, עם משרד המסחר האמריקאי."
+ },
+ "items": [
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "quera-aquila"
+   },
+   "fields": {
+    "demonstrated_algorithms": "maximum independent set on unit-disk graphs, quantum phase transitions, Z2/Z3 ordered phases, QAOA-style optimisation; a prethermal first-order dynamical phase transition not inherited from the equilibrium phase diagram, mapped with NERSC on up to 180 qubits with NERSC's Perlmutter (AWS blog, 17 Nov 2026; Nature, doi:10.1038/s41586-026-11225-9, QuEra release 17 Nov 2026)"
+   },
+   "note": "«QuEra Computing and Lawrence Berkeley National Laboratory Publish Nature Study of Quantum Dynamics on Up to 180 Qubits … Pairing QuEra's Aquila quantum computer with NERSC's Perlmutter supercomputer, the team observed new physical phenomena.» (source class A; digest intake 2026-11-26) Checked 30 Nov 2026 at QuEra's release (dated 17 Nov 2026): the headline and subtitle verbatim; the study is the one the register already names (the prethermal dynamical phase transition mapped with NERSC), now published in Nature as «Observation of prethermal dynamical phase transitions and resonant melting» (doi:10.1038/s41586-026-11225-9, arXiv:2510.11706). Merged into the register's wording — the qubit scale and the journal added, nothing removed; no count moves.",
+   "sources": [
+    "https://www.quera.com/press-releases/quera-computing-and-lawrence-berkeley-national-laboratory-publish-nature-study-of-quantum-dynamics-on-up-to-180-qubits",
+    "https://doi.org/10.1038/s41586-026-11225-9"
+   ],
+   "intake": "42289b96a8928ff0"
+  },
+  {
+   "kind": "statement",
+   "subject": {
+    "type": "organisation",
+    "id": "diraq"
+   },
+   "fields": {
+    "event": "funding",
+    "date": "2026-11-24"
+   },
+   "note": "Diraq finalised its CHIPS R&D award of up to $38 million with the U.S. Department of Commerce (the letter of intent of May 2026 made final) — «Diraq Finalizes $38M CHIPS R&D Award with U.S. Department of Commerce … The funding will accelerate research and development for U.S. infrastructure and production capabilities to manufacture and test silicon-based quantum processor chips». Checked 30 Nov 2026 at Diraq's release (dated 24 Nov; NIST's release of Nov 2026 names the same award). Recorded as a funding statement; no register field changes.",
+   "sources": [
+    "https://www.diraq.com/newsdesk/diraq-finalizes-38m-chips-rampd-award-with-us-department-of-commerce-to-support-silicon-based-quantum-computingnbsp",
+    "https://www.nist.gov/news-events/news/2026/11/department-commerce-announces-finalization-chips-rd-award-diraq"
+   ],
+   "intake": "cf64f5db7ee559ac"
+  }
+ ]
+}
