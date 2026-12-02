@@ -1,0 +1,74 @@
+{
+ "date": "2026-12-02",
+ "source": "digest intake of the issues of 28 Nov – 2 Dec 2026 (cloud intake run, ticket 20261202-1; read through the Drive copy of qnews-intake: the device bridge brought no folders)",
+ "changelog": {
+  "en": "From the news: IonQ, Oak Ridge and Los Alamos simulated the magnetic material Cs₂CoCl₄ on a 36-qubit IonQ Forte Enterprise; NVIDIA chose Infleqtion's Sqale as the first neutral-atom computer for its Accelerated Quantum Research Center; the European Innovation Council put Equal1 forward for an equity investment of €10–30 million; Quandela now sells its photonic computers as MosaiQ-8, MosaiQ-12 and MosaiQ-24.",
+  "ru": "Из новостей: IonQ вместе с Ок-Риджской и Лос-Аламосской лабораториями смоделировала магнитный материал Cs₂CoCl₄ на 36-кубитном IonQ Forte Enterprise; NVIDIA выбрала Sqale компании Infleqtion первым компьютером на нейтральных атомах для своего Центра ускоренных квантовых исследований; Европейский совет по инновациям выдвинул Equal1 на инвестицию в капитал от 10 до 30 млн евро; Quandela теперь продаёт свои фотонные компьютеры под названиями MosaiQ-8, MosaiQ-12 и MosaiQ-24.",
+  "he": "מהחדשות: IonQ, יחד עם המעבדות אוק רידג' ולוס אלמוס, הדמתה את החומר המגנטי Cs₂CoCl₄ על IonQ Forte Enterprise בן 36 קיוביטים; NVIDIA בחרה ב-Sqale של Infleqtion כמחשב האטומים הניטרליים הראשון במרכז המחקר הקוונטי המואץ שלה; המועצה האירופית לחדשנות העמידה את Equal1 להשקעה בהון של 10 עד 30 מיליון אירו; Quandela מוכרת כעת את מחשביה הפוטוניים בשמות MosaiQ-8, MosaiQ-12 ו-MosaiQ-24."
+ },
+ "items": [
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "ionq-forte"
+   },
+   "fields": {
+    "demonstrated_algorithms": "#AQ 36 benchmark suite, chemistry VQE, QAOA; AstraZeneca/AWS/NVIDIA drug-development workflow claiming a 20x workflow speedup; hybrid quantum-classical grid-optimisation algorithms with EPB on Forte Enterprise (grid model parameters cut by up to 95.8%, 28 Oct 2026); condensed-matter simulation of the magnetic material Cs₂CoCl₄ with ORNL and LANL on a 36-qubit Forte Enterprise (IonQ blog, 1 Dec 2026)"
+   },
+   "note": "«The research partners have executed a simulation of a magnetic material Cs2CoCl4 on a 36-qubit IonQ Forte Enterprise system» (IonQ blog, 1 Dec 2026; source class A; digest intake 2026-12-02). Checked 2 Dec 2026 at the page. The digest's text would have replaced the field; the run merged it — nothing removed, no count moves.",
+   "sources": [
+    "https://www.ionq.com/blog/ionq-puts-condensed-matter-physics-to-the-test-on-real-quantum-hardware",
+    "https://arxiv.org/abs/2610.03671"
+   ],
+   "intake": "5a81c9cc88cbc77f"
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "infleqtion-sqale"
+   },
+   "fields": {
+    "roadmap": "30 entangled logical qubits shown Sep 2026 (80 atoms, ten [[8,3,2]] blocks, error-detected; paper pending); 100 logical by 2028; 1,000 by 2030; selected 1 Dec 2026 as the first neutral-atom computer for the NVIDIA Accelerated Quantum Research Center (NVAQC), to be coupled to NVIDIA GPUs (Infleqtion blog, 1 Dec 2026; no installation date)"
+   },
+   "note": "«On December 1, 2026, NVIDIA selected Infleqtion's Sqale to be the first neutral-atom quantum computer at the NVIDIA Accelerated Quantum Research Center (NVAQC).» (Infleqtion blog, 1 Dec 2026; source class A; digest intake 2026-12-02). Checked 2 Dec 2026: verbatim; future tense throughout, no installation date — a roadmap entry, not a status. Merged into the roadmap, nothing removed; the run decided it on the editor's standing word of 19 Nov 2026 (tier run).",
+   "sources": [
+    "https://infleqtion.com/blog/infleqtions-sqale-and-nvidia-gpus-at-nvaqc/"
+   ],
+   "intake": "655b00994c38acb4"
+  },
+  {
+   "kind": "statement",
+   "subject": {
+    "type": "organisation",
+    "id": "equal1"
+   },
+   "fields": {
+    "event": "funding",
+    "date": "2026-11-26"
+   },
+   "note": "Selected by the EIC on 26 Nov 2026 among seven companies put forward for EIC Fund equity investments under STEP Scale Up, «between €10 and €30 million per company», subject to due diligence (EIC news, 26 Nov 2026: «Equal 1 (Ireland) - creating quantum computing as deployable rack infrastructure»). Equal1's own news page (the digest's source, «… up to €30 Million») was refused by the fetch; the EIC page is the primary source. Recorded as a statement; no register change.",
+   "sources": [
+    "https://eic.ec.europa.eu/news/eic-step-scale-new-companies-selected-investment-support-2026-11-26_en"
+   ],
+   "intake": "79ba73e441078c9f"
+  },
+  {
+   "kind": "statement",
+   "subject": {
+    "type": "organisation",
+    "id": "quandela"
+   },
+   "fields": {
+    "event": "policy",
+    "date": "2026-12-02"
+   },
+   "note": "Quandela's product page now offers «Photonic quantum computers (MosaiQ-8, MosaiQ-12 & MosaiQ-24)» and names none of Ascella, Belenos or Canopus; the old Belenos URL serves the MosaiQ page (checked 2 Dec 2026). Recorded as a statement; the register's Quandela machines keep their names until the owner says they were renamed or withdrawn (a question to the editor).",
+   "sources": [
+    "https://www.quandela.com/products-and-services/mosaiq/"
+   ],
+   "intake": "9b8b12c310e5c170"
+  }
+ ]
+}

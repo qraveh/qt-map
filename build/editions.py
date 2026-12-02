@@ -180,6 +180,8 @@ def changelog_missing():
 
 ERRATA = {
  '2026.09': [
+  ('2026-12-02', "the digest's intake of the issues of 28 Nov – 2 Dec 2026 (cloud intake run, ticket 20261202-1; data/changes/2026-12-02.json)",
+   "IonQ Forte's record of demonstrated algorithms adds the simulation of the magnetic material Cs₂CoCl₄ with ORNL and LANL on a 36-qubit Forte Enterprise (IonQ's blog of 1 December 2026). Infleqtion Sqale's roadmap adds NVIDIA's selection of 1 December 2026: the first neutral-atom computer for the NVIDIA Accelerated Quantum Research Center, no installation date given. Equal1 was put forward by the European Innovation Council for an EIC Fund equity investment of €10–30 million, subject to due diligence (26 November 2026); Quandela's product page now names its photonic computers MosaiQ-8, MosaiQ-12 and MosaiQ-24. No count, hypothesis, forecast or frontier changes."),
   ('2026-11-30', "the digest's intake of the issues of 26–30 Nov 2026 (cloud intake run, ticket 20261130-1; data/changes/2026-11-30.json)",
    "QuEra Aquila's record of the prethermal dynamical phase transition mapped with NERSC now names its scale, up to 180 qubits with NERSC's Perlmutter, and its publication in Nature (QuEra's release of 17 November 2026). Diraq finalised its CHIPS research award of up to 38 million dollars with the U.S. Department of Commerce (Diraq's release of 24 November 2026). No count, hypothesis, forecast or frontier changes."),
   ('2026-11-28', "the QEC project's ATLAS_PROPOSAL_20261128 Part B and the editor's words of 28 Nov 2026 (cloud thread, ticket 20261128-3; data/changes/2026-11-28.json)",

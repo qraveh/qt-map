@@ -982,6 +982,19 @@
    "decision": "rejected",
    "reason": "an optics-bench result; covered by fab_optics"
   },
+  "5a81c9cc88cbc77f": {
+   "file": "register-amendment-candidates.csv",
+   "date": "2026-12-02",
+   "by": "intake-run",
+   "decision": "applied",
+   "change": "data/changes/2026-12-02.json#0",
+   "verified": {
+    "url": "https://www.ionq.com/blog/ionq-puts-condensed-matter-physics-to-the-test-on-real-quantum-hardware",
+    "quote_found": true,
+    "checked": "2026-12-02"
+   },
+   "reason": "a demonstrated algorithm in the owner's words, merged into the register's text"
+  },
   "5b3a4333dc711cb3": {
    "file": "register-amendment-candidates.csv",
    "date": "2026-11-21",
@@ -1103,6 +1116,19 @@
    "decision": "deferred",
    "reason": "the intake run's decision on the editor's delegation of 19 Nov 2026: apply as a descriptor/brief change in the weekly pass, after the paper is read at its own text (the ledger keeps «approved» for the editor's own word)",
    "until": "weekly brief pass"
+  },
+  "655b00994c38acb4": {
+   "file": "register-amendment-candidates.csv",
+   "date": "2026-12-02",
+   "by": "intake-run",
+   "decision": "applied",
+   "change": "data/changes/2026-12-02.json#1",
+   "verified": {
+    "url": "https://infleqtion.com/blog/infleqtions-sqale-and-nvidia-gpus-at-nvaqc/",
+    "quote_found": true,
+    "checked": "2026-12-02"
+   },
+   "reason": "tier run (a): a roadmap merged into the register's wording, nothing removed (the editor's standing word of 19 Nov 2026)"
   },
   "657557fd7676f067": {
    "file": "amendment-candidates.csv",
@@ -1312,6 +1338,19 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526419609/ionq-ex99_1.htm",
     "quote_found": true,
     "checked": "2026-10-15"
+   },
+   "reason": "an organisation event, recorded as a change-ledger statement"
+  },
+  "79ba73e441078c9f": {
+   "file": "org-event-candidates.csv",
+   "date": "2026-12-02",
+   "by": "intake-run",
+   "decision": "applied",
+   "change": "data/changes/2026-12-02.json#2",
+   "verified": {
+    "url": "https://eic.ec.europa.eu/news/eic-step-scale-new-companies-selected-investment-support-2026-11-26_en",
+    "quote_found": true,
+    "checked": "2026-12-02"
    },
    "reason": "an organisation event, recorded as a change-ledger statement"
   },
@@ -1628,6 +1667,19 @@
     "quote_found": true,
     "checked": "2026-11-21"
    }
+  },
+  "9b8b12c310e5c170": {
+   "file": "org-event-candidates.csv",
+   "date": "2026-12-02",
+   "by": "intake-run",
+   "decision": "applied",
+   "change": "data/changes/2026-12-02.json#3",
+   "verified": {
+    "url": "https://www.quandela.com/products-and-services/mosaiq/",
+    "quote_found": true,
+    "checked": "2026-12-02"
+   },
+   "reason": "an organisation event, recorded as a change-ledger statement"
   },
   "9c5e4e62dbb57c05": {
    "file": "amendment-candidates.csv",
@@ -2240,6 +2292,13 @@
    "until": "WP2",
    "reason": "two-qubit error waits for WP2 (protocol, scope and conditioning per figure; review R1-1)"
   },
+  "e07ea162f2e13a76": {
+   "file": "map-gaps-candidates.csv",
+   "date": "2026-12-02",
+   "by": "intake-run",
+   "decision": "rejected",
+   "reason": "tier run (d): fails the engineering-stage rule of 6 Nov 2026 — arXiv 2611.40456 is one waveguide-cavity AFC memory (Pr:YSO, 90.2 % efficiency) storing one photonic qubit, not hardware in a device of two or more qubits; a networking component; the editor may overturn"
+  },
   "e08a2fca1a577481": {
    "file": "amendment-candidates.csv",
    "date": "2026-11-06",
@@ -2297,6 +2356,14 @@
    "by": "editor",
    "decision": "rejected",
    "reason": "quote not found for this machine: on ibm.com/quantum/hardware (read 26 Nov 2026) 120/338 is the Nighthawk r1 block; the r2 block shows 120/458, and IBM's r2 blog (31 Aug 2026) counts 458 = 120 programmable qubits + 218 couplers + 120 reset elements. Neither figure is a qubit count; the register's 120 qubits stands. Not an editor question: nothing to approve."
+  },
+  "ec6db02341b64f54": {
+   "file": "map-gaps-candidates.csv",
+   "date": "2026-12-02",
+   "by": "intake-run",
+   "decision": "deferred",
+   "reason": "a real candidate for a new L2 encoding (spin-cat logical qubit in one trapped ion, arXiv 2611.40935: logical entangling gate between ions, 1.9e-5 conditional infidelity): question 1 of «Atlas intake 2026-12-02 — решения»",
+   "until": "editor"
   },
   "eccf8ca04566a660": {
    "file": "amendment-candidates.csv",
@@ -2447,6 +2514,13 @@
     "checked": "2026-10-12"
    },
    "reason": "an organisation event, recorded as a change-ledger statement"
+  },
+  "f98b110d717cc212": {
+   "file": "amendment-candidates.csv",
+   "date": "2026-12-02",
+   "by": "intake-run",
+   "decision": "rejected",
+   "reason": "tier run (c): read at arXiv 2611.40634 — a deterministic QD spin-photon source with measured GHZ states up to 4 qubits (66.5 %), 8 and 12 projected only; the station's empty slot asks for 24–168-photon encoded resource states at high rate and already cites 8-photon fused graph states, so the slot stays empty"
   },
   "fa8970f44ccf3d42": {
    "file": "map-gaps-candidates.csv",
@@ -2612,6 +2686,14 @@
    "decided": {
     "applied": 2,
     "deferred": 2
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "manifest_updated": "2026-12-02T02:07:28Z",
+   "ticket": "20261202-1",
+   "decided": {
+    "applied": 4
    }
   }
  ],
