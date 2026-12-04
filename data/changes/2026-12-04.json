@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-04",
+ "source": "digest intake of the issues of 2–4 Dec 2026 (cloud intake run, ticket 20261204-1; read through the Drive copy of qnews-intake: the device bridge brought no folders)",
+ "changelog": {
+  "en": "From the news: Quantinuum's Helios ran a complete fault-tolerant gate set on Bring's code, which stores eight logical qubits in 30 physical qubits, decoding errors in real time.",
+  "ru": "Из новостей: Helios компании Quantinuum выполнил полный отказоустойчивый набор гейтов на коде Бринга, который хранит восемь логических кубитов в 30 физических, исправляя ошибки в реальном времени.",
+  "he": "מהחדשות: Helios של Quantinuum הריץ ערכת שערים עמידה לתקלות מלאה על הקוד של ברינג, השומר שמונה קיוביטים לוגיים ב-30 קיוביטים פיזיים, תוך פענוח שגיאות בזמן אמת."
+ },
+ "items": [
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "quantinuum-helios"
+   },
+   "fields": {
+    "best_logical": "iceberg [[2m,2m-2,2]] concatenated to effective d=4: 94 logical qubits entangled in a GHZ state with fidelity 0.949(+7/−9) using leakage-heralded readout at 25% acceptance (0.87(1) without; «∼95%» in the main text; arXiv:2602.22211 SI Table VI), 50 error-detected logical qubits at break-even and 48 error-corrected logical qubits (2:1) out of 98 physical; logical gates cycle-benchmarked at ~1e-4; logical fidelity 99.9995% (five errors per million operations) on Helios, 21 Oct 2026 — the owner's claim of a 100× reduction vs the best published result in any other modality; the release of 19 Oct 2026 ties the 99.9995% to «a well-known “color code”»: the d=7 triangular colour-code memory of arXiv:2610.24077, 5(+4/−2)e-6 per round (3 failures in 29,000 shots, Table I); a universal fault-tolerant gate set on Bring's code [[30,8,3]] — eight logical qubits in 30 physical — paired with the [[7,1,3]] Steane code, with real-time correlated decoding (Quantinuum blog, 2 Dec 2026; arXiv:2612.02257)"
+   },
+   "note": "«Helios demonstrated a universal fault-tolerant gate set using Bring’s code, which encodes eight logical qubits in 30 physical qubits» (Quantinuum blog, 2 Dec 2026; source class A; digest intake 2026-12-04). Checked 4 Dec 2026 at the page; paper arXiv:2612.02257. The digest measured its proposal against an older register text (stale tier); the run re-read it as a milestone and merged it into best_logical — nothing removed, no count moves.",
+   "sources": [
+    "https://www.quantinuum.com/blog/quantinuum-demonstrates-real-time-decoding-with-universal-logic",
+    "https://arxiv.org/abs/2612.02257"
+   ],
+   "intake": "8ef0d57cec3bd19a"
+  }
+ ]
+}

@@ -121,6 +121,14 @@
    "reason": "the intake run's decision on the editor's delegation of 19 Nov 2026: apply as a descriptor/brief change in the weekly pass, after the paper is read at its own text (the ledger keeps «approved» for the editor's own word)",
    "until": "weekly brief pass"
   },
+  "0bfa23464c0bedf7": {
+   "file": "records-candidates.csv",
+   "date": "2026-12-04",
+   "by": "intake-run",
+   "decision": "deferred",
+   "until": "weekly brief pass",
+   "reason": "a technology record: the weekly pass checks that the paper's device is this technology and how the number stands against the standing records"
+  },
   "0c9ece41f50b51b2": {
    "file": "map-gaps-candidates.csv",
    "date": "2026-11-22",
@@ -374,6 +382,13 @@
    "by": "intake-run",
    "decision": "rejected",
    "reason": "rule (d) of 19 Nov 2026, a station the Atlas already has: the pump-referenced PLL and fibre stretcher that hold the inter-core phase over 80 km (arXiv 2604.26791 = PRApplied 10.1103/594z-74r2, Sec. II.A, Fig. 2d) are part of the fibre link itself, ic_fibre (L9); the servo goes into ic_fibre's brief with row 3769a1ae50d77d09 in the weekly brief pass"
+  },
+  "25105bebd45dff38": {
+   "file": "map-gaps-candidates.csv",
+   "date": "2026-12-04",
+   "by": "editor",
+   "decision": "rejected",
+   "reason": "tier run (d): a proposal without an experiment — arXiv:2607.02804 (Bergonzoni, Pecorari, Norrell, Poole, Pupillo, Saffman; PRX/PRL DOI 10.1103/n1ll-yxtt) is an architecture with optimal-control gate design and simulations only; no device of two or more qubits built"
   },
   "253429d42d9df940": {
    "file": "map-gaps-candidates.csv",
@@ -1398,6 +1413,14 @@
    "reason": "the editor's word of 19 Nov 2026 («согласен с твоими предложениями по всем пунктам 1-9», question 1): written as the technology `phonon` with its brief in three languages by the local writer job 20261122-1",
    "change": "data/changes/2026-11-22.json#0"
   },
+  "7f69fb0c81b2a7dd": {
+   "file": "records-candidates.csv",
+   "date": "2026-12-04",
+   "by": "intake-run",
+   "decision": "deferred",
+   "until": "weekly brief pass",
+   "reason": "a technology record: the weekly pass checks that the paper's device is this technology and how the number stands against the standing records"
+  },
   "803ae8c11a9b346a": {
    "file": "amendment-candidates.csv",
    "date": "2026-11-19",
@@ -1570,6 +1593,22 @@
    "by": "intake-run (the editor's delegation of 19 Nov 2026: decide more yourself)",
    "decision": "rejected",
    "reason": "covered by the approved ct_cryocmos change 43639235 (same paper)"
+  },
+  "8ef0d57cec3bd19a": {
+   "file": "register-amendment-candidates.csv",
+   "date": "2026-12-04",
+   "by": "editor",
+   "decision": "applied",
+   "reason": "stale tier re-read: a milestone (auto by the policy) merged into best_logical, nothing removed; the quote found verbatim at the Quantinuum blog of 2 Dec 2026 (arXiv:2612.02257); no count moves",
+   "change": "data/changes/2026-12-04.json#1"
+  },
+  "91d0acc96fd498a8": {
+   "file": "amendment-candidates.csv",
+   "date": "2026-12-04",
+   "by": "intake-run",
+   "decision": "deferred",
+   "until": "weekly brief pass",
+   "reason": "a note for the technology's brief (three languages), in the weekly pass"
   },
   "920325872fbc2bce": {
    "file": "amendment-candidates.csv",
@@ -1819,6 +1858,14 @@
   "b0e7c60afe2b0d18": {
    "file": "amendment-candidates.csv",
    "date": "2026-10-12",
+   "by": "intake-run",
+   "decision": "deferred",
+   "until": "weekly brief pass",
+   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+  },
+  "b204ed21f28b4756": {
+   "file": "amendment-candidates.csv",
+   "date": "2026-12-04",
    "by": "intake-run",
    "decision": "deferred",
    "until": "weekly brief pass",
@@ -2284,6 +2331,13 @@
    "decision": "rejected",
    "reason": "proposal only"
   },
+  "de0f519d750bd125": {
+   "file": "org-event-candidates.csv",
+   "date": "2026-12-04",
+   "by": "editor",
+   "decision": "landed",
+   "reason": "the Atlas already carries it (data/facts.json QUANTWARE-SERIESB-2026-05: $178 M Series B of 5 May 2026); the news page's diff is an old event, not a new one; quantware.com refused by the fetcher, the Business Wire release of 5 May 2026 checked instead"
+  },
   "de514faa09408b9c": {
    "file": "register-amendment-candidates.csv",
    "date": "2026-11-19",
@@ -2694,6 +2748,17 @@
    "ticket": "20261202-1",
    "decided": {
     "applied": 4
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "manifest_updated": "2026-12-04T02:33:26Z",
+   "ticket": "20261204-1",
+   "decided": {
+    "applied": 1,
+    "deferred": 4,
+    "landed": 1,
+    "rejected": 1
    }
   }
  ],
