@@ -892,6 +892,14 @@
    },
    "reason": "status DEPLOYED → RETIRED stays inside the device set"
   },
+  "4acf7082121216b7": {
+   "file": "amendment-candidates.csv",
+   "date": "2026-12-06",
+   "by": "intake-run",
+   "decision": "deferred",
+   "until": "weekly brief pass",
+   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+  },
   "4b7819d7dd1e1997": {
    "file": "amendment-candidates.csv",
    "date": "2026-11-28",
@@ -968,6 +976,14 @@
    "decision": "deferred",
    "until": "weekly brief pass",
    "reason": "a note for the technology's brief (three languages), in the weekly pass"
+  },
+  "55038fef83310993": {
+   "file": "records-candidates.csv",
+   "date": "2026-12-06",
+   "by": "intake-run",
+   "decision": "deferred",
+   "until": "weekly brief pass",
+   "reason": "a technology record: the weekly pass checks that the paper's device is this technology and how the number stands against the standing records; the abstract's rounded twin (~100 ns) of row efd274ef9eab8263 (105 ns one-way, full text) — the weekly pass keeps one"
   },
   "55a5d4018b52ad4a": {
    "file": "register-amendment-candidates.csv",
@@ -2442,6 +2458,14 @@
    "decision": "rejected",
    "reason": "a component of the ion-photon and spin-photon links; covered by the approved ic_spinphoton change 81b6cca6"
   },
+  "efd274ef9eab8263": {
+   "file": "records-candidates.csv",
+   "date": "2026-12-06",
+   "by": "intake-run",
+   "decision": "deferred",
+   "until": "weekly brief pass",
+   "reason": "a technology record: the weekly pass checks that the paper's device is this technology and how the number stands against the standing records"
+  },
   "efd707d869d83714": {
    "file": "map-gaps-candidates.csv",
    "date": "2026-11-22",
@@ -2607,6 +2631,14 @@
    "until": "weekly brief pass",
    "reason": "a note for the technology's brief (three languages), in the weekly pass"
   },
+  "fd259778df7006c9": {
+   "file": "amendment-candidates.csv",
+   "date": "2026-12-06",
+   "by": "intake-run",
+   "decision": "deferred",
+   "until": "weekly brief pass",
+   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+  },
   "fe54351ab31b0023": {
    "file": "amendment-candidates.csv",
    "date": "2026-10-12",
@@ -2759,6 +2791,14 @@
     "deferred": 4,
     "landed": 1,
     "rejected": 1
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "manifest_updated": "2026-12-06T02:02:56Z",
+   "ticket": "20261206-1",
+   "decided": {
+    "deferred": 4
    }
   }
  ],
