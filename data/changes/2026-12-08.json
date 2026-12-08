@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-08",
+ "source": "digest intake of the issue of 8 Dec 2026 (cloud intake run, ticket 20261208-1; read through the Drive copy of qnews-intake: the device bridge brought no folders)",
+ "changelog": {
+  "en": "From the news: IonQ will install a 100-qubit Tempo at a Notch Compute site in Utah, expected in the second half of 2027. Nord Quantique raised its Series A to US$64 million, and ORCA Computing won an £11.8 million UK contract to build Omura, a nonlinear photonic quantum computer to be hosted at the NQCC.",
+  "ru": "Из новостей: IonQ установит 100-кубитный Tempo на площадке Notch Compute в Юте, ожидается во второй половине 2027 года. Nord Quantique довела раунд Series A до 64 млн долларов США, а ORCA Computing получила британский контракт на 11,8 млн фунтов на постройку Omura — нелинейного фотонного квантового компьютера, который разместят в NQCC.",
+  "he": "מהחדשות: IonQ תתקין Tempo בן 100 קיוביטים באתר של Notch Compute ביוטה, צפוי במחצית השנייה של 2027. Nord Quantique הגדילה את סבב ה-Series A ל-64 מיליון דולר, ו-ORCA Computing זכתה בחוזה בריטי של 11.8 מיליון ליש\"ט לבניית Omura, מחשב קוונטי פוטוני לא-ליניארי שיותקן ב-NQCC."
+ },
+ "items": [
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "ionq-tempo"
+   },
+   "fields": {
+    "access": "lab (development system); the 100-qubit product sold to KISTI, delivery not dated; IonQ reports global Tempo deployments (3Q26 results, 5 Nov 2026), sites not named; a 100-qubit Tempo to be installed on premises at a Notch Compute facility in Utah, expected in the second half of 2027 (IonQ release, 7 Dec 2026)"
+   },
+   "note": "«The centerpiece of the collaboration is the installation of an IonQ Tempo quantum computing system at a qualified Notch facility in Utah, expected in the second half of 2027. Featuring 100 physical qubits…» (IonQ release, 7 Dec 2026; source class A; digest intake 2026-12-08). Checked 8 Dec 2026 at the page. The run merged it into the access text (the editor's standing word of 19 Nov 2026, rule a): the digest's «announced, not dated» corrected to the owner's 2H 2027 target, nothing removed. No status or count moves: the Notch system is a future site of a machine already DEPLOYED.",
+   "sources": [
+    "https://www.ionq.com/news/ionq-and-notch-compute-sign-a-multi-year-multi-product-agreement-to-bring-quantum-computing-networking-and-sensing-to-utah"
+   ],
+   "intake": "08e176b5a230cf8b"
+  },
+  {
+   "kind": "statement",
+   "subject": {
+    "type": "organisation",
+    "id": "nord-quantique"
+   },
+   "fields": {
+    "event": "funding",
+    "date": "2026-12-07"
+   },
+   "note": "Series A second close brings the round to US$64 million, including the US$30 million first close announced in May 2026: «today announced the second close of its Series A financing round, bringing the round size to US$64 million. The round includes a previously announced US$30 million initial close.» (Nord Quantique press release, 7 Dec 2026, checked 8 Dec 2026 in its verbatim reproduction by The Quantum Insider — the owner's page refused the fetch). Canadian investors >90 %; valuation US$1.4 billion. Recorded as a statement; no register change.",
+   "sources": [
+    "https://www.nordquantique.com/articles/nord-quantique-more-than-doubles-series-a-to-us64m-as-additional-investors-join/",
+    "https://thequantuminsider.com/2026/12/07/nord-quantique-more-than-doubles-series-a-to-us64-million-as-additional-investors-join/"
+   ],
+   "intake": "70a8b5e2e12dbfcb"
+  },
+  {
+   "kind": "statement",
+   "subject": {
+    "type": "organisation",
+    "id": "orca-computing"
+   },
+   "fields": {
+    "event": "funding",
+    "date": "2026-12-07"
+   },
+   "note": "£11.8m UK ProQure (Phase 1, 24 months from Dec 2026) contract to build Omura: «a first-of-its-kind nonlinear, universal photonic quantum computer, which will be hosted at the NQCC in Harwell, Oxfordshire» (ORCA news, 7 Dec 2026, checked 8 Dec 2026). No delivery date given, so no machine row: a candidate for the register when a dated target appears. Recorded as a statement.",
+   "sources": [
+    "https://orcacomputing.com/orca-computing-wins-11-8m-uk-government-proqure-contract-to-build-first-of-its-kind-nonlinear-photonic-quantum-computer/"
+   ],
+   "intake": "79648eb0f1c2e5b0"
+  }
+ ]
+}

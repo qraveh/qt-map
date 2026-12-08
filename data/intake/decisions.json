@@ -61,6 +61,13 @@
    "until": "weekly brief pass",
    "reason": "a note for the technology's brief (three languages), in the weekly pass"
   },
+  "07486652586650fd": {
+   "file": "map-gaps-candidates.csv",
+   "date": "2026-12-08",
+   "by": "intake-run",
+   "decision": "rejected",
+   "reason": "theory: Bergonzoni & Pupillo (Univ. Strasbourg/CNRS), arXiv 2612.07167 — optimal-control pulse design for NaCs molecules with a Cs Rydberg mediator, simulated only (infidelities of a few 1e-3); no experiment, fails the engineering-stage rule of 6 Nov 2026"
+  },
   "08bdf2d33683dd18": {
    "file": "register-amendment-candidates.csv",
    "date": "2026-10-12",
@@ -71,6 +78,19 @@
     "url": "https://infleqtion.com/infleqtion-achieves-30-entangled-logical-qubits-on-its-sqale-quantum-computer/",
     "quote_found": true,
     "checked": "2026-10-12"
+   },
+   "reason": "a register figure with the owner's own words"
+  },
+  "08e176b5a230cf8b": {
+   "file": "register-amendment-candidates.csv",
+   "date": "2026-12-08",
+   "by": "intake-run",
+   "decision": "applied",
+   "change": "data/changes/2026-12-08.json#0",
+   "verified": {
+    "url": "https://www.ionq.com/news/ionq-and-notch-compute-sign-a-multi-year-multi-product-agreement-to-bring-quantum-computing-networking-and-sensing-to-utah",
+    "quote_found": true,
+    "checked": "2026-12-08"
    },
    "reason": "a register figure with the owner's own words"
   },
@@ -1290,6 +1310,19 @@
    "until": "weekly brief pass",
    "reason": "a note for the technology's brief (three languages), in the weekly pass"
   },
+  "70a8b5e2e12dbfcb": {
+   "file": "org-event-candidates.csv",
+   "date": "2026-12-08",
+   "by": "intake-run",
+   "decision": "applied",
+   "change": "data/changes/2026-12-08.json#1",
+   "verified": {
+    "url": "https://thequantuminsider.com/2026/12/07/nord-quantique-more-than-doubles-series-a-to-us64-million-as-additional-investors-join/",
+    "quote_found": true,
+    "checked": "2026-12-08"
+   },
+   "reason": "an organisation event, recorded as a change-ledger statement"
+  },
   "70cef94326ff85a8": {
    "file": "amendment-candidates.csv",
    "date": "2026-11-30",
@@ -1369,6 +1402,19 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526419609/ionq-ex99_1.htm",
     "quote_found": true,
     "checked": "2026-10-15"
+   },
+   "reason": "an organisation event, recorded as a change-ledger statement"
+  },
+  "79648eb0f1c2e5b0": {
+   "file": "org-event-candidates.csv",
+   "date": "2026-12-08",
+   "by": "intake-run",
+   "decision": "applied",
+   "change": "data/changes/2026-12-08.json#2",
+   "verified": {
+    "url": "https://orcacomputing.com/orca-computing-wins-11-8m-uk-government-proqure-contract-to-build-first-of-its-kind-nonlinear-photonic-quantum-computer/",
+    "quote_found": true,
+    "checked": "2026-12-08"
    },
    "reason": "an organisation event, recorded as a change-ledger statement"
   },
@@ -2799,6 +2845,14 @@
    "ticket": "20261206-1",
    "decided": {
     "deferred": 4
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "manifest_updated": "2026-12-08T02:07:45Z",
+   "ticket": "20261208-1",
+   "decided": {
+    "applied": 3
    }
   }
  ],
