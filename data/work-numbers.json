@@ -1,5 +1,5 @@
 {
- "next": 990,
+ "next": 1002,
  "works": [
   {
    "n": 1,
@@ -8385,6 +8385,115 @@
     "t:scalable optical links for controlling bosonic quantum proce"
    ],
    "label": "MWL+25"
+  },
+  {
+   "n": 990,
+   "ids": [
+    "u:https://www.oezratty.net/wordpress/2025/quantinuum-helios-advances",
+    "t:quantinuum helios advances"
+   ],
+   "label": "Ezr25"
+  },
+  {
+   "n": 991,
+   "ids": [
+    "u:https://orcacomputing.com/orca-computing-launches-pt-3-the-first-quantum-computer-built-for-commercial-quantum-advantage",
+    "t:orca computing launches pt 3 the first quantum computer buil"
+   ]
+  },
+  {
+   "n": 992,
+   "ids": [
+    "doi:10.1063/1.5052502",
+    "arxiv:1808.00429",
+    "u:https://doi.org/10.1063/1.5052502",
+    "t:low loss integrated photonics for the blue and ultraviolet r"
+   ],
+   "label": "W+19"
+  },
+  {
+   "n": 993,
+   "ids": [
+    "doi:10.1364/optica.5.001279",
+    "arxiv:1807.10716",
+    "u:https://doi.org/10.1364/optica.5.001279",
+    "t:ultra high q uv microring resonators based on a single cryst"
+   ],
+   "label": "L+18"
+  },
+  {
+   "n": 994,
+   "ids": [
+    "doi:10.1021/nl3011885",
+    "arxiv:1401.4768",
+    "u:https://doi.org/10.1021/nl3011885",
+    "t:low loss silicon integrated aluminum nitride photonic circui"
+   ],
+   "label": "XPT12"
+  },
+  {
+   "n": 995,
+   "ids": [
+    "doi:10.1063/1.5042506",
+    "arxiv:1807.09638",
+    "u:https://doi.org/10.1063/1.5042506",
+    "t:17 000 w second harmonic conversion efficiency in single cry"
+   ],
+   "label": "B+18"
+  },
+  {
+   "n": 996,
+   "ids": [
+    "doi:10.1039/d5ma01423a",
+    "u:https://pubs.rsc.org/en/content/articlelanding/2026/ma/d5ma01423a",
+    "t:piezoelectrically enhanced 230 nm far uv second harmonic gen"
+   ],
+   "label": "M+26"
+  },
+  {
+   "n": 997,
+   "ids": [
+    "doi:10.1038/s41566-021-00903-x",
+    "arxiv:2105.12531",
+    "u:nature:s41566-021-00903-x",
+    "t:high speed programmable photonic circuits in a cryogenically"
+   ],
+   "label": "D+22"
+  },
+  {
+   "n": 998,
+   "ids": [
+    "arxiv:2407.00469",
+    "u:arxiv:2407.00469",
+    "t:cmos fabricated ultraviolet light modulator using low loss a"
+   ],
+   "label": "C+24a"
+  },
+  {
+   "n": 999,
+   "ids": [
+    "doi:10.1038/s41534-023-00737-1",
+    "arxiv:2210.14368",
+    "u:nature:s41534-023-00737-1",
+    "t:high fidelity trapped ion qubit operations with scalable pho"
+   ],
+   "label": "H+23"
+  },
+  {
+   "n": 1000,
+   "ids": [
+    "arxiv:2508.20245",
+    "u:arxiv:2508.20245",
+    "t:low loss aluminum nitride waveguide fabrication propagation "
+   ],
+   "label": "VDB25"
+  },
+  {
+   "n": 1001,
+   "ids": [
+    "u:https://www.photonicsonline.com/doc/an-openly-accessible-foundry-process-aims-to-accelerate-quantum-commercial-realities-0001",
+    "t:an openly accessible foundry process aims to accelerate quan"
+   ]
   }
  ]
 }

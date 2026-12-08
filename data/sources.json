@@ -5976,5 +5976,19 @@
    "hint": "AQT LYNX preprint: up to 31 Ca-40 ions with all-to-all connectivity; average 2Q error 2.84(8)e-3 in a 24-qubit register (interleaved RB)",
    "verified": true
   }
+ ],
+ "I60": [
+  {
+   "authors": [
+    "Olivier Ezratty"
+   ],
+   "title": "Quantinuum Helios advances",
+   "date": "2025-11-12",
+   "kind": "web",
+   "site": "Opinions Libres",
+   "url": "https://www.oezratty.net/wordpress/2025/quantinuum-helios-advances/",
+   "hint": "Analyst's account of Quantinuum's plan: Sol in 2027 with 192 qubits in a 2D frame",
+   "verified": true
+  }
  ]
 }

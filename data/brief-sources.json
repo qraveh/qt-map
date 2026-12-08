@@ -3469,6 +3469,18 @@
    "url": "https://arxiv.org/abs/2406.12820",
    "verified": true
   },
+  "arxiv:2407.00469": {
+   "authors": [
+    "Zachary A. Castillo"
+   ],
+   "etal": true,
+   "title": "CMOS-fabricated ultraviolet light modulator using low-loss alumina piezo-optomechanical photonics",
+   "date": "2024-06-29",
+   "arxiv": "2407.00469",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2407.00469",
+   "verified": true
+  },
   "arxiv:2407.07694": {
    "authors": [
     "C.M. Löschnauer"
@@ -4089,6 +4101,19 @@
    "arxiv": "2508.08599",
    "kind": "preprint",
    "url": "https://arxiv.org/abs/2508.08599",
+   "verified": true
+  },
+  "arxiv:2508.20245": {
+   "authors": [
+    "Nikolay Videnov",
+    "Matthew L. Day",
+    "Michal Bajcsy"
+   ],
+   "title": "Low loss aluminum nitride waveguide fabrication: propagation loss reduction through ALD and RTA",
+   "date": "2025-08-27",
+   "arxiv": "2508.20245",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2508.20245",
    "verified": true
   },
   "arxiv:2510.08274": {
@@ -5450,6 +5475,24 @@
    "url": "https://doi.org/10.1016/j.micpro.2019.02.006",
    "verified": true
   },
+  "doi:10.1021/nl3011885": {
+   "authors": [
+    "Chi Xiong",
+    "Wolfram H. P. Pernice",
+    "Hong X. Tang"
+   ],
+   "title": "Low-loss, silicon integrated, aluminum nitride photonic circuits and their use for electro-optic signal processing",
+   "journal": "Nano Lett.",
+   "volume": "12",
+   "issue": "7",
+   "pages": "3562–3568",
+   "date": "2012-07",
+   "doi": "10.1021/nl3011885",
+   "arxiv": "1401.4768",
+   "kind": "journal",
+   "url": "https://doi.org/10.1021/nl3011885",
+   "verified": true
+  },
   "doi:10.1038/d41586-026-02357-z": {
    "authors": [
     "Dan Garisto"
@@ -5888,6 +5931,23 @@
    ],
    "verified": true
   },
+  "doi:10.1038/s41534-023-00737-1": {
+   "authors": [
+    "C. W. Hogle"
+   ],
+   "etal": true,
+   "title": "High-fidelity trapped-ion qubit operations with scalable photonic modulators",
+   "journal": "npj Quantum Inf.",
+   "volume": "9",
+   "issue": "1",
+   "article": "74",
+   "date": "2023-07",
+   "doi": "10.1038/s41534-023-00737-1",
+   "arxiv": "2210.14368",
+   "kind": "journal",
+   "url": "https://www.nature.com/articles/s41534-023-00737-1",
+   "verified": true
+  },
   "doi:10.1038/s41534-024-00944-4": {
    "authors": [
     "Stijn J. de Graaf"
@@ -5956,6 +6016,23 @@
    "doi": "10.1038/s41565-023-01491-3",
    "kind": "journal",
    "url": "https://www.nature.com/articles/s41565-023-01491-3",
+   "verified": true
+  },
+  "doi:10.1038/s41566-021-00903-x": {
+   "authors": [
+    "Mark Dong"
+   ],
+   "etal": true,
+   "title": "High-speed programmable photonic circuits in a cryogenically compatible, visible–near-infrared 200 mm CMOS architecture",
+   "journal": "Nat. Photon.",
+   "volume": "16",
+   "issue": "1",
+   "pages": "59–65",
+   "date": "2022-01",
+   "doi": "10.1038/s41566-021-00903-x",
+   "arxiv": "2105.12531",
+   "kind": "journal",
+   "url": "https://www.nature.com/articles/s41566-021-00903-x",
    "verified": true
   },
   "doi:10.1038/s41566-026-01934-y": {
@@ -6682,6 +6759,19 @@
    "url": "https://www.nature.com/articles/s43246-024-00596-z",
    "verified": true
   },
+  "doi:10.1039/d5ma01423a": {
+   "authors": [
+    "Shahzeb Malik"
+   ],
+   "etal": true,
+   "title": "Piezoelectrically-enhanced 230 nm far-UV second harmonic generation in a polarity-inversion-free AlN/AlGaN strained-layer superlattice channel waveguide",
+   "journal": "Mater. Adv.",
+   "date": "2026-03-30",
+   "doi": "10.1039/D5MA01423A",
+   "kind": "journal",
+   "url": "https://pubs.rsc.org/en/content/articlelanding/2026/ma/d5ma01423a",
+   "verified": true
+  },
   "doi:10.1063/1.113674": {
    "authors": [
     "K. D. Irwin"
@@ -6711,6 +6801,40 @@
    "doi": "10.1063/1.1388868",
    "kind": "journal",
    "url": "https://doi.org/10.1063/1.1388868",
+   "verified": true
+  },
+  "doi:10.1063/1.5042506": {
+   "authors": [
+    "Alexander W. Bruch"
+   ],
+   "etal": true,
+   "title": "17 000%/W second-harmonic conversion efficiency in single-crystalline aluminum nitride microresonators",
+   "journal": "Appl. Phys. Lett.",
+   "volume": "113",
+   "issue": "13",
+   "article": "131102",
+   "date": "2018-09-24",
+   "doi": "10.1063/1.5042506",
+   "arxiv": "1807.09638",
+   "kind": "journal",
+   "url": "https://doi.org/10.1063/1.5042506",
+   "verified": true
+  },
+  "doi:10.1063/1.5052502": {
+   "authors": [
+    "Gavin N. West"
+   ],
+   "etal": true,
+   "title": "Low-loss integrated photonics for the blue and ultraviolet regime",
+   "journal": "APL Photonics",
+   "volume": "4",
+   "issue": "2",
+   "article": "026101",
+   "date": "2019-02",
+   "doi": "10.1063/1.5052502",
+   "arxiv": "1808.00429",
+   "kind": "journal",
+   "url": "https://doi.org/10.1063/1.5052502",
    "verified": true
   },
   "doi:10.1063/5.0097521": {
@@ -7254,6 +7378,23 @@
    "kind": "journal",
    "url": "https://doi.org/10.1364/OPTICA.420973",
    "verified": false
+  },
+  "doi:10.1364/optica.5.001279": {
+   "authors": [
+    "Xianwen Liu"
+   ],
+   "etal": true,
+   "title": "Ultra-high-Q UV microring resonators based on a single-crystalline AlN platform",
+   "journal": "Optica",
+   "volume": "5",
+   "issue": "10",
+   "pages": "1279–1282",
+   "date": "2018-10-20",
+   "doi": "10.1364/OPTICA.5.001279",
+   "arxiv": "1807.10716",
+   "kind": "journal",
+   "url": "https://doi.org/10.1364/OPTICA.5.001279",
+   "verified": true
   },
   "doi:10.1587/transele.2021sep0007": {
    "authors": [
@@ -9641,6 +9782,15 @@
    "kind": "web",
    "site": "PatSnap",
    "url": "https://www.patsnap.com/resources/blog/rd-blog/trapped-ion-quantum-computing-2026-patsnap-eureka/",
+   "verified": true
+  },
+  "https://www.photonicsonline.com/doc/an-openly-accessible-foundry-process-aims-to-accelerate-quantum-commercial-realities-0001": {
+   "org": "Yole Group",
+   "title": "An openly accessible foundry process aims to accelerate quantum commercial realities",
+   "date": "2025-05-27",
+   "kind": "web",
+   "site": "Photonics Online",
+   "url": "https://www.photonicsonline.com/doc/an-openly-accessible-foundry-process-aims-to-accelerate-quantum-commercial-realities-0001",
    "verified": true
   },
   "https://www.photonspot.com": {
@@ -14092,6 +14242,34 @@
     "grade": "P"
    },
    {
+    "work": "doi:10.1063/1.5052502",
+    "grade": "D"
+   },
+   {
+    "work": "doi:10.1038/s41586-020-2811-x",
+    "grade": "D"
+   },
+   {
+    "work": "doi:10.1364/optica.5.001279",
+    "grade": "D"
+   },
+   {
+    "work": "doi:10.1021/nl3011885",
+    "grade": "D"
+   },
+   {
+    "work": "doi:10.1063/1.5042506",
+    "grade": "D"
+   },
+   {
+    "work": "doi:10.1039/d5ma01423a",
+    "grade": "D"
+   },
+   {
+    "work": "doi:10.1038/s41566-021-00903-x",
+    "grade": "D"
+   },
+   {
     "work": "doi:10.1038/s41586-018-0551-y",
     "grade": "D"
    },
@@ -14150,6 +14328,22 @@
    {
     "work": "arxiv:2609.28294",
     "grade": "P"
+   },
+   {
+    "work": "arxiv:2407.00469",
+    "grade": "P"
+   },
+   {
+    "work": "doi:10.1038/s41534-023-00737-1",
+    "grade": "D"
+   },
+   {
+    "work": "arxiv:2508.20245",
+    "grade": "P"
+   },
+   {
+    "work": "https://www.photonicsonline.com/doc/an-openly-accessible-foundry-process-aims-to-accelerate-quantum-commercial-realities-0001",
+    "grade": "R"
    }
   ],
   "fab_sc": [

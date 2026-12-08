@@ -1,0 +1,560 @@
+{
+ "date": "2026-12-08",
+ "source": "the editor's words of 8 Dec 2026 in the cloud thread: «Option A, but together or back to back with this ticket» (16:17 UTC). Option A, proposed in the thread after his question on a Quantinuum webinar deck («anything new in these slides?», 15:49 UTC), is a ticket for the public items only: a QUOPS field with its definition and the paper's values, the Apollo citation, and Sol's qubit count; «this ticket» is his second question, on a Uviquity deck of the same webinar, whose public part joins it. Nothing is taken from the decks themselves — cloud thread, ticket 20261208-1",
+ "changelog": {
+  "en": "Two new kinds of record measure what a machine can compute: the QUOPS score, the largest random circuit it runs reliably, and the QUOPS rate, the useful operations it completes per second. Both are defined on the page (hover over the name), and the first values, for Quantinuum's H2 and Helios, Google's Willow and IBM's Heron, come from the benchmark's paper. Apollo's error target is now cited to the source that states it. The briefs on light delivery through photonic chips, for ions and for atoms, name a new aluminium-nitride platform that reaches the deep ultraviolet; it has no qubit result yet. The photonic-IC foundry brief now says where aluminium nitride stands: transparent into the deep ultraviolet and able to convert light and move waveguides, but no less lossy than alumina there and a weak electro-optic switch; the published results sit beside Uviquity's claims. Three citations in the report that showed as bare codes now link to their sources. Sol's planned 192 qubits now carry their source.",
+  "ru": "Два новых вида записей измеряют, что машина способна вычислить: оценка QUOPS — наибольшая случайная схема, которую она надёжно выполняет, — и скорость QUOPS — сколько полезных операций она совершает в секунду. Оба определены на странице (наведите на название), а первые значения — для H2 и Helios от Quantinuum, Willow от Google и Heron от IBM — взяты из статьи бенчмарка. Цель Apollo по ошибке теперь ссылается на источник, где она названа. В обзорах о доставке света через фотонные чипы, для ионов и для атомов, названа новая платформа на нитриде алюминия, работающая вплоть до глубокого ультрафиолета; результатов на кубитах у неё пока нет. Обзор о фабриках фотонных ИС теперь говорит, где стоит нитрид алюминия: он прозрачен вплоть до глубокого ультрафиолета, умеет преобразовывать частоту света и двигать волноводы, но в ультрафиолете теряет не меньше оксида алюминия и как электрооптический коммутатор слаб; опубликованные результаты приведены рядом с заявлениями Uviquity. Три ссылки в отчёте, отображавшиеся как голые коды, теперь ведут к своим источникам. У запланированных 192 кубитов Sol теперь есть источник.",
+  "he": "שני סוגים חדשים של רשומות מודדים מה מכונה מסוגלת לחשב: ציון QUOPS — המעגל האקראי הגדול ביותר שהיא מריצה באמינות — וקצב QUOPS — כמה פעולות מועילות היא מבצעת בשנייה. שניהם מוגדרים בדף (בריחוף מעל השם), והערכים הראשונים — ל-H2 ול-Helios של Quantinuum, ל-Willow של Google ול-Heron של IBM — לקוחים מהמאמר של המבחן. יעד השגיאה של Apollo מצוטט כעת למקור שמציין אותו. הסקירות על הולכת אור דרך שבבים פוטוניים, ליונים ולאטומים, מזכירות פלטפורמה חדשה על ניטריד אלומיניום שמגיעה עד לעל-סגול העמוק; עדיין אין לה תוצאה על קיוביטים. הסקירה על מפעלי ייצור של מעגלים פוטוניים משולבים מציינת כעת היכן עומד ניטריד אלומיניום: הוא שקוף עד לעל-סגול העמוק, יודע להמיר תדר אור ולהזיז מוליכי גל, אך בעל-סגול אינו מאבד פחות מאלומינה, וכמתג אלקטרו-אופטי הוא חלש; התוצאות שפורסמו מוצגות לצד הטענות של Uviquity. שלושה מראי מקום בדוח, שהוצגו כקודים חשופים, מקשרים כעת למקורותיהם. ל-192 הקיוביטים המתוכננים של Sol יש כעת מקור."
+ },
+ "items": [
+  {
+   "kind": "add",
+   "subject": {
+    "type": "map",
+    "id": "RECKEYS"
+   },
+   "fields": {
+    "keys": "quops (QUOPS score), quops_rate (QUOPS rate)",
+    "definitions": "RECDEF: the unit, what one value is counted per, what it includes and what it leaves out — data/graph_data.py (English, Russian) and data/i18n/graph_he.json vocab.RECDEF (Hebrew)",
+    "count": "48 keys"
+   },
+   "old": {
+    "count": "46 keys"
+   },
+   "sources": [
+    "https://arxiv.org/abs/2609.12146"
+   ],
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2609.12146",
+     "date": "2026-09-10",
+     "quote": "«We therefore define a machine's QUOPS score as the QUOPS size s of the largest benchmark circuit, within the cone defined by w^2 ≤ s ≤ w^3, that it can execute successfully» (p. 3); «A shape is deemed successful when the mean process polarization is at least 1/√e ≈ 61%, as estimated experimentally with 95% confidence» (p. 3); «Its size is the number of single-qubit R_P(θ) gates (rotations about Pauli axes) plus 2× the number of two-qubit CNOT gates that it contains» (Methods); «QUOPS rate is calculated by taking the raw rate at which QUOPS operations are executed and adjusting it for the approximate sampling overhead required to compensate for imperfect circuit polarization and discarded executions when postselection methods, such as error detection, are used» (p. 3); τ_wall, «the time taken running all mirror circuits for QUOPS shape (w, s)» (Methods, Eq. 2)"
+    }
+   ],
+   "note": "The QUOPS benchmark of Sandia, Quantinuum and NVIDIA (Proctor et al., «Benchmarking the computational power of quantum computers», arXiv:2609.12146, 10 Sep 2026) measures a machine's computational capability across platforms: the score is the size of the largest random circuit of arbitrary-angle rotations and CNOTs it runs successfully, the rate its useful operations per second at that circuit. Two keys, one meaning each: the score is a size in QUOPS (printed as a plain count, exactly), the rate is per second (unit QUOPS/s). Not the quop of error-correction roadmaps (one logical qubit for one logical clock cycle), after which the benchmark is named; the definitions say so. Option A of the editor's word of 8 Dec 2026."
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "quantinuum-h2"
+   },
+   "fields": {
+    "record": {
+     "key": "quops",
+     "num": 1320,
+     "unit": "count",
+     "scope": "best (physical qubits; width 12)",
+     "date": "Sep 2026"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2609.12146"
+   ],
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2609.12146",
+     "date": "2026-09-10",
+     "quote": "«Willow achieved 216 QUOPS at 2.0 × 10^7 QUOPS/s, ibm boston achieved 204 QUOPS at 3.1 × 10^5 QUOPS/s, H2-1 achieved 1320 QUOPS at 353 QUOPS/s, and Helios-1 achieved 1504 QUOPS at 303 QUOPS/s.» (p. 3; Table I «Measured QUOPS scores and rates»)"
+    },
+    {
+     "url": "https://arxiv.org/abs/2609.12146",
+     "date": "2026-09-10",
+     "quote": "«On Helios-1, leakage detection increases throughput at 1504 QUOPS to 344 QUOPS/s and enables 1824 QUOPS at 247 QUOPS/s. On H2-1, it increases throughput at 1320 QUOPS to 360 QUOPS/s, and enables 1392 QUOPS at 231 QUOPS/s.» (p. 3)"
+    }
+   ],
+   "note": "H2-1 on physical qubits. The leakage-detection variant (1,392 QUOPS at 231 QUOPS/s; 360 QUOPS/s at 1,320) is kept in the record's note, not as a record of its own."
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "quantinuum-h2"
+   },
+   "fields": {
+    "record": {
+     "key": "quops_rate",
+     "num": 353,
+     "unit": "QUOPS/s",
+     "scope": "best (physical qubits; at the score of 1320)",
+     "date": "Sep 2026"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2609.12146"
+   ],
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2609.12146",
+     "date": "2026-09-10",
+     "quote": "«Willow achieved 216 QUOPS at 2.0 × 10^7 QUOPS/s, ibm boston achieved 204 QUOPS at 3.1 × 10^5 QUOPS/s, H2-1 achieved 1320 QUOPS at 353 QUOPS/s, and Helios-1 achieved 1504 QUOPS at 303 QUOPS/s.» (p. 3; Table I «Measured QUOPS scores and rates»)"
+    },
+    {
+     "url": "https://arxiv.org/abs/2609.12146",
+     "date": "2026-09-10",
+     "quote": "«On Helios-1, leakage detection increases throughput at 1504 QUOPS to 344 QUOPS/s and enables 1824 QUOPS at 247 QUOPS/s. On H2-1, it increases throughput at 1320 QUOPS to 360 QUOPS/s, and enables 1392 QUOPS at 231 QUOPS/s.» (p. 3)"
+    }
+   ],
+   "note": "H2-1, at the shape of its score."
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "quantinuum-helios"
+   },
+   "fields": {
+    "record": {
+     "key": "quops",
+     "num": 1504,
+     "unit": "count",
+     "scope": "best (physical qubits; width 16)",
+     "date": "Sep 2026"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2609.12146"
+   ],
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2609.12146",
+     "date": "2026-09-10",
+     "quote": "«Willow achieved 216 QUOPS at 2.0 × 10^7 QUOPS/s, ibm boston achieved 204 QUOPS at 3.1 × 10^5 QUOPS/s, H2-1 achieved 1320 QUOPS at 353 QUOPS/s, and Helios-1 achieved 1504 QUOPS at 303 QUOPS/s.» (p. 3; Table I «Measured QUOPS scores and rates»)"
+    },
+    {
+     "url": "https://arxiv.org/abs/2609.12146",
+     "date": "2026-09-10",
+     "quote": "«On Helios-1, leakage detection increases throughput at 1504 QUOPS to 344 QUOPS/s and enables 1824 QUOPS at 247 QUOPS/s. On H2-1, it increases throughput at 1320 QUOPS to 360 QUOPS/s, and enables 1392 QUOPS at 231 QUOPS/s.» (p. 3)"
+    }
+   ],
+   "note": "Helios-1 on physical qubits; the leakage-detection variant (1,824 QUOPS at 247 QUOPS/s; 344 QUOPS/s at 1,504) is in the note."
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "quantinuum-helios"
+   },
+   "fields": {
+    "record": {
+     "key": "quops_rate",
+     "num": 303,
+     "unit": "QUOPS/s",
+     "scope": "best (physical qubits; at the score of 1504)",
+     "date": "Sep 2026"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2609.12146"
+   ],
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2609.12146",
+     "date": "2026-09-10",
+     "quote": "«Willow achieved 216 QUOPS at 2.0 × 10^7 QUOPS/s, ibm boston achieved 204 QUOPS at 3.1 × 10^5 QUOPS/s, H2-1 achieved 1320 QUOPS at 353 QUOPS/s, and Helios-1 achieved 1504 QUOPS at 303 QUOPS/s.» (p. 3; Table I «Measured QUOPS scores and rates»)"
+    },
+    {
+     "url": "https://arxiv.org/abs/2609.12146",
+     "date": "2026-09-10",
+     "quote": "«On Helios-1, leakage detection increases throughput at 1504 QUOPS to 344 QUOPS/s and enables 1824 QUOPS at 247 QUOPS/s. On H2-1, it increases throughput at 1320 QUOPS to 360 QUOPS/s, and enables 1392 QUOPS at 231 QUOPS/s.» (p. 3)"
+    }
+   ],
+   "note": "Helios-1, at the shape of its score."
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "quantinuum-helios"
+   },
+   "fields": {
+    "record": {
+     "key": "quops",
+     "num": 40,
+     "unit": "count",
+     "scope": "best (logical qubits of the [[7,1,3]] code; width 4)",
+     "date": "Sep 2026"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2609.12146"
+   ],
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2609.12146",
+     "date": "2026-09-10",
+     "quote": "Table I row «Helios-1 | [[7,1,3]] code | 40 | 4.9 | 4» (QUOPS, QUOPS/s, width); abstract: «a simple fault-tolerant logical-qubit processor implemented on up to eight [[7,1,3]]-encoded logical qubits using Quantinuum Helios-1»"
+    }
+   ],
+   "note": "The same benchmark on encoded logical qubits: a second quops record of Helios, kept apart from the physical one by its scope."
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "quantinuum-helios"
+   },
+   "fields": {
+    "record": {
+     "key": "quops_rate",
+     "num": 4.9,
+     "unit": "QUOPS/s",
+     "scope": "best (logical qubits of the [[7,1,3]] code; at the score of 40)",
+     "date": "Sep 2026"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2609.12146"
+   ],
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2609.12146",
+     "date": "2026-09-10",
+     "quote": "Table I row «Helios-1 | [[7,1,3]] code | 40 | 4.9 | 4» (QUOPS, QUOPS/s, width); abstract: «a simple fault-tolerant logical-qubit processor implemented on up to eight [[7,1,3]]-encoded logical qubits using Quantinuum Helios-1»"
+    }
+   ],
+   "note": "Logical level."
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "google-willow"
+   },
+   "fields": {
+    "record": {
+     "key": "quops",
+     "num": 216,
+     "unit": "count",
+     "scope": "best (physical qubits; width 6)",
+     "date": "Sep 2026"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2609.12146"
+   ],
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2609.12146",
+     "date": "2026-09-10",
+     "quote": "«Willow achieved 216 QUOPS at 2.0 × 10^7 QUOPS/s, ibm boston achieved 204 QUOPS at 3.1 × 10^5 QUOPS/s, H2-1 achieved 1320 QUOPS at 353 QUOPS/s, and Helios-1 achieved 1504 QUOPS at 303 QUOPS/s.» (p. 3; Table I «Measured QUOPS scores and rates»)"
+    },
+    {
+     "url": "https://arxiv.org/abs/2609.12146",
+     "date": "2026-09-10",
+     "quote": "«Google's Willow [2] (105 transmon qubits, degree-4 connectivity), IBM's ibm boston (156 transmon qubits, degree-3 connectivity), and Quantinuum's H2-1 and Helios-1 [9] (56 and 98 trapped-ion qubits, respectively, QCCD all-to-all connectivity)» (p. 3)"
+    }
+   ],
+   "note": "Willow, 105 transmons."
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "google-willow"
+   },
+   "fields": {
+    "record": {
+     "key": "quops_rate",
+     "num": 20000000.0,
+     "unit": "QUOPS/s",
+     "scope": "best (physical qubits; at the score of 216)",
+     "date": "Sep 2026"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2609.12146"
+   ],
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2609.12146",
+     "date": "2026-09-10",
+     "quote": "«Willow achieved 216 QUOPS at 2.0 × 10^7 QUOPS/s, ibm boston achieved 204 QUOPS at 3.1 × 10^5 QUOPS/s, H2-1 achieved 1320 QUOPS at 353 QUOPS/s, and Helios-1 achieved 1504 QUOPS at 303 QUOPS/s.» (p. 3; Table I «Measured QUOPS scores and rates»)"
+    }
+   ],
+   "note": "Willow, at the shape of its score."
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "ibm-heron-r3"
+   },
+   "fields": {
+    "record": {
+     "key": "quops",
+     "num": 204,
+     "unit": "count",
+     "scope": "best (physical qubits; width 6)",
+     "date": "Sep 2026"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2609.12146"
+   ],
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2609.12146",
+     "date": "2026-09-10",
+     "quote": "«Willow achieved 216 QUOPS at 2.0 × 10^7 QUOPS/s, ibm boston achieved 204 QUOPS at 3.1 × 10^5 QUOPS/s, H2-1 achieved 1320 QUOPS at 353 QUOPS/s, and Helios-1 achieved 1504 QUOPS at 303 QUOPS/s.» (p. 3; Table I «Measured QUOPS scores and rates»)"
+    },
+    {
+     "url": "https://arxiv.org/abs/2609.12146",
+     "date": "2026-09-10",
+     "quote": "«Google's Willow [2] (105 transmon qubits, degree-4 connectivity), IBM's ibm boston (156 transmon qubits, degree-3 connectivity), and Quantinuum's H2-1 and Helios-1 [9] (56 and 98 trapped-ion qubits, respectively, QCCD all-to-all connectivity)» (p. 3)"
+    }
+   ],
+   "note": "ibm_boston, which the register lists among the Heron r3 units (units_evidence: IBM's computers page)."
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "ibm-heron-r3"
+   },
+   "fields": {
+    "record": {
+     "key": "quops_rate",
+     "num": 310000.0,
+     "unit": "QUOPS/s",
+     "scope": "best (physical qubits; at the score of 204)",
+     "date": "Sep 2026"
+    }
+   },
+   "sources": [
+    "https://arxiv.org/abs/2609.12146"
+   ],
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2609.12146",
+     "date": "2026-09-10",
+     "quote": "«Willow achieved 216 QUOPS at 2.0 × 10^7 QUOPS/s, ibm boston achieved 204 QUOPS at 3.1 × 10^5 QUOPS/s, H2-1 achieved 1320 QUOPS at 353 QUOPS/s, and Helios-1 achieved 1504 QUOPS at 303 QUOPS/s.» (p. 3; Table I «Measured QUOPS scores and rates»)"
+    }
+   ],
+   "note": "ibm_boston, at the shape of its score."
+  },
+  {
+   "kind": "statement",
+   "subject": {
+    "type": "map",
+    "id": "quops"
+   },
+   "fields": {
+    "event": "not filed: error-mitigated QUOPS scores"
+   },
+   "sources": [
+    "https://arxiv.org/abs/2609.12146"
+   ],
+   "note": "The paper also reports error-mitigated capability at a polarization threshold α = 1% (sampling overhead up to 10^4), partly extrapolated: Willow 651 QUOPS at 1.2 × 10^4 QUOPS/s, ibm_boston 899 at 91, H2-1 7,796 at 0.09, Helios-1 20,442 at 0.29 (p. 3). The quops key holds the standard threshold 1/√e only, as its definition says; these are not filed."
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "text",
+    "id": "report/report_{EN,RU,HE}.md"
+   },
+   "fields": {
+    "paragraph": "§2 Platform profiles, trapped ions, «Justified intentions»: Apollo 2029 (thousands physical, hundreds logical, 10^-6–10^-10) [I24] → [I24][I46]"
+   },
+   "sources": [
+    "https://www.quantinuum.com/blog/technical-perspective-by-the-end-of-the-decade-we-will-deliver-universal-fault-tolerant-quantum-computing",
+    "https://www.quantinuum.com/press-releases/quantinuum-unveils-accelerated-roadmap-to-achieve-universal-fault-tolerant-quantum-computing-by-2030"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.quantinuum.com/blog/technical-perspective-by-the-end-of-the-decade-we-will-deliver-universal-fault-tolerant-quantum-computing",
+     "date": "2024-09-17",
+     "quote": "Apollo: «Thousands of physical qubits», «Hundreds of logical qubits», «Logical error rates better than 10-6 with analysis based on recent literature estimating as low as 10-10»"
+    }
+   ],
+   "note": "The 2024 roadmap release [I24] names Apollo for 2029 and gives no error figure; the range comes from the technical blog [I46] of a week later, now cited beside it in three languages. The S-1 of 4 Dec 2026 says the same in fidelities: Apollo «100s of logical qubits with up to 99.99999999%» and error «as low as 1E-10»."
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "briefs",
+    "id": "ct_ionlaser, ct_pic_trap"
+   },
+   "fields": {
+    "paragraphs": "ct_ionlaser: Actors & economics, «Market & supply chain»; ct_pic_trap: «Manufacturing, materials & supply chain» — one sentence each, in English, Russian and Hebrew; updated 2026-12-08",
+    "facts": "UVIQUITY-ALN-229NM-2026-05, UVIQUITY-QUANTUM-2026-08 (data/facts.json)"
+   },
+   "sources": [
+    "https://www.photonicsonline.com/doc/uviquity-announces-the-world-s-first-chip-scale-deep-uv-laser-at-nm-0001",
+    "https://semiconductor-today.com/news_items/2026/aug/uviquity-070826.shtml"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.photonicsonline.com/doc/uviquity-announces-the-world-s-first-chip-scale-deep-uv-laser-at-nm-0001",
+     "date": "2026-05-07",
+     "quote": "229 nm from a single semiconductor chip by second-harmonic generation in AlN waveguides; «Sampling to OEM partners begins during the fourth quarter of 2026»"
+    },
+    {
+     "url": "https://semiconductor-today.com/news_items/2026/aug/uviquity-070826.shtml",
+     "date": "2026-08-07",
+     "quote": "the platform spans «the deep ultraviolet through the infrared»; quantum systems need narrow-linewidth UV and visible light, for «trapped-ion and neutral-atom systems»; early customer programs for «next-generation quantum computing architectures»"
+    }
+   ],
+   "note": "Both briefs name the need this platform answers — UV-transparent waveguide materials (ions: Yb+ cooling at 369 nm; atoms: blue and UV lines). The sentence says what is announced and that no qubit result is published. Only public releases are used."
+  },
+  {
+   "kind": "statement",
+   "subject": {
+    "type": "organisation",
+    "id": "quantinuum"
+   },
+   "fields": {
+    "event": "not filed: Lumos"
+   },
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0002110105/000162828026077513/qnt-20261204.htm"
+   ],
+   "note": "The S-1 of 4 Dec 2026 lists «Lumos» among Quantinuum's trademarks beside Apollo, Helios and Sol, and gives it no specification or date. A machine row needs a public specification and the editor's word; none is filed."
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "text",
+    "id": "report/report_{EN,RU,HE}.md"
+   },
+   "fields": {
+    "register line (§9, «[I58] QSea I — …»)": "+ [I59] AQT LYNX preprint (Oct 2026), [I60] O. Ezratty, Quantinuum Helios advances (Nov 2025); «[P45] Jiuzhang 3.0 — …» + [P46] ORCA PT-3 launch (Oct 2026); identical in the three languages"
+   },
+   "sources": [
+    "https://arxiv.org/abs/2610.32518",
+    "https://www.oezratty.net/wordpress/2025/quantinuum-helios-advances/",
+    "https://orcacomputing.com/orca-computing-launches-pt-3-the-first-quantum-computer-built-for-commercial-quantum-advantage/"
+   ],
+   "note": "A report citation links only when its code is on the source register line; I59 and P46 were cited in the text but missing there, and rendered as bare codes; I60 is new with Sol. sources.py --check reports no record without a register URL."
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "brief",
+    "id": "fab_pic"
+   },
+   "fields": {
+    "paragraphs": "«Physics & limits»: a last paragraph on the ultraviolet — nitride absorption, AlN's band gap, χ(2) and piezoelectricity, its measured UV losses against ALD alumina, its weak Pockels effect, frequency doubling (published results beside Uviquity's claim) and piezo actuation; «Manufacturing, materials & supply chain»: a last paragraph on the two supply chains, sputtered polycrystalline AlN on a CMOS line and single-crystal AlN on sapphire, AIM Photonics' UV extension (TRL 3, TRL 6 aimed for 2029) and what Uviquity has not published; «Outlook & open questions»: question (4); English, Russian and Hebrew; updated 2026-12-08",
+    "works": "[992] West et al. 2019, [993] Liu et al. 2018, [994] Xiong, Pernice, Tang 2012, [995] Bruch et al. 2018, [996] Malik et al. 2026, [997] Dong et al. 2022, [998] Castillo et al. 2024 (preprint), [999] Hogle et al. 2023, [1000] Videnov, Day, Bajcsy 2025 (preprint), [1001] Photonics Online on AIM Photonics' QFlex (27 May 2025); [883] Niffenegger et al. 2020, already numbered, newly cited here"
+   },
+   "sources": [
+    "https://doi.org/10.1063/1.5052502",
+    "https://doi.org/10.1038/s41586-020-2811-x",
+    "https://doi.org/10.1364/OPTICA.5.001279",
+    "https://doi.org/10.1021/nl3011885",
+    "https://doi.org/10.1063/1.5042506",
+    "https://pubs.rsc.org/en/content/articlelanding/2026/ma/d5ma01423a",
+    "https://doi.org/10.1038/s41566-021-00903-x",
+    "https://arxiv.org/abs/2407.00469",
+    "https://doi.org/10.1038/s41534-023-00737-1",
+    "https://arxiv.org/abs/2508.20245",
+    "https://www.photonicsonline.com/doc/an-openly-accessible-foundry-process-aims-to-accelerate-quantum-commercial-realities-0001"
+   ],
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/1808.00429",
+     "date": "2019-02",
+     "quote": "«Fully-etched waveguides based on atomic layer deposition (ALD) of aluminum oxide operate in a single transverse mode with <3 dB/cm propagation loss at a wavelength of 371 nm. Ring resonators with intrinsic quality factors exceeding 470,000 are demonstrated at 405 nm»; silicon nitride: «high material absorption (>20 dB/cm) that begins in the low 400 nm wavelength range»; «The entire 200 mm wafer was patterned»; «This single-crystal growth is restricted to sapphire substrates, where the lattice mismatch is small»"
+    },
+    {
+     "url": "https://arxiv.org/abs/2001.05052",
+     "date": "2020-10",
+     "quote": "«The SiN waveguides have propagation losses below 0.5 dB/cm for wavelengths above 633 nm, with losses increasing to ∼10 dB/cm at 405 nm»"
+    },
+    {
+     "url": "https://arxiv.org/abs/1807.10716",
+     "date": "2018-10-20",
+     "quote": "«a record quality factor of 2.1 ×10^5 (optical loss ∼ 8 dB/cm) at 390 nm»; at 455 nm «an improved Q_int of 398 k (optical loss ∼ 3.5 dB/cm)»; «bandgap of ∼6.2 eV … transparent to the light with wavelengths (λ) above 200 nm»; «intrinsic χ(2) and χ(3) susceptibilities»; Q «limited by the sidewall roughness and the Rayleigh scattering»; AlN «grown on c-plane sapphire by metal-organic chemical vapor deposition (MOCVD)»"
+    },
+    {
+     "url": "https://arxiv.org/abs/1401.4768",
+     "date": "2012-07",
+     "quote": "«The relevant electro-optic coefficient of AlN (r33, r13 ~1 pm/V)» against «LiNbO3 which has a higher electro-optic coefficient (r33=33 pm/V)»; sputtering keeps the wafer below «a relatively low temperature (350°C)»; AlN «can be sputter-deposited on … silicon, silicon dioxide, silicon nitride and metals»; deposition studied «due to demand for applications in bulk acoustic devices (BAW) and piezoelectric actuators»; AlN in MEMS for its «high piezoelectric coupling efficiency»"
+    },
+    {
+     "url": "https://arxiv.org/abs/1807.09638",
+     "date": "2018-09-24",
+     "quote": "«A maximum internal SHG conversion efficiency of 17,000 %/W and 15,000 %/W are observed for 1590 nm and 1556 nm modes»; «a new record for SHG among current integrated platforms»"
+    },
+    {
+     "url": "https://pubs.rsc.org/en/content/articlelanding/2026/ma/d5ma01423a",
+     "date": "2026-03-30",
+     "quote": "230 nm second harmonic of a 460 nm fundamental in an AlN/Al0.88Ga0.12N strained-layer superlattice channel waveguide on sapphire, pumped by a frequency-doubled femtosecond Ti:sapphire laser (about 100 fs at 80 MHz); «The normalized conversion efficiency ηSH was not estimated experimentally here.»"
+    },
+    {
+     "url": "https://arxiv.org/abs/2105.12531",
+     "date": "2022-01",
+     "quote": "«aluminum nitride (AlN) piezo-optomechanical actuators coupled to silicon nitride (SiN) waveguides, enabling low-loss propagation with phase modulation at greater than 100 MHz»; «6 nW power to hold»; «no degradation in switching performance at a base temperature of 5 K»; «designed and fabricated on a 200 mm wafer»"
+    },
+    {
+     "url": "https://arxiv.org/abs/2407.00469",
+     "date": "2025-05-21",
+     "quote": "«a high-performance, reconfigurable optical filter operating at wavelengths as low as 320 nm. The filter has a 6 nanosecond switching time, a loaded linewidth of 3.3 GHz, tuning rate of -120 MHz/V, and a hold power less than 20 nW»; «alumina waveguides … and aluminum nitride piezoelectric strain actuators»; «fabricated in Sandia National Laboratories' 200 mm MESA volume-CMOS»"
+    },
+    {
+     "url": "https://arxiv.org/abs/2210.14368",
+     "date": "2023-07",
+     "quote": "«ultimately measuring single qubit gate fidelities that exceed 99.7%»; «Over several months the MZM switching voltage changed, with Vπ increasing from 24 V (Fig. 2c) to 46 V»; 40Ca+ at 729 nm; «the modulators were fabricated as separate devices from the trap»"
+    },
+    {
+     "url": "https://arxiv.org/abs/2508.20245",
+     "date": "2025-08-27",
+     "quote": "«the sapphire crystal does not readily cleave into optical facets»; grating couplers «are challenging to fabricate without a buried oxide (BOX) layer»; «the sapphire layer is not readily etched by any wet etchant, which limits the possibility of suspended devices»"
+    },
+    {
+     "url": "https://www.photonicsonline.com/doc/an-openly-accessible-foundry-process-aims-to-accelerate-quantum-commercial-realities-0001",
+     "date": "2025-05-27",
+     "quote": "«These materials include alumina, aluminum nitride, and thick silicon nitride (~0.8 µm).»; «Current work that is aimed at broadening QFlex's operational spectrum into the visible and UV stands at TRL 3» … «and is targeted to reach TRL 6 in 2029.»"
+    }
+   ],
+   "note": "The editor's words of 8 Dec 2026 (16:35 UTC): «Analyze AlN and its wide band promise. Atlas should independently articulate the place of AlN in photonics.» Every figure was read in the paper's full text; the peer-reviewed works are graded [D], the two preprints [P], the AIM Photonics target [R]; Uviquity's claims stay [C] through its two fact chips. Nothing is taken from the webinar deck. The paragraphs close their sections, in the same place in the three languages."
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "quantinuum-sol"
+   },
+   "fields": {
+    "physical_qubits": "192 (an analyst's account of Quantinuum's plan, 12 Nov 2025; Quantinuum's 2024 blog: hundreds)",
+    "refs": "+ https://www.oezratty.net/wordpress/2025/quantinuum-helios-advances/ (machine-refs-verified.csv: blog, ✅)"
+   },
+   "old": {
+    "physical_qubits": "hundreds"
+   },
+   "sources": [
+    "https://www.oezratty.net/wordpress/2025/quantinuum-helios-advances/",
+    "https://www.quantinuum.com/blog/technical-perspective-by-the-end-of-the-decade-we-will-deliver-universal-fault-tolerant-quantum-computing"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.oezratty.net/wordpress/2025/quantinuum-helios-advances/",
+     "date": "2025-11-12",
+     "quote": "«Their plans is to release a new QPU in 2027 named SOL. It will host 192 qubits in a 2D frame.»"
+    },
+    {
+     "url": "https://www.quantinuum.com/blog/technical-perspective-by-the-end-of-the-decade-we-will-deliver-universal-fault-tolerant-quantum-computing",
+     "date": "2024-09-17",
+     "quote": "«Sol will offer hundreds of physical qubits with two-qubit gate errors less than 2x10-4»"
+    }
+   ],
+   "note": "The editor's pick of 8 Dec 2026 on the card «Keep 192, cite the analyst». No public Quantinuum source read gives 192: the 2024 technical blog says «hundreds of physical qubits», and neither the Q2 2026 results release nor the part of the S-1 of 4 Dec 2026 that could be read gives a physical count (the S-1: «approximately 100 logical qubits approaching 99.999%»). The analyst's account of Quantinuum's plan gives 192 and is graded [P]; Quantinuum's own «hundreds» stays beside it in the cell and in the report. The number column physical_qubits_num stays empty by the editor's second card of 8 Dec 2026, «Keep forecast at 120–260»: with 192 there, the ceiling of forecast F1c (the smallest announced trapped-ion system above the trend that is due by 2027) would have fallen from 260 to 200 on a press-graded figure, so the figure stays in the text and feeds no chart or forecast."
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "text",
+    "id": "report/report_{EN,RU,HE}.md, report/paths/ion_qccd.{en,ru,he}.md"
+   },
+   "fields": {
+    "paragraphs": "§2 Platform profiles, trapped ions, «Justified intentions»: Sol 2027 (192 physical [P][I60], hundreds in Quantinuum's own words [I46]; …); §7 QCCD architecture, «Where it stands»: Sol (2027, 192 qubits [P][I60])",
+    "sources.json": "I60 Olivier Ezratty, «Quantinuum Helios advances», Opinions Libres, 12 Nov 2025"
+   },
+   "sources": [
+    "https://www.oezratty.net/wordpress/2025/quantinuum-helios-advances/",
+    "https://www.quantinuum.com/blog/technical-perspective-by-the-end-of-the-decade-we-will-deliver-universal-fault-tolerant-quantum-computing"
+   ],
+   "note": "Both sentences cited only [I24], the 2024 roadmap release, which does not name Sol. §5.2's watch-list row («Sol at 192 q …») is a milestone of the published list and is left as it stands; its figure is now sourced in §2."
+  }
+ ]
+}

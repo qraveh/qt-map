@@ -2220,6 +2220,42 @@
     {
       "identifier": "10.48550/arXiv.2512.10706",
       "relation": "cites"
+    },
+    {
+      "identifier": "10.1063/1.5052502",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.1364/optica.5.001279",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.1021/nl3011885",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.1063/1.5042506",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.1039/d5ma01423a",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.1038/s41566-021-00903-x",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2407.00469",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.1038/s41534-023-00737-1",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2508.20245",
+      "relation": "cites"
     }
   ],
   "publication_date": "2026-09-30"
