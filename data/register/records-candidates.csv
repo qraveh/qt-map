@@ -7,6 +7,8 @@ spam,1.3e-2,dimensionless,typical (median readout error),Jul 2025,ibm-heron-r3,h
 t2,3.5e-4,s,typical,2025,ibm-heron-r3,https://postquantum.com/industry-news/ibm-heron-r3-pittsburgh/,
 accept,5.9e-4,fraction,best (spacetime detection code),Jul 2026,ibm-heron-r3,"https://newsroom.ibm.com/2026-07-30-ibm-and-the-university-of-chicago-demonstrate-quantum-advantage,-establishing-trusted-quantum-computation-on-logical-circuits","2,051 accepted samples in 16.1 min of QPU time"
 t_meas,2.6e-6,s,typical (ibm_pittsburgh; which of the two measure pulses is not stated),Apr 2026,ibm-heron-r3,https://arxiv.org/abs/2604.14296,~2.6 us against 88 ns for gates (Methods IV.C); a longer final MEASURE and a shorter mid-circuit MEASURE 2 are used
+quops,204,count,best (physical qubits; width 6),Sep 2026,ibm-heron-r3,https://arxiv.org/abs/2609.12146,"ibm_boston, Table I; 156 transmon qubits, degree-3 connectivity"
+quops_rate,3.1e5,QUOPS/s,best (physical qubits; at the score of 204),Sep 2026,ibm-heron-r3,https://arxiv.org/abs/2609.12146,"ibm_boston, Table I"
 accept,3.628e-1,fraction,best (magic-state injection),2026,ibm-heron-r2,https://www.nature.com/articles/s41598-026-40381-1,
 degree,2.3,neighbours,"typical (heavy-hex mean, max 3)",2024,ibm-heron-r2,https://www.ibm.com/quantum/blog/heavy-hex-lattice,
 t_reset,2.5e-8,s,best (effective T1 on demand),Aug 2026,ibm-nighthawk-r2,https://www.ibm.com/quantum/blog/nighthawk-r2,high-dynamic-range coupler to a cold bath
@@ -36,6 +38,8 @@ magic_cost,1e-4,dimensionless,best (T-state error at 8% acceptance),Dec 2025,goo
 spread,4e1,ratio,best (narrowing of the cycle-error distribution after Snake optimisation),Mar 2024,google-willow,https://www.nature.com/articles/s41467-024-46623-y,
 crosstalk,5.5e-4,dimensionless,"typical (fitted component of the error budget, not a direct measurement)",Dec 2024,google-willow,https://arxiv.org/abs/2408.13687,
 t2q,4.2e-8,s,typical (CZ; 37 ns on the 72-qubit chip),Dec 2024,google-willow,https://arxiv.org/abs/2408.13687,"tunable-coupler CZ, the gate alone (SI Sec. I)"
+quops,216,count,best (physical qubits; width 6),Sep 2026,google-willow,https://arxiv.org/abs/2609.12146,"Table I; 105 transmon qubits, degree-4 connectivity"
+quops_rate,2.0e7,QUOPS/s,best (physical qubits; at the score of 216),Sep 2026,google-willow,https://arxiv.org/abs/2609.12146,Table I
 err_2q_parallel,3.8e-3,dimensionless,typical (99.62% parallel 2Q),Mar 2025,ustc-zuchongzhi-3.0,https://www.eurekalert.org/news-releases/1076296,
 t1q,2.8e-8,s,best,Mar 2025,ustc-zuchongzhi-3.0,https://www.eurekalert.org/news-releases/1076296,
 t1,7.2e-5,s,typical,Mar 2025,ustc-zuchongzhi-3.0,https://www.eurekalert.org/news-releases/1076296,
@@ -104,12 +108,18 @@ spam,3e-3,dimensionless,"typical (Azure emulator parameter, not a device median)
 lines_per_qubit,10,lines/qubit,typical,2025,quantinuum-h1,https://postquantum.com/quantum-computing/quantinuum-helios-architecture/,the highest of the H-series
 lines_per_qubit,4.8,lines/qubit,typical,2025,quantinuum-h2,https://postquantum.com/quantum-computing/quantinuum-helios-architecture/,
 err_1q,2.9e-5,dimensionless,typical (after the 2024 upgrades; protocol not stated),Sep 2024,quantinuum-h2,https://arxiv.org/abs/2409.04628,two-qubit gate error 1.15(5)e-3 beside it
+quops,1320,count,best (physical qubits; width 12),Sep 2026,quantinuum-h2,https://arxiv.org/abs/2609.12146,"H2-1, Table I; discarding the shots in which leakage was detected gives 1,392 QUOPS at 231 QUOPS/s"
+quops_rate,353,QUOPS/s,best (physical qubits; at the score of 1320),Sep 2026,quantinuum-h2,https://arxiv.org/abs/2609.12146,"H2-1, Table I; leakage detection raises it to 360 QUOPS/s at the same score"
 spam,3.3e-4,dimensionless,best,Jun 2026,quantinuum-helios,https://www.nature.com/articles/s41586-026-10676-4,a secondary analysis gives 4.8e-4
 lines_per_qubit,2.79,lines/qubit,typical (273 voltages / 98 qubits),Nov 2025,quantinuum-helios,https://postquantum.com/quantum-computing/quantinuum-helios-architecture/,"1,228 trap electrodes"
 t_move_layer,5.5e-2,s,typical (average time per circuit layer),Jun 2026,quantinuum-helios,https://www.nature.com/articles/s41586-026-10676-4,~5e4x a superconducting 1.1 us cycle; not re-fetched
 degree,97,neighbours,best (all-to-all by transport),Nov 2025,quantinuum-helios,https://www.nature.com/articles/s41586-026-10676-4,
 err_2q_parallel,7.9e-4,dimensionless,typical across all pairs with 8 zones active,Jun 2026,quantinuum-helios,https://www.nature.com/articles/s41586-026-10676-4,
 t_decode,6.7e-5,s,typical (BP-OSD median on a GH200 over NVQLink),2026,quantinuum-helios,https://www.nature.com/articles/s41586-026-10676-4,5.4x LER gain; not re-fetched
+quops,1504,count,best (physical qubits; width 16),Sep 2026,quantinuum-helios,https://arxiv.org/abs/2609.12146,"Helios-1, Table I; discarding the shots in which leakage was detected gives 1,824 QUOPS at 247 QUOPS/s"
+quops_rate,303,QUOPS/s,best (physical qubits; at the score of 1504),Sep 2026,quantinuum-helios,https://arxiv.org/abs/2609.12146,"Helios-1, Table I; leakage detection raises it to 344 QUOPS/s at the same score"
+quops,40,count,"best (logical qubits of the [[7,1,3]] code; width 4)",Sep 2026,quantinuum-helios,https://arxiv.org/abs/2609.12146,"Helios-1, Table I: a fault-tolerant logical-qubit processor on up to eight [[7,1,3]]-encoded logical qubits"
+quops_rate,4.9,QUOPS/s,"best (logical qubits of the [[7,1,3]] code; at the score of 40)",Sep 2026,quantinuum-helios,https://arxiv.org/abs/2609.12146,"Helios-1, Table I"
 idle_err_round,4.6e-5,dimensionless,"best (per logical qubit per cycle, no post-selection)",Sep 2026,quantinuum-helix,https://arxiv.org/abs/2609.03194,9.3e-5 per round for the 2-logical block
 accept,9.95e-1,fraction,best (0.5% forced-gap discard),Sep 2026,quantinuum-helix,https://arxiv.org/abs/2609.03194,
 t1,1e1,s,typical (10-100 s),2024,ionq-forte,https://www.ionq.com/quantum-systems/forte,

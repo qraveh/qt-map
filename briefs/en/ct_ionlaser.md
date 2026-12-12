@@ -6,7 +6,7 @@ status: demonstrated
 since: 2020
 one_line: On-chip waveguides route cooling, gate and readout light to trapped ions, replacing free-space beams with lithographically fixed optical paths.
 verdict: Proven in laboratory chips (two-ion entanglement at > 99.3% fidelity, 2020) but in no product: Helios still delivers its ≥7 wavelengths to 8 zones as free-space beams, and the best laser gate at scale (7.9×10⁻⁴) is an order of magnitude behind the laser-free electronic gate it competes with.
-updated: 2026-09-30
+updated: 2026-12-08
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -59,7 +59,7 @@ No ECCN names ion traps or ion-control photonics. The Ba⁺-versus-Yb⁺ wavelen
 2026-07-31 · IonQ · M&A, SkyWater Technology (captive US fab) · ~$1.8 B · closed [C][19][G:IONQ-SKYWATER-2026]
 2026-08-04 · IonQ / Sandia · MOU, quantum co-design for US security work · undisclosed · signed [C][584][G:IONQ-SANDIA-MOU-2026-08]
 
-**Market & supply chain.** Two upstream markets feed this node, both thin: PIC fabrication co-integrated with trap electrodes, shown at MESA, MIT Lincoln Laboratory and one merchant foundry, LioniX, with PIXEurope the only open-access capacity being built [G][582], and UV-capable lasers, dominated by TOPTICA [P][322]. No $/unit or $/channel figure is disclosed. G3 and G4 pay for this node — multi-zone delivery is what QCCD scaling requires — plus G7 for replacing field alignment with a fab step.
+**Market & supply chain.** Two upstream markets feed this node, both thin: PIC fabrication co-integrated with trap electrodes, shown at MESA, MIT Lincoln Laboratory and one merchant foundry, LioniX, with PIXEurope the only open-access capacity being built [G][582], and UV-capable lasers, dominated by TOPTICA [P][322]. One supplier aims to put both on one chip: Uviquity builds photonic ICs on aluminium nitride, transparent from the deep ultraviolet to the mid-infrared, announced a chip-scale 229 nm laser made by frequency doubling in its waveguides, with OEM sampling from Q4 2026 [C][G:UVIQUITY-ALN-229NM-2026-05], and aims the platform at trapped-ion and neutral-atom systems; no ion result is published [C][G:UVIQUITY-QUANTUM-2026-08]. No $/unit or $/channel figure is disclosed. G3 and G4 pay for this node — multi-zone delivery is what QCCD scaling requires — plus G7 for replacing field alignment with a fab step.
 
 **IP & standards.** No dated patent family specific to integrated photonics for ion control was found. A 2026 PatSnap analysis puts IonQ first among trapped-ion assignees with 9+ filings on gate and beam-geometry techniques [P][375]. No standards activity identified.
 

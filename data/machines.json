@@ -7012,6 +7012,24 @@
      "url": "https://arxiv.org/abs/2512.13908"
     },
     {
+     "key": "quops",
+     "num": 216.0,
+     "unit": "count",
+     "text": "Table I; 105 transmon qubits, degree-4 connectivity",
+     "scope": "best (physical qubits; width 6)",
+     "date": "Sep 2026",
+     "url": "https://arxiv.org/abs/2609.12146"
+    },
+    {
+     "key": "quops_rate",
+     "num": 20000000.0,
+     "unit": "QUOPS/s",
+     "text": "Table I",
+     "scope": "best (physical qubits; at the score of 216)",
+     "date": "Sep 2026",
+     "url": "https://arxiv.org/abs/2609.12146"
+    },
+    {
      "key": "spam",
      "num": 0.008,
      "unit": "dimensionless",
@@ -9573,6 +9591,24 @@
      "scope": "best (median CZ)",
      "date": "Jul 2025",
      "url": "https://postquantum.com/industry-news/ibm-heron-r3-pittsburgh/"
+    },
+    {
+     "key": "quops",
+     "num": 204.0,
+     "unit": "count",
+     "text": "ibm_boston, Table I; 156 transmon qubits, degree-3 connectivity",
+     "scope": "best (physical qubits; width 6)",
+     "date": "Sep 2026",
+     "url": "https://arxiv.org/abs/2609.12146"
+    },
+    {
+     "key": "quops_rate",
+     "num": 310000.0,
+     "unit": "QUOPS/s",
+     "text": "ibm_boston, Table I",
+     "scope": "best (physical qubits; at the score of 204)",
+     "date": "Sep 2026",
+     "url": "https://arxiv.org/abs/2609.12146"
     },
     {
      "key": "spam",
@@ -27204,6 +27240,24 @@
      "scope": "typical",
      "date": "2025",
      "url": "https://postquantum.com/quantum-computing/quantinuum-helios-architecture/"
+    },
+    {
+     "key": "quops",
+     "num": 1320.0,
+     "unit": "count",
+     "text": "H2-1, Table I; discarding the shots in which leakage was detected gives 1,392 QUOPS at 231 QUOPS/s",
+     "scope": "best (physical qubits; width 12)",
+     "date": "Sep 2026",
+     "url": "https://arxiv.org/abs/2609.12146"
+    },
+    {
+     "key": "quops_rate",
+     "num": 353.0,
+     "unit": "QUOPS/s",
+     "text": "H2-1, Table I; leakage detection raises it to 360 QUOPS/s at the same score",
+     "scope": "best (physical qubits; at the score of 1320)",
+     "date": "Sep 2026",
+     "url": "https://arxiv.org/abs/2609.12146"
     }
    ],
    "codes": [
@@ -27567,6 +27621,42 @@
      "scope": "typical (273 voltages / 98 qubits)",
      "date": "Nov 2025",
      "url": "https://postquantum.com/quantum-computing/quantinuum-helios-architecture/"
+    },
+    {
+     "key": "quops",
+     "num": 40.0,
+     "unit": "count",
+     "text": "Helios-1, Table I: a fault-tolerant logical-qubit processor on up to eight [[7,1,3]]-encoded logical qubits",
+     "scope": "best (logical qubits of the [[7,1,3]] code; width 4)",
+     "date": "Sep 2026",
+     "url": "https://arxiv.org/abs/2609.12146"
+    },
+    {
+     "key": "quops",
+     "num": 1504.0,
+     "unit": "count",
+     "text": "Helios-1, Table I; discarding the shots in which leakage was detected gives 1,824 QUOPS at 247 QUOPS/s",
+     "scope": "best (physical qubits; width 16)",
+     "date": "Sep 2026",
+     "url": "https://arxiv.org/abs/2609.12146"
+    },
+    {
+     "key": "quops_rate",
+     "num": 4.9,
+     "unit": "QUOPS/s",
+     "text": "Helios-1, Table I",
+     "scope": "best (logical qubits of the [[7,1,3]] code; at the score of 40)",
+     "date": "Sep 2026",
+     "url": "https://arxiv.org/abs/2609.12146"
+    },
+    {
+     "key": "quops_rate",
+     "num": 303.0,
+     "unit": "QUOPS/s",
+     "text": "Helios-1, Table I; leakage detection raises it to 344 QUOPS/s at the same score",
+     "scope": "best (physical qubits; at the score of 1504)",
+     "date": "Sep 2026",
+     "url": "https://arxiv.org/abs/2609.12146"
     },
     {
      "key": "spam",
@@ -28116,6 +28206,11 @@
     "total": 11
    },
    "refs": [
+    {
+     "url": "https://www.oezratty.net/wordpress/2025/quantinuum-helios-advances/",
+     "title": "Quantinuum Helios advances",
+     "kind": "blog"
+    },
     {
      "url": "https://www.quantinuum.com/blog/technical-perspective-by-the-end-of-the-decade-we-will-deliver-universal-fault-tolerant-quantum-computing",
      "title": "Technical perspective: By the end of the decade, we will deliver universal, fully fault-tolerant quantum computing",
