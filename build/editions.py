@@ -180,6 +180,8 @@ def changelog_missing():
 
 ERRATA = {
  '2026.09': [
+  ('2026-12-12', "the digest's intake of the issues of 10 and 12 Dec 2026 (cloud intake run, ticket 20261212-1; data/changes/2026-12-12.json)",
+   "IQM raised EUR 82.5 million in gross proceeds through a placement of 10.5 million shares, its first share offering on Nasdaq Helsinki, Ilmarinen investing EUR 55 million (IQM's release of 7 December 2026, recorded as a statement). No count, hypothesis, forecast or frontier changes."),
   ('2026-12-08', "the digest's intake of the issue of 8 Dec 2026 (cloud intake run, ticket 20261208-1; data/changes/2026-12-08.json)",
    "IonQ Tempo's access adds the 100-qubit system to be installed on premises at a Notch Compute facility in Utah, expected in the second half of 2027 (IonQ's release of 7 December 2026); the machine was already counted as deployed, so nothing moves. Nord Quantique's Series A reached US$64 million in a second close, and ORCA Computing won an £11.8 million UK ProQure contract to build Omura, a nonlinear photonic quantum computer to be hosted at the NQCC (both 7 December 2026, recorded as statements). No count, hypothesis, forecast or frontier changes."),
   ('2026-12-04', "the digest's intake of the issues of 2–4 Dec 2026 (cloud intake run, ticket 20261204-1; data/changes/2026-12-04.json)",

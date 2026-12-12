@@ -776,6 +776,14 @@
    "decision": "rejected",
    "reason": "the station exists: fab_cryo_atom (and its change 433eb07f is approved)"
   },
+  "3fb5c384cb5065ba": {
+   "file": "map-gaps-candidates.csv",
+   "date": "2026-12-12",
+   "by": "editor",
+   "decision": "deferred",
+   "reason": "a real candidate for a new station (QuTech's bilayer Ge hole-spin array, arXiv:2612.15143): sent to the editor in the decision sheet of 12 Dec 2026",
+   "until": "editor"
+  },
   "40d9be05c1012f76": {
    "file": "map-gaps-candidates.csv",
    "date": "2026-11-28",
@@ -1065,6 +1073,13 @@
    "decision": "deferred",
    "until": "weekly brief pass",
    "reason": "a note for the technology's brief (three languages), in the weekly pass"
+  },
+  "5c13fee611b78707": {
+   "file": "map-gaps-candidates.csv",
+   "date": "2026-12-12",
+   "by": "editor",
+   "decision": "rejected",
+   "reason": "fails the engineering-stage rule of 6 Nov 2026: pentacene on hBN is a single fluorescent molecular spin species (ODMR, Hahn echo 22 us, 214 us with DD; arXiv:2601.19976), no device of two or more controlled qubits; the Atlas's optically addressed spin stations cover the carrier class for now"
   },
   "5c2544704ac66935": {
    "file": "register-amendment-candidates.csv",
@@ -1894,6 +1909,13 @@
    "until": "weekly brief pass",
    "reason": "a note for the technology's brief (three languages), in the weekly pass"
   },
+  "ac4d6f7720a52442": {
+   "file": "map-gaps-candidates.csv",
+   "date": "2026-12-12",
+   "by": "editor",
+   "decision": "rejected",
+   "reason": "theory: Qedma's Banana codes (arXiv:2612.16538) are a code family with syndrome-extraction circuits and simulations, no experiment on hardware"
+  },
   "adfd8ffd48f285f1": {
    "file": "amendment-candidates.csv",
    "date": "2026-11-26",
@@ -2001,6 +2023,14 @@
    "decision": "deferred",
    "until": "weekly brief pass",
    "reason": "a note for the technology's brief (three languages), in the weekly pass"
+  },
+  "b898ede6308c87ae": {
+   "file": "amendment-candidates.csv",
+   "date": "2026-12-12",
+   "by": "editor",
+   "decision": "deferred",
+   "reason": "accepted by the run (rule c): arXiv:2612.15143 shows coherent bucket-brigade shuttling within and between two stacked Ge quantum wells; the descriptor of cx_shuttle is widened in the weekly brief pass, after the paper is read at its text",
+   "until": "weekly brief pass"
   },
   "b8cdf299b6195afd": {
    "file": "amendment-candidates.csv",
@@ -2152,6 +2182,19 @@
    "decision": "deferred",
    "until": "weekly brief pass",
    "reason": "a note for the technology's brief (three languages), in the weekly pass"
+  },
+  "c33893719bf9144f": {
+   "file": "org-event-candidates.csv",
+   "date": "2026-12-12",
+   "by": "intake-run",
+   "decision": "applied",
+   "change": "data/changes/2026-12-12.json#0",
+   "verified": {
+    "url": "https://newshub.medianet.com.au/2026/12/iqm-quantum-computers-raises-eur-82-5-million-in-its-first-share-offering-on-nasdaq-helsinki-to-accelerate-its-path-to-fault-tolerant-quantum-computing/185844/",
+    "quote_found": true,
+    "checked": "2026-12-12"
+   },
+   "reason": "an organisation event, recorded as a change-ledger statement"
   },
   "c44e448e9c303dea": {
    "file": "register-amendment-candidates.csv",
@@ -2423,6 +2466,14 @@
    "until": "weekly brief pass",
    "reason": "a note for the technology's brief (three languages), in the weekly pass"
   },
+  "e0e4fe41f052a824": {
+   "file": "amendment-candidates.csv",
+   "date": "2026-12-12",
+   "by": "intake-run",
+   "decision": "deferred",
+   "until": "weekly brief pass",
+   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+  },
   "e136a38ab881c6a1": {
    "file": "amendment-candidates.csv",
    "date": "2026-11-23",
@@ -2465,6 +2516,14 @@
    "decision": "deferred",
    "until": "WP2",
    "reason": "two-qubit error waits for WP2 (protocol, scope and conditioning per figure; review R1-1)"
+  },
+  "e8fe882669642ef7": {
+   "file": "amendment-candidates.csv",
+   "date": "2026-12-12",
+   "by": "intake-run",
+   "decision": "deferred",
+   "until": "weekly brief pass",
+   "reason": "a note for the technology's brief (three languages), in the weekly pass"
   },
   "eb7aff4da64d362c": {
    "file": "register-amendment-candidates.csv",
@@ -2669,6 +2728,14 @@
    "until": "WP2",
    "reason": "two-qubit error waits for WP2 (protocol, scope and conditioning per figure; review R1-1)"
   },
+  "fb375563148e27bb": {
+   "file": "records-candidates.csv",
+   "date": "2026-12-12",
+   "by": "intake-run",
+   "decision": "deferred",
+   "until": "weekly brief pass",
+   "reason": "a technology record: the weekly pass checks that the paper's device is this technology and how the number stands against the standing records"
+  },
   "fd16cba6514f2d7c": {
    "file": "amendment-candidates.csv",
    "date": "2026-11-19",
@@ -2853,6 +2920,15 @@
    "ticket": "20261208-1",
    "decided": {
     "applied": 3
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "manifest_updated": "2026-12-12T02:03:33Z",
+   "ticket": "20261212-1",
+   "decided": {
+    "applied": 1,
+    "deferred": 3
    }
   }
  ],

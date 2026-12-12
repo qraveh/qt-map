@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-12",
+ "source": "digest intake of the issues of 10 and 12 Dec 2026 (cloud intake run, ticket 20261212-1; read through the Drive copy of qnews-intake: the device bridge brought no folders)",
+ "changelog": {
+  "en": "From the news: IQM raised EUR 82.5 million in its first share offering on Nasdaq Helsinki, EUR 55 million of it from the pension insurer Ilmarinen.",
+  "ru": "Из новостей: IQM привлекла 82,5 млн евро в первом размещении акций на Nasdaq Helsinki, из них 55 млн евро — от пенсионного страховщика Ilmarinen.",
+  "he": "מן החדשות: IQM גייסה 82.5 מיליון אירו בהנפקת המניות הראשונה שלה בנאסד\"ק הלסינקי, מהם 55 מיליון אירו מחברת ביטוח הפנסיה Ilmarinen."
+ },
+ "items": [
+  {
+   "kind": "statement",
+   "subject": {
+    "type": "organisation",
+    "id": "iqm"
+   },
+   "fields": {
+    "event": "funding",
+    "date": "2026-12-07"
+   },
+   "note": "EUR 82.5 million gross through a placement of 10.5 million shares (about 5.5 % of the shares outstanding), its first share offering on Nasdaq Helsinki, by accelerated bookbuilding to institutional investors, Ilmarinen Mutual Pension Insurance Company investing EUR 55 million: «it has raised EUR 82.5 million in gross proceeds through a placement of 10.5 million shares» (IQM release via Business Wire, Espoo, 7 Dec 2026; checked 12 Dec 2026 in its verbatim reproduction on Medianet — the owner's page refused the fetch on 10 Dec). Recorded as a statement; no register change.",
+   "sources": [
+    "https://iqm.tech/press-releases/iqm-quantum-computers-raises-eur-82-5-million-in-its-first-share-offering-on-nasdaq-helsinki-to-accelerate-its-path-to-fault-tolerant-quantum-computing/",
+    "https://newshub.medianet.com.au/2026/12/iqm-quantum-computers-raises-eur-82-5-million-in-its-first-share-offering-on-nasdaq-helsinki-to-accelerate-its-path-to-fault-tolerant-quantum-computing/185844/"
+   ],
+   "intake": "c33893719bf9144f"
+  }
+ ]
+}
