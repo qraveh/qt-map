@@ -2256,6 +2256,226 @@
     {
       "identifier": "10.48550/arXiv.2508.20245",
       "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2611.07388",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.1103/jgdt-d61y",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.1038/s41567-026-03493-z",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2610.21853",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2611.22166",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.1088/1361-6668/aeba29",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2611.17562",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2611.41325",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.1103/3fwq-zn71",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2610.41890",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2610.34485",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.1088/1361-6668/aeaddc",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2610.21435",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2611.33854",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2611.26735",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2504.16746",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2611.08444",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2611.01434",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2610.11540",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2611.40634",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2506.11975",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2610.41524",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.1038/s41534-026-01424-7",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.1109/tqe.2026.3746905",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2609.10834",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2610.25498",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2611.23448",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2612.17313",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2612.15901",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.1103/d6k4-4xrz",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.1103/bkxk-dt49",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.1038/s41567-026-03466-2",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2610.10705",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2609.26889",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2612.15143",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2612.12122",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2611.34135",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.1103/g3nf-fp61",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.1038/s41467-026-78373-4",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2610.19304",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2612.13470",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2510.26860",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2602.06587",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2604.26791",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2611.12098",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.4204/eptcs.456.8",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2612.07454",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.1038/s43246-026-01393-6",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2611.14968",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.21203/rs.3.rs-11789687/v1",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.1103/n2qr-9p7z",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2611.08180",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2611.34235",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2610.27137",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.1103/6kzz-gld6",
+      "relation": "cites"
     }
   ],
   "publication_date": "2026-09-30"

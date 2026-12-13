@@ -6,7 +6,7 @@ status: demonstrated
 since: 2011
 one_line: Continuous-time Hamiltonian evolution (coherent quench, 3.6–27 ns) driving Ising or Rydberg spins toward a ground state; not a discrete gate.
 verdict: No platform has an unchallenged advantage claim as of 4 Sep 2026; falsified if one survives a full classical-rebuttal round by 2028, confirmed non-advantage if erosion keeps repeating.
-updated: 2026-09-30
+updated: 2026-12-13
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -17,7 +17,7 @@ Fabricated carriers; ~4 ns characteristic quench, no deterministic entangling op
 Long-range interaction; low-frequency or optical control at mK or in vacuum; coherent plus Pauli error; superconducting lithography or tweezer optics.
 
 ## Physics & limits
-Two clocks bound the schedule. From below, control bandwidth — DAC slew for flux, AOM switching for Rydberg: D-Wave's fastest coherent quenches run 3.6–27 ns across 1,222–5,627 qubits [D][221]. From above, decoherence. Between them sits the adiabatic condition, which for hard instances demands time scaling inversely with the square of a gap that itself closes exponentially — so the useful regime is a fast diabatic quench whose output is a sample, not a certified minimum. Rydberg adds spontaneous emission, flux adds 1/f noise. The floor moves not with faster electronics but with a way to certify the sample.
+Two clocks bound the schedule. From below, control bandwidth — DAC slew for flux, AOM switching for Rydberg: D-Wave's fastest coherent quenches run 3.6–27 ns across 1,222–5,627 qubits [D][221]. From above, decoherence. Between them sits the adiabatic condition, which for hard instances demands time scaling inversely with the square of a gap that itself closes exponentially — so the useful regime is a fast diabatic quench whose output is a sample, not a certified minimum. Rydberg adds spontaneous emission, flux adds 1/f noise. The floor moves not with faster electronics but with a way to certify the sample. The transverse-field Ising Hamiltonian of a flux annealer is stoquastic — free of the sign problem — and that property does not certify classical tractability: relative to a classical oracle, estimating the ground energy of a sparse stoquastic Hamiltonian lies in StoqMA, whose verifier uses only classical reversible gates and a single Hadamard-basis measurement, but outside MA, so no classical proof system decides it [S][1053]. The separation is relativised, not a statement about a physical annealer.
 
 ## Engineering state of the art
 | Year | Figure | Who | Tag+key |
@@ -70,3 +70,4 @@ Confirm if any platform defends an unchallenged claim through 2028; demote if er
 [225] T. I. Andersen *et al.*, “Thermalization and criticality on an analogue–digital quantum simulator,” *Nature*, vol. 638, no. 8049, pp. 79–85, Feb. 2025, doi: [10.1038/s41586-024-08460-3](https://doi.org/10.1038/s41586-024-08460-3). [D]
 [226] D. González-Cuadra *et al.*, “Observation of string breaking on a (2 + 1)D Rydberg quantum simulator,” *Nature*, vol. 642, no. 8067, pp. 321–326, Jun. 2025, doi: [10.1038/s41586-025-09051-6](https://doi.org/10.1038/s41586-025-09051-6). [D]
 [227] R. Haghshenas *et al.*, “Digital quantum magnetism on a trapped-ion quantum computer,” *Nature*, vol. 653, pp. 56–62, 2026, doi: [10.1038/s41586-026-10445-3](https://doi.org/10.1038/s41586-026-10445-3). [arXiv:2503.20870](https://arxiv.org/abs/2503.20870). [D]
+[1053] Y. Hamoudi, Y. Le Borgne, and S. T. Sridhara, “Quantum Advantage with Sign-Free Proofs: An Oracle Separation between StoqMA and MA,” [arXiv:2611.08180](https://arxiv.org/abs/2611.08180), Nov. 2026. [S]

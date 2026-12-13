@@ -6,7 +6,7 @@ status: demonstrated
 since: 2004
 one_line: סיבוב תהודתי במיקרוגל של ספין האלקטרון בפגם, סיבוב המותנה בצימוד העל-דק של הגרעינים השכנים לו, ופולסים אופטיים לאתחול ולקריאה.
 verdict: שגיאת שער מתחת ל-0.1% בצומת יחיד, אך המחזורים האופטיים המאתחלים וקוראים את הספין הם גם מקור הדה-קוהרנטיות השולט שלו, ואף מדד ביצועים שבשימוש אינו מפריד בין השניים.
-updated: 2026-09-30
+updated: 2026-12-13
 ---
 
 Λ = מקדם דיכוי השגיאות לכל צעד במרחק הקוד; QBI = DARPA Quantum Benchmarking Initiative (שלב A — רעיון → B — תוכנית מו״פ → C — אימות ותיקוף (V&V) ממשלתיים); G1–G7 = מחלקות היעדים של הדוח (ראו "שחקנים וכלכלה").
@@ -28,6 +28,8 @@ updated: 2026-09-30
 האיבר השולט: אי-יציבות מטען המושרית אופטית, לא בקרת המיקרוגל.
 
 על ספיני חורים בגרמניום, צורה גיאומטרית של פולס תהודת ספין דיפולית-חשמלית (EDSR) — לולאה לא-אדיאבטית בת שלושה מקטעים, שהסיבוב שלה נקבע בידי הגיאומטריה של הלולאה ולא בידי הדינמיקה של הפולס — שמרה על X/2 ו-Y/2 מעל 99% בהיסט מיקרוגל של ±2.5 MHz ועל שער הסרק מעל 99% בהיסט של ±1.2 MHz, עם שיא של 99.98% (סרק), 99.80% (X/2) ו-99.97% (Y/2) בטומוגרפיית ערכת שערים [P][888]. המחיר הוא משך ארוך פי ארבעה עד שישה מזה של השער הרגיל, והלולאה הטובה ביותר תלויה ברעש השולט.
+
+כשכמה ספינים חולקים קו מיקרוגל אחד, השגיאה השולטת בהנעתם במקביל היא היסט שטארק בשדה חילופין (a.c. Stark shift) שאינו בתהודה. במערך ²⁸Si/SiGe של חמישה קיוביטים גדלה פאזת ההפרעה ההדדית עם משרעת ההנעה במעריך מותאם של 1.91(5), קרוב לחוק הריבועי הצפוי, החליפה סימן עם סימן ההיסט מתהודה ודעכה ביחס הפוך לו; N(N−1) כיולי פאזה בזוגות, שסוכמו ליניארית, תיקנו אותה באותה מידה כמו כיול מלא של חמשת הקיוביטים [D][1033].
 
 נתון טומוגרפיית ערכת השערים של NV, מתחת ל-0.1%, נשען על הודעה משותפת לעיתונות של Fujitsu/QuTech שהועברה בעיתונות המקצועית [208], ללא מאמר בביקורת עמיתים עם תחומי שגיאה או תקציב שגיאות; הוא מסומן כאן [P], ובדוח הראשי וברשומת הגרף [D]. לא פורסם: משכי שערים של ספין גרעיני לצד נאמנויות ה-NV, ולכן קצב ראבי בקילו-הרץ הוא מנגנון, לא נתון שנמדד בהתקן; תאריכים לאתרי ההצבה הנזכרים של Quantum Brilliance [823] וכל מימון אחרי סבב A מינואר 2025; ומפת דרכים מתוארכת עם מספרי קיוביטים מאף שחקן בתחום שערי הפגמים.
 
@@ -68,3 +70,4 @@ updated: 2026-09-30
 [364] M. U. Rehman, “Top Diamond NV-Centre Quantum Computing Companies in 2026,” The Quantum Insider, Jul. 10, 2026. [Online]. Available: https://thequantuminsider.com/2026/07/10/8-quantum-computing-companies-working-with-nv-centre-in-diamond-technology/ [P]
 [823] Oak Ridge National Laboratory, “Quantum Brilliance, ORNL pioneer quantum-classical hybrid computing,” ORNL News, Sep. 2, 2025. [Online]. Available: https://www.ornl.gov/news/quantum-brilliance-ornl-pioneer-quantum-classical-hybrid-computing Also https://www.iaf.fraunhofer.de/en/media-library/press-releases/first-room-temperature-quantum-accelerator-in-europe.html. Also https://quantumbrilliance.com/news/supercomputer-with-quantum-accelerator-pawsey-commissions-first-room-temperature-on-premises-quantum-computer-in-supercomputing-center/. [P]
 [888] Y.-C. Zhou *et al.*, “High-fidelity geometric quantum gates exceeding 99.9% in germanium quantum dots,” [arXiv:2609.33251](https://arxiv.org/abs/2609.33251), Sep. 2026. [P]
+[1033] Y.-H. Wu *et al.*, “Simultaneous high-fidelity single-qubit gates in a spin qubit array,” *Nat. Phys.*, 2026, doi: [10.1038/s41567-026-03466-2](https://doi.org/10.1038/s41567-026-03466-2). [arXiv:2507.11918](https://arxiv.org/abs/2507.11918). [D]

@@ -6,7 +6,7 @@ status: demonstrated
 since: 2023
 one_line: Ancilla- or fluorescence-based test of whether a qubit is still in its code space, flagging decay/leakage as a located erasure without reading the logical state.
 verdict: The check is solved on transmons (384 ns, residual 6×10⁻⁴); unsolved are erasure fraction under two-qubit gates, false negatives and the cycle-time tax. Demote if no erasure system shows logical Λ > 2 by end-2027.
-updated: 2026-09-30
+updated: 2026-12-13
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -32,6 +32,8 @@ In a transmon dual-rail pair the logical states are |10⟩ and |01⟩, so a T1 d
 Each check costs one exposure to T1: AWS measures 2.54(1)×10⁻² erasure per 384 ns check against a residual undetected error of 6.0(2)×10⁻⁴; their ratio, the erasure bias of 42(1), is what a code cares about [D][85].
 
 Three floors are intrinsic. False negatives re-enter the code as leakage: Yale's 3.7% false-negative rate times its erasure rate gives a missed-erasure fraction of 9.0(5)×10⁻⁴ [D][404]; AWS's are the readout's ≈0.8% separation error [D][85]. Back-action: residual χ mismatch dephases the qubit by 8(3)×10⁻⁵ per check and the readout tone halves the erasure lifetime while on [D][85]. Time: in atoms the 20 µs check stretches to 420 µs when Rydberg population must decay before imaging — hence 56(4)% of single-qubit but only ≈33% of two-qubit errors are converted [D][141]. The code sees a located erasure p_e, a Pauli residual ≈p_e/40 and an unheralded leakage tail ≈FN×p_e; under that channel the surface-code threshold is 4.15% [S][8] and biased-erasure codes reach 8.2–10.3% [S][643]. The floor moves with longer T1, stronger readout and, for atoms, faster Rydberg-leakage detection.
+
+A specification for an erasure check can rest on less data than it seems to. In NIST's fit of a two-transmon dual-rail qubit, the only constraints that saturated were those on the readout outcome probabilities for the doubly excited state: so little population reached that state that, in the authors' words, there is "very little basis for inferring these outcome probabilities" [P][1041]. The detection probability of a rarely populated leakage level can therefore be set by the bounds assumed in the analysis and not by the measurement.
 
 ## Engineering state of the art
 
@@ -147,3 +149,4 @@ Open questions: (1) does the 40× bias survive parallel checks on qubits sharing
 [646] M. Swayne, “Quantum Circuits Inc. Quietly Raises $26.5 Million,” The Quantum Insider, May 29, 2024. [Online]. Available: https://thequantuminsider.com/2024/05/29/quantum-circuits-inc-quietly-raises-26-5-million/ [P]
 [647] Quantum Circuits, Inc., “Quantum Circuits Secures More Than $60 Million in Series B Investment,” PR Newswire, Aug. 15, 2024. [Online]. Available: https://www.prnewswire.com/news-releases/quantum-circuits-secures-more-than-60-million-in-series-b-investment-302221428.html [C]
 [648] D-Wave Quantum Inc., “D-Wave Completes Acquisition of Quantum Circuits Inc., Creating World's Leading Quantum Computing Company,” Business Wire, Jan. 19, 2026. [Online]. Available: https://www.businesswire.com/news/home/20260119513563/en/D-Wave-Completes-Acquisition-of-Quantum-Circuits-Inc.-Creating-Worlds-Leading-Quantum-Computing-Company [C]
+[1041] S. Geller *et al.*, “Leakage benchmarking with decohering subgroups in the presence of preparation and measurement errors,” [arXiv:2610.19304](https://arxiv.org/abs/2610.19304), Oct. 2026. [P]

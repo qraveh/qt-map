@@ -6,7 +6,7 @@ status: demonstrated
 since: 2025
 one_line: "Telecom fibre carrying heralded entanglement between photonic chips and racks — priced per connector, not per metre, and with no published rate."
 verdict: "Real: 99.72% chip-to-chip Bell fidelity over 42 m (PsiQuantum, 2025), the fibre span itself costing ~8 mdB. Unproven: any inter-module entanglement rate. Demote if none is published by 2028."
-updated: 2026-09-30
+updated: 2026-12-13
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -29,6 +29,8 @@ Attenuation is not the binding term at machine scale. Forty-two metres at 0.2 dB
 The 2026 benchmark claim does not survive comparison: PsiQuantum's 52 mdB is ~39% lower at the same interface a year earlier [D][169][C][172]. Fidelity is past 99.7%; the missing number is throughput.
 
 PsiQuantum's 99.72% chip-to-chip Bell fidelity has no independent replication. The ~206 ns per 42 m latency and the ~104 mdB two-interface cost are derived from published figures, not measured.
+
+The same pricing holds at 80 km. When path-encoded entanglement was distributed chip to chip over an 80 km two-core fibre, at a Bell-state fidelity of 85.7 ± 0.2% and a secure key rate of 2.03 bit/s, the authors placed the limit on distance in chip coupling, about 7 dB per grating coupler, which accounts for most of the loss [D][1045].
 
 ## Manufacturing, materials & supply chain
 No new fabrication: fibre, connectors and edge-coupled arrays are commodity telecom, with Corning fibre arrays and DISCO singulation behind Xanadu's coupling figure [C][172]. The scaling variable is attachment count: every module boundary is two attachments, each a yield event and a 52 mdB loss event, so at 10³ modules packaging throughput sets the build rate; at 10⁴ bundle volume and timing calibration bind; nothing addresses 10⁶. I/O burden sits upstream, in the source and the fusion measurement. The machine falls under BIS ECCN 4A906 only if its qubit count and C-NOT error land in one of the rule's bands, from 34–99 qubits at ≤ 10⁻⁴ to any error from 2,000 qubits [G:BIS-3A901A-CRYOCMOS].
@@ -68,3 +70,4 @@ Confirm by 2028: a vendor publishing an inter-module rate with its fidelity; dem
 [173] H. A. Rad *et al.*, “Scaling and networking a modular photonic quantum computer,” *Nature*, vol. 638, no. 8052, pp. 912–919, Jan. 2025, doi: [10.1038/s41586-024-08406-9](https://doi.org/10.1038/s41586-024-08406-9). [D]
 [791] J. Du *et al.*, “Entanglement distribution over 155 km metropolitan fiber using a CMOS-compatible silicon chip,” [arXiv:2409.17558](https://arxiv.org/abs/2409.17558), Sep. 2024. [P]
 [792] M. U. Rehman, “Quandela Deploys Photonic Quantum Computer Integrated with HPC System,” The Quantum Insider, Apr. 14, 2026. [Online]. Available: https://thequantuminsider.com/2026/04/14/quandela-photonic-quantum-hpc/ [C]
+[1045] D. Roux *et al.*, “Chip-to-chip entanglement distribution over 80-km multicore fiber link,” [arXiv:2604.26791](https://arxiv.org/abs/2604.26791), Apr. 2026. [D]

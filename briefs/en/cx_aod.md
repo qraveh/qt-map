@@ -6,7 +6,7 @@ status: demonstrated
 since: 2022
 one_line: "Crossed acousto-optic deflectors move tweezers to shuttle atoms between storage, entangling and readout zones at ~99.95% per move."
 verdict: "Real: 610 µm in 1.6 ms at 99.95% survival; 448 atoms under fault-tolerant control. Unverified: AOD channel bandwidth past 10⁴ atoms. Demote if no >10³-atom zoned system runs long-memory QEC by 2028."
-updated: 2026-09-30
+updated: 2026-12-13
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -22,6 +22,8 @@ Attributes. **Mobility: transport** — atoms relocate hundreds of µm between z
 Two clocks bound a move: acoustic transit across the beam aperture sets how fast a tone can change (µs for millimetre apertures), and trap radial frequency sets how fast the atom can accelerate without heating out. The second dominates — transport error is release-and-recapture loss driven by trajectory jerk, so minimum-jerk profiles and deeper transit traps, not faster electronics, buy fidelity. Measured: 610 µm in 1.6 ms at 99.95%, 270 µm in 400 µs at 99.8% [D][138].
 
 Coherence is not binding here: hyperfine $T_2$ is 12.6 s in the same 6,100-atom array [D][138] and 1.09(3) s under dynamical decoupling in a continuously reloaded 3,000-atom system [D][144]. So the signature is loss — detectable by imaging, hence erasure-convertible, and over 80% of all leakage; used as a supercheck with ML decoding it gave 2.14(13)× suppression at d=3→5 [D][4][G:HARVARD-LOSS-QEC-2025]. What moves the floor: minimum-jerk trajectories, deeper transit traps, and an acousto-optic lens adding the axial axis — so far a design study with no atoms [S][503].
+
+The axial axis has since been demonstrated with a different device, a spatial light modulator (SLM) whose holograms are updated frame by frame: ⁸⁷Rb qubits moved along the optical axis kept 98.5% of the spin-echo contrast of a stationary reference over a cumulative 30 µm, and blocks of ⁸⁸Sr atoms were permuted through planes 22 µm above and below the array with per-atom survival above 99.8% [P][1029]. At about 1 ms per hologram frame the 30 µm took 78 ms, far slower than an AOD move.
 
 ## Engineering state of the art
 
@@ -104,3 +106,4 @@ Confirm by end-2027 a zoned system holding >1,000 atoms under fault-tolerant con
 [332] Infleqtion, “Infleqtion Reports Record Q2 Revenue, Raises 2026 Outlook as Quantum Commercialization Accelerates,” Aug. 12, 2026. [Online]. Available: https://ir.infleqtion.com/news-events/press-releases/detail/201/infleqtion-reports-record-q2-revenue-raises-2026-outlook-as-quantum-commercialization-accelerates [G]
 [503] Z. Guo, R. A. van Herk, E. J. Vredenbregt, and S. J. Kokkelmans, “Acousto-optic lens for 3D shuttling of atoms in a neutral atom quantum computer,” [arXiv:2510.09398](https://arxiv.org/abs/2510.09398), Oct. 2025. [S]
 [504] Gooch & Housego (G&H), “G&H Acousto-Optic Deflectors Referenced in Nature Papers Demonstrating 3,000 & 6,100 Qubit Quantum Systems,” G&H, Mar. 2026. [Online]. Available: https://gandh.com/news-and-resources/g-and-h-acousto-optic-deflectors-in-nature-papers [P]
+[1029] Y.-C. Duan *et al.*, “Three-dimensional coherent transport of neutral-atom qubit arrays,” [arXiv:2612.17313](https://arxiv.org/abs/2612.17313), Dec. 2026. [P]

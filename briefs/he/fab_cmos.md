@@ -6,7 +6,7 @@ status: demonstrated
 since: 2022
 one_line: קווי CMOS תעשייתיים של 300 mm המייצרים קיוביטי ספין בנקודות קוונטיות, בקרי CMOS קריוגני וחיווט מוליך-על; מסלול ייצור הקיוביטים היחיד שיש לו סטטיסטיקה של שיעורי תקינות בקנה מידה של פרוסה.
 verdict: האחידות הוכחה (96% תקינות התקנים, ממד קריטי תת-ננומטרי); הנאמנות עדיין אינה תוצר שמפעל ייצור מספק. להוריד בדרגה אם עד סוף 2027 לא יופיע התקן של 300 mm עם >20 קיוביטים ונאמנות דו-קיוביטית (2Q) ≥ 99.5% לכל הזוגות.
-updated: 2026-09-30
+updated: 2026-12-13
 ---
 
 Λ = מקדם דיכוי השגיאות לכל צעד במרחק הקוד; QBI = DARPA Quantum Benchmarking Initiative (שלב A — רעיון → B — תוכנית מו״פ → C — אימות ותיקוף (V&V) ממשלתיים); G1–G7 = מחלקות היעדים של הדוח (ראו "שחקנים וכלכלה").
@@ -38,7 +38,7 @@ g, ייצור: CMOS.
 
 ## מצב ההנדסה העדכני
 
-המיטב שהודגם: ארבעה תאי יחידה של Diraq/imec, כל פעולה בהם מעל 99% (1Q 99.97%, CZ 99.04–99.56%, SPAM 99.95% ב-100 µs), בטומוגרפיית ערכת שערים, ספטמבר 2025 [D][189][G:IMEC-300MM-2025]. הטיפוסי בקנה מידה: 232 ההתקנים של Intel, בני שתים-עשרה נקודות כל אחד, על פרוסה אחת נתנו שיעור תקינות של 99.8% לנקודות ו-96% להתקנים שלמים, מאי 2024 [D][766]; 22FDX שלא שונה נתן שיעור של 28–40% "נקודות טובות" על פני 1,024 נקודות, ינואר 2025 [D][767]; מערך שמונת הקיוביטים של imec אימת זוג אחד מתוך ארבעה, יולי 2026 [D][197].
+המיטב שהודגם: ארבעה תאי יחידה של Diraq/imec, כל פעולה בהם מעל 99% (1Q 99.97%, CZ 99.04–99.56%, SPAM 99.95% ב-100 µs), בטומוגרפיית ערכת שערים, ספטמבר 2025 [D][189][G:IMEC-300MM-2025]. הטיפוסי בקנה מידה: 232 ההתקנים של Intel, בני שתים-עשרה נקודות כל אחד, על פרוסה אחת נתנו שיעור תקינות של 99.8% לנקודות ו-96% להתקנים שלמים, מאי 2024 [D][766]; 22FDX שלא שונה נתן שיעור של 28–40% "נקודות טובות" על פני 1,024 נקודות, ינואר 2025 [D][767]; מערך שמונת הקיוביטים של imec אימת זוג אחד מתוך ארבעה, יולי 2026 [D][197]. התקני ²⁸Si/SiGe בני שלושה קיוביטים עם מיקרו-מגנטים שיוצרו ב-Intel, ונמדדו ב-RIKEN מול התקן ייחוס של חמישה קיוביטים מהחדר הנקי של RIKEN, הגיעו לנאמנות של שערי π/2 בסיסיים ברמת 99.99%, עם פיזור צר יותר של הספק המיקרוגל להפעלה בין קיוביט לקיוביט (±0.81 dB לעומת ±2.31 dB) וזמני הד האן של כ-200 µs לעומת כ-70 µs; המחיר של המיקרו-מגנט המשולב בשכבות החיווט, הרחוק יותר מהבאר הקוונטית, הוא הספק הנעה חציוני הגבוה ב-7.7 dB [P][1011].
 
 | שנה | נתון | מי | תג+מפתח |
 |---|---|---|---|
@@ -172,3 +172,4 @@ g, ייצור: CMOS.
 [802] R. Acharya *et al.*, “Multiplexed superconducting qubit control at millikelvin temperatures with a low-power cryo-CMOS multiplexer,” *Nat. Electron.*, vol. 6, no. 11, pp. 900–909, Nov. 2023, doi: [10.1038/s41928-023-01033-8](https://doi.org/10.1038/s41928-023-01033-8). [D]
 [803] H. Bennie, “Quantum Motion Announces Record Integration of Quantum Devices and Partnership with Semiconductor Manufacturer, GlobalFoundries,” quantummotion.com, Jan. 6, 2025. [Online]. Available: https://quantummotion.com/partnership-with-globalfoundries/ [C]
 [804] Quobly, “Quobly Raises €115M Series A to Industrialize Silicon Quantum Computing,” HPCwire, Jun. 3, 2026. [Online]. Available: https://www.hpcwire.com/off-the-wire/quobly-raises-e115m-series-a-to-industrialize-silicon-quantum-computing/ [P]
+[1011] L. C. Camenzind *et al.*, “Control–Noise Trade-offs in Industrially Integrated ²⁸Si/SiGe Spin-1/2 Qubits,” [arXiv:2610.41890](https://arxiv.org/abs/2610.41890), Oct. 2026. [P]

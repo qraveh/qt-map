@@ -6,13 +6,14 @@ status: demonstrated
 since: 2017
 one_line: "A qubit die bump-bonded face to face with a second superconducting die that carries wiring, resonators, a second material or control logic, inside one package, across a vacuum gap of a few to ~20 µm."
 verdict: "{{N_T_IC_MULTIDIE_VERIFIED_W_CAP}} of the register's {{N_T_IC_MULTIDIE_MACHINES_W}} carriers document a two-die stack in a source that was opened and checked (✅); it moves the wiring wall onto a second die but joins no modules, and as of 2026-09-30 no carrier has published bump yield — Chalmers alone has published a bump count and a gap spread."
-updated: 2026-09-30
+updated: 2026-12-13
 ---
 
 In = indium; TSV = through-silicon via; SFQ = single flux quantum, digital superconducting logic; T1, T2,echo = relaxation and echoed dephasing times; Q = quality factor; G1–G7 = the report's goal classes (see Actors & economics).
 
 ## Identity & lineage
 Two superconducting dies face each other across a vacuum gap, joined by indium bumps: one carries the qubits, the other wiring, resonators, another material or control logic — the interconnect below the module scale, with no coherent link leaving the package. Sycamore used "indium for bump-bonds between two silicon wafers" [D][291]; Zuchongzhi 3.0 puts 105 qubits and 182 couplers on one sapphire chip, "all the control lines and readout resonators" on the other [D][35]; Ocelot bonds an aluminium junction die to a tantalum resonator die [D][80]; SEEQC sets a 5 × 5 mm qubit chip on a 10 × 10 mm SFQ die [D][304]. Root: MIT Lincoln Laboratory's 2017 flip-chip of flux qubits onto a readout-and-control chip [D][754]. Not ic_mcm, which tiles qubit dies into one lattice, nor ct_vio, which brings lines through the chip face.
+Where the qubit needs free optical access, the control die sits beside the qubit die instead of facing it: a cryo-CMOS controller and an NV-centre diamond chip were glued side by side on one cold finger at 6 K and wire-bonded to a shared board, the controller's output bonded directly to the drive coil patterned on the diamond, and the pair ran an electron–nuclear two-qubit gate at an estimated 95(2)% [P][968].
 Attributes: fabricated, static; microwave at millikelvin; coherent error; superconducting lithography.
 
 ## Physics & limits
@@ -33,6 +34,8 @@ Quasiparticles. A separate control die cuts the phonon path: an SFQ die on In bu
 | 2026-08 | Electroplated In bumps; flip-chip transmon Q ≈ 10⁶ | Shih et al. | [D][757] |
 
 The dominant term is the partition the bump permits: Zuchongzhi 3.0 splits tantalum and aluminium between its sapphire chips, which "enhances the relaxation time" [D][35]; Ocelot puts junctions, transmons, couplers and buffers on aluminium, storage, readout and Purcell resonators on tantalum [D][80].
+
+The indium need not be symmetric. With 20 µm bumps and 10 µm resist spacers on the control die and only 200 nm pads on the qubit die, four compressions at successive 90° rotations cut the mean tilt after bonding from (209 ± 84) to (20 ± 12) µrad and the rms gap non-uniformity from 418 nm to 64 nm, holding (23 ± 8) µrad on 14.3 × 14.3 mm² dies; transmons kept T1 = (159 ± 14) µs, and each galvanic chip-to-chip transition added a loss tangent below 1 × 10⁻⁷ [P][1014]. Once spacers fix the minimum gap, the bonder's tilt rather than the bump height sets the spread.
 
 ## Manufacturing, materials & supply chain
 One process family: In bumps on a TiN barrier [D][756], 8 µm pillars at Chalmers [D][755], In on an aluminium hard stop at SEEQC [D][304], electroplated In that needs gold and pays in loss [D][757]; Si–Si at Google [D][291], sapphire–sapphire at USTC [D][35]. Vias join when lines must leave: MIT Lincoln Laboratory's 10 × 20 × 200 µm superconducting TSVs carried control and readout in a bump-bonded stack [D][540]; IBM's Eagle bonds a qubit wafer to an interposer with three-level wiring and through-substrate vias [C][758]. No source opened names a bonding supplier or cycling yield, as of 2026-09-26.
@@ -95,3 +98,5 @@ Confirm if, by 2027-12-31, a carrier above 100 qubits publishes bump count, gap 
 [758] O. Dial, “Eagle's quantum performance progress,” IBM Quantum Computing Blog, Mar. 23, 2022. [Online]. Available: https://www.ibm.com/quantum/blog/eagle-quantum-processor-performance [C]
 [759] Academia Sinica, “Academia Sinica Unveils 20-Qubit Superconducting Quantum Computer: Manufacturing Capabilities Reach Global Top-Tier,” Jan. 29, 2026. [Online]. Available: https://www.sinica.edu.tw/en/news_content/55/3655 [C]
 [760] N. Pereira, “QpiAI Unveils Kaveri, India's First Aatmanirbhar 64-Qubit Quantum Chip,” Sify, Feb. 26, 2026. [Online]. Available: https://www.sify.com/science-tech/qpiai-unveils-kaveri-indias-first-aatmanirbhar-64-qubit-quantum-chip/ [P]
+[968] H. B. van Ommen *et al.*, “Two-qubit cryo-CMOS control of a spin register in diamond,” [arXiv:2610.26413](https://arxiv.org/abs/2610.26413), Oct. 2026. [P]
+[1014] L. Richard *et al.*, “Accurate gap control of 3D-integrated superconducting quantum circuits using asymmetric indium architecture and multi-angle flip-chip bonding,” [arXiv:2610.21435](https://arxiv.org/abs/2610.21435), Oct. 2026. [P]

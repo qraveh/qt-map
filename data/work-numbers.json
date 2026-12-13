@@ -1,5 +1,5 @@
 {
- "next": 1002,
+ "next": 1057,
  "works": [
   {
    "n": 1,
@@ -8494,6 +8494,516 @@
     "u:https://www.photonicsonline.com/doc/an-openly-accessible-foundry-process-aims-to-accelerate-quantum-commercial-realities-0001",
     "t:an openly accessible foundry process aims to accelerate quan"
    ]
+  },
+  {
+   "n": 1002,
+   "ids": [
+    "arxiv:2611.07388",
+    "u:arxiv:2611.07388",
+    "t:certifying the rydberg exposure limit of a globally driven c"
+   ],
+   "label": "ZWJ+26"
+  },
+  {
+   "n": 1003,
+   "ids": [
+    "doi:10.1103/jgdt-d61y",
+    "arxiv:2602.12152",
+    "u:https://journals.aps.org/prx/abstract/10.1103/jgdt-d61y",
+    "t:realization of a cavity coupled rydberg array"
+   ],
+   "label": "SDÖ+26"
+  },
+  {
+   "n": 1004,
+   "ids": [
+    "arxiv:2509.26042",
+    "u:arxiv:2509.26042",
+    "t:autonomous quantum error correction beyond break even and it",
+    "doi:10.1038/s41567-026-03493-z",
+    "t:extending qubit lifetime beyond break even and enhancing qua"
+   ],
+   "label": "NHC+25"
+  },
+  {
+   "n": 1005,
+   "ids": [
+    "arxiv:2610.21853",
+    "u:arxiv:2610.21853",
+    "t:superconducting circuits host two level systems with lifetim"
+   ],
+   "label": "FLG+26"
+  },
+  {
+   "n": 1006,
+   "ids": [
+    "arxiv:2611.22166",
+    "u:arxiv:2611.22166",
+    "t:demonstration of a qubit control scheme compatible with supe"
+   ],
+   "label": "SXC+26"
+  },
+  {
+   "n": 1007,
+   "ids": [
+    "doi:10.1088/1361-6668/aeba29",
+    "u:https://iopscience.iop.org/article/10.1088/1361-6668/aeba29",
+    "t:inductorless fast phase logic enabling two order of magnitud"
+   ],
+   "label": "RHP26"
+  },
+  {
+   "n": 1008,
+   "ids": [
+    "arxiv:2611.17562",
+    "u:arxiv:2611.17562",
+    "t:drag inspired single flux quantum control of superconducting"
+   ],
+   "label": "VBL+26"
+  },
+  {
+   "n": 1009,
+   "ids": [
+    "arxiv:2611.41325",
+    "u:arxiv:2611.41325",
+    "t:reduced leakage in single qubit transmon gates driven by sin"
+   ],
+   "label": "RMV26"
+  },
+  {
+   "n": 1010,
+   "ids": [
+    "doi:10.1103/3fwq-zn71",
+    "arxiv:2611.14358",
+    "u:arxiv:2611.14358",
+    "t:high speed control of a fluxonium qubit via picosecond pulse"
+   ],
+   "label": "BPV+26"
+  },
+  {
+   "n": 1011,
+   "ids": [
+    "arxiv:2610.41890",
+    "u:arxiv:2610.41890",
+    "t:control noise trade offs in industrially integrated ²⁸si sig"
+   ],
+   "label": "CJW+26"
+  },
+  {
+   "n": 1012,
+   "ids": [
+    "arxiv:2610.34485",
+    "u:arxiv:2610.34485",
+    "t:real time correlation of relaxation dephasing and two level "
+   ],
+   "label": "YYP+26"
+  },
+  {
+   "n": 1013,
+   "ids": [
+    "doi:10.1088/1361-6668/aeaddc",
+    "u:https://iopscience.iop.org/article/10.1088/1361-6668/aeaddc",
+    "t:improvement of josephson junction uniformity via early stage"
+   ],
+   "label": "KKS+26"
+  },
+  {
+   "n": 1014,
+   "ids": [
+    "arxiv:2610.21435",
+    "u:arxiv:2610.21435",
+    "t:accurate gap control of 3d integrated superconducting quantu"
+   ],
+   "label": "RBF+26"
+  },
+  {
+   "n": 1015,
+   "ids": [
+    "arxiv:2611.33854",
+    "u:arxiv:2611.33854",
+    "t:reproducible distributions of energy relaxation times in sup"
+   ],
+   "label": "MOD+26"
+  },
+  {
+   "n": 1016,
+   "ids": [
+    "arxiv:2611.26735",
+    "u:arxiv:2611.26735",
+    "t:atomic layer etching of niobium via alternating o2 and h2 sf"
+   ],
+   "label": "WHYM26"
+  },
+  {
+   "n": 1017,
+   "ids": [
+    "arxiv:2504.16746",
+    "u:arxiv:2504.16746",
+    "t:beating the break even point with autonomous quantum error c"
+   ],
+   "label": "LMJ+25"
+  },
+  {
+   "n": 1018,
+   "ids": [
+    "arxiv:2611.08444",
+    "u:arxiv:2611.08444",
+    "t:polynomial time classical simulation of boson and fermion sa"
+   ],
+   "label": "AM26"
+  },
+  {
+   "n": 1019,
+   "ids": [
+    "arxiv:2611.01434",
+    "u:arxiv:2611.01434",
+    "t:boson sampling is fragile to loss"
+   ],
+   "label": "Lim26"
+  },
+  {
+   "n": 1020,
+   "ids": [
+    "arxiv:2610.11540",
+    "u:arxiv:2610.11540",
+    "t:quickly extracting fidelity decay rates in random circuit be"
+   ],
+   "label": "KEM+26"
+  },
+  {
+   "n": 1021,
+   "ids": [
+    "arxiv:2611.40634",
+    "u:arxiv:2611.40634",
+    "t:deterministic multiphoton entanglement towards fault toleran"
+   ],
+   "label": "SCP+26"
+  },
+  {
+   "n": 1022,
+   "ids": [
+    "arxiv:2506.11975",
+    "u:arxiv:2506.11975",
+    "t:comparison of schemes for highly loss tolerant photonic fusi"
+   ]
+  },
+  {
+   "n": 1023,
+   "ids": [
+    "arxiv:2610.41524",
+    "u:arxiv:2610.41524",
+    "t:high efficiency photonic ghz measurements with linear optics"
+   ],
+   "label": "HPSP26"
+  },
+  {
+   "n": 1024,
+   "ids": [
+    "doi:10.1038/s41534-026-01424-7",
+    "arxiv:2603.16608",
+    "u:https://doi.org/10.1038/s41534-026-01424-7",
+    "t:cryocmos rf multiplexer for superconducting qubit control re"
+   ],
+   "label": "FBC+26"
+  },
+  {
+   "n": 1025,
+   "ids": [
+    "doi:10.1109/tqe.2026.3746905",
+    "arxiv:2606.10114",
+    "u:https://doi.org/10.1109/tqe.2026.3746905",
+    "t:a cryogenic hybrid photonic cmos controller architecture for"
+   ],
+   "label": "LH26"
+  },
+  {
+   "n": 1026,
+   "ids": [
+    "arxiv:2609.10834",
+    "u:arxiv:2609.10834",
+    "t:programmable cmos dac operating in cryogenic environments fo"
+   ],
+   "label": "PRC+26"
+  },
+  {
+   "n": 1027,
+   "ids": [
+    "arxiv:2610.25498",
+    "u:arxiv:2610.25498",
+    "t:cryogenic recharacterization of a commercial 22 nm fd soi fo"
+   ],
+   "label": "GRA+26"
+  },
+  {
+   "n": 1028,
+   "ids": [
+    "arxiv:2611.23448",
+    "u:arxiv:2611.23448",
+    "t:compute before you digitize adc less mixed signal processing"
+   ],
+   "label": "ZTW+26"
+  },
+  {
+   "n": 1029,
+   "ids": [
+    "arxiv:2612.17313",
+    "u:arxiv:2612.17313",
+    "t:three dimensional coherent transport of neutral atom qubit a"
+   ],
+   "label": "DLL+26"
+  },
+  {
+   "n": 1030,
+   "ids": [
+    "arxiv:2612.15901",
+    "u:arxiv:2612.15901",
+    "t:optimal regulation of quantum gate fidelity with linear quad"
+   ],
+   "label": "MHF+26"
+  },
+  {
+   "n": 1031,
+   "ids": [
+    "doi:10.1103/d6k4-4xrz",
+    "arxiv:2510.07240",
+    "u:https://doi.org/10.1103/d6k4-4xrz",
+    "t:learning photonic quantum states"
+   ],
+   "label": "TCE26"
+  },
+  {
+   "n": 1032,
+   "ids": [
+    "doi:10.1103/bkxk-dt49",
+    "arxiv:2604.24509",
+    "u:https://doi.org/10.1103/bkxk-dt49",
+    "t:collective strong coupling of thermal atoms to integrated mi"
+   ],
+   "label": "CSK+26"
+  },
+  {
+   "n": 1033,
+   "ids": [
+    "doi:10.1038/s41567-026-03466-2",
+    "arxiv:2507.11918",
+    "u:nature:s41567-026-03466-2",
+    "t:simultaneous high fidelity single qubit gates in a spin qubi"
+   ],
+   "label": "WCB+26"
+  },
+  {
+   "n": 1034,
+   "ids": [
+    "arxiv:2610.10705",
+    "u:arxiv:2610.10705",
+    "t:quantum networking at the speed of quantum computation kiloh"
+   ],
+   "label": "HBG+26"
+  },
+  {
+   "n": 1035,
+   "ids": [
+    "arxiv:2609.26889",
+    "u:arxiv:2609.26889",
+    "t:deterministic photon waveform adaptation for quantum connect"
+   ],
+   "label": "MBB+26"
+  },
+  {
+   "n": 1036,
+   "ids": [
+    "arxiv:2612.15143",
+    "u:arxiv:2612.15143",
+    "t:a vertically stacked semiconductor spin qubit array"
+   ],
+   "label": "DBB+26"
+  },
+  {
+   "n": 1037,
+   "ids": [
+    "arxiv:2612.12122",
+    "u:arxiv:2612.12122",
+    "t:fast high fidelity qubit state preparation and measurement"
+   ],
+   "label": "WDW+26"
+  },
+  {
+   "n": 1038,
+   "ids": [
+    "arxiv:2611.34135",
+    "u:arxiv:2611.34135",
+    "t:real time cryo cmos photon number readout from a single snsp"
+   ],
+   "label": "LRB+26"
+  },
+  {
+   "n": 1039,
+   "ids": [
+    "doi:10.1103/g3nf-fp61",
+    "arxiv:2509.22593",
+    "u:arxiv:2509.22593",
+    "t:parasitic two level systems in merged element transmon qubit"
+   ],
+   "label": "DBD+26"
+  },
+  {
+   "n": 1040,
+   "ids": [
+    "doi:10.1038/s41467-026-78373-4",
+    "arxiv:2511.22365",
+    "u:arxiv:2511.22365",
+    "t:ultrafast single qubit gates through multi photon transition"
+   ],
+   "label": "GGJ+25"
+  },
+  {
+   "n": 1041,
+   "ids": [
+    "arxiv:2610.19304",
+    "u:arxiv:2610.19304",
+    "t:leakage benchmarking with decohering subgroups in the presen"
+   ],
+   "label": "GZK+26"
+  },
+  {
+   "n": 1042,
+   "ids": [
+    "arxiv:2612.13470",
+    "u:arxiv:2612.13470",
+    "t:microwave drive and flux bias of superconducting qubits with"
+   ],
+   "label": "DDD+26"
+  },
+  {
+   "n": 1043,
+   "ids": [
+    "arxiv:2510.26860",
+    "u:arxiv:2510.26860",
+    "t:distributing entanglement between distant semiconductor qubi"
+   ],
+   "label": "ZAR+25"
+  },
+  {
+   "n": 1044,
+   "ids": [
+    "arxiv:2602.06587",
+    "u:arxiv:2602.06587",
+    "t:stability degeneracy and scalability of a 600 site cavity ar"
+   ],
+   "label": "ANN+26"
+  },
+  {
+   "n": 1045,
+   "ids": [
+    "arxiv:2604.26791",
+    "u:arxiv:2604.26791",
+    "t:chip to chip entanglement distribution over 80 km multicore "
+   ],
+   "label": "DAM+26"
+  },
+  {
+   "n": 1046,
+   "ids": [
+    "arxiv:2611.12098",
+    "u:arxiv:2611.12098",
+    "t:a universal fault tolerant quantum computing architecture wi"
+   ],
+   "label": "ZCY+26"
+  },
+  {
+   "n": 1047,
+   "ids": [
+    "doi:10.4204/eptcs.456.8",
+    "arxiv:2611.06119",
+    "u:arxiv:2611.06119",
+    "t:classical clifford t sampling without computing marginals"
+   ],
+   "label": "Koc26"
+  },
+  {
+   "n": 1048,
+   "ids": [
+    "arxiv:2612.07454",
+    "u:arxiv:2612.07454",
+    "t:hardware aware scheduling and resource estimates with qldpc "
+   ],
+   "label": "ZV26"
+  },
+  {
+   "n": 1049,
+   "ids": [
+    "doi:10.1038/s43246-026-01393-6",
+    "arxiv:2603.17101",
+    "u:https://doi.org/10.1038/s43246-026-01393-6",
+    "t:interplay of superconductivity and ferromagnetism in ferroma"
+   ],
+   "label": "HBL+26"
+  },
+  {
+   "n": 1050,
+   "ids": [
+    "arxiv:2611.14968",
+    "u:arxiv:2611.14968",
+    "t:nitride crystalline barrier epitaxial sis josephson junction"
+   ],
+   "label": "VIR+26"
+  },
+  {
+   "n": 1051,
+   "ids": [
+    "doi:10.21203/rs.3.rs-11789687/v1",
+    "arxiv:2601.11879",
+    "u:https://doi.org/10.21203/rs.3.rs-11789687/v1",
+    "t:nanostructure engineered telecom quantum platform with room "
+   ],
+   "label": "KTG26"
+  },
+  {
+   "n": 1052,
+   "ids": [
+    "doi:10.1103/n2qr-9p7z",
+    "arxiv:2604.08515",
+    "u:https://doi.org/10.1103/n2qr-9p7z",
+    "t:measurement induced state transitions across the fluxonium q"
+   ],
+   "label": "CVMB26"
+  },
+  {
+   "n": 1053,
+   "ids": [
+    "arxiv:2611.08180",
+    "u:arxiv:2611.08180",
+    "t:quantum advantage with sign free proofs an oracle separation"
+   ],
+   "label": "HBS26"
+  },
+  {
+   "n": 1054,
+   "ids": [
+    "arxiv:2611.34235",
+    "u:arxiv:2611.34235",
+    "t:ancilla assisted accelerated readout of transmon qubits"
+   ],
+   "label": "CLS26"
+  },
+  {
+   "n": 1055,
+   "ids": [
+    "arxiv:2610.27137",
+    "u:arxiv:2610.27137",
+    "t:active isolation of transmon readout with a tunable inductiv"
+   ],
+   "label": "DTV+26"
+  },
+  {
+   "n": 1056,
+   "ids": [
+    "doi:10.1103/6kzz-gld6",
+    "arxiv:2604.25705",
+    "u:https://doi.org/10.1103/6kzz-gld6",
+    "t:direct characterization of classical dephasing noise for a q"
+   ],
+   "label": "JYM26"
   }
  ]
 }

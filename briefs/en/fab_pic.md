@@ -6,7 +6,7 @@ status: demonstrated
 since: 2015
 one_line: A CMOS foundry flow putting low-loss nitride waveguides, electro-optic switches, single-photon detectors and fibre attach on one 300 mm wafer.
 verdict: Demonstrated once, by one line (GlobalFoundries Fab 8 for PsiQuantum, 2025), with wafer-scale uniformity published but no die yield or ageing statistic; single-source risk defines the layer.
-updated: 2026-12-08
+updated: 2026-12-13
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -14,6 +14,8 @@ updated: 2026-12-08
 ## Identity & lineage
 
 The photonic IC foundry supplies the optics a photonic quantum computer is made of — SiN waveguides and delay lines, barium-titanate (BTO) or thin-film lithium niobate (TFLN) electro-optic switches, on-die superconducting nanowire single-photon detectors (SNSPDs), cryo-compatible fibre attach — on a 300 mm CMOS line with wafer-scale process control. A photonic qubit is never stored, only transmitted, so the figure of merit is a loss budget in decibels, not a coherence time. Lineage: ultra-low-loss dielectric waveguides (early 2010s, LioniX and UCSB), foundry access from about 2015 (AIM Photonics, imec), the first full quantum stack on 300 mm in 2025 [D][169].
+
+Not every fielded photonic processor comes off such a line. Quandela's 24-mode Belenos is a laser-written silica-glass interferometer with 552 directional couplers and 676 reconfigurable thermo-optic phase shifters, calibrated by machine learning and recalibrated automatically from periodically acquired samples [D][1031]: a demonstrated route to universal multimode interferometers that needs no CMOS foundry.
 
 Attributes: **carrier affinity** natural-leaning (0.25), the line hosting no qubit but the modes that carry one; **characteristic time** not applicable, entangling downstream heralded, not deterministic; **readout** none intrinsically, but it supplies the on-chip SNSPDs, whose counting is destructive; **mobility** none — fixed lithography is what buys the photons theirs; **control modality** none, though it supplies the switches; **error structure** loss, seen by the code as heralded erasure; **manufacturing** a photonic-IC process line.
 
@@ -46,7 +48,11 @@ Omega does publish spreads: on-chip SNSPD efficiency averages 88.9 ± 3.5% again
 
 A second, smaller line serves the near-visible band that atom and ion control needs: at 780 nm, silicon nitride (Si₃N₄) microresonators from a CMOS-compatible 150 mm multi-project-wafer process (deep-ultraviolet lithography, 1,200 °C anneal) reach a most-probable intrinsic quality factor Q₀ = 9.5 × 10⁶ over 721 measured resonances, a propagation loss of 6.3 dB/m [P][886].
 
+The same nitride can also host the atoms themselves, at a cost in Q. A 250 nm LPCVD Si₃N₄ microring whose oxide cladding is opened locally over the ring, anodically bonded to a borosilicate rubidium vapour cell, reached collective strong coupling with about 20 thermal ⁸⁵Rb atoms (collective cooperativity ≈ 2 at 110 °C); its loaded Q was 3 × 10⁵, with an intrinsic loss rate κᵢ/2π = 1 GHz, and rubidium on the open surface added further, reversible loss that confined the measurements to 110 °C and below [D][1032].
+
 AlN comes to photonics in two forms, from two supply chains. Polycrystalline AlN is sputtered below 350 °C onto oxide, nitride or metal, the film that bulk-acoustic-wave filters and piezoelectric actuators already use [D][994]. Sandia's 200 mm MESA line builds it as the actuator layer of nitride waveguides [D][997] and of alumina ones, where a strain-tuned filter switched 320 nm light in 6 ns on under 20 nW of holding power [P][998]; a nitride modulator of this kind, on a chip of its own, switched the 729 nm light for single-qubit gates on ⁴⁰Ca⁺ at fidelities above 99.7%, though its switching voltage drifted from 24 V to 46 V over several months [D][999]. Optical-grade single-crystal AlN is grown instead by metal-organic chemical vapour deposition (MOCVD) on sapphire, where the lattice mismatch is small [D][993][D][992]; sapphire does not readily cleave into facets, offers no buried oxide under grating couplers and no wet etch to free suspended structures [P][1000]. AIM Photonics said in May 2025 that its 300 mm quantum platform counts alumina and AlN among the materials for its visible and ultraviolet extension, at technology readiness level 3 and aimed at level 6 in 2029 [R][1001]. Uviquity has published neither an output power for its 229 nm laser nor a qubit result [C][G:UVIQUITY-ALN-229NM-2026-05][C][G:UVIQUITY-QUANTUM-2026-08].
+
+An emitter's site need not be drawn by lithography. In a silicon-carbide platform from Albany the critical dimension is the thickness of a conformal CVD layer grown at 800 °C — 4.8 ± 0.2 nm — and the sidewall of the resulting hollow pillar then serves as the implantation aperture that confines erbium ions to within 5 nm; the 800 °C deposition and a 900 °C, 1 h post-implant anneal place the step before any metallisation. The mandrels were written by electron beam, and the room-temperature coherence the preprint reports is not peer-reviewed [P][1051].
 
 ## Control, readout & I/O burden
 
@@ -135,3 +141,6 @@ Open questions. (1) What is the die yield of an integrated SNSPD array on 300 mm
 [999] C. W. Hogle *et al.*, “High-fidelity trapped-ion qubit operations with scalable photonic modulators,” *npj Quantum Inf.*, vol. 9, no. 1, Art. no. 74, Jul. 2023, doi: [10.1038/s41534-023-00737-1](https://doi.org/10.1038/s41534-023-00737-1). [arXiv:2210.14368](https://arxiv.org/abs/2210.14368). [D]
 [1000] N. Videnov, M. L. Day, and M. Bajcsy, “Low loss aluminum nitride waveguide fabrication: propagation loss reduction through ALD and RTA,” [arXiv:2508.20245](https://arxiv.org/abs/2508.20245), Aug. 2025. [P]
 [1001] Yole Group, “An openly accessible foundry process aims to accelerate quantum commercial realities,” Photonics Online, May 27, 2025. [Online]. Available: https://www.photonicsonline.com/doc/an-openly-accessible-foundry-process-aims-to-accelerate-quantum-commercial-realities-0001 [R]
+[1031] H. Thomas, U. Chabaud, and P.-E. Emeriau, “Learning photonic quantum states,” 2026, doi: [10.1103/d6k4-4xrz](https://doi.org/10.1103/d6k4-4xrz). [arXiv:2510.07240](https://arxiv.org/abs/2510.07240). [D]
+[1032] X. Cheng *et al.*, “Collective Strong Coupling of Thermal Atoms to Integrated Microring Resonators,” 2026, doi: [10.1103/bkxk-dt49](https://doi.org/10.1103/bkxk-dt49). [arXiv:2604.24509](https://arxiv.org/abs/2604.24509). [D]
+[1051] A. Kaloyeros, N. Tabassum, and S. Gallis, “Nanostructure-engineered telecom quantum platform with room-temperature optical quantum coherence,” [arXiv:2601.11879](https://arxiv.org/abs/2601.11879), 2026. [P]

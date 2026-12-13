@@ -6,7 +6,7 @@ status: demonstrated
 since: 2023
 one_line: עירור אחד המשותף לשני אופנים; אובדן יוצא ממרחב הקוד ומבושר כמחיקה ממוקמת, לא כשגיאת פאולי לא ידועה.
 verdict: ערוץ השגיאה הנקי ביותר בחומרת מוליכי-על (≈0.5% מחיקה, 0.03% פאולי שיורי לכל CZ), שנקנה במחיר של 2× אופנים; לא הוכח מעל שמונה קיוביטים. להוריד בדרגה אם עד סוף 2027 אף התקן מסילה כפולה לא יציג Λ > 2 בקוד.
-updated: 2026-09-30
+updated: 2026-12-13
 ---
 
 Λ = מקדם דיכוי השגיאות לכל צעד במרחק הקוד; QBI = DARPA Quantum Benchmarking Initiative (שלב A — רעיון → B — תוכנית מו״פ → C — אימות ותיקוף (V&V) ממשלתיים); G1–G7 = מחלקות היעדים של הדוח (ראו "שחקנים וכלכלה").
@@ -34,6 +34,8 @@ updated: 2026-09-30
 ההיררכיה הנמדדת היא העיקר: מהוד דו-עמודי של Yale נתן מחיקה בקצב 3.981(3) ms⁻¹, לעומת דה-פאזה בתוך מרחב הקוד מתחת ל-0.17 ms⁻¹ [D][403]; זוג הטרנסמונים של AWS — מחיקה של 2.19(2)×10⁻³ לכל שער חד-קיוביטי, עם שארית נמוכה ~40×, וקוהרנטיות של מילישניות במרחב הקוד מטרנסמונים בעלי זמן חיים קצר בהרבה [D][400].
 
 ארבע רצפות הן מהותיות: אסימטריית המסילות, שהסטת התדר הדיפרנציאלית שלה גורמת לדה-פאזה של מרחב הקוד ואינה משתפרת עם זמן החיים; שליליים שגויים, החוזרים כדליפה בלתי נראית (3.7% [D][404], 6–8% בגרסת הקוטריט [D][405]); חימום אל מחוץ למכלול העירור היחיד; והחשיפה של הבדיקה עצמה. רק זמני חיים ארוכים יותר, הסטות מותאמות ובדיקות מהירות יותר מזיזים אותן.
+
+שתי רמות הדליפה של קיוביט מסילה כפולה על שני טרנסמונים אינן מתנהגות באותו אופן. מדידת הדליפה של NIST, שמבחינה ביניהן, נותנת לכל צעד קליפורד דליפה של 0.00825–0.00895 אל |gg⟩ ושל 0.00148–0.00184 אל |ee⟩, וחזרה אל מרחב הקוד של 0.00001–0.00038 מ-|gg⟩ לעומת 0.01146–0.01462 מ-|ee⟩ (רווחי סמך של 68%) [P][1041]. אוכלוסייה שאבדה למצב היסוד נשארת בחוץ, ואילו אוכלוסייה במצב המעורר פעמיים חוזרת בקצב של יותר מ-1% לצעד, ולכן ההנחה שקיוביט שדלף נשאר מסומן נכונה לרמה אחת ואינה נכונה לאחרת.
 
 ## מצב ההנדסה העדכני
 
@@ -146,3 +148,4 @@ updated: 2026-09-30
 [409] M. Abdel-Kareem, “D-Wave Demonstrates Two-Qubit Gate Breakthrough for Dual-Rail Erasure Qubits in Nature,” Quantum Computing Report, Aug. 6, 2026. [Online]. Available: https://quantumcomputingreport.com/d-wave-demonstrates-two-qubit-gate-breakthrough-for-dual-rail-erasure-qubits-in-nature/ [R]
 [410] D. Biswas *et al.*, “Bias-Preserving Gates and Quantum Error Correction With Dual-Rail Cat Codes,” [arXiv:2607.00786](https://arxiv.org/abs/2607.00786), Jul. 2026. [S]
 [411] Quantum Circuits, “What are Quantum Circuits' Dual-Rail Qubits and Why are They a Breakthrough?,” Sep. 17, 2024. [Online]. Available: https://quantumcircuits.com/dual-resonator-qubits-breakthrough/ [C]
+[1041] S. Geller *et al.*, “Leakage benchmarking with decohering subgroups in the presence of preparation and measurement errors,” [arXiv:2610.19304](https://arxiv.org/abs/2610.19304), Oct. 2026. [P]

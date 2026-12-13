@@ -6,7 +6,7 @@ status: demonstrated
 since: 2026
 one_line: Detection events from the running code double as the reward signal for a reinforcement-learning agent that retunes control parameters during QEC, replacing scheduled recalibration.
 verdict: One team, one chip, one paper; it improves the point error at fixed distance and is not shown to change Λ, which is what the 10⁻⁶ milestone actually needs.
-updated: 2026-09-30
+updated: 2026-12-13
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -18,7 +18,7 @@ a = 1.0, a fully engineered classical-control layer, f = coherent — it chases 
 ## Physics & limits
 No new physical floor: this tracks an existing floor without the dead time between calibrations. The load-bearing claim is architectural — optimisation speed independent of system size [D][2], the only route past a per-parameter sweep that dies above ~10³ knobs. The limits follow from what the agent sees and what it turns: an averaged rate of detection events, and single-qubit and CZ gate parameters only [D][2]. Willow's roughly hourly correlated bursts do produce detection events, but they decay within ~400 µs [D][1], far faster than the agent can respond, and the paper leaves such fast correlated drift to hardware mitigation [D][2]. Leakage out of the computational space, which Willow clears with a dedicated removal step after every round [D][1], is not treated in the paper, and readout, at ~10⁻², is not among the tuned parameters. It does not change the exponent: no Λ is reported for the record d=7 run, so what moved is the point error at fixed distance, not the slope that decides whether d≈25 reaches 10⁻⁶.
 
-The premise of in-loop recalibration is contested by a 2026 measurement: long-lived two-level systems (TLS) on a transmon give the environment 20 µs to 1 ms of memory — hundreds of ~1 µs error-correction cycles — so errors become history- and protocol-dependent, which the authors contrast with the Markovian (memoryless) assumption behind continuous calibration [P][890].
+The premise of in-loop recalibration is contested by a 2026 measurement: long-lived two-level systems (TLS) on a transmon give the environment 20 µs to 1 ms of memory — hundreds of ~1 µs error-correction cycles — so errors become history- and protocol-dependent, which the authors contrast with the Markovian (memoryless) assumption behind continuous calibration [P][890]. A model-based alternative needs no learning agent: a linear-quadratic-Gaussian controller fed by robust phase estimation every 30 minutes held single- and two-qubit gate parameters on an eight-transmon processor for up to a week — median frequency detuning 0.07 kHz against 4 kHz for standard recalibration and 10 kHz left idle — but it uses separate probe circuits, not the code's detection events, and jumps caused by two-level defects defeat it [P][1030].
 
 ## Engineering state of the art
 | Date | Figure | Who | Tag+key |
@@ -69,6 +69,7 @@ Confirm if RL-in-loop calibration appears on a second platform, or a Λ is publi
 [742] J. Burt, “Google Uses AI Reinforcement Learning For Quantum Error Correction,” The Next Platform, Jul. 20, 2026. [Online]. Available: https://www.nextplatform.com/compute/2026/07/20/google-uses-ai-reinforcement-learning-for-quantum-error-correction/5275023 [P]
 [743] Q-CTRL, “Q-CTRL Sets Global Quantum Technology Fundraising Record, Increasing Series B to USD $113M, Led by GP Bullhound,” Oct. 8, 2024. [Online]. Available: https://q-ctrl.com/blog/q-ctrl-sets-global-quantum-technology-fundraising-record-increasing-series-b-to-usd-113m-led-by-gp-bullhound [C]
 [890] J. R. Guimarães *et al.*, “Quantum environment afterglow from broadband excitation spectroscopy in superconducting qubits,” [arXiv:2609.31280](https://arxiv.org/abs/2609.31280), Sep. 2026. [P]
+[1030] J. P. Marceaux, A. Hashim, N. Fruitwala, K. Rudinger, K. B. Whaley, and K. Young, “Optimal regulation of quantum gate fidelity with linear-quadratic-Gaussian control,” [arXiv:2612.15901](https://arxiv.org/abs/2612.15901), Dec. 2026. [P]
 [G] AlphaQubit2 is named and described as "a scalable and real-time neural decoder for topological quantum codes" in Sivak, Morvan, Broughton et al. (Google Quantum AI), "Reinforcement… · 2026-07-08 · https://link.springer.com/article/10.1038/s41586-026-10759-2
 [G] Google Quantum AI, "Quantum error correction below the surface code threshold" (Nature 638, 920; arXiv:2408.13687): the real-time decoder for the distance-5 10^6-cycle run is a spe… · 2024-12-09 · https://arxiv.org/abs/2408.13687
 [G] Ding, Hays, Sung, ... Serniak, Oliver (MIT / MIT Lincoln Laboratory), Phys. Rev. X 13, 031035 (2023-09-25): fluxonium CZ with transmon coupler, peak CZ fidelities 99.85-99.9%, rein… · 2023-09-25 · https://journals.aps.org/prx/abstract/10.1103/PhysRevX.13.031035

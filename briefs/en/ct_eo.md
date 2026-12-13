@@ -6,13 +6,13 @@ status: demonstrated
 since: 2020
 one_line: "Room-temperature modulators driven from detector outcomes inside one optical clock cycle — the feed-forward layer every photonic architecture needs."
 verdict: "Loop latency reached 150–196 ns in 2026 against an 80 ns switch: electronics sit ~2× above the component floor, not orders of magnitude. Demote if no system-scale sub-µs loop by 2028."
-updated: 2026-09-03
+updated: 2026-12-13
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
 
 ## Identity & lineage
-The 300 K layer that drives photonic qubits and closes the measurement loop: pump lasers, thin-film lithium-niobate (TFLN) or barium-titanate (BTO) modulators, and electronics turning a detector click or homodyne quadrature into a drive voltage before the next photon arrives. Alone among control nodes it has no cryogenic variant: electronics at 300 K read detectors near 2 K, so every loop crosses that boundary twice. Attributes: no carrier of its own, immobile, loss-dominated error; electro-optic modality at room temperature, photonic-IC fabrication.
+The 300 K layer that drives photonic qubits and closes the measurement loop: pump lasers, thin-film lithium-niobate (TFLN) or barium-titanate (BTO) modulators, and electronics turning a detector click or homodyne quadrature into a drive voltage before the next photon arrives. Alone among control nodes it has no cryogenic variant: electronics at 300 K read detectors near 2 K, so every loop crosses that boundary twice. A cold electro-optic endpoint exists so far only as a model, and for superconducting rather than photonic qubits: an architecture study puts a microring modulator at 4 K after optical fan-out, to scale or block each channel's pulse, at a modelled 0.0592 mW for the coefficient DACs plus 0.196 mW for the local analogue paths per control channel, 0.905 mW in all with optical delivery and the output driver (post-layout simulation; nothing fabricated) [S][1025]. Attributes: no carrier of its own, immobile, loss-dominated error; electro-optic modality at room temperature, photonic-IC fabrication.
 
 ## Physics & limits
 Modulator bandwidth is not the constraint. What binds is detector rise, discrimination, decision and driver settling, which must fit inside optical delay you can afford. Holding a photon 100 ns in silicon nitride costs ~15 m of waveguide; at PsiQuantum's measured 1.8 ± 0.2 dB/m single-mode SiN loss that is ~27 dB against a per-photon budget near 0.5 dB. The same delay in fibre costs ~4 mdB plus two fibre-to-chip transitions at 52 ± 12 mdB [D][169]. Feed-forward delay must live off-chip; its loss price is packaging, not waveguide [S]. Past ~1 GHz the wall becomes SNSPD dead time.
@@ -72,3 +72,4 @@ Confirm by 2027: a loop under 200 ns above 32 channels, or a system cycle faster
 [518] optics.org, “Lithium niobate in vogue as thin-film developers raise cash,” Sep. 24, 2024. [Online]. Available: https://optics.org/news/lithium-niobate-in-vogue-as-thin-film-developers-raise-cash [P]
 [822] D. Duggan *et al.*, “FPGA Based Feedforward System for Photonic Quantum Computing Applications,” [arXiv:2606.03500](https://arxiv.org/abs/2606.03500), Jun. 2026. [P]
 [825] QuiX Quantum, “QuiX Quantum Installs Real-Time Control Component for Universal Photonic Quantum Computer,” Jun. 2, 2026. [Online]. Available: https://www.quixquantum.com/news/quix-quantum-installs-real-time-control-component-for-universal-photonic-quantum-computer [C]
+[1025] B. Liu and Z. R. Huang, “A Cryogenic Hybrid Photonic/CMOS Controller Architecture for Scalable Superconducting Qubit Control,” *IEEE Trans. Quantum Eng.*, 2026, doi: [10.1109/TQE.2026.3746905](https://doi.org/10.1109/TQE.2026.3746905). [arXiv:2606.10114](https://arxiv.org/abs/2606.10114). [S]

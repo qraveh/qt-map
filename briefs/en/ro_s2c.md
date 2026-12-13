@@ -6,7 +6,7 @@ status: demonstrated
 since: 2004
 one_line: Spin converted into a charge-motion event by Pauli spin blockade or energy-selective tunnelling, then read by an rf-matched charge sensor in microseconds without destroying the qubit.
 verdict: The readout every silicon architecture uses and the term that sets the silicon clock — 6 µs at 99.2% or 100 µs at 99.9%, with no published device delivering both.
-updated: 2026-09-30
+updated: 2026-12-13
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -15,7 +15,7 @@ updated: 2026-09-30
 Spin carries no charge, so a tunnelling event is made spin-conditional — Pauli spin blockade (PSB; two-spin parity, scale = singlet–triplet splitting) or energy-selective Elzerman tunnelling (single spin, needing Zeeman ≫ kT) — and a charge sensor reports it. The sensor is a single-electron transistor or a gate-based single-electron box read via quantum capacitance, in an LC (inductor–capacitor) tank near 0.1–2 GHz. Elzerman single-shot readout dates to 2004. Attributes: readout — spin-to-charge, ~6 µs, non-destructive, mid-circuit-capable; control — low-frequency drive from room temperature, sensor in CMOS, carrier immobile.
 
 ## Physics & limits
-Per-shot signal-to-noise is the phase shift integrated against amplifier noise over a window capped by T1 and floored by tank bandwidth — the whole trade: 99.2% under 6 µs [D][624] against 99.9% SPAM at 100 µs [D][189]. Elzerman readout dies as kT approaches the Zeeman energy, so hot (≈1 K) operation costs readout first; Pauli spin blockade survives there but answers parity. Relaxation inside the window returns a false ground state, and sensor charge noise walks the threshold, so measurement error is drifting and correlated, not independent as decoders assume. Quantum-limited amplification and in-fridge demodulation move the floor.
+Per-shot signal-to-noise is the phase shift integrated against amplifier noise over a window capped by T1 and floored by tank bandwidth — the whole trade: 99.2% under 6 µs [D][624] against 99.9% SPAM at 100 µs [D][189]. Elzerman readout dies as kT approaches the Zeeman energy, so hot (≈1 K) operation costs readout first; Pauli spin blockade survives there but answers parity. Relaxation inside the window returns a false ground state, and sensor charge noise walks the threshold, so measurement error is drifting and correlated, not independent as decoders assume. Quantum-limited amplification and in-fridge demodulation move the floor. Two newer devices mark the edges of the method. Pauli spin blockade also works between two dots stacked vertically in a germanium double quantum well, where fewer gates are left to set the tunnel coupling: the readout there is parity-mode — it separates parallel from antiparallel spin pairs, not the two states within each parity — and no SPAM fidelity was extracted; the stand-in is a Rabi-oscillation contrast of 0.850(22) with one hole in each dot, falling to 0.39(4) with five holes in the upper dot [P][1036]. And where a conveyor shuttles spins next to the sensors, the large voltage pulses make the rf charge sensors lose sensitivity for hundreds of microseconds, so the qubits were read 100–300 µs after the transport ended [P][1043].
 
 ## Engineering state of the art
 | year | figure | who | tag+key |
@@ -64,3 +64,5 @@ Confirm or demote in 12–24 months: ≥99.9% below 20 µs on a foundry device; 
 [526] Zurich Instruments, “Zurich Instruments Launches the ZQCS Quantum Control System to Master the Long-Lived Logical Qubit Challenge,” Mar. 9, 2026. [Online]. Available: https://www.zhinst.com/americas/en/news/zurich-instruments-launches-zqcs-quantum-control-system-master-long-lived-logical-qubit/ [P]
 [624] G. A. Oakes *et al.*, “Fast High-Fidelity Single-Shot Readout of Spins in Silicon Using a Single-Electron Box,” *Phys. Rev. X*, vol. 13, no. 1, Art. no. 011023, Feb. 2023, doi: [10.1103/PhysRevX.13.011023](https://doi.org/10.1103/PhysRevX.13.011023). [D]
 [625] Zurich Instruments, “SHFQC-LRT Long Readout Time,” Jan. 30, 2025. [Online]. Available: https://www.zhinst.com/en/products/shfqc-lrt-long-readout-time [C]
+[1036] D. Denora *et al.*, “A Vertically Stacked Semiconductor Spin Qubit Array,” [arXiv:2612.15143](https://arxiv.org/abs/2612.15143), Dec. 2026. [P]
+[1043] Z. Ademi *et al.*, “Distributing entanglement between distant semiconductor qubit registers using a shared-control shuttling link,” [arXiv:2510.26860](https://arxiv.org/abs/2510.26860), Oct. 2025. [P]

@@ -6,7 +6,7 @@ status: empty slot
 since: 2030
 one_line: "The source-plus-fusion subsystem that must mass-produce encoded multi-photon graph states at code rate to feed fusion-based fault tolerance; nothing runs near that rate."
 verdict: "Real: 8 photons fused into 6-rings and 7-trees at 0.4–2.3 coincidences/minute. Unproven: any generator within nine orders of magnitude of the needed rate. Demote if no fused state above 16 photons by 2029."
-updated: 2026-09-03
+updated: 2026-12-13
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -26,7 +26,7 @@ An n-photon graph from k-photon primitives costs ~n/k fusions, each 50% unbooste
 | 2025-05 | Reconfigurable 4-photon graph states, one QD, ~0.5 Hz | C2N Paris-Saclay | [D][824] |
 | 2026-06 | Emitter-fusion loss threshold 7.0–7.3% vs 0.38–0.82% | Sparrow | [S][264] |
 
-Rate is the gap: components clear 99%, but optical fusion has not passed eight photons since 2024.
+Rate is the gap: components clear 99%, but optical fusion has not passed eight photons since 2024. The deterministic route stands at four qubits: one electron spin in an InAs quantum dot in a photonic-crystal waveguide emitted spin–photon GHZ states of fidelity 90.03(4)% (N = 2), 77.1(3)% (N = 3) and 66.5(9)% (N = 4), uncorrected for preparation and measurement errors [P][1021].
 
 In the microwave domain, fusion is already deterministic: a superconducting circuit fused on-demand time-bin cluster states by non-destructive Bell projection of flying microwave photons, with qubit reset and reuse, into graph states with genuine multipartite entanglement across 13 photonic qubits [D][885]. Those photons cannot leave the cryostat without a microwave–optical transducer, itself an empty slot, so the result does not fill this optical slot.
 
@@ -71,3 +71,4 @@ Confirm by 2028: a fused state above 16 photons published with fidelity and rate
 [688] P. Thomas, L. Ruscio, O. Morin, and G. Rempe, “Fusion of deterministically generated photonic graph states,” *Nature*, vol. 629, no. 8012, pp. 567–572, May 2024, doi: [10.1038/s41586-024-07357-5](https://doi.org/10.1038/s41586-024-07357-5). [D]
 [824] H. Huet *et al.*, “Deterministic and reconfigurable graph state generation with a single solid-state quantum emitter,” *Nat. Commun.*, vol. 16, no. 1, Art. no. 4337, May 2025, doi: [10.1038/s41467-025-59693-3](https://doi.org/10.1038/s41467-025-59693-3). [D]
 [885] Y. Li *et al.*, “Deterministic and programmable fusion for the scalable generation of photonic graph states,” *Nat. Phys.*, Sep. 2026, doi: [10.1038/s41567-026-03471-5](https://doi.org/10.1038/s41567-026-03471-5). [D]
+[1021] B. Sárközi *et al.*, “Deterministic Multiphoton Entanglement Towards Fault Tolerance,” [arXiv:2611.40634](https://arxiv.org/abs/2611.40634), Dec. 2026. [P]

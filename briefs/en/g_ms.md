@@ -6,13 +6,13 @@ status: demonstrated
 since: 2003
 one_line: Bichromatic-laser spin-dependent force that entangles trapped ions through a geometric phase on a shared motional mode, which the gate leaves as it found it.
 verdict: Still the entangling mechanism under every deployed laser-gate ion system, but gate time scales with chain length (1.6 µs on a pair, 672 µs median on 30 ions) and its floor is laser noise plus photon scattering — the two terms electronic gates delete.
-updated: 2026-09-30
+updated: 2026-12-13
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
 
 ## Identity & lineage
-Two laser tones detuned symmetrically about a motional sideband drive a spin-dependent force; the pair traces a closed loop in the phase space of a shared vibrational mode and acquires a geometric phase set by the enclosed area, so the spins entangle and the motion returns to its start. The phase depends on loop area, not mode occupation, so a hot bus is tolerated — why this, not Cirac–Zoller, became the production mechanism. Mølmer and Sørensen proposed it in 1999–2000; the light-shift (σzσz geometric-phase) variant, a state-dependent optical dipole force, shares the error budget and dates the deployed line to about 2003.
+Two laser tones detuned symmetrically about a motional sideband drive a spin-dependent force; the pair traces a closed loop in the phase space of a shared vibrational mode and acquires a geometric phase set by the enclosed area, so the spins entangle and the motion returns to its start. The phase depends on loop area, not mode occupation, so a hot bus is tolerated — why this, not Cirac–Zoller, became the production mechanism. Mølmer and Sørensen proposed it in 1999–2000; the light-shift (σzσz geometric-phase) variant, a state-dependent optical dipole force, shares the error budget and dates the deployed line to about 2003. A third way to deliver the same force uses structured light: in AQT's LYNX two 405 nm beams per ion, one in the TEM00 and one in the TEM10 transverse mode, with orthogonal linear polarisation and a frequency difference near the axial centre-of-mass mode, overlap to form an oscillating polarisation gradient transverse to the beam, which drives that mode; the lasers act only through AC Stark shifts, so this light-shift gate is insensitive to optical phase [P][975].
 Attributes: natural trapped-ion carrier; deterministic entangling at ≈63 µs (10^−4.2 s) over a shared motional bus.
 Optical control from room temperature; error coherent, leakage, Pauli; manufacturing is optical assembly.
 
@@ -20,7 +20,7 @@ Optical control from room temperature; error coherent, leakage, Pauli; manufactu
 Gate duration follows the detuning δ from the addressed sideband — one closed loop takes 2π/δ — and δ cannot be opened freely, because the beat note must stay clear of every spectator mode. In an N-ion chain the axial spectrum crowds, δ shrinks and the pulse lengthens: 1.6 µs on a pair [D][441] against a 672 µs median on one 30-ion chain [D][100], roughly 400× for 15× the ions. Two floors remain. Off-resonant Raman scattering is incoherent, no pulse shape cancels it, and it falls only as the Raman detuning is pushed past the fine-structure splitting. Laser noise and motional heating supply the rest: a 2026 perturbative model weights noise spectral density by a position-dependent sensitivity function and finds distant pairs ~10× more sensitive at ~25 kHz than neighbours, while ~1 kHz noise costs percent-level infidelity independently of position [S][442]. The residue is coherent and leakage-like, not depolarising, so averaged benchmarks understate what a code sees.
 
 ## Engineering state of the art
-Best demonstrated: 99.8% at 1.6 µs on a ⁴³Ca⁺ pair, entanglement still generated at 480 ns — under one motional oscillation period (Oxford, 2018) [D][441], still the fastest published laser gate. At scale, Helios logs 7.9×10⁻⁴ error in ≈70 µs across 98 Ba⁺ in eight zones [D][97]; IonQ's single 30-ion chain, benchmarked over all 435 pairs, gives 550–883 µs, median 672 µs [D][100].
+Best demonstrated: 99.8% at 1.6 µs on a ⁴³Ca⁺ pair, entanglement still generated at 480 ns — under one motional oscillation period (Oxford, 2018) [D][441], still the fastest published laser gate. At scale, Helios logs 7.9×10⁻⁴ error in ≈70 µs across 98 Ba⁺ in eight zones [D][97]; IonQ's single 30-ion chain, benchmarked over all 435 pairs, gives 550–883 µs, median 672 µs [D][100]. LYNX's structured-light gate takes ~210 µs (two laser pulses around a spin echo) and shows a mean error of 2.84(8)×10⁻³ by interleaved randomised benchmarking over all 276 pairs of a 24-ion register, against 10(1)×10⁻³ averaged over 10 pairs at 31 ions [P][975].
 
 | Year | Figure | Who | Tag+key |
 |---|---|---|---|
@@ -43,7 +43,7 @@ Headline numbers are benchmarking averages over a zone or chain; no vendor publi
 
 Randomised benchmarking over a native gate set built from two Mølmer–Sørensen gates, MS(π/2, 0) and MS(π/2, π/4) (a 192-element group), is not multiplicity-free: three irreducible representations occur two or three times and give matrix-valued rather than single-exponential decays, so a fidelity robust to state-preparation and measurement (SPAM) errors needs benchmarking against a larger 'lifting' group, here SU(4) [P][895]. The demonstration is numerical; a native-gate benchmarking figure for MS gates should be read with its protocol named.
 
-The 480 ns entangling result in [441] carries no fidelity in its abstract; only the 1.6 µs / 99.8% pair is a complete figure of merit. Not published: the gate time and fidelity of AQT's LYNX behind quantum volume 32,768, so its noise-desensitisation claim has no physical number to be checked against.
+The 480 ns entangling result in [441] carries no fidelity in its abstract; only the 1.6 µs / 99.8% pair is a complete figure of merit. The gate time and error of AQT's LYNX, missing when quantum volume 32,768 was announced, were published by the company in October 2026 (~210 µs, 2.84(8)×10⁻³) [P][975]. Not published: error against chain position at 31 ions, where only 10 of the pairs were measured.
 
 ## Actors & economics
 **Who.**
@@ -94,3 +94,4 @@ Falsifiable in 12–24 months: confirm/demote that Sol ships in 2027 with laser 
 [442] D. V. Donchenko, E. A. Anikin, O. Lakhmanskaya, and K. Lakhmanskiy, “Mølmer-Sørensen gates in trapped-ions chains in the presence of correlated noise,” [arXiv:2606.23951](https://arxiv.org/abs/2606.23951), Jun. 2026. [S]
 [443] Q-CTRL, “Learn to optimize Mølmer–Sørensen gates for trapped ions.” [Online]. Available: https://docs.q-ctrl.com/boulder-opal/toolkit/apply/trapped-ion-quantum-computing/learn-to-optimize-molmer-sorensen-gates-for-trapped-ions [C]
 [895] Y. Fan and J. P. Marceaux, “Lifting multiplicity in randomized benchmarking,” [arXiv:2610.03586](https://arxiv.org/abs/2610.03586), Oct. 2026. [P]
+[975] A. Erhard, G. Jacob, M. Hettrich, P. C. Holz, J. Ulmanis, and T. Feldker, “LYNX - A trapped-ion quantum information processor,” [arXiv:2610.32518](https://arxiv.org/abs/2610.32518), Oct. 2026. [P]

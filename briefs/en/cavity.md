@@ -6,7 +6,7 @@ status: demonstrated
 since: 2013
 one_line: A harmonic microwave mode of a 3D or planar superconducting resonator used as the qubit carrier; its error is structured photon loss, not generic Pauli noise.
 verdict: Laboratory memories reach 25.6 ms photon lifetime, but working bosonic devices run two to three orders shorter; the carrier's limit is the ancilla coupled to it, not the cavity.
-updated: 2026-09-30
+updated: 2026-12-13
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -15,7 +15,7 @@ updated: 2026-09-30
 The quantised harmonic mode of a machined 3D or planar superconducting resonator, driven and read out dispersively through a coupled transmon ancilla. Yale's 3D circuit-QED work made it a carrier in 2013: Q > 0.5×10⁹, 10 ms single-photon lifetime in aluminium [D][318]. Readout is ancilla-mediated at ~1 µs, non-destructive, mid-circuit capable; the carrier is fabricated, bus-connected, room-temperature microwave driven.
 
 ## Physics & limits
-A harmonic mode's dominant decay channel is amplitude damping alone — the whole argument for bosonic codes, since an encoding can target one known channel instead of an unstructured Pauli basis. Loss scales linearly with occupation, so κ caps the bias any cat encoding can reach. The floor is surface two-level systems, seam conductance and radiative leakage: 25.6 ms lifetime, 34 ms coherence (Weizmann, 2023), from a geometry that "couples minimally to the control qubit" [D][319]. That phrase is the limit — a mode whose ancilla is driven hard inherits its dephasing, and Nord Quantique's working GKP mode runs T1 = 360 µs [D][82]. Moving it means ancilla decoupling and surface treatment.
+A harmonic mode's dominant decay channel is amplitude damping alone — the whole argument for bosonic codes, since an encoding can target one known channel instead of an unstructured Pauli basis. Loss scales linearly with occupation, so κ caps the bias any cat encoding can reach. The floor is surface two-level systems, seam conductance and radiative leakage: 25.6 ms lifetime, 34 ms coherence (Weizmann, 2023), from a geometry that "couples minimally to the control qubit" [D][319]. That phrase is the limit — a mode whose ancilla is driven hard inherits its dephasing, and Nord Quantique's working GKP mode runs T1 = 360 µs [D][82]. Moving it means ancilla decoupling and surface treatment. Break-even on this carrier has been passed without syndrome measurement or feedback: a binomial code corrected by engineered dissipation lived 2,031 ± 65 µs against 1,726 ± 34 µs for the Fock {0,1} qubit of the same cavity, a factor of 1.18, with a transmon of T1 = 0.13 ms as the ancilla [P][1004].
 
 ## Engineering state of the art
 | Date | Figure | Who | Tag |
@@ -69,3 +69,4 @@ Confirm by 2028 if an operating multi-mode device holds photon lifetime above 1 
 [89] Nord Quantique, “Nord Quantique Reaches $1.4 Billion USD Valuation with Latest Investment,” Business Wire, May 18, 2026. [Online]. Available: https://www.businesswire.com/news/home/20260518358351/en/Nord-Quantique-Reaches-$1.4-Billion-USD-Valuation-with-Latest-Investment [C]
 [318] M. Reagor *et al.*, “Reaching 10 ms single photon lifetimes for superconducting aluminum cavities,” [arXiv:1302.4408](https://arxiv.org/abs/1302.4408), Feb. 2013. [D]
 [319] O. Milul *et al.*, “Superconducting Cavity Qubit with Tens of Milliseconds Single-Photon Coherence Time,” *PRX Quantum*, vol. 4, no. 3, Art. no. 030336, Sep. 2023, doi: [10.1103/PRXQuantum.4.030336](https://doi.org/10.1103/PRXQuantum.4.030336). [D]
+[1004] Z. Ni *et al.*, “Extending qubit lifetime beyond break-even and enhancing quantum sensing by autonomous quantum error correction,” *Nat. Phys.*, 2026, doi: [10.1038/s41567-026-03493-z](https://doi.org/10.1038/s41567-026-03493-z). [arXiv:2509.26042](https://arxiv.org/abs/2509.26042). [P]

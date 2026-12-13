@@ -6,7 +6,7 @@ status: demonstrated
 since: 1995
 one_line: פלואורסצנציה תהודה תלוית-מצב, הנספרת ב-PMT, ב-EMCCD, ב-SNSPD או בפוטודיודה המשולבת במלכודת, היא קריאת ברירת המחדל הלא-הורסת באמצע המעגל של יונים לכודים.
 verdict: הקריאה אינה עוד החוליה החלשה במערכת היונים הטובה ביותר; ניתן להפרכה אם נתון SPAM כלשהו שפורסם על מערכת יונים מסחרית יעלה על שגיאת השער הדו-קיוביטי של אותה מערכת.
-updated: 2026-09-30
+updated: 2026-12-13
 ---
 
 Λ = מקדם דיכוי השגיאות לכל צעד במרחק הקוד; QBI = DARPA Quantum Benchmarking Initiative (שלב A — רעיון → B — תוכנית מו״פ → C — אימות ותיקוף (V&V) ממשלתיים); G1–G7 = מחלקות היעדים של הדוח (ראו "שחקנים וכלכלה").
@@ -25,7 +25,7 @@ updated: 2026-09-30
 | 2025-11 | Helios (98 Ba⁺): SPAM 3.3–4.8×10⁻⁴, דליפה 1.1×10⁻⁵ לשער קליפורד | Quantinuum | [D][97] |
 | 2026 | Forte (שרשרת של 36 יונים): SPAM 0.5% | IonQ | [C][99] |
 
-ההיפוך חשוב: ב-Helios ה-SPAM יושב מתחת לשגיאת השער הדו-קיוביטי (7.9×10⁻⁴) [D][97], וה-SPAM הלוגי בקוד [[80,48,4]] נמוך מ-8×10⁻⁶ [D][105]. לפני עשור הקריאה שלטה בתקציבי השגיאה של היונים; לא עכשיו.
+ההיפוך חשוב: ב-Helios ה-SPAM יושב מתחת לשגיאת השער הדו-קיוביטי (7.9×10⁻⁴) [D][97], וה-SPAM הלוגי בקוד [[80,48,4]] נמוך מ-8×10⁻⁶ [D][105]. לפני עשור הקריאה שלטה בתקציבי השגיאה של היונים; לא עכשיו. אל הנאמנות הצטרפה המהירות: ב-¹³³Ba⁺ שאיבה אופטית מכינה את הקיוביט ב-10 µs באי-נאמנות של 7×10⁻⁶, והכנה יחד עם קריאת פלואורסצנציה לאחר העברה לרמה מטא-יציבה נמשכות 354 µs באי-נאמנות SPAM ממוצעת של 5.3×10⁻⁵ בלי קירור למצב היסוד התנועתי; 300 µs מהן הן ספירת פוטונים ביעילות איסוף של 0.6% [P][1037].
 
 ## ייצור, חומרים ושרשרת האספקה
 הרכבה אופטית, לא שכבת ייצור — אובייקטיבים בעלי מפתח מספרי גבוה, חלונות ואקום לעל-סגול, גלאי — המיושרים לכל מערכת בנפרד, ולכן השונות בין גלאים היא עלות כיול, לא אובדן תקינות. PMT ומצלמות EMCCD/qCMOS מגיעים מ-Hamamatsu ומ-Andor (Oxford Instruments), ו-Hamamatsu היא הספקית הנקובה היחידה של מצלמות ברגישות של פוטון בודד במחלקה זו [C][620]. גלאי SNSPD מגיעים מבסיס של חמישה ספקים עצמאיים — Single Quantum, ID Quantique, Photon Spot, Quantum Opus, Scontel — שאף אחד מהם לא חשף מימון או הכנסות [P][621], וכל אחד מהם נושא קריוסטט במחזור סגור שערוצי PMT ומצלמה אינם צריכים. במעלה הזרם, נקודות הכשל היחידות משותפות לשאר מחסנית היונים: לייזרים לעל-סגול (TOPTICA) ומפעל הייצור העצמאי של Infineon למלכודות [P][322]. אין ECCN לקריאת יונים; כלל ה-BIS מ-2024 מגיע למחשבים ולמקררים, לא לגלאים.
@@ -86,3 +86,4 @@ SPAM נמדד בהכנת מצבים בהירים וחשוכים ידועים ו�
 [620] Hamamatsu Photonics, “APS DAMOP 2026,” Aug. 25, 2026. [Online]. Available: https://www.hamamatsu.com/us/en/news/events/2026/APS-DAMOP-2026.html [C]
 [621] TipRanks, “Single Quantum Hits 400-System Milestone as It Deepens European Quantum Partnerships,” Jul. 4, 2026. [Online]. Available: https://www.tipranks.com/news/private-companies/single-quantum-hits-400-system-milestone-as-it-deepens-european-quantum-partnerships [P]
 [622] startupticker.ch, “US-based company acquires ID Quantique,” Mar. 3, 2025. [Online]. Available: https://www.startupticker.ch/en/news/US-based-company-acquires-id-quantique [P]
+[1037] J. Wang *et al.*, “Fast, High-Fidelity Qubit State Preparation and Measurement,” [arXiv:2612.12122](https://arxiv.org/abs/2612.12122), Dec. 2026. [P]

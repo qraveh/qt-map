@@ -6,7 +6,7 @@ status: emerging
 since: 2023
 one_line: "Qubit lives in a metastable manifold so its dominant decay leaves the subspace detectably, converting Pauli errors into located erasures."
 verdict: "Physics confirmed on atoms and ions, but measured conversion is 38–50%, not the 98% theory assumed, and no vendor ships it. Demote unless a >70%-conversion gate appears by end-2027."
-updated: 2026-09-03
+updated: 2026-12-13
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -15,7 +15,7 @@ updated: 2026-09-03
 
 An omg encoding places the computational basis inside a long-lived *metastable* manifold, chosen so the dominant decay takes the atom or ion *out* of the qubit subspace into a state a cycling transition lights up. The error is then not a Pauli flip on an unknown qubit but a heralded, located loss — an erasure.
 
-The name is the ion-side blueprint: *optical–metastable–ground*, three manifolds in one species so one ion serves as qubit, ancilla and coolant (Allcock, Campbell, Chiaverini, Chuang, Hudson, Wineland and colleagues, 2021) [D][333]. Wu, Kolkowitz, Puri and Thompson made it quantitative for neutral atoms: 98% of ¹⁷¹Yb errors convertible, threshold rising from 0.937% under Pauli noise to 4.15% under erasure noise [S][8]. Kang, Campbell and Brown carried it to ions [S][392]. First hardware: Princeton, 2023 [D][141].
+The name is the ion-side blueprint: *optical–metastable–ground*, three manifolds in one species so one ion serves as qubit, ancilla and coolant (Allcock, Campbell, Chiaverini, Chuang, Hudson, Wineland and colleagues, 2021) [D][333]. Wu, Kolkowitz, Puri and Thompson made it quantitative for neutral atoms: 98% of ¹⁷¹Yb errors convertible, threshold rising from 0.937% under Pauli noise to 4.15% under erasure noise [S][8]. Kang, Campbell and Brown carried it to ions [S][392]. First hardware: Princeton, 2023 [D][141]. The metastable manifold can also hold a whole code, not only an erasure-biased qubit: in ⁴⁰Ca⁺ a logical qubit was built from four Zeeman sublevels ($m=\pm1/2,\pm3/2$) of 3²D₅/₂, with the 4²S₁/₂ ground sublevels serving only as auxiliary levels for encoding, decoding and the Raman coupling, and corrected against first-order dephasing without measurement. Its lifetime was 11.6 ± 1.9 ms against 0.9 ± 0.1 ms for the best physical qubit under injected low-frequency noise, and 60.9 ± 33.0 ms against 26.0 ± 5.4 ms under ambient noise [D][1017].
 
 Attributes (technology graph): **a** carrier affinity 0.0, natural carriers. **b** no characteristic time, no entangling mechanism of its own. **c** no readout of its own; it delegates to the mid-circuit erasure check it enables. **d** no mobility. **e** no control modality or placement. **f** error structure as the code sees it: **erasure**. **g** no manufacturing. Shared by both host families: neutral atoms and trapped ions.
 
@@ -129,3 +129,4 @@ Open questions. (1) Why is measured conversion 38–50% when the model says 98% 
 [395] K. Chang *et al.*, “Surface Code with Imperfect Erasure Checks,” *PRX Quantum*, vol. 6, no. 4, Art. no. 040355, Dec. 2025, doi: [10.1103/d1v7-nctj](https://doi.org/10.1103/d1v7-nctj). [S]
 [396] K. DeBry *et al.*, “Error correction of a logical qubit encoded in a single atomic ion,” *Nat. Phys.*, vol. 22, no. 9, pp. 1446–1452, Sep. 2026, doi: [10.1038/s41567-026-03315-2](https://doi.org/10.1038/s41567-026-03315-2). [D]
 [397] quantumlib, “Gates supported by Stim,” GitHub. [Online]. Available: https://github.com/quantumlib/Stim/blob/main/doc/gates.md [C]
+[1017] Y. Li *et al.*, “Beating the break-even point with autonomous quantum error correction,” [arXiv:2504.16746](https://arxiv.org/abs/2504.16746), Apr. 2025. [D]

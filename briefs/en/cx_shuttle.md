@@ -6,7 +6,7 @@ status: emerging
 since: 2025
 one_line: "Coherent transport of a spin qubit along a gate-defined conveyor, buying distance and layout sparsity with a dephasing budget rather than with wiring."
 verdict: "Transport is no longer the limiting error in a shuttling circuit; the static exchange gates are. Demote if no 300 mm foundry conveyor link reaches 99% per 10 µm by end-2027."
-updated: 2026-09-30
+updated: 2026-12-13
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -14,6 +14,8 @@ updated: 2026-09-30
 ## Identity & lineage
 
 Conveyor-mode spin shuttling moves a single spin along a gate-defined channel on a travelling potential wave: overlapping clavier gates driven with fixed phase offsets by four sinusoids (eight two-tone), the carrier riding the moving minimum. Bucket-brigade shuttling needs one pulsed control per hop; a conveyor needs a control count set by the number of phases, not by distance. That is the node's whole economic case, and this brief is its price. Bluhm's group at RWTH Aachen and Forschungszentrum Jülich introduced it as the QuBus: 420 nm channel, four sinusoids, 99.42 ± 0.02% single-electron shuttling — charge, not spin [D][510]. Spin coherence at length followed at Delft [D][196].
+
+The technology also covers bucket-brigade shuttling, in which a spin is handed from dot to dot by sequential gate pulses [P][898]. The hand-over can cross between planes as well as along one: in a germanium double quantum well, two wells separated by a 10 nm SiGe barrier, hole spins were shuttled coherently within each well and between the two [P][1036]. The tunnel coupling between the layers is fixed by that barrier and is weak, so an adiabatic transfer needs ramps of several microseconds, and the sub-microsecond ramps used for the coherent measurements carried over only part of the superposition [P][1036].
 
 Attributes. **a — affinity:** fully fabricated, an electron in a lithographic ²⁸Si/SiGe well. **b — time:** ~2 × 10⁻⁷ s per 10 µm transit (cumulative, shuttled back and forth) [D][196]; entangling not applicable, this is transport. **c — readout:** none of its own, it borrows the register's charge sensor. **d — mobility:** transport, the node's entire function. **e — control:** no modality or placement of its own, one shared radio-frequency drive. **f — error as the code sees it:** coherent, dephasing and position-dependent rotations, no loss channel. **g — manufacturing:** CMOS, the same 300 mm line as the dots.
 
@@ -34,6 +36,8 @@ Gates at 180 nm pitch driven to 300 MHz make a moving confinement minimum; the c
 The dominant error term is counter-intuitive: in the five-qubit parity device the limit is incoherent noise in the exchange interaction, dephasing during shuttling and idling being about a quarter of the total [D][349]. Transport has stopped being the worst thing in a shuttling circuit; the static gates are, and the route past 99% is gate-stack change, not faster conveyors. Typical-at-scale does not exist: every result above is on a research-fab heterostructure, and no conveyor link has been published on a 300 mm device.
 
 Bucket-brigade hopping (a spin passed from dot to dot by sequential gate pulses, as opposed to conveyor-mode transport in a moving potential well) now crosses a two-dimensional array: in QuTech's 6×6 germanium hole-dot grid with one shared barrier gate, a spin crossed 26 dot-to-dot transitions over 5.2 µm, with lower bounds of 99.96 ± 0.01% per hop for basis states and 99.68 ± 0.04% for superpositions; the same shuttling tuned 30 of the 36 dots [P][898].
+
+A conveyor now links two registers. In a germanium hole-spin device from QuTech the clavier gates of a 1.25 µm lane are connected on the chip, so the number of control terminals does not grow with the lane's length, and a spin crosses the 1.43 µm between dots of the two three-dot registers in about a hundred nanoseconds [D][1043]. At that speed the transfer is diabatic and spin–orbit coupling rotates the spin, so a calibrated recovery pulse follows each transfer; coherence decays over 15.08 ± 0.43 round trips, and Bell states shared between the registers reach 61.1–67.1% before correction for preparation, measurement and recovery errors [D][1043]. A move time quoted for such a link covers transport only, and has to say whether it is one way or a round trip.
 
 ## Manufacturing, materials & supply chain
 
@@ -112,3 +116,5 @@ Open questions. (1) Is benchmarking of a shuttle a meaningful fidelity, or an ar
 [515] Forschungszentrum Jülich, “Jülich-Aachen Start-up Paves the Way for Scalable Quantum Computers,” fz-juelich.de, Apr. 8, 2026. [Online]. Available: https://www.fz-juelich.de/en/news/archive/press-release/2026/julich-aachen-start-up-arque-systems [C]
 [766] S. F. Neyens *et al.*, “Probing single electrons across 300-mm spin qubit wafers,” *Nature*, vol. 629, no. 8010, pp. 80–85, May 2024, doi: [10.1038/s41586-024-07275-6](https://doi.org/10.1038/s41586-024-07275-6). [D]
 [898] A. S. Ivlev *et al.*, “Sparse qubit operation in a 6×6 quantum dot array,” [arXiv:2610.07683](https://arxiv.org/abs/2610.07683), Oct. 2026. [P]
+[1036] D. Denora *et al.*, “A Vertically Stacked Semiconductor Spin Qubit Array,” [arXiv:2612.15143](https://arxiv.org/abs/2612.15143), Dec. 2026. [P]
+[1043] Z. Ademi *et al.*, “Distributing entanglement between distant semiconductor qubit registers using a shared-control shuttling link,” [arXiv:2510.26860](https://arxiv.org/abs/2510.26860), Oct. 2025. [D]

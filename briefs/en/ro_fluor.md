@@ -6,7 +6,7 @@ status: demonstrated
 since: 1995
 one_line: State-dependent resonance fluorescence, counted on a PMT, EMCCD, SNSPD or trap-integrated photodiode, is the default non-destructive mid-circuit readout for trapped ions.
 verdict: Readout is no longer the weakest link on the best ion system; falsifiable if any published SPAM figure on a production ion system exceeds that system's two-qubit gate error.
-updated: 2026-09-30
+updated: 2026-12-13
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -25,7 +25,7 @@ The mechanism is photon counting against a dark-count and stray-light background
 | 2025-11 | Helios (98 Ba⁺): SPAM 3.3–4.8×10⁻⁴, leakage 1.1×10⁻⁵/Clifford | Quantinuum | [D][97] |
 | 2026 | Forte (36-ion chain): SPAM 0.5% | IonQ | [C][99] |
 
-The reversal matters: on Helios, SPAM sits below the two-qubit gate error (7.9×10⁻⁴) [D][97], and logical SPAM in the [[80,48,4]] code is below 8×10⁻⁶ [D][105]. Readout dominated ion error budgets a decade ago; not now.
+The reversal matters: on Helios, SPAM sits below the two-qubit gate error (7.9×10⁻⁴) [D][97], and logical SPAM in the [[80,48,4]] code is below 8×10⁻⁶ [D][105]. Readout dominated ion error budgets a decade ago; not now. Speed has joined fidelity: on ¹³³Ba⁺, optical pumping prepares the qubit in 10 µs at 7×10⁻⁶ infidelity, and preparation plus shelved fluorescence readout takes 354 µs at an average SPAM infidelity of 5.3×10⁻⁵ without ground-state cooling, 300 µs of it photon counting at 0.6% collection efficiency [P][1037].
 
 ## Manufacturing, materials & supply chain
 Optical assembly, not a fab layer — high-NA objectives, UV viewports, a detector — aligned per system, so detector variation is a calibration cost, not a yield loss. PMTs and EMCCD/qCMOS cameras come from Hamamatsu and Andor (Oxford Instruments), Hamamatsu the only named vendor for single-photon-sensitivity cameras in this class [C][620]. SNSPDs come from a five-vendor merchant base — Single Quantum, ID Quantique, Photon Spot, Quantum Opus, Scontel — none of which has disclosed funding or revenue [P][621], each carrying a closed-cycle cryostat that PMT and camera channels do not. Upstream, the single points of failure are shared with the rest of the ion stack: UV lasers (TOPTICA) and Infineon's merchant trap fab [P][322]. No ion-readout ECCN exists; the 2024 BIS rule reaches computers and refrigerators, not detectors.
@@ -86,3 +86,4 @@ Confirm by end-2027 if IonQ publishes a peer-reviewed SPAM figure; demote the 0.
 [620] Hamamatsu Photonics, “APS DAMOP 2026,” Aug. 25, 2026. [Online]. Available: https://www.hamamatsu.com/us/en/news/events/2026/APS-DAMOP-2026.html [C]
 [621] TipRanks, “Single Quantum Hits 400-System Milestone as It Deepens European Quantum Partnerships,” Jul. 4, 2026. [Online]. Available: https://www.tipranks.com/news/private-companies/single-quantum-hits-400-system-milestone-as-it-deepens-european-quantum-partnerships [P]
 [622] startupticker.ch, “US-based company acquires ID Quantique,” Mar. 3, 2025. [Online]. Available: https://www.startupticker.ch/en/news/US-based-company-acquires-id-quantique [P]
+[1037] J. Wang *et al.*, “Fast, High-Fidelity Qubit State Preparation and Measurement,” [arXiv:2612.12122](https://arxiv.org/abs/2612.12122), Dec. 2026. [P]

@@ -49,6 +49,18 @@
  },
  {
   "node": "transmon",
+  "key": "t1q",
+  "num": 6.8e-09,
+  "unit": "s",
+  "text": "Single transmon driven with doubly recursive DRAG pulses: 'fidelities above 99.98% at 6.8 ns pulse duration in both X and X/2 gates'; total leakage error below 2.0e-5",
+  "scope": "best",
+  "date": "2026-10",
+  "url": "https://www.nature.com/articles/s41467-026-78373-4",
+  "tag": "D",
+  "note": "One qubit, not a processor. Gate errors at 6.8 ns: (1.9 +/- 0.1)e-4 for X and (1.1 +/- 0.1)e-4 for X/2; at 6.6 ns leakage to the third excited level starts to dominate."
+ },
+ {
+  "node": "transmon",
   "key": "idle_err_round",
   "num": 0.009,
   "unit": "fraction",
@@ -481,6 +493,18 @@
  },
  {
   "node": "qd_spin",
+  "key": "t1q",
+  "num": 4.05e-09,
+  "unit": "s",
+  "text": "GaAs triple-dot flopping-mode qubit: 'a π/2 gate fidelity of 99.56% with a 4.05 ns gate time'; electrically driven Rabi frequencies above 100 MHz",
+  "scope": "best",
+  "date": "2026-10",
+  "url": "https://www.nature.com/articles/s41534-026-01400-1",
+  "tag": "D",
+  "note": "The fastest gate, not the most accurate: one qubit in GaAs, held on frequency by neural-network feedback. At 99.99% fidelity the fastest is 83 ns: primitive pi/2 gates in a five-qubit 28Si/SiGe array (gate times 125, 83, 83, 83 and 125 ns; Nature Physics s41567-026-03466-2, Oct 2026)."
+ },
+ {
+  "node": "qd_spin",
   "key": "idle_err_round",
   "num": null,
   "unit": "fraction",
@@ -598,6 +622,18 @@
   "url": "https://arxiv.org/pdf/1905.02094",
   "tag": "D",
   "note": "num is the geometric mean of the 419-2371 us range; no MW pi-pulse duration in ns is stated."
+ },
+ {
+  "node": "defect",
+  "key": "t1q",
+  "num": 1.8e-08,
+  "unit": "s",
+  "text": "SiV- electron spin in a diamond nanophotonic cavity (IonQ ion-SiV link): 'The duration of a π pulse is 18 ns, corresponding to a Rabi frequency of approximately 2π × 28 MHz'",
+  "scope": "best",
+  "date": "2026-10",
+  "url": "https://arxiv.org/abs/2610.10705",
+  "tag": "D",
+  "note": "Microwave pi pulse on the electron spin (17.2 GHz) of a network memory at about 100 mK; effective pulse infidelity 0.019% per pulse inside an XY8 sequence. The typical record is a nuclear-spin gate, a different operation."
  },
  {
   "node": "defect",
@@ -878,14 +914,14 @@
  {
   "node": "g_exch",
   "key": "err_2q_parallel",
-  "num": null,
+  "num": 0.00032,
   "unit": "fraction",
-  "text": "The 99.04-99.56% 300 mm CZ fidelities are isolated two-qubit RB; no simultaneous or full-width spin-qubit measurement exists",
+  "text": "HRL 48-spin exchange-only array, mirror RB over all 48 spins: 'an effective system-level error of ϵF = 3.2×10−4 per exchange'; parallel XEB on disjoint subgraphs averages 2.2e-4",
   "scope": "typical",
-  "date": "2025-09",
-  "url": "https://www.nature.com/articles/s41586-025-09531-9",
+  "date": "2026-10",
+  "url": "https://arxiv.org/abs/2610.07393",
   "tag": "D",
-  "note": "Honest null: largest exchange-coupled arrays are 18 qubits, and are benchmarked pairwise."
+  "note": "Per exchange pulse, the native two-spin operation, in full-width brickwork sequences - not per encoded two-qubit gate: the paper's rough estimate for a 37-pulse CNOT is ~1%. Replaces the honest null of Sep 2025 (the 300 mm CZ fidelities of 99.04-99.56% were isolated two-qubit RB)."
  },
  {
   "node": "g_exch",
@@ -1202,14 +1238,14 @@
  {
   "node": "ro_fluor",
   "key": "t_reset",
-  "num": 2e-05,
+  "num": 1e-05,
   "unit": "s",
-  "text": "137Ba+: 'Population initialization is performed by turning on pi-polarized 493 nm light ... for 20 us' (optical pumping)",
+  "text": "133Ba+: 'Hyperfine-resolved optical pumping prepares the ion in one of the two qubit states with an infidelity of (7 +7/-3) x 10^-6 in 10 us'",
   "scope": "best",
-  "date": "2024-09",
-  "url": "https://arxiv.org/html/2409.05805",
+  "date": "2026-12",
+  "url": "https://arxiv.org/abs/2612.12122",
   "tag": "D",
-  "note": "H2/Helios publish no optical-pumping duration; Helios adds ~3 ms ground-state cooling per block."
+  "note": "Single Doppler-cooled ion; the whole SPAM cycle takes 354 us (300 us of fluorescence detection). Replaces 20 us of optical pumping in 137Ba+ (arXiv:2409.05805, Sep 2024). H2/Helios publish no optical-pumping duration; Helios adds ~3 ms ground-state cooling per block."
  },
  {
   "node": "ro_fluor",
@@ -2738,14 +2774,14 @@
  {
   "node": "cx_shuttle",
   "key": "t_move_layer",
-  "num": 6.7e-07,
+  "num": 1.05e-07,
   "unit": "s",
-  "text": "Ge/Si spin bus: '1.2-um round-trip shuttling path' at 'a speed of 1.8 m s-1' = ~670 ns per round trip; a DCZ 'uses two rounds of shuttling'",
+  "text": "Ge hole spins, shared-control shuttling link between two registers: diabatic shuttling with a recovery pulse cuts 'the transfer time between registers, from 6.7 μs ... to 105 ns for a one-way shuttle between D3 and D4'",
   "scope": "best",
-  "date": "2026-07",
-  "url": "https://www.nature.com/articles/s41586-026-10766-3",
+  "date": "2026-12",
+  "url": "https://www.nature.com/articles/s41565-026-02319-6",
   "tag": "D",
-  "note": "num derived from the stated path and speed; no explicit per-shuttle duration is given. Whole weight-4 circuit: 4.84 us."
+  "note": "One-way transfer between registers 'separated by more than 1 μm'; a gate between the registers needs the way there and back. Replaces ~670 ns per 1.2-um round trip on the Ge/Si spin bus (derived from path and speed, Nature s41586-026-10766-3, Jul 2026)."
  },
  {
   "node": "cx_reload",

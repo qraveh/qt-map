@@ -6,7 +6,7 @@ status: demonstrated
 since: 2025
 one_line: מפענחים הצורכים את אותות הבישור של אובדן אטומים כמחיקות ממוקמות, ומפענחים על פני שכבות של שערים טרנסוורסליים במקום סבב אחר סבב.
 verdict: ממשי על מערך נתונים אחד (1.73(13)× לעומת מפענח עיוור לאובדן, 448 אטומים, ארבעה סבבים); לא הוכח תחת טעינה מחדש, בעומק, או במעבדה שנייה.
-updated: 2026-09-03
+updated: 2026-12-13
 ---
 
 Λ = מקדם דיכוי השגיאות לכל צעד במרחק הקוד; QBI = DARPA Quantum Benchmarking Initiative (שלב A — רעיון → B — תוכנית מו״פ → C — אימות ותיקוף (V&V) ממשלתיים); G1–G7 = מחלקות היעדים של הדוח (ראו "שחקנים וכלכלה").
@@ -16,7 +16,7 @@ updated: 2026-09-03
 f = אובדן + מחיקה; a/c/d/e/g = אין — חישוב קלאסי, ללא ייצור וללא מיקום [graph].
 
 ## פיזיקה וגבולות
-אות הבישור הוא הנכס: יותר מ-80% מהדליפה במערכי רידברג היא אובדן אטומים, והדימות מוצא אותו [4]. מחיקה ממוקמת עולה למפענח רק את מסגרת פאולי, לא את המיקום — ולכן המרה למחיקה מעלה את הספים ברמת המעגל ב-3–4× בפיזיקת שער קבועה [8]. המחיר הוא המרחק: כל בדיקת-על היא מכפלה של שני מייצבים, ולכן כל אתר ריק מדלל את הקוד מקומית. פענוח מתואם משלם אחרת: שערי CNOT טרנסוורסליים מפיצים שגיאות בין בלוקים, ולכן הגרף גדל עם עומק המעגל, לא עם d. דבר אינו מזיז את הרצפה — השארית הלא-מבושרת נותרת כפי שהיא: דליפת m_F של 0.008(1)% לאטום לשער לעומת אובדן אטומים של 0.087(5)% [G:HARVARD-CZ-2026-04].
+אות הבישור הוא הנכס: יותר מ-80% מהדליפה במערכי רידברג היא אובדן אטומים, והדימות מוצא אותו [4]. מחיקה ממוקמת עולה למפענח רק את מסגרת פאולי, לא את המיקום — ולכן המרה למחיקה מעלה את הספים ברמת המעגל ב-3–4× בפיזיקת שער קבועה [8]. המחיר הוא המרחק: כל בדיקת-על היא מכפלה של שני מייצבים, ולכן כל אתר ריק מדלל את הקוד מקומית. פענוח מתואם משלם אחרת: שערי CNOT טרנסוורסליים מפיצים שגיאות בין בלוקים, ולכן הגרף גדל עם עומק המעגל, לא עם d. דבר אינו מזיז את הרצפה — השארית הלא-מבושרת נותרת כפי שהיא: דליפת m_F של 0.008(1)% לאטום לשער לעומת אובדן אטומים של 0.087(5)% [G:HARVARD-CZ-2026-04]. כעת קיים בישור גם לסוג אחר של שגיאות מתואמות, בשבבים מוליכי-על: גלאי השראות קינטית מעל שבב הקיוביטים ומתחתיו מסמנים אירועי קרינה בהשהיה של 10–15 µs, ולאחריהם T1 מתאושש בקבוע 1/e של 38 µs ו-T2 ב-25 µs, בקצב של כאירוע אחד בדקה [D][943]. אף מפענח לא צרך את הבישור הזה, וההשהיה שלו איננה זמן פענוח.
 ## מצב ההנדסה העדכני
 | תאריך | נתון | מי | תג+מפתח |
 |---|---|---|---|
@@ -74,6 +74,7 @@ f = אובדן + מחיקה; a/c/d/e/g = אין — חישוב קלאסי, לל�
 [739] H. Perrin, G. Roger, and G. Pupillo, “Correlated Atom Loss as a Resource for Quantum Error Correction,” [arXiv:2603.24237](https://arxiv.org/abs/2603.24237), Mar. 2026. [S]
 [740] BTQ Technologies, “BTQ Technologies' QPerfect Subsidiary and the University of Strasbourg Partner to Support France's First Public Neutral-Atom Quantum Computing Platform,” PR Newswire, Jul. 22, 2026. [Online]. Available: https://www.prnewswire.com/news-releases/btq-technologies-qperfect-subsidiary-and-the-university-of-strasbourg-partner-to-support-frances-first-public-neutral-atom-quantum-computing-platform-302831874.html [C]
 [741] C. Choucair, “BTQ Technologies to Invest Over $2 Million in QPerfect to Advance Neutral Atom Quantum Computing,” The Quantum Insider, Apr. 9, 2025. [Online]. Available: https://thequantuminsider.com/2025/04/09/btq-technologies-to-invest-over-2-million-in-qperfect-to-advance-neutral-atom-quantum-computing/ [P]
+[943] A. R. Castelli *et al.*, “Superconducting-qubit decoherence correlated with detected radiation events,” *Phys. Rev. Appl.*, vol. 26, no. 4, Art. no. 044052, Oct. 2026, doi: [10.1103/ddyy-t37l](https://doi.org/10.1103/ddyy-t37l). [arXiv:2512.18171](https://arxiv.org/abs/2512.18171). [D]
 [G] Bluvstein et al. (Harvard/MIT/QuEra), Nature 649, 39 (online 2025-11-10; arXiv:2506.20661, 2025-06-25): surface code on up to 448 atoms, 2.14(13)× below threshold in a four-round c… · 2025-11-10 · https://www.nature.com/articles/s41586-025-09848-5
 [G] Evered, Xu, Li, Geim, Bonilla Ataides, Kalinowski, Bluvstein, Maskara, Kokail, Greiner, Vuletic, Lukin (Harvard/MIT), "High-fidelity entangling gates and nonlocal circuits with neu… · 2026-04-28 · https://arxiv.org/abs/2604.25987
 [G] Perrin, Roger, Pupillo (Univ. Strasbourg/CNRS, QPERFECT SAS), "Correlated Atom Loss as a Resource for Quantum Error Correction", arXiv:2603.24237 (2026-03): fast correlated-loss de… · 2026-03 · https://arxiv.org/html/2603.24237

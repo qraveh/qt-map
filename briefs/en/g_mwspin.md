@@ -6,7 +6,7 @@ status: demonstrated
 since: 2004
 one_line: Resonant microwave rotation of a defect electron spin, hyperfine-conditional rotation of its neighbouring nuclei, and optical pulses for initialisation and readout.
 verdict: Sub-0.1% single-node gate error, but the optical cycles that initialise and read the spin are also its dominant decoherence source, and no benchmark in use separates the two.
-updated: 2026-09-30
+updated: 2026-12-13
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -28,6 +28,8 @@ Two rates set the architecture: megahertz electron Rabi gives gates of tens to h
 Dominant term: optically induced charge instability, not microwave control.
 
 On germanium hole spins, a geometric form of the electric-dipole spin resonance (EDSR) pulse — a non-adiabatic, three-segment loop whose rotation is set by the loop's geometry rather than by the pulse's dynamics — kept X/2 and Y/2 above 99% at ±2.5 MHz microwave detuning and the idle gate at ±1.2 MHz, peaking at 99.98% (idle), 99.80% (X/2) and 99.97% (Y/2) by gate-set tomography [P][888]. The price is four to six times the duration of the ordinary gate, and which loop works best depends on the dominant noise.
+
+Where several spins share one microwave line, the dominant error of driving them in parallel is the off-resonant a.c. Stark shift. In a five-qubit ²⁸Si/SiGe array the crosstalk phase grew with drive amplitude with a fitted exponent of 1.91(5), close to the expected quadratic law, changed sign with the sign of the detuning and fell off inversely with it; N(N−1) pairwise phase calibrations, summed linearly, corrected it as well as a full five-qubit calibration did [D][1033].
 
 The below-0.1% NV gate-set-tomography figure rests on a joint Fujitsu/QuTech press release relayed by trade press [208], with no peer-reviewed paper giving error bars or an error budget; it is tagged [P] here and [D] in the main report and the graph record. Not published: nuclear-spin gate durations alongside the NV fidelities, so the kilohertz Rabi rate is a mechanism, not a measured device figure; dates for Quantum Brilliance's named deployment sites [823] and any funding after its January 2025 Series A; and a dated roadmap with qubit counts from any defect-gate actor.
 
@@ -68,3 +70,4 @@ Confirm/demote (12–24 months): a peer-reviewed sub-0.1% gate-set result with a
 [364] M. U. Rehman, “Top Diamond NV-Centre Quantum Computing Companies in 2026,” The Quantum Insider, Jul. 10, 2026. [Online]. Available: https://thequantuminsider.com/2026/07/10/8-quantum-computing-companies-working-with-nv-centre-in-diamond-technology/ [P]
 [823] Oak Ridge National Laboratory, “Quantum Brilliance, ORNL pioneer quantum-classical hybrid computing,” ORNL News, Sep. 2, 2025. [Online]. Available: https://www.ornl.gov/news/quantum-brilliance-ornl-pioneer-quantum-classical-hybrid-computing Also https://www.iaf.fraunhofer.de/en/media-library/press-releases/first-room-temperature-quantum-accelerator-in-europe.html. Also https://quantumbrilliance.com/news/supercomputer-with-quantum-accelerator-pawsey-commissions-first-room-temperature-on-premises-quantum-computer-in-supercomputing-center/. [P]
 [888] Y.-C. Zhou *et al.*, “High-fidelity geometric quantum gates exceeding 99.9% in germanium quantum dots,” [arXiv:2609.33251](https://arxiv.org/abs/2609.33251), Sep. 2026. [P]
+[1033] Y.-H. Wu *et al.*, “Simultaneous high-fidelity single-qubit gates in a spin qubit array,” *Nat. Phys.*, 2026, doi: [10.1038/s41567-026-03466-2](https://doi.org/10.1038/s41567-026-03466-2). [arXiv:2507.11918](https://arxiv.org/abs/2507.11918). [D]

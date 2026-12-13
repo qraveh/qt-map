@@ -6,7 +6,7 @@ status: demonstrated
 since: 2009
 one_line: Josephson-junction-array-shunted superconducting qubit at 0.2–1 GHz with large anharmonicity and long T1, bought at the price of a flux-bias line per qubit.
 verdict: Best two-qubit number on any superconducting carrier (99.94% CNOT, 60 ns, stable 24 days) yet nobody's product carrier as of 2026-09-04; it wins only if cold flux control arrives before transmon couplers close the gap.
-updated: 2026-09-04
+updated: 2026-12-13
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -17,7 +17,7 @@ Attributes: fabricated carrier; deterministic entangling ~50 ns (10^-7.3 s); dis
 Static mobility; low-frequency flux control at room temperature; Pauli plus coherent error; superconducting lithography.
 
 ## Physics & limits
-Dielectric loss scales with ω, so T1 of 160–260 µs at ~300 MHz is routine where a transmon fights the same bath at 5 GHz [D][39]. But kT/h ≈ 420 MHz at 20 mK: equilibrium leaves tens of percent in |1⟩, making active reset (~98% [D][315]) mandatory. The floor is 1/f flux dephasing — T2* 20–110 µs against those T1 [D][39], [316] — second-order at the sweet spot and untunable. In the record CNOT the dominant term is instead coherent: off-resonant control-qubit flips, residual error below 2×10⁻⁴ [D][39]. A quieter bias generated closer to the chip is what moves the floor.
+Dielectric loss scales with ω, so T1 of 160–260 µs at ~300 MHz is routine where a transmon fights the same bath at 5 GHz [D][39]. But kT/h ≈ 420 MHz at 20 mK: equilibrium leaves tens of percent in |1⟩, making active reset (~98% [D][315]) mandatory. The floor is 1/f flux dephasing — T2* 20–110 µs against those T1 [D][39], [316] — second-order at the sweet spot and untunable. In the record CNOT the dominant term is instead coherent: off-resonant control-qubit flips, residual error below 2×10⁻⁴ [D][39]. A quieter bias generated closer to the chip is what moves the floor. Cold digital control meets an obstacle specific to fluxonium. In simulation, regular single-flux-quantum (SFQ) pulse trains give an X gate of 145 ns through the flux line and 600 ns through the charge line, the latter with an order of magnitude more leakage; the limit comes from the low transition frequency and the asymmetry between the charge and flux matrix elements, not from the anharmonicity. Packets of pulses inside each qubit period bring the simulated X gate to 68 ns at 99.995%, and combined flux–charge packets to 17–27 ns at the 99.99% level [S][1010]. Readout adds a design rule of its own. A numerical scan of nearly 2×10⁶ combinations of fluxonium parameters and resonator frequencies, at a fixed dispersive shift of 2.5 MHz, finds light fluxoniums (E_J/E_L of about 3–10) less prone to measurement-induced state transitions than heavy ones, for three reasons: fewer multi-photon resonances, a smaller coupling for the same dispersive shift, and a more harmonic charge operator [S][1052].
 
 ## Engineering state of the art
 
@@ -74,3 +74,5 @@ Confirm by end-2027: a ≥ 4-qubit fluxonium under on-chip flux control with pub
 [315] X. Pan *et al.*, “Unified Flux Control Architecture for Fluxonium Qubits,” [arXiv:2605.25948](https://arxiv.org/abs/2605.25948), May 2026. [D]
 [316] D-Wave Quantum Inc., “Digital control of a high-coherence fluxonium qubit,” D-Wave Quantum Inc., Jan. 2026. [Online]. Available: https://www.dwavequantum.com/media/41upubz2/14-1090a-a_fluxonium-dac-control.pdf [D]
 [317] S. Miller, “Fast control methods enable record-setting fidelity in superconducting qubit,” MIT News, Jan. 14, 2025. [Online]. Available: https://news.mit.edu/2025/fast-control-methods-enable-record-setting-fidelity-superconducting-qubit-0114 [D]
+[1010] M. V. Bastrakova, D. S. Pashin, V. A. Vozhakov, N. V. Klenov, and I. I. Soloviev, “High-speed control of a fluxonium qubit via picosecond pulses from Josephson digital circuits,” *Phys. Rev. Appl.*, vol. 26, no. 5, Art. no. 054055, Nov. 2026, doi: [10.1103/3fwq-zn71](https://doi.org/10.1103/3fwq-zn71). [arXiv:2611.14358](https://arxiv.org/abs/2611.14358). [S]
+[1052] A. A. Chapple, B. M. Varbanov, A. McDonald, and A. Blais, “Measurement-induced state transitions across the fluxonium qubit landscape,” 2026, doi: [10.1103/n2qr-9p7z](https://doi.org/10.1103/n2qr-9p7z). [arXiv:2604.08515](https://arxiv.org/abs/2604.08515). [S]

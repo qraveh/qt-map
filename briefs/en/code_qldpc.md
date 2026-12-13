@@ -6,7 +6,7 @@ status: emerging
 since: 2025
 one_line: Sparse high-rate stabiliser codes on a degree-6 torus that cut physical-per-logical overhead roughly tenfold against the surface code.
 verdict: Real overhead win, proven only at distance 3–5 on 32–40 physical qubits; without a delivered long-range-coupled module by end-2027 it stays a paper advantage.
-updated: 2026-09-30
+updated: 2026-12-13
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes.
@@ -45,7 +45,7 @@ The code has no fab of its own, which is why it is a supply-chain question. On s
 
 ## Control, readout & I/O burden
 
-Each round needs one mid-circuit measurement with reset per check qubit — 144 for the gross code — giving 144 syndrome bits per cycle per module, ~144 Mbit/s at a 1 µs cycle, an order of magnitude above a distance-7 surface patch for twelve times the logical qubits. The binding constraint is decode latency, not bandwidth: the decoder must return inside the cycle or the backlog grows without bound, and BP+OSD (belief propagation plus ordered-statistics decoding) cannot. IBM's FPGA Relay-BP shows it can be met in principle — 24 ns per iteration, under 1 µs mean per cycle — but it is a simulation-driven study, not a decode of live syndromes [S][48]. At 10³ qubits the burden is unremarkable; at 10⁴ (≈35 modules, ~500 logical) the aggregate rate is ~5 Gbit/s and the decoder must be co-located, making NVQLink-class fabric (3.84 µs round trip) or a cold-stage ASIC a prerequisite [P][324]. At 10⁶ nothing has been designed.
+Each round needs one mid-circuit measurement with reset per check qubit — 144 for the gross code — giving 144 syndrome bits per cycle per module, ~144 Mbit/s at a 1 µs cycle, an order of magnitude above a distance-7 surface patch for twelve times the logical qubits. The binding constraint is decode latency, not bandwidth: the decoder must return inside the cycle or the backlog grows without bound, and BP+OSD (belief propagation plus ordered-statistics decoding) cannot. IBM's FPGA Relay-BP shows it can be met in principle — 24 ns per iteration, under 1 µs mean per cycle — but it is a simulation-driven study, not a decode of live syndromes [S][48]. At 10³ qubits the burden is unremarkable; at 10⁴ (≈35 modules, ~500 logical) the aggregate rate is ~5 Gbit/s and the decoder must be co-located, making NVQLink-class fabric (3.84 µs round trip) or a cold-stage ASIC a prerequisite [P][324]. At 10⁶ nothing has been designed. On neutral atoms the binding term is transport, not decoding: a hardware-aware schedule for a [[510,16,24]] generalized-bicycle architecture computes a mean syndrome-extraction round of 11.7 ms, about 82% of it atom movement, where earlier estimates assumed 1 ms; breaking ECC-256 then takes 51.84 years on about 63,300 physical qubits, and the paper's headline of 180 days on about 101,900 qubits rests on five further improvements it assumes rather than computes [S][1048].
 
 ## Role in the stack
 
@@ -116,3 +116,4 @@ Open questions: (1) what two-qubit fidelity does a millimetre-scale coupler cost
 [670] Photonic Inc., “Photonic accelerates the timeline to useful quantum computing with breakthrough results in error correction,” Feb. 11, 2025. [Online]. Available: https://photonic.com/news/shyps-codes-announcement/ [C]
 [671] M. U. Rehman, “Photonic Publishes SHYPS QLDPC Code Results in Nature Communications,” The Quantum Insider, Aug. 26, 2026. [Online]. Available: https://thequantuminsider.com/2026/08/26/photonic-shyps-quantum-error-correction-nature-communications/ [P]
 [672] Justia Patents, “Patent search: ‘parity check’ quantum error correction code (results as of Sep. 3, 2026).” [Online]. Available: https://patents.justia.com/search?q=%22parity+check%22+quantum+error+correction+code Also https://patents.google.com/patent/US12346774B2/en. [P]
+[1048] D. Zink and L. Vignoli, “Hardware-Aware Scheduling and Resource Estimates with qLDPC Codes on Neutral-Atom Arrays,” [arXiv:2612.07454](https://arxiv.org/abs/2612.07454), Dec. 2026. [S]

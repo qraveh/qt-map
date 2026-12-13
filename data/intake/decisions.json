@@ -2,11 +2,10 @@
  "decisions": {
   "005ecf4821e5f06c": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ion Physics §: 40Ca+ D5/2 physical pair 26.0±5.4 ms vs autonomous-QEC logical 60.9±33.0 ms; 0.9 vs 11.6 ms under injected noise — cited at the arXiv version read, [P][@arxiv:2504.16746] (Nature page not fetchable)"
   },
   "012f64491b357e96": {
    "file": "org-event-candidates.csv",
@@ -29,37 +28,40 @@
    "reason": "the editor's word of 19 Nov 2026 («согласен с твоими предложениями по всем пунктам 1-9», question 6): written as the technology `dec_tn` with its brief in three languages by the local writer job 20261122-1",
    "change": "data/changes/2026-11-22.json#4"
   },
+  "01be49063bbaacf0": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): by the citations of rows 238ef4942f35434a / 436392356df1591d"
+  },
   "022728281a07fe2b": {
    "file": "records-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a technology record: the weekly pass checks that the paper's device is this technology and how the number stands against the standing records"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): duplicate of f37aef9fa88db09a (same paper, same figure): decided once there."
   },
   "053ebdb3c0a5f99f": {
    "file": "amendment-candidates.csv",
-   "date": "2026-10-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ic_ionphoton Physics & limits (rate paragraph): single-photon herald via reflective SiV memory, linear in collection, 1.03(1) kHz at 87.9(7)%, flagged as ion-SiV not ion-ion [P]"
   },
   "05e9fd814dab3657": {
    "file": "register-amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "WP2",
-   "reason": "two-qubit error waits for WP2 (protocol, scope and conditioning per figure; review R1-1)"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): rigetti-cepheus-1-108q: 99.5% median confirmed at the 8-K exhibit, no protocol named -> class P-sur. Prose cell now leads with 5e-3 and keeps the 99.1% launch figure; the number cell is emptied (it held 0.009, a P-sur figure too); class row re-sourced to the release."
   },
   "06ee8be22d13ad57": {
    "file": "amendment-candidates.csv",
-   "date": "2026-10-15",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): fab_sc Manufacturing: junction-first sequencing reduces wafer-to-wafer junction-resistance variation (number-free; abstract read at IOP, full text restricted)"
   },
   "07486652586650fd": {
    "file": "map-gaps-candidates.csv",
@@ -94,6 +96,13 @@
    },
    "reason": "a register figure with the owner's own words"
   },
+  "09cf562a1fb16073": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): cited by the ion AQEC note, via arXiv:2504.16746 (see doubts)"
+  },
   "09dbbd1e3cf93672": {
    "file": "map-gaps-candidates.csv",
    "date": "2026-11-19",
@@ -111,11 +120,10 @@
   },
   "0b126e1ae236dbb4": {
    "file": "amendment-candidates.csv",
-   "date": "2026-10-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ro_reset, end of Control, readout & I/O burden: readout-plus-reset time t_d caps sequential-Ramsey noise spectroscopy at pi/(dt+t_d), at best pi/(tau+t_d); [S], a proposal. Read at arXiv:2604.25705."
   },
   "0b2b9727d255a1ef": {
    "file": "map-gaps-candidates.csv",
@@ -127,27 +135,24 @@
   },
   "0bdb35cbec48071a": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): not supported by the text: arXiv:2611.14358 is a multilevel simulation of SFQ control; it reports no measured 8.2 ns X(pi) at 99.99807% (its fastest figures are simulated 16.9 ns X(pi) and 8.5 ns X(pi/2))"
   },
   "0bdcdabbdbdb413c": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run (the editor's delegation of 19 Nov 2026: decide more yourself)",
-   "decision": "deferred",
-   "reason": "the intake run's decision on the editor's delegation of 19 Nov 2026: apply as a descriptor/brief change in the weekly pass, after the paper is read at its own text (the ledger keeps «approved» for the editor's own word)",
-   "until": "weekly brief pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): descriptor: ic_multidie Identity, new sentence after the lineage examples - side-by-side wire-bonded cryo-CMOS + NV-diamond dies on one cold finger at 6 K, drive coil bonded directly, 2Q 95(2)% [P][968]; name change proposed in graph"
   },
   "0bfa23464c0bedf7": {
    "file": "records-candidates.csv",
-   "date": "2026-12-04",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a technology record: the weekly pass checks that the paper's device is this technology and how the number stands against the standing records"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): transmon t1 2.5 us: a transmon (Nb/Al/AlOx/Al/Nb multilayer, 50 mK), quote confirmed («energy-relaxation times of 1.5-2.5 μs»), but three orders below the standing best (1.68 ms) and below the typical (68 us); the authors say the devices «were not specifically optimised for coherence»."
   },
   "0c9ece41f50b51b2": {
    "file": "map-gaps-candidates.csv",
@@ -159,27 +164,24 @@
   },
   "0cb4adf0b4feb7db": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-26",
-   "by": "editor",
-   "decision": "deferred",
-   "reason": "rule (c), descriptor accepted: arXiv:2510.07240v3 App. A (Belenos, read 26 Nov 2026) — a 24-mode laser-written silica-glass interferometer, 552 directional couplers, 676 thermo-optic phase shifters, ML-calibrated with self-recalibration, run as a cloud QPU: femtosecond-laser-written glass joins fab_pic's listed routes; written in three languages in the weekly brief pass.",
-   "until": "weekly brief pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): descriptor: fab_pic Identity, new paragraph - Belenos is a 24-mode laser-written silica-glass interferometer, 552 couplers, 676 phase shifters, ML-calibrated; APS page blocked, read as arXiv:2510.07240v3; no node rename proposed"
   },
   "0f2c7332de96109b": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): g_lointer Physics & limits, after the [889] paragraph: fixed-loss poly-time sampling for Haar-random interferometers, hardness only for O(log n) lost photons, structured interferometers excluded [P][1018], [1019]"
   },
   "0f562b2c208f8f25": {
    "file": "amendment-candidates.csv",
-   "date": "2026-10-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): source unreadable here; figure not confirmed (IOP page not fetchable, no arXiv version found, Scite connector refused: no paid plan)"
   },
   "1043dc4a845c6ed9": {
    "file": "map-gaps-candidates.csv",
@@ -187,6 +189,13 @@
    "by": "intake-run (the editor's delegation of 19 Nov 2026: decide more yourself)",
    "decision": "rejected",
    "reason": "theory only (no hardware)"
+  },
+  "1072a8d698835aa3": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): same work as arXiv:2611.14358; its PR Applied 26, 054055 (19 Nov 2026) fields, read at the APS page, are merged into that one record — no second work"
   },
   "109f694ae0511955": {
    "file": "org-event-candidates.csv",
@@ -230,84 +239,59 @@
   },
   "126b0162697f77c5": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-23",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): enc_timebin Engineering: on-demand synthesis of 2/5/10 time bins at 91-93%, two-bin storage 86%; amplitude only, coherent pulses [P][1035]"
   },
   "12af8c0bcae6bc04": {
    "file": "register-amendment-candidates.csv",
-   "date": "2026-10-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "WP2",
-   "reason": "two-qubit error waits for WP2 (protocol, scope and conditioning per figure; review R1-1)"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ionq-tempo: the release says «In 2025, the company achieved 99.99% two-qubit gate fidelity» and names no system; Tempo appears in another sentence. It is the two-ion Oxford Ionics result already on ionq-oxford-quartet. No Tempo figure, so no class row."
   },
   "13e30fc52fcf6b84": {
    "file": "register-amendment-candidates.csv",
-   "date": "2026-11-21",
-   "by": "intake-run",
-   "decision": "deferred",
-   "reason": "a two-qubit error figure (EPLG); the page now shows 2.52E-3, not 2.54E-3",
-   "until": "WP2",
-   "verified": {
-    "url": "https://www.ibm.com/quantum/roadmap",
-    "quote_found": false,
-    "checked": "2026-11-21"
-   }
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ibm-heron-r2: not a roadmap target but a live measured EPLG (layer fidelity, class P-proc / S-layer) for «Heron 156/332», revision not named. The page read 2.64E-3 on 12 Dec 2026 (2.54E-3 in the digest of 20 Nov, 2.52E-3 on 21 Nov per the intake note). Written into the prose cell with both readings; ranked number 0.00203 and the roadmap cell unchanged; class note extended."
   },
   "14967cd6fd4cc365": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): cx_bus, end of the bosonic-register paragraph: the shared mode as a resettable entropy sink (620 us sideband pulse, 90 us sympathetic cooling, 9 cycles in 29 ms); read in arXiv:2504.16746, which is existing work [1017], cited [D][1017]."
   },
   "1524614ad4e81830": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
-  },
-  "15a156bed89ca85f": {
-   "file": "amendment-candidates.csv",
-   "date": "2026-11-21",
-   "by": "intake-run",
-   "decision": "rejected",
-   "reason": "the device is an SP4T cryo-CMOS RF multiplexer, not a flux DAC: it belongs to the existing station ct_cryocmos",
-   "verified": {
-    "url": "https://www.nature.com/articles/s41534-026-01424-7",
-    "quote_found": true,
-    "checked": "2026-11-21"
-   }
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): code_magic, Control/I-O: GHZ-preparation measurement and feedback deferred past the controlled logical check, applied once after post-selection; simulated 1.94e-7 at 258 attempts (2.38 MHz), 1.98e-10 at 2.43 attempts (11.9 MHz) [S][1046]"
   },
   "15a156bed89ca85f  ": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run (the editor's delegation of 19 Nov 2026: decide more yourself)",
-   "decision": "deferred",
-   "reason": "the intake run's decision on the editor's delegation of 19 Nov 2026: apply as a descriptor/brief change in the weekly pass, after the paper is read at its own text (the ledger keeps «approved» for the editor's own word)",
-   "until": "weekly brief pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): descriptor not changed: the paper (read at arXiv:2603.16608) presents an SP4T cryo-CMOS RF multiplexer for sequential device testing and says time-division multiplexing 'does not provide a scalable solution to the wiring bottleneck'; it is not an on-chip flux DAC. Its flux-bias result is in the brief as the note of row d756eafd5cb6c9bf, citing [1024]. Agrees with the intake rejection of 2026-11-21."
   },
   "160f39c12a402d46": {
    "file": "amendment-candidates.csv",
-   "date": "2026-10-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): already said: the brief's closing paragraph gives exactly these interface distances with [P][893]"
   },
   "1737db0a2c59fabb": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ct_sfq Control §: fluxonium sentence (145/600 ns regular trains; 13-pulse packets at 50×f01 → 68 ns, 99.995%, simulation) [S][@arxiv:2611.14358]"
   },
   "18da39bf5e4808d5": {
    "file": "register-amendment-candidates.csv",
@@ -321,13 +305,26 @@
     "checked": "2026-11-21"
    }
   },
+  "1afa3727c8d2de77": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ro_fluor Engineering: 133Ba+ preparation in 10 us at 7e-6, SPAM 5.3e-5 in 354 us, 300 us counting at 0.6% collection [P]; agrees with the 10 us t_reset record"
+  },
+  "1b5c687cd63fb465": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): fab_mbe, Manufacturing, next sentence: NbN/AlN/NbN crystalline-barrier junctions by MBE at 600 C, ~4.5 nm barrier, ~17 A/cm2, ~3.7 mV; [P]. Read at arXiv:2611.14968."
+  },
   "1bc478d89591ec99": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-21",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ro_reset, end of Role in the stack: dissipative ancilla reset as the entropy-removal step of autonomous QEC, 190 ns, ~99.6%, Omega_R >> chi_qc, photon-number-linear phase pre-compensated; [D]. Read at arXiv:2509.26042."
   },
   "1c8174b536523588": {
    "file": "register-amendment-candidates.csv",
@@ -345,11 +342,17 @@
   },
   "1e98fddaa06b907a": {
    "file": "amendment-candidates.csv",
-   "date": "2026-10-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): already said: squeezed Physics § carries exactly this sentence [P][889]"
+  },
+  "1fdd49294b83d3bb": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): cited by the DRAG note"
   },
   "202ddfb34a105c24": {
    "file": "map-gaps-candidates.csv",
@@ -360,11 +363,10 @@
   },
   "22074be7a2d962d9": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ct_sfq Control §: <1e-4 leakage-inclusive infidelity, 16 ramp bits, 223 JJ, −0.42/+0.26 MHz window, 0.7 ps jitter [S][@arxiv:2611.17562]; the 'tension with demultiplexing' reading not written (not in the paper)"
   },
   "2256b11fa5bd7404": {
    "file": "amendment-candidates.csv",
@@ -382,19 +384,17 @@
   },
   "238ef4942f35434a": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ct_cryocmos Physics & limits (mK paragraph): 200 pW static at 0.55 V, 108 fJ/switch, <2 dB / >30 dB to 8 GHz, T1 unchanged on feedline, 0.23 mA flux bias costs ~30% T1; read at arXiv:2603.16608 (publisher page failed)"
   },
   "24a85181021d3c5c": {
    "file": "register-amendment-candidates.csv",
-   "date": "2026-10-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "WP2",
-   "reason": "two-qubit error waits for WP2 (protocol, scope and conditioning per figure; review R1-1)"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): iqm-garnet-20: err_2q_best prose = 1.8e-3 (table «2Q fidelity median 99.51 % best 99.82 ± 0.02 %»; protocol not named)."
   },
   "24e85c5c1d3b5ecf": {
    "file": "map-gaps-candidates.csv",
@@ -420,19 +420,17 @@
   },
   "25ed70494f0203d5": {
    "file": "amendment-candidates.csv",
-   "date": "2026-10-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): already said: Physics & limits paragraph on environment memory cites [P][890]"
   },
   "25fab988f8293404": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): alkali Physics: 35 K/4 K shields, Rydberg lifetime ≈406 µs, decay 2.7e-4 of a 316 ns CZ at 99.76(8)%, motion 1.26e-3 [925]"
   },
   "264cbc7f72d210e4": {
    "file": "map-gaps-candidates.csv",
@@ -463,11 +461,10 @@
   },
   "27b670bfb520cbf4": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): fab_sc Physics: T1 excursions from single strongly coupled TLS near the junction vs capacitor/substrate TLS setting the mean (Ta-on-Si)"
   },
   "27cbdd6ce7b4fcf9": {
    "file": "register-amendment-candidates.csv",
@@ -497,11 +494,10 @@
   },
   "2846936b2be834a9": {
    "file": "amendment-candidates.csv",
-   "date": "2026-10-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): transmon Physics & limits, burst paragraph: T1 40-50 us flat and no frequency shift to 10 nW while T2* and SPAM degrade below 10 nW [P][939]; read at arXiv:2610.12227"
   },
   "2894c82fd92b81fc": {
    "file": "map-gaps-candidates.csv",
@@ -530,6 +526,13 @@
    },
    "reason": "an organisation event, recorded as a change-ledger statement"
   },
+  "2981905b82c8ec35": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): attach: g_ryd part cited by the note above; the code_magic part of the why is outside this slice and was not written."
+  },
   "2a3a848f4e321a4f": {
    "file": "register-amendment-candidates.csv",
    "date": "2026-10-06",
@@ -542,6 +545,13 @@
     "checked": "2026-10-06"
    },
    "reason": "a register figure with the owner's own words"
+  },
+  "2a3a8933cdd723ab": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): attach: cited by the bilayer paragraph in qd_spin; cx_shuttle is outside this slice"
   },
   "2a659b178c9c31ba": {
    "file": "org-event-candidates.csv",
@@ -558,11 +568,10 @@
   },
   "2a6806ea5b9c589a": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ct_sfq Manufacturing §: FPL 30 MJJ/cm² vs ~100 kJJ/cm² SFQ5ee, feasibility estimates, no chip [S][@doi:10.1088/1361-6668/aeba29]; the '4.2–7.4 MJJ/cm², ~4×' comparison not written (not visible at the source page)"
   },
   "2a6b3f2e7d54d43e": {
    "file": "amendment-candidates.csv",
@@ -573,27 +582,38 @@
   },
   "2bbd803b23532cb3": {
    "file": "amendment-candidates.csv",
-   "date": "2026-10-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): already said: cx_nn Physics & limits carries the depth bounds with [P][894]"
+  },
+  "2c3cc2fb53cd17c0": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): cited by the fluxonium note (same work)"
   },
   "2ca8951b71b515b8": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-21",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): too minor for this brief: Corollary 2 (arXiv:2510.04453, read) is about state-preparation depth in approximate codes; for the exact distance-2-4 codes of this station the variance is zero and the rate term never binds"
+  },
+  "2d6d3e93edfbcd4b": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): cited by the FPL note"
   },
   "2de8f25b337459b3": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ro_disp, Control/I-O: 10 mK FDSOI SP4T switch on the output chain - 200 pW, <2 dB loss, >30 dB isolation DC-8 GHz, T1 100-200 us, T2e 50-100 us, for sequential characterisation [D][1024]; read at arXiv 2603.16608v1"
   },
   "2e84b6afdb202876": {
    "file": "amendment-candidates.csv",
@@ -604,19 +624,24 @@
   },
   "2e8d308eb24b1f84": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): fab_sc Manufacturing: separate flip-chip die flows, junctions before In pads, Q_int (1.93±0.40)e6 vs (0.90±0.11)e6"
+  },
+  "2f5d6ef1c7eb2897": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): would be decoration in ic_atomcavity (gate bus, not an atom-photon interface); the g_ms lead is another station's"
   },
   "2f6908218993f4ea": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run (the editor's delegation of 19 Nov 2026: decide more yourself)",
-   "decision": "deferred",
-   "reason": "the intake run's decision on the editor's delegation of 19 Nov 2026: apply as a descriptor/brief change in the weekly pass, after the paper is read at its own text (the ledger keeps «approved» for the editor's own word)",
-   "until": "weekly brief pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): descriptor: fab_sc Identity now names the gap-engineered variant (18/100 nm Al leads, δΔ/h≈10 GHz, 150 nm Nb + 10 nm Au, 300 nm Al bandages) [939]; node name left as is, no graph proposal"
   },
   "2ffd69e8b5ac206e": {
    "file": "map-gaps-candidates.csv",
@@ -628,75 +653,66 @@
   },
   "30bb01d52545cd02": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): g_fusion Physics & limits, new closing paragraph: four-photon GHZ projection 9/32 vs 1/8, 0.572^n bound (0.6192^n numerical) vs 0.5^n, adaptive 3/16, theory only"
   },
   "31628468fa4ecf11": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): too minor for this brief and not read: the nature.com page could not be fetched and the search found no arXiv version under this title; the brief quotes no waveguide-QED T1, so there is nothing to disambiguate"
   },
   "337e7df8aeb5a6de": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): photon Evidence, new paragraph after Conflicts: fixed-loss classical sampler for every M >= n incl. collisions; hardness only at O(log n) lost photons; asymptotic, Jiuzhang 4.0 outside [S][1019]"
   },
   "34e0ca38edcb35b5": {
    "file": "register-amendment-candidates.csv",
-   "date": "2026-10-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "WP1",
-   "reason": "the quote does not name T1/T2 (e.g. a cat qubit's bit-flip time): one key, one meaning — waits for WP1's field dictionary (review R1-4)"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): aliceandbob-helium: not T1. Filed under the existing key t_bitflip as a machine record (data/register/records-candidates.csv), 3.6e3 s as a lower bound, scope «builder's product figure»: the Helium page lists «> 1 hour measured bit-flip time» among the chip-level specs. The t1 cell stays empty."
   },
   "360a252c5bb42ef5": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-24",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): fab_sc Evidence: Nb ALE leaves oxyfluoride surface, 18 at.% F vs 1%, DC-only validation"
   },
   "36666bf59489e7cf": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run (the editor's delegation of 19 Nov 2026: decide more yourself)",
-   "decision": "deferred",
-   "reason": "the intake run's decision on the editor's delegation of 19 Nov 2026: apply as a descriptor/brief change in the weekly pass, after the paper is read at its own text (the ledger keeps «approved» for the editor's own word)",
-   "until": "weekly brief pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): enc_eo Identity: one sentence - N-spin total-spin-zero space as computational space [P][900]; figures already in Engineering paragraph, paper not re-read"
   },
   "3769a1ae50d77d09": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-24",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ic_fibre Engineering: 80 km chip-to-chip link limited by chip coupling, ~7 dB per grating coupler; the 44.4/14.5/28.7 dB budget was NOT found in arXiv v1 and is not written"
   },
   "380553a493d7307b": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): transmon Physics & limits, burst paragraph: 1/e recovery 38 us (T1) and 25 us (T2) after dual-MKID events [D][943]; read at arXiv:2512.18171v1 (publisher page blocked); the row's niobium / ~1 ms contrast is not in the arXiv text and was not written"
   },
   "39590b0e0fefb45c": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-21",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): not this technology: the brief's Hamiltonian is the driven Rydberg Ising form, which does not conserve excitation number; the no-go concerns U(1)-conserving (XY) evolution. Paper not read (publisher page only)."
   },
   "39b3560db7658248": {
    "file": "register-amendment-candidates.csv",
@@ -713,19 +729,17 @@
   },
   "39ced4a3c9b32145": {
    "file": "map-gaps-candidates.csv",
-   "date": "2026-11-28",
+   "date": "2026-12-13",
    "by": "editor",
-   "decision": "deferred",
-   "reason": "a real candidate for a new station; question to the editor in «Atlas intake 2026-11-28 — решения»",
-   "until": "editor"
+   "decision": "rejected",
+   "reason": "the editor's word of 13 Dec 2026 («в остальном согласен с рекомендациями»): no qudit station from a review without a device"
   },
   "3a1b12c658160b85": {
    "file": "amendment-candidates.csv",
-   "date": "2026-10-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): g_exch Engineering state of the art: end of the first paragraph and a new table row - 3.2e-4 per exchange pulse by mirror RB over 48 spins, kept apart from the paper's ~1% estimate for a 37-pulse encoded CNOT [P][900]."
   },
   "3b6edf98c0a2080b": {
    "file": "register-amendment-candidates.csv",
@@ -747,6 +761,13 @@
    "decision": "rejected",
    "reason": "fails the engineering-stage rule of 6 Nov 2026: the paper isolates a single Er3+ emitter (g2(0)=0.09, 694 kHz Rabi, per the digest's own line from the full text); no device of two or more qubits. The Atlas keeps it as a work; a rare-earth-ion station waits for a multi-qubit rare-earth device. doi.org/Research Square not fetched (provenance refusal); the digest's line settles the rule."
   },
+  "3c336526d0209321": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ct_cryocmos Engineering: Northrop Grumman 90 nm current DAC tested at 600 mK, 130-403 uA, rise to 1.2 ns, no qubit, fidelities simulated [C]"
+  },
   "3d239d32d0f79543": {
    "file": "register-amendment-candidates.csv",
    "date": "2026-11-19",
@@ -761,13 +782,19 @@
    "decision": "applied",
    "reason": "access merged"
   },
+  "3f0f23cb580fadd3": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): attach: cited by the new ic_multidie Engineering paragraph"
+  },
   "3f340f05e80073ee": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run (the editor's delegation of 19 Nov 2026: decide more yourself)",
-   "decision": "deferred",
-   "reason": "the intake run's decision on the editor's delegation of 19 Nov 2026: apply as a descriptor/brief change in the weekly pass, after the paper is read at its own text (the ledger keeps «approved» for the editor's own word)",
-   "until": "weekly brief pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): descriptor: ro_disp Identity & lineage now names |1>-to-|2> pumping before the readout pulse (shelving) as a third addition, median 99.08% on the 125-qubit Zhejiang processor [D][936]; read at arXiv:2602.21293; node-name change proposed in graph"
   },
   "3f404af2407cf6b0": {
    "file": "map-gaps-candidates.csv",
@@ -778,27 +805,24 @@
   },
   "3fb5c384cb5065ba": {
    "file": "map-gaps-candidates.csv",
-   "date": "2026-12-12",
+   "date": "2026-12-13",
    "by": "editor",
-   "decision": "deferred",
-   "reason": "a real candidate for a new station (QuTech's bilayer Ge hole-spin array, arXiv:2612.15143): sent to the editor in the decision sheet of 12 Dec 2026",
-   "until": "editor"
+   "decision": "rejected",
+   "reason": "the editor's word of 13 Dec 2026 («в остальном согласен с рекомендациями»): no station for stacked qubit planes yet; the paper's rows go to qd_spin, cx_shuttle and ro_s2c"
   },
   "40d9be05c1012f76": {
    "file": "map-gaps-candidates.csv",
-   "date": "2026-11-28",
+   "date": "2026-12-13",
    "by": "editor",
-   "decision": "deferred",
-   "reason": "a real candidate for a new station; question to the editor in «Atlas intake 2026-11-28 — решения»",
-   "until": "editor"
+   "decision": "approved",
+   "reason": "the editor's word of 13 Dec 2026: «в остальном согласен с рекомендациями» — a new L1 station, electron qubits on solid neon"
   },
   "41c040c9065cc43c": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): g_ryd Physics & limits, end of the measured-budget paragraph: blackbody contaminant states as a correlated channel outside the per-gate budget; 45 K shield, lifetimes +45(11)%, avalanche rate -22(2)% [P][926]; gate-zone effect marked as the authors' argument, not a measurement."
   },
   "42289b96a8928ff0": {
    "file": "register-amendment-candidates.csv",
@@ -815,35 +839,38 @@
   },
   "42f87dbc82560056": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): not this technology's figure: no two-qubit gate was run in the cavity, only single-atom ground-Rydberg driving; the row itself says the figures are not comparable to this station's records. No arXiv id in the record, paper not read."
   },
   "433eb07f69fc2ea7": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run (the editor's delegation of 19 Nov 2026: decide more yourself)",
-   "decision": "deferred",
-   "reason": "the intake run's decision on the editor's delegation of 19 Nov 2026: apply as a descriptor/brief change in the weekly pass, after the paper is read at its own text (the ledger keeps «approved» for the editor's own word)",
-   "until": "weekly brief pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): descriptor: fab_cryo_atom Physics § — shield temperature alone does not set the BBR environment (Q ≤ 50, F_P ≲ 5, 3–15 GHz; conductive window coatings and high-emissivity cold material → T_eff ≈ 45 K, −85%) [P][926]; node rename proposed in graph"
+  },
+  "434cd5e4949937a8": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): cited by the note above (arXiv version 2510.26860 of the Nature Nanotechnology paper)"
   },
   "436392356df1591d": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run (the editor's delegation of 19 Nov 2026: decide more yourself)",
-   "decision": "deferred",
-   "reason": "the intake run's decision on the editor's delegation of 19 Nov 2026: apply as a descriptor/brief change in the weekly pass, after the paper is read at its own text (the ledger keeps «approved» for the editor's own word)",
-   "until": "weekly brief pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): descriptor: one sentence in Identity & lineage defining text - the family has a passive 10 mK SP4T RF multiplexer member, framed as the authors do (device-testing tool, not a wiring cure); no node rename proposed"
   },
   "44f9e3843c1540dc": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): dec_corr Physics: MKID herald of radiation events, 10–15 µs latency, 38 µs / 25 µs recovery, ≈1 event per minute [943]; the 18.4%/14.2% fraction left out (its meaning not confirmed at the source)"
   },
   "44fb39d886d2f3b9": {
    "file": "register-amendment-candidates.csv",
@@ -893,19 +920,17 @@
   },
   "48e0ea8bd1e3b3a8": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): same sentence as 0f2c7332de96109b (run citation [P][1018], [1019]); fermion-sampling and thermal-loss extensions not spelled out"
   },
   "4968b64f67ff0241": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ct_eo, Identity & lineage (before Attributes): a 4 K microring-modulator endpoint exists only as a model, for superconducting qubits: 0.0592 mW coefficient DACs + 0.196 mW local paths, 0.905 mW per channel in all; [S][1025]. Read at arXiv:2606.10114."
   },
   "498dbfa6e40b9793": {
    "file": "register-amendment-candidates.csv",
@@ -922,27 +947,31 @@
   },
   "4acf7082121216b7": {
    "file": "amendment-candidates.csv",
-   "date": "2026-12-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ro_s2c Physics & limits, end: conveyor pulses desensitise the rf sensors for hundreds of microseconds, readout 100-300 us after transport; read in the arXiv version, cited [P][@arxiv:2510.26860]."
   },
   "4b7819d7dd1e1997": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-28",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): not this technology: the Research Square page was not readable here; arXiv 2601.11879v4 (same group, same figures g2(0)=0.09+/-0.02 and 0.06+/-0.01, different title) reports optical coherence and single-photon emission only - no spin, so nothing for a spin-photon link brief"
+  },
+  "4cf8044ce0fc03e6": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ct_cryocmos Control/readout/I-O: conventional RX baseband = 50% of 4 K power per qubit; ADC-less design 1.71 -> 0.85 mW/qubit at matched fidelity, simulation on recorded shots [P]. The ro_disp half of the row is outside this slice"
   },
   "4e084fc4afb3ee99": {
    "file": "records-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a technology record: the weekly pass checks that the paper's device is this technology and how the number stands against the standing records"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): transmon t1q best = 6.8e-9 s added (no best stood; typical 25 ns kept): «fidelities above 99.98% at 6.8 ns pulse duration in both X and X/2 gates», one transmon, experiment."
   },
   "4efa5642f2547e54": {
    "file": "map-gaps-candidates.csv",
@@ -954,72 +983,60 @@
   },
   "4f933c1d1f65eac6": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): cx_bus Engineering state of the art, after the Tempo line: 276 of 276 pairs at 24 ions (2.84(8)e-3) against 10 pairs at 31 ions (10(1)e-3) [P][975]."
   },
   "50c04840c12ed0c7": {
    "file": "amendment-candidates.csv",
-   "date": "2026-10-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): already said: the first note paragraph of Evidence gives the instrument/1 K-stage result and the in-situ spectrometer reading, cited [P][890]."
   },
   "5249f0fb87e8a877": {
    "file": "register-amendment-candidates.csv",
-   "date": "2026-11-06",
+   "date": "2026-12-13",
    "by": "session",
    "decision": "deferred",
-   "until": "a register column for benchmarks (none; the figure is a ledger statement in data/changes/2026-11-06.json)",
-   "reason": "verified at https://www.aqt.eu/solutions («AQT successfully demonstrates a Quantum Volume of 128 on … PINE»); the register has no benchmark field",
-   "verified": {
-    "url": "https://www.aqt.eu/solutions",
-    "quote_found": true,
-    "checked": "2026-11-06"
-   }
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): aqt-ibex-q1: Quantum Volume 128 is not a QUOPS score or rate, and no record key holds quantum volume (the keys of 8 Dec are quops and quops_rate only). Missing: a quantum-volume record key. The figure stays in the machine's prose (demonstrated_algorithms: «QV 128») and in the ledger of 6 Nov.",
+   "until": "a record key for quantum volume"
   },
   "5303b8fee6d3343e": {
    "file": "amendment-candidates.csv",
-   "date": "2026-10-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): not this technology: distillation used inside a multi-party complexity protocol, not a factory result"
   },
   "53ec912f2cd68bc2": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run (the editor's delegation of 19 Nov 2026: decide more yourself)",
-   "decision": "deferred",
-   "reason": "the intake run's decision on the editor's delegation of 19 Nov 2026: apply as a descriptor/brief change in the weekly pass, after the paper is read at its own text (the ledger keeps «approved» for the editor's own word)",
-   "until": "weekly brief pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): descriptor: new paragraph in transmon Identity & lineage on the merged-element transmon (p_JJ 0.83-0.96 vs 0.07, 800-6,000 vs 20,000 um2, T1 131+/-20 us, Q 3.3e6); read at arXiv:2509.22593v2; node name unchanged, no graph proposal"
   },
   "54c571801383d82a": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): dec_mwpm Evidence: same bitstrings, d = 2,4,6: MWPM 0.116(2)pi, TN-ML 0.122(2)pi, TN-Bayesian 0.107(1)pi, asymptotic 0.1072128(2)pi [D][936]; the ML figure added because the paper says the overestimate is shared and due to even distances"
   },
   "55038fef83310993": {
    "file": "records-candidates.csv",
-   "date": "2026-12-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a technology record: the weekly pass checks that the paper's device is this technology and how the number stands against the standing records; the abstract's rounded twin (~100 ns) of row efd274ef9eab8263 (105 ns one-way, full text) — the weekly pass keeps one"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): the abstract's rounded twin («approximately 100 ns») of efd274ef9eab8263: the full-text 105 ns is kept."
   },
   "55a5d4018b52ad4a": {
    "file": "register-amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run (the editor's delegation of 19 Nov 2026: decide more yourself)",
-   "decision": "deferred",
-   "reason": "a measured two-qubit figure filed as a roadmap: waits for WP2",
-   "until": "WP2"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): infleqtion-sqale: a measured figure, not a roadmap: «a median two-qubit gate fidelity of 99.48% after post-selection for atom loss» (2024 two-logical-qubit run, blog of 24 Sep 2026). Loss-conditioned and no protocol: appended to the median prose cell with its condition; number cell stays empty; roadmap cell untouched; class note extended."
   },
   "561d24262411fbdc": {
    "file": "org-event-candidates.csv",
@@ -1033,6 +1050,13 @@
     "checked": "2026-11-06"
    },
    "reason": "an organisation event, recorded as a change-ledger statement"
+  },
+  "56c3e4a43f8058d2": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): attach: duplicate of e70b; cited by the same qd_spin paragraph"
   },
   "57f1a2570fe893b6": {
    "file": "map-gaps-candidates.csv",
@@ -1068,11 +1092,10 @@
   },
   "5b3a7d19c6bb162e": {
    "file": "amendment-candidates.csv",
-   "date": "2026-10-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ic_transducer Physics §: 10 nW vs 0.1 nW onset at 1,550 nm, ~100× with absorbing coating, powers low beside transducer needs [P][939]"
   },
   "5c13fee611b78707": {
    "file": "map-gaps-candidates.csv",
@@ -1095,27 +1118,24 @@
   },
   "5c8a28861dd91b54": {
    "file": "records-candidates.csv",
-   "date": "2026-10-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a technology record: the weekly pass checks that the paper's device is this technology and how the number stands against the standing records"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): defect t1q best = 1.8e-8 s added (no best stood; the typical nuclear-spin gate record kept): «The duration of a π pulse is 18 ns, corresponding to a Rabi frequency of approximately 2π × 28 MHz», electron spin of an SiV- centre in IonQ's ion-SiV link."
   },
   "5d4a5d1f89977f26": {
    "file": "amendment-candidates.csv",
-   "date": "2026-10-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): already said: the brief's closing paragraph carries the 2.7–3.4× / 41–66% junction-count figures with [P][897]"
   },
   "5d509890b37ef53e": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): code_magic, Evidence: T-by-T sampling - 2t = 30 amplitude evaluations at t = 15; one noiseless sample in ~1.5 s (escape d=7) to 10 s (d=19) on one CPU core vs ~11-500 s gate by gate [S][@arxiv:2611.06119]; written as noiseless sampling, not as verification"
   },
   "5d69f276296b7d9b": {
    "file": "register-amendment-candidates.csv",
@@ -1146,19 +1166,24 @@
   },
   "60290c84668e1ef8": {
    "file": "org-event-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "a source that shows it",
-   "reason": "the quote was not found at the source on 2026-11-19: the mission article does not mention a EUR 50M P4Q initiative; quixquantum.com/news not reachable from the run"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): found at the owner's page: press release of 4 Nov 2026 with the headline as quoted; written to changes.json as a statement (QuiX is an industrial user in the €50M P4Q pilot line; no amount for QuiX)."
   },
   "6152d14c68030cc4": {
    "file": "amendment-candidates.csv",
-   "date": "2026-10-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ic_atomcavity Engineering: 603-cavity array, finesse 114(17), cooperativity 10.2, 5.7 mm standoff, no atoms; atoms shown at 43 cavities"
+  },
+  "621cd4c3207ec8cc": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): attach: cited in transmon Physics & limits after the 10-25 ns bound: X and X/2 gates of 6.8 ns above 99.98%, leakage below 2e-5; read at arXiv:2511.22365"
   },
   "6271069e4b2f9ce2": {
    "file": "register-amendment-candidates.csv",
@@ -1169,19 +1194,17 @@
   },
   "6444330dda955f23": {
    "file": "amendment-candidates.csv",
-   "date": "2026-10-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): not this technology: a statement about classical simulability of binned statistics, already carried by g_lointer [P][889]; it says nothing about the detector"
   },
   "6445f4a53e907d3d": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run (the editor's delegation of 19 Nov 2026: decide more yourself)",
-   "decision": "deferred",
-   "reason": "the intake run's decision on the editor's delegation of 19 Nov 2026: apply as a descriptor/brief change in the weekly pass, after the paper is read at its own text (the ledger keeps «approved» for the editor's own word)",
-   "until": "weekly brief pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): fab_optics descriptor: Identity now says the assembly reaches inside optical resonators (603 cavities, finesse 114(17)); Physics gets the tolerances - 11 um asphere stability region, 300 nm / 10 um lens positioning, loss up several percent in two weeks without HEPA air [D][1044]; read at arXiv 2602.06587v2; node name left as is"
   },
   "655b00994c38acb4": {
    "file": "register-amendment-candidates.csv",
@@ -1198,19 +1221,17 @@
   },
   "657557fd7676f067": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): fab_sc Identity: one number-free scope sentence, Nb/Al-AlOx/Nb digital multilayer processes are out of scope [955]; paper itself not readable (IOP restricted), see doubts"
   },
   "65bac6ae53443cea": {
    "file": "amendment-candidates.csv",
-   "date": "2026-10-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): already said: ct_base Engineering already has the shared-barrier / plunger-only paragraph, 20 kHz to 80 MHz [P][898]"
   },
   "65ce45958f023201": {
    "file": "map-gaps-candidates.csv",
@@ -1234,11 +1255,10 @@
   },
   "69b7fd62c06dc54f": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run (the editor's delegation of 19 Nov 2026: decide more yourself)",
-   "decision": "deferred",
-   "reason": "the intake run's decision on the editor's delegation of 19 Nov 2026: apply as a descriptor/brief change in the weekly pass, after the paper is read at its own text (the ledger keeps «approved» for the editor's own word)",
-   "until": "weekly brief pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): already said: fab_pic Manufacturing already has the 780 nm Si3N4 150 mm MPW paragraph with Q0 9.5e6, 6.3 dB/m [P][886]"
   },
   "69ea284fdc11ceea": {
    "file": "amendment-candidates.csv",
@@ -1280,50 +1300,52 @@
    "decision": "rejected",
    "reason": "the register's note already weighs this value and keeps another: «120 programmable qubits (458 on-chip elements = 120 q + 218 couplers + 120 reset elements)»"
   },
+  "6c260d31fa441192": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): dec_rl Physics & limits: LQG + RPE regulation on 8 transmons for up to a week, median detuning 0.07 vs 4 vs 10 kHz, stated as a model-based alternative that does not use detection events and fails on TLS jumps [P]"
+  },
   "6c70dea97c0c0ef5": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): fab_pic Manufacturing, new paragraph after the 780 nm line: opened-cladding SiN microring bonded to a Rb vapour cell, C_N ~2 with ~20 atoms, Q_load 3e5, kappa_i/2pi 1 GHz, reversible Rb-induced loss; the paper does not itself call the window 'the Q-limiting step', so that claim is not made. APS page blocked, read as arXiv:2604.24509"
   },
   "6d84a831e946c037": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): code_surface Physics: coherent-error pseudo-thresholds 0.122(2)π (X) and 0.175(5)π (X+Z) vs ideal 0.107π / 0.155π [936]"
   },
   "706433f241532dd7": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ct_cryocmos Engineering: NV-centre register at 6 K, two-qubit 95(2)% lower bound, limits = 18 ns timing step vs 4 ns resonance, class-D driver emission, sample heating [P][968]; the digest's 99.93(5)% room-temperature comparison is NOT in this paper's text and was left out"
   },
   "708827bec36d0a55": {
    "file": "register-amendment-candidates.csv",
-   "date": "2026-10-12",
-   "by": "intake-run",
-   "decision": "deferred",
+   "date": "2026-12-13",
+   "by": "editor",
+   "decision": "rejected",
+   "reason": "the editor's word of 13 Dec 2026 (agrees with the recommendation): the source does not name Orion; the figures belong to Pasqal's redesigned cryogenic platform",
    "verified": {
     "url": "https://www.sec.gov/Archives/edgar/data/2119292/000121390026102831/ea030634601ex99-1.htm",
     "quote_found": true,
     "checked": "2026-10-12"
-   },
-   "reason": "the source does not name Orion: 1,024 defect-free atoms and the 40-fold lifetime come from a \"redesigned cryogenic platform\", while Orion is cryogenics-free — which machine carries the figure is the editor's call",
-   "until": "editor"
+   }
   },
   "709b2283fafb008a": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-24",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): not this technology: an AQFP neuron cell for neural-network circuits, no decoding shown or claimed; the link to a decoder slot is the digest's inference"
   },
   "70a8b5e2e12dbfcb": {
    "file": "org-event-candidates.csv",
@@ -1340,27 +1362,24 @@
   },
   "70cef94326ff85a8": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-30",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): transmon Evidence: single-frequency T1 medians spread 74% over 3 days vs 6% for the 2.7 GHz pooled Q, so a single-frequency T1 is a snapshot [P][1015]"
   },
   "727b95b05d21251a": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ro_erasure Physics: detection probability of a rarely populated leakage level can be set by analysis bounds [P][1041]"
   },
   "728cab23db268c84": {
    "file": "amendment-candidates.csv",
-   "date": "2026-10-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): already said: the brief's Evidence section has this result with [P][896]"
   },
   "73609bf0bcaafb44": {
    "file": "register-amendment-candidates.csv",
@@ -1378,11 +1397,10 @@
   },
   "73fc59b57e5dd247": {
    "file": "amendment-candidates.csv",
-   "date": "2026-10-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): already said: the Laplace-transform/reactivity paragraph is in the brief, cited [P][891]."
   },
   "75b06574155da1db": {
    "file": "machine-candidates.csv",
@@ -1393,19 +1411,31 @@
   },
   "75f5aa9a08fd238c": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-24",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): fab_scd Manufacturing: Nb ALE 5-7 A/cycle, 22.5 -> 18.5 nm, Tc 9.24 -> 9.01 K, rms 370 -> 190 pm, blanket films only, oxyfluoride layer [P][1016]; the digest's 'kinetic-inductance trimming of multilayer processes' is the authors' outlook, not written as a result"
   },
   "761888632c0061f4": {
    "file": "amendment-candidates.csv",
-   "date": "2026-10-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): not this technology: read at arXiv 2609.29736 (97% collection, bonded ZrO2 SIL confirmed), but it is a single-photon-source package, not the laser/vacuum/objective stack under ions and atoms; [P][887] is already cited in photon and ro_spd"
+  },
+  "773b52006d61a400": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): already cited: this PRL is the journal version of arXiv:2606.24869, the brief's [P][920] throughout; the record of work 920 should gain doi 10.1103/q8k6-mj9z (and the grade could then move P→D) — orchestrator's edit, not a new work"
+  },
+  "785f852315a3fe31": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): by the citation of note 053ebdb3c0a5f99f; the ic_spinphoton half of the row is outside this slice"
   },
   "78d62daba0d8673f": {
    "file": "org-event-candidates.csv",
@@ -1448,19 +1478,24 @@
   },
   "7a96dfb8312067c8": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run (the editor's delegation of 19 Nov 2026: decide more yourself)",
-   "decision": "deferred",
-   "reason": "the intake run's decision on the editor's delegation of 19 Nov 2026: apply as a descriptor/brief change in the weekly pass, after the paper is read at its own text (the ledger keeps «approved» for the editor's own word)",
-   "until": "weekly brief pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): descriptor: one sentence in Identity (common-clock ternary branch, AWG-emulated) + figures in Control § (99.940(3)% 1Q, 99.63(2)% CZ, 25 GSa/s AWG) [P][@arxiv:2611.22166]; no node rename needed"
+  },
+  "7b7a7c84688717cb": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): cited by the common-clock descriptor"
   },
   "7b9dad58cf3093aa": {
    "file": "map-gaps-candidates.csv",
-   "date": "2026-11-21",
-   "by": "intake-run",
-   "decision": "deferred",
-   "reason": "a binomial bosonic code station: question 3 of the decision sheet",
-   "until": "editor",
+   "date": "2026-12-13",
+   "by": "editor",
+   "decision": "rejected",
+   "reason": "the editor's word of 13 Dec 2026 («в остальном согласен с рекомендациями»): no binomial-code station; the paper's two notes go to the briefs of cavity and ro_reset",
    "verified": {
     "url": "https://www.nature.com/articles/s41567-026-03493-z",
     "quote_found": true,
@@ -1492,75 +1527,73 @@
   },
   "7f69fb0c81b2a7dd": {
    "file": "records-candidates.csv",
-   "date": "2026-12-04",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a technology record: the weekly pass checks that the paper's device is this technology and how the number stands against the standing records"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): transmon t2 3 us: a Ramsey T2* («Ramsey dephasing times of 2.0-3.0 μs»), not the key's echo/DD T2, and far below the standing 89 us."
   },
   "803ae8c11a9b346a": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): g_ryd Physics & limits, end of first paragraph: certified exposure window 2.9312 <= Omega_max*T_R < 2.9359 for a globally driven exact CZ, perfect blockade [S][1002]."
+  },
+  "80b9a707ac80a561": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): attach: cited by the new g_fusion paragraph; code_fusion is outside this slice"
   },
   "80f2923487f7d067": {
    "file": "amendment-candidates.csv",
-   "date": "2026-10-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ro_reset Control & I/O: 10⁶-circuit RB run limited primarily by a 200 µs passive reset"
   },
   "81b6cca6d5986122": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run (the editor's delegation of 19 Nov 2026: decide more yourself)",
-   "decision": "deferred",
-   "reason": "the intake run's decision on the editor's delegation of 19 Nov 2026: apply as a descriptor/brief change in the weekly pass, after the paper is read at its own text (the ledger keeps «approved» for the editor's own word)",
-   "until": "weekly brief pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): descriptor: ic_spinphoton Identity & lineage now covers the SiV-cavity memory as a reflective receiver of a converted 138Ba+ photon, 1.03(1) kHz at 87.9(7)% [P][@arxiv:2610.10705]; front-matter verdict and table left for the editor (see doubts)"
   },
   "8254d5bd76e906b0": {
    "file": "amendment-candidates.csv",
-   "date": "2026-10-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): already said: ct_pic_trap separates chip-generated light from free-space delivery [P][886]"
   },
   "84af3f921d5fde41": {
    "file": "records-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a technology record: the weekly pass checks that the paper's device is this technology and how the number stands against the standing records"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): qd_spin t1q best = 4.05e-9 s added (no best stood; typical 400 ns kept): «a π/2 gate fidelity of 99.56% with a 4.05 ns gate time», experiment on a GaAs triple-dot flopping-mode qubit; the text carries the fidelity and the material."
   },
   "84f416dcb01153fa": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): g_mwspin Engineering, new paragraph after the geometric-gate note: a.c. Stark crosstalk, exponent 1.91(5), sign follows detuning, N(N-1) pairwise calibrations"
   },
   "852a50e2f6551fcd": {
    "file": "records-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a technology record: the weekly pass checks that the paper's device is this technology and how the number stands against the standing records"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ion t1q 90 us: quote confirmed («The duration of an arbitrary 1-qubit rotation on one ion is T1q ∼ 90 μs», AQT LYNX, 40Ca+), but the carrier's t1q is null by design (the drive mechanism defines it; the numbers sit on g_ms and g_elec). LYNX's gate is a collective RF rotation plus an addressed 405 nm light-shift pulse, which neither gate node describes: see doubts."
   },
   "85926cf85028ddcb": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run (the editor's delegation of 19 Nov 2026: decide more yourself)",
-   "decision": "deferred",
-   "reason": "the intake run's decision on the editor's delegation of 19 Nov 2026: apply as a descriptor/brief change in the weekly pass, after the paper is read at its own text (the ledger keeps «approved» for the editor's own word)",
-   "until": "weekly brief pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ic_multidie Engineering, new closing paragraph: asymmetric indium (20 um bumps + spacers vs 200 nm pads), multi-angle compression, tilt 209->20 urad, rms gap 418->64 nm, T1 159 us, loss tangent <1e-7 per transition [P][1014]; no change to what the node is"
   },
   "8741e6e84de165da": {
    "file": "amendment-candidates.csv",
@@ -1571,32 +1604,37 @@
   },
   "87c5816c4b14bc8d": {
    "file": "map-gaps-candidates.csv",
-   "date": "2026-11-21",
-   "by": "intake-run",
+   "date": "2026-12-13",
+   "by": "editor",
    "decision": "deferred",
-   "reason": "autonomous QEC past break-even: question 2 of the decision sheet",
-   "until": "editor",
+   "reason": "the editor asks for further research on autonomous QEC by drives and dissipation past break-even before deciding on a station",
+   "until": "research (the editor's word of 13 Dec 2026: an important subject, research further)",
    "verified": {
     "url": "https://www.nature.com/articles/s41567-026-03528-5",
     "quote_found": true,
     "checked": "2026-11-21"
    }
   },
+  "87dda02e5248e6ab": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): source unreadable here; figure not confirmed (same paper as 0f562b2c208f8f25; nothing to cite it for without the 12-JJ / 55 GHz figures)"
+  },
   "87f45d7740ae5838": {
    "file": "records-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a technology record: the weekly pass checks that the paper's device is this technology and how the number stands against the standing records"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): transmon t1 159 us typical: quote confirmed («T1,avg = (159 ± 14) μs across six qubits»), but these are six isolated test qubits on a flip-chip sample; the standing typical is the operating mean of a 105-qubit processor (68 us) and the best is 1.68 ms. Different scope: does not replace either."
   },
   "880454dbc7c3e50a": {
    "file": "amendment-candidates.csv",
-   "date": "2026-10-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): already said: Evidence paragraph on APD breakdown flashes cites [P][887]"
   },
   "892c30dfa4621efc": {
    "file": "register-amendment-candidates.csv",
@@ -1638,11 +1676,10 @@
   },
   "8ab24e23f00cfeff": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): g_rydanalog Physics & limits, end of first paragraph: correlated avalanche loss in Rydberg-dressed arrays, rate proportional to N up to 70, parameter-free model, -22(2)% under a 45 K shield, array gaps stop it (~30 um, r_c 17.5(1) um) [P][926]."
   },
   "8ac9cd4b184c8b17": {
    "file": "org-event-candidates.csv",
@@ -1681,19 +1718,17 @@
   },
   "91d0acc96fd498a8": {
    "file": "amendment-candidates.csv",
-   "date": "2026-12-04",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): too minor: a device paper whose NbN co-fabrication is a methods/SI detail, not a process result; source (Nature Physics) not reachable in this pass"
   },
   "920325872fbc2bce": {
    "file": "amendment-candidates.csv",
-   "date": "2026-10-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): already said: qd_spin Engineering section already has the 6x6 paragraph with 34/36 formed, 30 coherent, five at a time [P][898]"
   },
   "9307ee0f29b8bb52": {
    "date": "2026-11-19",
@@ -1702,61 +1737,68 @@
    "decision": "landed",
    "reason": "the register's best_logical already records 30 entangled logical qubits from 80 physical qubits (Infleqtion, 24 Sep 2026); the 8-K of 16 Nov restates it"
   },
+  "941c639aaac64c17": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): already cited: the second paragraph of Physics & limits reports this result (60 us, 40 periods) as [P][899]; the HAL URL is the same work, no second record made."
+  },
+  "9443b5c2f148555f": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): attach applied by the citation of [1003] in the note of d8136b5a0e4761ee (ic_atomcavity)."
+  },
   "946b1e2a47faada1": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): squeezed Physics §: poly-time classical sampling of lossy GBS at any fixed transmission, thermal bath included [S][@arxiv:2611.08444]; the claim that recorded hardware loss figures sit inside the regime not written (asymptotic, Haar-average result)"
   },
   "94931939c4ee136b": {
    "file": "amendment-candidates.csv",
-   "date": "2026-10-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): not this technology: a complexity-theory fault model (circuit-to-Hamiltonian), not a property of algorithmic fault tolerance on hardware"
   },
   "967fdb7aeb3f9f9e": {
    "file": "amendment-candidates.csv",
-   "date": "2026-10-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): too minor: many-body magic dynamics, no figure a factory reader needs"
   },
   "969d5d69346394de": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run (the editor's delegation of 19 Nov 2026: decide more yourself)",
-   "decision": "deferred",
-   "reason": "the intake run's decision on the editor's delegation of 19 Nov 2026: apply as a descriptor/brief change in the weekly pass, after the paper is read at its own text (the ledger keeps «approved» for the editor's own word)",
-   "until": "weekly brief pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): cx_crossbar descriptor: Identity gains one sentence - shared-line control is wider than the row/column grid; one shared MW line drove five spins in parallel at 99.82(7)-99.977(8)% after N(N-1) pairwise AC-Stark calibrations [D][1033], evidence for a shared drive line, not for a crossbar. Node name, one_line and verdict not widened (see doubts)"
   },
   "98fe649f3350e3b2": {
    "file": "amendment-candidates.csv",
-   "date": "2026-10-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): already said: the brief's Physics & limits paragraph cites [P][890] with the same 44/GHz, 9%, 20 us-1 ms, 58% figures"
   },
   "9a04b2fa3fe2e553": {
    "file": "amendment-candidates.csv",
-   "date": "2026-10-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): already said: the second paragraph of Evidence states the multiplicity result and the SU(4) lifting, cited [P][895]."
   },
   "9a37592c2b782dec": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-28",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): fab_pic, new last paragraph of Manufacturing: emitter site set by conformal-CVD thickness (4.8 +/- 0.2 nm at 800 C), sidewall as implantation aperture (<5 nm), 900 C 1 h anneal; [P]. Read at arXiv:2601.11879, which carries another title."
   },
   "9b13671df43b94ab": {
    "file": "org-event-candidates.csv",
@@ -1773,11 +1815,10 @@
   },
   "9b2ecd0d65294686": {
    "file": "machine-candidates.csv",
-   "date": "2026-11-21",
-   "by": "intake-run",
-   "decision": "deferred",
-   "reason": "a new machine (Nighthawk r3): question 1 of the decision sheet",
-   "until": "editor",
+   "date": "2026-12-13",
+   "by": "editor",
+   "decision": "rejected",
+   "reason": "the editor's word of 13 Dec 2026 («в остальном согласен с рекомендациями»): a PLANNED machine needs the owner's dated source; IBM's roadmap gives none for Nighthawk r3 — a new row when one appears",
    "verified": {
     "url": "https://www.ibm.com/quantum/roadmap",
     "quote_found": true,
@@ -1799,11 +1840,17 @@
   },
   "9c5e4e62dbb57c05": {
    "file": "amendment-candidates.csv",
-   "date": "2026-10-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): already said: the 2.7–3.4× reduction and the measured cell are in Manufacturing [P][897]; the interface-to-logic ratio is too minor to add"
+  },
+  "9f005825f56a755c": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): not this technology: an ensemble EIT memory, not a cavity around tweezer atoms; the work is cited in enc_timebin"
   },
   "9f01d4a3ed1e7dd3": {
    "date": "2026-11-19",
@@ -1814,11 +1861,10 @@
   },
   "9f662f4164da9155": {
    "file": "amendment-candidates.csv",
-   "date": "2026-10-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): already said: qd_spin Evidence section already has the IRB 99.21% vs GST 97.48% idle paragraph [P][888]"
   },
   "9fa190b5608ce45c": {
    "file": "amendment-candidates.csv",
@@ -1827,13 +1873,19 @@
    "decision": "rejected",
    "reason": "not a decoder: a calibration/drift trigger — belongs to the characterisation question Q8 of the packet"
   },
+  "9fd9408123e5f390": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ro_disp, Physics: ancilla-transmon readout roughly doubles the dispersive shift; simulated time ~0.6x with a 55 ns gate at 0.0026 error [S][@arxiv:2611.34235] (theory only)"
+  },
   "9fd9ac454ef8a0b3": {
    "file": "records-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a technology record: the weekly pass checks that the paper's device is this technology and how the number stands against the standing records"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): transmon t2 294 us typical: quote confirmed («T2,echo,avg = (294 ± 42) μs», six isolated qubits); same reason as the T1 row: a test sample's average does not replace a processor's typical (89 us CPMG, Willow), and it is not a best."
   },
   "9fd9e2cc636b3fe3": {
    "file": "register-amendment-candidates.csv",
@@ -1844,11 +1896,10 @@
   },
   "a05beb1d8cf17b5a": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-24",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): already said / superseded: fab_pic already names facet coupling as a dominant budget term with 52 mdB and 0.085 dB per facet; a ~7 dB grating coupler adds no figure of merit. Paper not read (APS page blocked, search budget spent)"
   },
   "a0c03cd98969ad04": {
    "file": "amendment-candidates.csv",
@@ -1864,11 +1915,10 @@
   },
   "a23f22b0d578237e": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): g_anneal, Physics: stoquasticity does not certify classical tractability - classical-oracle separation MA vs StoqMA for sparse stoquastic ground-energy estimation [S][@arxiv:2611.08180]; stated as relativised"
   },
   "a29033ab3327f74d": {
    "file": "map-gaps-candidates.csv",
@@ -1879,35 +1929,31 @@
   },
   "a36e2ef5a6dcfc6c": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): qd_spin Engineering, new paragraph (2nd sentence): the 99.99% 1Q device is an e-beam lab array with 800 ppm 29Si, T2* 10.3 us, Hahn 60 us, so fidelity and coherence figures come from different devices"
   },
   "a39b01721ca01fe2": {
    "file": "amendment-candidates.csv",
-   "date": "2026-10-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): already said: Evidence paragraph cites [P][900] with both the 1.54e-4 vs 1.15e-5 figures and the ~1,000-instruction memory limit"
   },
   "a5feed9216b64e28": {
    "file": "amendment-candidates.csv",
-   "date": "2026-10-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): already said: g_mwspin Engineering already has the geometric EDSR paragraph [P][888] with +/-2.5 and +/-1.2 MHz and the 4-6x duration"
   },
   "a920cedb460495aa": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): not this technology / too minor for ct_rt: read at arXiv 2610.34485 (Table II, App. B confirm the budget), but the limit is the qubit's ~1 ms delay time, not the control stack; [P][1012] already serves fab_sc and transmon"
   },
   "ac4d6f7720a52442": {
    "file": "map-gaps-candidates.csv",
@@ -1918,19 +1964,17 @@
   },
   "adfd8ffd48f285f1": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-26",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ro_spd Evidence: pseudo-PNR with a p-mode Fourier interferometer, bias C(p,n) n!/p^n, uncorrected TVD plateau ~0.12, only the maximal-photon-number block [D]"
   },
   "aec4bab3ce99327b": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): code_surface Evidence: second-lived TLS return energy to the qubit, against the Markovian assumption between rounds"
   },
   "afb913a0f938a867": {
    "file": "map-gaps-candidates.csv",
@@ -1941,19 +1985,17 @@
   },
   "b0e7c60afe2b0d18": {
    "file": "amendment-candidates.csv",
-   "date": "2026-10-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): already said: ct_laser Engineering § states that the lock disciplines every comb line at once [P][886]"
   },
   "b204ed21f28b4756": {
    "file": "amendment-candidates.csv",
-   "date": "2026-12-04",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): too minor for this brief: the transmon brief is about the computing carrier and quotes no waveguide-QED or giant-atom T1; arXiv version located (2509.01579) but not read after the publisher page failed"
   },
   "b2e6a8a54afe57b6": {
    "file": "amendment-candidates.csv",
@@ -1964,11 +2006,10 @@
   },
   "b315ed40943f1ed3": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): g_tc Control/readout/I-O: three-level pulse train, 25 GSa/s, 40 ps slots, 2 GHz low-pass, 120 ns CZ (99.63 +/- 0.02)%, AWG standing in for SFQ [P][1006]; 'no measured fidelity penalty' not written - the paper measures no analog reference"
   },
   "b361095832d4f7e2": {
    "file": "org-event-candidates.csv",
@@ -1979,35 +2020,31 @@
   },
   "b43352e0c35fbcde": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-26",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): g_lointer Role in the stack: classical-shadow protocol, tomographically complete per photon-number sector, 1,100 settings on a 12-mode chip, 3-photon state [D]; read at arXiv:2510.07240v3"
   },
   "b47c574763a9f90a": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): transmon Evidence: dual-rail total leakage 0.0098-0.0108 per Clifford step is not the per-gate |2> leakage [P][@arxiv:2610.19304]; the l_g / l_e split is only in a figure and was not written"
   },
   "b6e050f8199f1d41": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run (the editor's delegation of 19 Nov 2026: decide more yourself)",
-   "decision": "deferred",
-   "reason": "the intake run's decision on the editor's delegation of 19 Nov 2026: apply as a descriptor/brief change in the weekly pass, after the paper is read at its own text (the ledger keeps «approved» for the editor's own word)",
-   "until": "weekly brief pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): g_ms descriptor: Identity & lineage now names the structured-light (TEM00/TEM10 transverse polarisation-gradient) light-shift variant [P][975]; SOTA paragraph gets ~210 us and 2.84(8)e-3 over 276 pairs; the 'not published: LYNX gate time and fidelity' sentence in Evidence is replaced. Node name already covers light-shift gates; no graph change."
   },
   "b780cf6cbc010765": {
    "file": "amendment-candidates.csv",
-   "date": "2026-10-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): already said: Physics & limits paragraph on linear statistics cites [P][889]"
   },
   "b846d33d383e2f5c": {
    "file": "register-amendment-candidates.csv",
@@ -2018,35 +2055,31 @@
   },
   "b8516d02b90ac7b5": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ct_rt, Control/I-O: OPX+ trigger-to-acquisition latency 10-15 us, 5 us pulse per 8 us cycle (FPGA buffering), 38 us T1 recovery constant [D][943]; read at arXiv 2512.18171v1; the digest's 'too slow to act' is not in the paper and was not written"
   },
   "b898ede6308c87ae": {
    "file": "amendment-candidates.csv",
-   "date": "2026-12-12",
-   "by": "editor",
-   "decision": "deferred",
-   "reason": "accepted by the run (rule c): arXiv:2612.15143 shows coherent bucket-brigade shuttling within and between two stacked Ge quantum wells; the descriptor of cx_shuttle is widened in the weekly brief pass, after the paper is read at its text",
-   "until": "weekly brief pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): cx_shuttle Identity: new paragraph - station covers bucket-brigade, incl. inter-layer transfer in a Ge double well (10 nm barrier; weak inter-layer coupling) [P][1036]"
   },
   "b8cdf299b6195afd": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ct_sfq Manufacturing §: double-active-layer Nb process, divider > 100 GHz, −65.3% estimated power vs SIMIT-Nb03, 6 kA/cm² [D][955]; only abstract-page figures used (136.8/108.4 GHz and per-tier margins not visible there)"
   },
   "b9490843e26269ca": {
    "file": "amendment-candidates.csv",
-   "date": "2026-10-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): already said: code_erasure already has the photonic-interface paragraph with the 50% bond-percolation ceiling, 49.40-50.60% fits and the linear fall in resource-state error [P][893]"
   },
   "ba330659a7ebbaa4": {
    "file": "amendment-candidates.csv",
@@ -2055,13 +2088,19 @@
    "decision": "rejected",
    "reason": "rule (c), descriptor rejected: arXiv:2611.14358 (preprint of APS 10.1103/3fwq-zn71, read 26 Nov 2026) confirms the figures (145/600 ns one fluxon per period; 68 ns packets; 16.9-27 ns quadrature pair at 40.85-65.41 GHz clocks) but every result is a multilevel simulation — no device was measured; the Atlas's descriptor of ct_sfq states demonstrated control, so a simulated regime split does not change what the station is. A theory pointer may go into the brief in the weekly pass."
   },
+  "ba3ce0e31ef847bc": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ro_spd Control/readout/I-O: 4 K CMOS-gate circuit, (13.9 +/- 0.3) ns latency, 12.8 mW, resolves 0/1/2+ [P]"
+  },
   "ba4e8e990f560461": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-30",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): fab_sc Evidence: median-Q repeatability 74% / 37% / 6% by sweep bandwidth over 3 days, 10–24% across four thermal cycles in 326 days"
   },
   "bc168e0c8165522d": {
    "file": "register-amendment-candidates.csv",
@@ -2078,19 +2117,17 @@
   },
   "bc27c568803e726b": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): g_ryd Control section, end: interspecies Cs 67S1/2 - Rb 68S1/2 blockade CZ, pair chosen by atom position under global pulses; simulated idle crosstalk <0.1% at 12 MHz [S][@arxiv:2611.12098]."
   },
   "bd2368257b3146ca": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-24",
-   "by": "intake-run",
-   "decision": "deferred",
-   "reason": "rule (c) of 19 Nov 2026: the split of enc_timebin is rejected (a split would make a new station, the editor's; the paper contrasts the two encodings in a paragraph, Sec. I and III of arXiv 2604.26791, and gives no device-level separation); the descriptor change is accepted as wording: path encoding over multicore fibre needs active inter-core phase stabilisation, time-bin rides one core - written in the weekly brief pass after the paper is read at its own text",
-   "until": "weekly brief pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): enc_timebin Physics: path encoding over two-core fibre needs active inter-path phase lock (85.7% at 80 km); time-bin called robust in fibre. No split"
   },
   "bdfbf7217571d859": {
    "file": "register-amendment-candidates.csv",
@@ -2099,21 +2136,26 @@
    "decision": "landed",
    "reason": "stale against the register: the register already carries the proposal (written by an earlier run); nothing to change"
   },
+  "be4e2471af636637": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): fab_mbe, Manufacturing, after the Eindhoven sentence: in-vacuum Al on InAs/(Ga,Fe)Sb by low-temperature MBE outside Microsoft (250 C, Al below -40 C, Ic 3.00 uA at 30 mK); [D]. Read at arXiv:2603.17101."
+  },
   "be5590f9fb6223c9": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run (the editor's delegation of 19 Nov 2026: decide more yourself)",
-   "decision": "deferred",
-   "reason": "the intake run's decision on the editor's delegation of 19 Nov 2026: apply as a descriptor/brief change in the weekly pass, after the paper is read at its own text (the ledger keeps «approved» for the editor's own word)",
-   "until": "weekly brief pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): g_ryd descriptor: Identity & lineage now names the single-photon ground-to-Rydberg-P alkali variant (Cs, 319 nm, pair perpendicular to the quantization axis) [P][925]; also a SOTA table row 2026-10 99.76(8)% raw and a clause in Physics & limits. Node name unchanged."
   },
   "bf890d9b8327ece6": {
    "file": "records-candidates.csv",
-   "date": "2026-10-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a technology record: the weekly pass checks that the paper's device is this technology and how the number stands against the standing records"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): fluxq t1 25 us: not this technology. The node is the analogue-annealing carrier («not a gate-model qubit»); the paper's self-shunted flux qubit is a gate-model qubit read out dispersively. Nor is it a best for flux qubits: the paper itself cites 55 us and 90 us for C-shunt devices. Quote confirmed («The lifetime of the SSFQ reached 13 – 25 μs»)."
   },
   "bfac8e25bdc8d91a": {
    "file": "org-event-candidates.csv",
@@ -2130,11 +2172,17 @@
   },
   "c069ec1cc94b6f57": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-24",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): source unreadable here; figure not confirmed (no arXiv version found; Scite refused: paid plan required)"
+  },
+  "c0e0a9ab9a91edfe": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ro_disp, Control/I-O: tunable inductive bridge pulsed open only during readout - 32 dB suppression of injected-noise dephasing, readout fidelity unchanged, three circulators still in line [P][@arxiv:2610.27137]"
   },
   "c14df6a694fc24f9": {
    "file": "register-amendment-candidates.csv",
@@ -2145,43 +2193,45 @@
   },
   "c19dc219541f29a6": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-21",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): fluxonium Physics & limits: SFQ control is limited by the low transition frequency and the charge/flux matrix-element asymmetry, not anharmonicity; 145 ns / 600 ns regular trains, 68 ns at 99.995% and 17-27 ns at 99.99% with packets, all simulated [S][1010]"
   },
   "c1b9193e17925c6f": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): alkali Physics: exposure floor Ω_max·T_R ≥ 2.9312 for a globally driven CZ, loss ≈ Γ·T_R, time-optimal pulse ≈2.957 [S]"
   },
   "c25eac85a3cabd06": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): alkali Physics: 322(3) s tweezer lifetime under continuous cooling in a cavity-coupled Rydberg array (the 1380 s comparison in the row was not written: not found at the source)"
   },
   "c2a7436f3f6b78ff": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): enc_dualrail Physics: leakage and seepage of |gg> vs |ee> per Clifford step, 68% intervals [P][1041]"
   },
   "c2a986ed3033681e": {
    "file": "amendment-candidates.csv",
-   "date": "2026-10-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): already said: the bosonic-register paragraph in Engineering state of the art, cited [D][884]."
+  },
+  "c302d3462257b0fa": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ct_sfq Control §: geometric leakage cancellation, X < 1e-4 in < 15 ns vs single-kick not reaching 1e-4 in 130 ns (simulation) [S][@arxiv:2611.41325]"
   },
   "c33893719bf9144f": {
    "file": "org-event-candidates.csv",
@@ -2211,67 +2261,87 @@
   },
   "c4bdc8214be938e3": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ion Physics §: LYNX T1 10(3) s, T2 0.35(10) s, 3.3(5) s with echo every 300 µs, as the scope of the one-hour clock-state record [P][975]"
   },
   "c595f29c2f9db8ff": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): squeezed Physics §: s = M result and the η·cosh(2r) < 1 condition for s < M [S][@arxiv:2611.01434]"
   },
   "c6be0a123a51ebda": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): too minor: certifies localizable magic of scrambling circuits in simulation, not a factory output"
   },
   "c86c30309f554fbc": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run (the editor's delegation of 19 Nov 2026: decide more yourself)",
-   "decision": "deferred",
-   "reason": "the intake run's decision on the editor's delegation of 19 Nov 2026: apply as a descriptor/brief change in the weekly pass, after the paper is read at its own text (the ledger keeps «approved» for the editor's own word)",
-   "until": "weekly brief pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): enc_omg descriptor: Identity & lineage now says the metastable manifold can hold a whole code (four Zeeman sublevels of 3D5/2 in 40Ca+, ground manifold as auxiliary levels), with the lifetimes under injected and ambient noise [D][1017]. Node name unchanged."
+  },
+  "c965f2c8667ed84d": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): source unreadable here; figure not confirmed (IOP 10.1088/1361-6668/aeb769: no arXiv version found, Scite refused)"
   },
   "ca189b5d90f1ed06": {
    "file": "amendment-candidates.csv",
-   "date": "2026-10-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): photon Physics & limits, new paragraph: DBT molecule, 99.5(12.5) Mcps into NA 0.77 at 97(2)% collection, ~91% per pulse, 91.2% indistinguishability on the ZPL only [P][887]; the remark about a missing record key is register business, not brief text"
   },
   "caec0bcd86947999": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-21",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): cavity Physics §: autonomous QEC, binomial code 2,031±65 µs vs Fock {0,1} 1,726±34 µs, ×1.18 — cited at the arXiv version read, [P][@arxiv:2509.26042]; the modelled 7.63%/152.8 µs budget not written (SM not read)"
   },
   "cbfe49ce76b64440": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ro_cavity Engineering: ensemble-level dispersive atom-number probe in a cavity-coupled Rydberg array, no site-resolved/single-shot readout; no shift/linewidth figures written (see doubts)"
+  },
+  "ccaeaa8c1cb96b47": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): cited by the note above (arXiv 2604.26791)"
+  },
+  "cdd670d9eca9383a": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): cx_aod Physics & limits, new paragraph after the acousto-optic-lens sentence: axial transport shown with an SLM, 98.5% echo retention over 30 um, 99.8% block permutation survival, 78 ms; ct_laser is outside this slice"
   },
   "cde93cc3651b04d9": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): transmon Physics & limits, long-lived-TLS paragraph: three TLS at kHz coupling, two with intrinsic lifetime above one second, on Ta transmons with T1 near 100 us [P][1005]"
+  },
+  "cdfe0ef13a372dcc": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): by the citation of note db679af7d815858f"
   },
   "cef0513ef9260fe4": {
    "file": "register-amendment-candidates.csv",
@@ -2301,11 +2371,10 @@
   },
   "cf88dacbea79f788": {
    "file": "amendment-candidates.csv",
-   "date": "2026-10-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ct_rt, Control/I-O: FPGA randomisation - per-qubit 48-bit LFSR, 24x3 angle table, 1e6 circuits in a few minutes, 200 us passive reset, circuits rebuilt from seeds [P][1020]"
   },
   "d039d36b83d8c220": {
    "file": "map-gaps-candidates.csv",
@@ -2316,11 +2385,10 @@
   },
   "d055bb7730b35572": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): photon Evidence, same new paragraph: fixed per-layer transmissivity at log depth gives polynomial-time simulation under polynomial flatness [S][1018]"
   },
   "d07f428dbb431010": {
    "file": "register-amendment-candidates.csv",
@@ -2335,6 +2403,13 @@
    },
    "reason": "a register figure with the owner's own words"
   },
+  "d119166bcd5118d1": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): fluxonium, end of Physics & limits: branch-analysis scan of ~2e6 parameter sets, light fluxoniums (EJ/EL 3-10) less prone to measurement-induced state transitions, three mechanisms; [S]. Read at arXiv:2604.08515. The ro_disp half of the row's 'why' is outside this slice."
+  },
   "d1eac39ae9670a31": {
    "file": "map-gaps-candidates.csv",
    "date": "2026-11-21",
@@ -2344,19 +2419,17 @@
   },
   "d24bed02105f735e": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): too minor: magic of Grover states vs Toffoli count; no factory figure"
   },
   "d2a6c1bbd39dc33d": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ct_rt, Control/I-O: five Si spin qubits through one shared impedance-matched MW line, 99.82(7)-99.977(8)% per pi/2 gate at 250 ns, ~ten qubits argued [D][1033]; read at arXiv 2507.11918v2"
   },
   "d4aff00f907edc7d": {
    "file": "map-gaps-candidates.csv",
@@ -2368,19 +2441,17 @@
   },
   "d5eaf6e4c8de844f": {
    "file": "machine-candidates.csv",
-   "date": "2026-11-23",
-   "by": "intake-run",
-   "decision": "deferred",
-   "reason": "a new machine (Shunkai, Infleqtion, Japan, DEPLOYED per the owner): the editor's tier; question 1 of the decision sheets of 22 and 23 Nov 2026; the register holds no such machine under another id",
-   "until": "editor"
+   "date": "2026-12-13",
+   "by": "editor",
+   "decision": "approved",
+   "reason": "the editor's word of 13 Dec 2026: «в остальном согласен с рекомендациями» — a new machine, Infleqtion Shunkai (Japan), DEPLOYED per the owner"
   },
   "d756eafd5cb6c9bf": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ct_fluxdac, end of Physics & limits: the 10 mK cryo-CMOS multiplexer routes flux bias without added flux noise (white term 15 nPhi0/sqrtHz) but 0.23 mA through ~5.3 ohm gives 0.28 uW, up to 5 mK and ~30% off T1; [D][1024]. Read at arXiv:2603.16608. sqrt(A) left out (digit lost in the text extraction)."
   },
   "d760551531365df7": {
    "file": "map-gaps-candidates.csv",
@@ -2391,43 +2462,38 @@
   },
   "d8136b5a0e4761ee": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run (the editor's delegation of 19 Nov 2026: decide more yourself)",
-   "decision": "deferred",
-   "reason": "the intake run's decision on the editor's delegation of 19 Nov 2026: apply as a descriptor/brief change in the weekly pass, after the paper is read at its own text (the ledger keeps «approved» for the editor's own word)",
-   "until": "weekly brief pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ic_atomcavity, Identity & lineage (before Attributes) and a new state-of-the-art table row: cavities differ by Rydberg compatibility; near-concentric cavity, up to 48 traps, C = 9.6(4) in the paper's 4g^2/kappa*Gamma convention, ~100 kHz Rydberg shift up to 125 V; [D][1003]. The digest's comparison 'C ~ 90-125 for fibre cavities' is not in the paper and was not written. Map node name unchanged."
   },
   "da32845c7f7af98b": {
    "file": "org-event-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "a source that shows it",
-   "reason": "the quote was not found at the source on 2026-11-19: the sentence is on the page but undated; the TGFS investment appears to date from Nov 2025 (mergerlinks 2025-11-05), so the digest's date 16 Nov 2026 is the day the page was read, not the event"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): found at the owner's page: saxonq.com/news/tgfs-invests-in-saxon-q/, a press release dated November 2025; written to changes.json as a statement dated 2025-11 (the digest's 16 Nov 2026 was the reading day)."
   },
   "da9c134def1fda67": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): qd_spin Engineering, new paragraph (1st sentence): >99.99% alone at 83-125 ns, four of five >99.9% with five driven at once at 250/500 ns, loss attributed to microwave-induced decoherence; the 120 mK condition left out (not found in the text read)"
   },
   "db679af7d815858f": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ct_cryocmos Physics & limits (heat-budget paragraph): 3.021 of 3.448 mW in three 2 GHz DACs, 0.0592 mW coefficient DAC, 0.905 mW/channel at N=1000, marked as post-layout simulation [S]; read at arXiv:2606.10114v3"
   },
   "dc46889d445875aa": {
    "file": "records-candidates.csv",
-   "date": "2026-10-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a technology record: the weekly pass checks that the paper's device is this technology and how the number stands against the standing records"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): g_exch err_2q_parallel: the standing null («no simultaneous or full-width spin-qubit measurement exists») replaced by 3.2e-4, typical: «Fitting its decay yields an effective system-level error of ϵF = 3.2×10−4 per exchange» (HRL, 48 spins, mirror RB). The note says it is per exchange pulse, not per encoded two-qubit gate (37-pulse CNOT ~1% by the paper's own estimate)."
   },
   "ddf0db978a77352f": {
    "file": "map-gaps-candidates.csv",
@@ -2445,11 +2511,17 @@
   },
   "de514faa09408b9c": {
    "file": "register-amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "WP2",
-   "reason": "two-qubit error waits for WP2 (protocol, scope and conditioning per figure; review R1-1)"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): rigetti-cepheus-1-108q: 99.6% (80-qubit sublattice) and 99.7% (50-qubit sublattice) are medians over chosen sublattices, not best pairs: written into the median prose cell with that condition; err_2q_best stays empty."
+  },
+  "de87a548a00a5a67": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): cited by the note above (arXiv 2602.06587)"
   },
   "e07ea162f2e13a76": {
    "file": "map-gaps-candidates.csv",
@@ -2460,19 +2532,17 @@
   },
   "e08a2fca1a577481": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ct_laser Physics §: single-photon 319 nm drive, 270 mW, 25 µm waist, 2π×4.3 MHz, 0.46 MHz light shift (~40× smaller), frequency noise 1.9e-4 [P][925]"
   },
   "e0e4fe41f052a824": {
    "file": "amendment-candidates.csv",
-   "date": "2026-12-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): qd_spin Engineering, new paragraph: bilayer Ge double quantum well, 98.99-99.72% native 1Q at four sites, no layer dependence, g_z 6.82-6.88 upper vs 10.55-10.59 lower"
   },
   "e136a38ab881c6a1": {
    "file": "amendment-candidates.csv",
@@ -2480,6 +2550,13 @@
    "by": "intake-run",
    "decision": "rejected",
    "reason": "rule (c): ic_atomcavity is cavity QED at a single emitter; Welinq's QDrive (arXiv 2609.26889) is a free-space cold-atom ensemble memory driven by EIT with no cavity — a different device, not a widening; proposed on 22 Nov with no objection from the editor"
+  },
+  "e1ce1286a808b2ef": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): attach: ct_rt Control, readout & I/O burden, end: one line per qubit for drive and flux (M = 62.6 pH, 33 uA per flux quantum, 66 dB at 5 GHz, 1Q error 6.0(4)e-4) [P][@arxiv:2612.13470]."
   },
   "e2a9868f9cf38138": {
    "file": "register-amendment-candidates.csv",
@@ -2493,37 +2570,47 @@
     "checked": "2026-11-21"
    }
   },
+  "e4fae79d18f699b6": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): code_qldpc, end of Control, readout & I/O burden: on neutral atoms the round is 11.7 ms (82% transport); ECC-256 baseline 51.84 y / ~63,300 qubits, the 180 d / ~101,900 headline rests on assumed levers; [S]. Read at arXiv:2612.07454."
+  },
   "e5be3e317b0cbe95": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): code_fusion Physics & limits: 9/32 vs 1/8, 6-ring 1,520 -> ~1,140, 4-star 256 -> ~100 3-GHZ states, distinguishability 7.36% vs 4% with half the emitters, theory [S][@arxiv:2610.41524]; the {3,2} ring and the missing loss figure were left out"
   },
   "e5c520bd04fe6fff": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): fab_sc, Manufacturing: sub-nm second Al layer + second oxidation (130 mbar, 20 min) tunes J_c 0.48-7.7 A/cm2 (2 A/cm2 at 0.1 nm), barriers 2.7-3.1 nm, sigma_R 4.1% = sigma_A 4.1%, sigma_f 0.98% [D][1039]; read at arXiv 2509.22593v2"
+  },
+  "e70b4650170ea20e": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): attach: cited by the new qd_spin paragraph (and in g_mwspin); cx_crossbar is outside this slice"
   },
   "e7f6d2c31ea91490": {
    "file": "register-amendment-candidates.csv",
-   "date": "2026-10-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "WP2",
-   "reason": "two-qubit error waits for WP2 (protocol, scope and conditioning per figure; review R1-1)"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): iqm-garnet-20: «a median two-qubit (CZ) gate fidelity of 99.51% across 30 qubit pairs» is on IQM's QPU page for Crystal 20 (= Garnet in the register); protocol not named -> P-sur: prose cell 4.9e-3 with its condition, number cell empty; new class row."
   },
   "e8fe882669642ef7": {
    "file": "amendment-candidates.csv",
-   "date": "2026-12-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ro_s2c Physics & limits, end: vertical Pauli spin blockade in a Ge double well, parity mode, no SPAM fidelity, Rabi contrast 0.850(22) at (1,1) falling to 0.39(4) at (5,1) [P][1036]."
   },
   "eb7aff4da64d362c": {
    "file": "register-amendment-candidates.csv",
@@ -2534,27 +2621,31 @@
   },
   "ec6db02341b64f54": {
    "file": "map-gaps-candidates.csv",
-   "date": "2026-12-02",
-   "by": "intake-run",
-   "decision": "deferred",
-   "reason": "a real candidate for a new L2 encoding (spin-cat logical qubit in one trapped ion, arXiv 2611.40935: logical entangling gate between ions, 1.9e-5 conditional infidelity): question 1 of «Atlas intake 2026-12-02 — решения»",
-   "until": "editor"
+   "date": "2026-12-13",
+   "by": "editor",
+   "decision": "approved",
+   "reason": "the editor's word of 13 Dec 2026: «в остальном согласен с рекомендациями» — a new L2 encoding, the spin-cat logical qubit in one trapped ion"
   },
   "eccf8ca04566a660": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): too minor / not this technology: a microwave waveguide-QED cell with no switching demonstrated, in a brief on photonic switching; the publisher page could not be fetched and the likely preprint (arXiv:2511.17250, different title) did not show the -10/-5/-6 dB sentence in the pages read"
+  },
+  "ee21a597c2bb9428": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): fab_cmos Engineering §: Intel 300 mm devices at 99.99%-level π/2 fidelity, power spread ±0.81 vs ±2.31 dB, echo 200 vs 70 µs, +7.7 dB drive power [P][@arxiv:2610.41890]"
   },
   "eeaa36ddd1b0bbcf": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-23",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): photon Physics & limits, new paragraph: cold-Rb memory rewrites waveforms, 0.018-26 MHz from 5.4 MHz, overlap 9% -> 79.7/82.3%, eta 86-87%, measured with weak coherent pulses; HAL page blocked, read as arXiv:2609.26889"
   },
   "eedc603454013a58": {
    "file": "map-gaps-candidates.csv",
@@ -2565,11 +2656,10 @@
   },
   "efd274ef9eab8263": {
    "file": "records-candidates.csv",
-   "date": "2026-12-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a technology record: the weekly pass checks that the paper's device is this technology and how the number stands against the standing records"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): cx_shuttle t_move_layer best: 6.7e-7 s (derived, per 1.2-um round trip) replaced by 1.05e-7 s: «to 105 ns for a one-way shuttle between D3 and D4» (Ge holes, registers «separated by more than 1 μm»). The note says one-way and names the replaced value."
   },
   "efd707d869d83714": {
    "file": "map-gaps-candidates.csv",
@@ -2581,11 +2671,10 @@
   },
   "f12744481a319163": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): new paragraph in transmon Physics & limits: T1/T2E excursions of minutes to hours from single strongly coupled TLS; 45.5% of a 72 h trace below the 99.999% threshold for a 20 ns pi/2 pulse [P][1012]"
   },
   "f1e5049c7842e1eb": {
    "file": "map-gaps-candidates.csv",
@@ -2596,19 +2685,24 @@
   },
   "f35af4b9bb5ed5bb": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): not this technology and not supported as stated: the device (read as arXiv:2511.17250) is a waveguide-QED router cell, not a qubit-qubit coupler, and its -20 dB isolation is 'close to the designed one', not a measured floor"
+  },
+  "f377f2510303eab4": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): attach: cited by the note above, [S][1002] in g_ryd."
   },
   "f37aef9fa88db09a": {
    "file": "records-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a technology record: the weekly pass checks that the paper's device is this technology and how the number stands against the standing records"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): qd_spin t1q 83 ns: device is this technology (five-qubit 28Si/SiGe array, EDSR) and the quote stands («The gate times of the primitive gates for the five qubits are 125 ns, 83 ns, 83 ns, 83 ns and 125 ns»), but it is not the best gate time (4.05 ns, row 84af3f…) and the typical 400 ns stands (the paper's own five-qubit simultaneous run uses 250 and 500 ns X gates). Kept in the note of the new best record as the fastest gate at 99.99% fidelity, not as a record of its own."
   },
   "f4784959a9e54dbe": {
    "file": "amendment-candidates.csv",
@@ -2619,19 +2713,17 @@
   },
   "f5b98a8982e00943": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): fab_sc Physics: Ta-on-sapphire transmons host kHz-coupled TLS with intrinsic lifetimes above one second"
   },
   "f5e57dc7b712904c": {
-   "date": "2026-11-19",
-   "by": "intake-run",
    "file": "register-amendment-candidates.csv",
-   "decision": "deferred",
-   "until": "a register column for benchmarks",
-   "reason": "the register has no benchmark column (as for 5249f0fb… on 6 Nov); the figure is a ledger statement in data/changes/2026-11-19.json"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): iqm-emerald-54: «entangled all 54 qubits» carries no number, protocol or fidelity at the source (Form 6-K, CEO review), so there is nothing to file under any record key; the statement is already in the ledger of 19 Nov 2026."
   },
   "f6e9197ba5c19f99": {
    "file": "register-amendment-candidates.csv",
@@ -2642,19 +2734,17 @@
   },
   "f72d5e66a2f6eb58": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ic_cryolink Engineering: 10 km fibre link is classical control; Bell state made inside the receiving refrigerator [P][986]"
   },
   "f771eb36f9d2afaa": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): fab_diamond Manufacturing, end: on-diamond gold drive coils (200 nm; 30 um and 7 um wide), 1.15 nH against 3.6 pF near 2.5 GHz, co-designed with the controller's matching network [P][968]."
   },
   "f78fb6ddcdad9845": {
    "file": "org-event-candidates.csv",
@@ -2671,19 +2761,24 @@
   },
   "f7d1e066a5c06cc6": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run (the editor's delegation of 19 Nov 2026: decide more yourself)",
-   "decision": "deferred",
-   "reason": "the intake run's decision on the editor's delegation of 19 Nov 2026: apply as a descriptor/brief change in the weekly pass, after the paper is read at its own text (the ledger keeps «approved» for the editor's own word)",
-   "until": "weekly brief pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): cx_shuttle Identity: same paragraph defines bucket-brigade as part of the station [P][898]; name change proposed in graph"
+  },
+  "f88d739e30906841": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): attach applied by the same sentence in fab_sc Manufacturing"
   },
   "f937c5351fd5e971": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-21",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): too minor for this brief: a depth bound on state preparation for codes with transversal gates, not on correlated decoding; paper not read (no arXiv id)"
   },
   "f95978dce4a07689": {
    "file": "org-event-candidates.csv",
@@ -2714,67 +2809,73 @@
   },
   "fa962f2ac9be51a5": {
    "file": "amendment-candidates.csv",
-   "date": "2026-10-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): already said: the last paragraph of Outlook states this proposal and its U-dagger requirement, cited [P][892]."
   },
   "fac5e358380af4a2": {
    "file": "register-amendment-candidates.csv",
-   "date": "2026-10-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "WP2",
-   "reason": "two-qubit error waits for WP2 (protocol, scope and conditioning per figure; review R1-1)"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): iqm-emerald-54: err_2q_best prose = 1.5e-3 («maximum two-qubit gate fidelity up to 99.85%», IQM Resonance page, Crystal 54; protocol not named); class note extended. The cell was empty: the 7e-4 test-chip figure already sits in the median cell's text."
   },
   "fb375563148e27bb": {
    "file": "records-candidates.csv",
-   "date": "2026-12-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a technology record: the weekly pass checks that the paper's device is this technology and how the number stands against the standing records"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ro_fluor t_reset best: 2e-5 s (137Ba+ optical pumping) replaced by 1e-5 s: «prepares the ion in one of the two qubit states with an infidelity of (7 +7 −3) × 10−6 in 10 μs» (133Ba+, optical pumping, same definition). The ion paths' derived round moves from 9.66 to 9.65 ms."
+  },
+  "fc1b5673b89e56af": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ct_cryocmos Manufacturing: model-based 4 K recharacterisation of 22 nm FD-SOI cell library, 38.6x/33.0x zero-bias delay, ALU 1.3 -> 132.9 MHz, no cryogenic silicon yet [P]"
+  },
+  "fc5348addcc05cdb": {
+   "file": "works-candidates.csv",
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): src_resource Engineering: QD-spin deterministic source, spin–photon GHZ to N=4 at 90.03(4)/77.1(3)/66.5(9)%"
   },
   "fd16cba6514f2d7c": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-19",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ic_transducer Control §: 1.5e-7-efficiency Brillouin transducer as a classical 10 km control link, −39.4 dB, 95.36(13)% 1Q, Bell 80.6±13.1% [P][986]"
   },
   "fd259778df7006c9": {
    "file": "amendment-candidates.csv",
-   "date": "2026-12-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): cx_shuttle Engineering: shared-control conveyor link between two Ge registers, 1.43 um in ~100 ns, recovery pulse, N*=15.08, Bell 61.1-67.1%; one-way vs round-trip caveat"
   },
   "fe54351ab31b0023": {
    "file": "amendment-candidates.csv",
-   "date": "2026-10-12",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): too minor for this brief: a simulated d=3 Bell-measurement primitive inside a fidelity-estimation protocol, not a surface-code result"
   },
   "ff2289550f0c0c25": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "applied",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): ic_spinphoton Physics & limits: four-photon GHZ measurement (9/32) distributes GHZ among four spin-photon interfaces with 1.7x fewer attempts, theory [S][@arxiv:2610.41524]"
   },
   "ff99be00a05b1f11": {
    "file": "amendment-candidates.csv",
-   "date": "2026-11-06",
-   "by": "intake-run",
-   "decision": "deferred",
-   "until": "weekly brief pass",
-   "reason": "a note for the technology's brief (three languages), in the weekly pass"
+   "date": "2026-12-13",
+   "by": "session",
+   "decision": "rejected",
+   "reason": "brief pass of 13 Dec 2026 (the editor's word «пусть фабл пройдётся по брифам…»): too minor: the brief quotes no design fidelity for cavity-mediated gates, so a caveat on them has nothing to attach to; paper not read"
   }
  },
  "runs": [

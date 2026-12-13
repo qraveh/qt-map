@@ -6,7 +6,7 @@ status: emerging
 since: 2020
 one_line: "Superconducting waveguide held below 50 mK along its whole length, carrying itinerant 5–7 GHz photons or squeezed states between two independently cooled dilution refrigerators."
 verdict: "Two groups hold the headlines: ETH Zürich for photon transfer and Bell tests — 30 m, Bell fidelity 80.4% at 12.5 kHz, loophole-free — and TU Munich with VTT for squeezed states over 6.6 m. Loss sits in the demountable joints, not the waveguide, and no architecture puts this on a fault-tolerance critical path."
-updated: 2026-09-30
+updated: 2026-12-13
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -27,6 +27,8 @@ Second, thermal occupation. At 5.6 GHz a photon is worth 0.27 K, so a 50 mK chan
 | 2026-04 | 30 m modular assembly, 26 modules, 6.5 d cooldown, 0.55–0.65 dB transfer loss | ETH Zürich | [D][773] |
 
 Interface loss dominates, ~20× the waveguide's own contribution [D][773]; no chained (≥3-fridge) link, no link run during gate execution, and no independent 30 m replication as of 2026-09-04.
+
+The 10 km fibre link between refrigerators reported in November 2026 is a classical link and adds nothing to this family's quantum records: it carries control waveforms and their phase reference as light, and the Bell state made with it, between a transmon and a cavity at 80.6 ± 13.1%, was prepared wholly inside the receiving refrigerator [P][986]. State transfer and entanglement between refrigerators remain with the cold waveguide links, at 5–30 m [D][772], [305].
 
 ## Manufacturing, materials & supply chain
 Every link is bespoke. The ETH 30 m assembly is 26 modules plus two nodes and a central cooling unit, holding the 4 K stage under 6 K across the span; the 6.5-day cooldown, not fidelity, is what makes iteration slow, and simulation puts one cooling unit per ~15 m out to 120 m [D][773][S][773]. Base cryostats come from a concentrated market: Bluefors closed its Cryomech acquisition (pulse-tube and Gifford-McMahon cryocoolers) on 2023-03-28, giving ~600 staff and revenue above EUR 160 M [C][524]; ULVAC is a Japanese third source built with IBM input [C][525][G:ULVAC-IBM-REFRIG-2025]. Export exposure is inherited: ECCN 3A904 (BIS, 2024-09-06) covers refrigerators sustaining ≥600 µW at 0.1 K for 48 h; no ECCN names a link [G][301][G:BIS-QUANTUM-2024].
@@ -76,3 +78,4 @@ Falsifiable (12–24 months): confirm if any group publishes a three-cryostat ch
 [773] J. D. Schär *et al.*, “A Modular Cryogenic Link for Microwave Quantum Communication Over Distances of Tens of Meters,” [arXiv:2604.15971](https://arxiv.org/abs/2604.15971), Apr. 2026. [D]
 [774] W. K. Yam *et al.*, “Cryogenic microwave link for quantum local area networks,” *npj Quantum Inf.*, vol. 11, no. 1, Art. no. 87, May 2025, doi: [10.1038/s41534-025-01046-5](https://doi.org/10.1038/s41534-025-01046-5). [D]
 [775] T. A. Aditto, J. S. Ifty, and K. Zahin, “Toward Scalable Heterogeneous Quantum Networks: Microwave-Optical Transduction Across Platforms,” [arXiv:2605.26976](https://arxiv.org/abs/2605.26976), May 2026. [P]
+[986] C. Ma *et al.*, “Universal two-qubit control across dilution refrigerators via a 10-km coherent optical link,” [arXiv:2611.12481](https://arxiv.org/abs/2611.12481), Nov. 2026. [P]

@@ -6,7 +6,7 @@ status: demonstrated
 since: 2025
 one_line: Декодеры, которые принимают оповещения (heralding) о потере атома как локализованные стирания (erasure) и декодируют сразу по трансверсальным слоям вентилей, а не раунд за раундом.
 verdict: Реально на одном наборе данных (1.73(13)× против декодера, слепого к потерям, 448 атомов, четыре раунда); не подтверждено ни при дозагрузке, ни на глубине, ни во второй лаборатории.
-updated: 2026-09-03
+updated: 2026-12-13
 ---
 
 Λ = коэффициент подавления ошибки на шаг кодового расстояния; QBI = DARPA Quantum Benchmarking Initiative (стадия A — концепция → B — план НИОКР → C — государственная верификация и валидация); G1–G7 = классы целей настоящего отчёта (см. «Участники и экономика»).
@@ -16,7 +16,7 @@ updated: 2026-09-03
 f = потери + стирание; a/c/d/e/g = отсутствуют — классические вычисления, ни производства, ни размещения [запись графа].
 
 ## Физика и пределы
-Активом здесь является само оповещение: >80% утечки (leakage) в ридберговских массивах приходится на потерю атома, и регистрация флуоресценции её находит [4]. Локализованное стирание стоит декодеру только паулевского фрейма, но не позиции — именно поэтому преобразование в стирания поднимает пороги схемного уровня в 3–4× при неизменной физике вентиля [8]. Платой служит расстояние: каждая суперпроверка есть произведение двух стабилизаторов, так что всякая вакансия локально прореживает код. Коррелированное декодирование платит иначе: трансверсальные CNOT переносят ошибки между блоками, поэтому граф растёт с глубиной схемы, а не с d. Нижнюю границу не сдвигает ничто — остаток без оповещения остаётся нетронутым: утечка по m_F составляет 0.008(1)% на атом на вентиль против 0.087(5)% потери атома [G:HARVARD-CZ-2026-04].
+Активом здесь является само оповещение: >80% утечки (leakage) в ридберговских массивах приходится на потерю атома, и регистрация флуоресценции её находит [4]. Локализованное стирание стоит декодеру только паулевского фрейма, но не позиции — именно поэтому преобразование в стирания поднимает пороги схемного уровня в 3–4× при неизменной физике вентиля [8]. Платой служит расстояние: каждая суперпроверка есть произведение двух стабилизаторов, так что всякая вакансия локально прореживает код. Коррелированное декодирование платит иначе: трансверсальные CNOT переносят ошибки между блоками, поэтому граф растёт с глубиной схемы, а не с d. Нижнюю границу не сдвигает ничто — остаток без оповещения остаётся нетронутым: утечка по m_F составляет 0.008(1)% на атом на вентиль против 0.087(5)% потери атома [G:HARVARD-CZ-2026-04]. Оповещение теперь есть и для другого класса коррелированных ошибок, на сверхпроводниковых чипах: детекторы на кинетической индуктивности над чипом кубитов и под ним отмечают радиационные события с задержкой 10–15 µs, после чего T1 восстанавливается с постоянной 1/e 38 µs, а T2 — 25 µs, примерно при одном событии в минуту [D][943]. Ни один декодер этим оповещением не воспользовался, и его задержка не есть время декодирования.
 ## Достигнутый инженерный уровень
 | Дата | Показатель | Кто | Тег+ключ |
 |---|---|---|---|
@@ -74,6 +74,7 @@ f = потери + стирание; a/c/d/e/g = отсутствуют — кл
 [739] H. Perrin, G. Roger, and G. Pupillo, “Correlated Atom Loss as a Resource for Quantum Error Correction,” [arXiv:2603.24237](https://arxiv.org/abs/2603.24237), Mar. 2026. [S]
 [740] BTQ Technologies, “BTQ Technologies' QPerfect Subsidiary and the University of Strasbourg Partner to Support France's First Public Neutral-Atom Quantum Computing Platform,” PR Newswire, Jul. 22, 2026. [Online]. Available: https://www.prnewswire.com/news-releases/btq-technologies-qperfect-subsidiary-and-the-university-of-strasbourg-partner-to-support-frances-first-public-neutral-atom-quantum-computing-platform-302831874.html [C]
 [741] C. Choucair, “BTQ Technologies to Invest Over $2 Million in QPerfect to Advance Neutral Atom Quantum Computing,” The Quantum Insider, Apr. 9, 2025. [Online]. Available: https://thequantuminsider.com/2025/04/09/btq-technologies-to-invest-over-2-million-in-qperfect-to-advance-neutral-atom-quantum-computing/ [P]
+[943] A. R. Castelli *et al.*, “Superconducting-qubit decoherence correlated with detected radiation events,” *Phys. Rev. Appl.*, vol. 26, no. 4, Art. no. 044052, Oct. 2026, doi: [10.1103/ddyy-t37l](https://doi.org/10.1103/ddyy-t37l). [arXiv:2512.18171](https://arxiv.org/abs/2512.18171). [D]
 [G] Bluvstein et al. (Harvard/MIT/QuEra), Nature 649, 39 (online 2025-11-10; arXiv:2506.20661, 2025-06-25): surface code on up to 448 atoms, 2.14(13)× below threshold in a four-round c… · 2025-11-10 · https://www.nature.com/articles/s41586-025-09848-5
 [G] Evered, Xu, Li, Geim, Bonilla Ataides, Kalinowski, Bluvstein, Maskara, Kokail, Greiner, Vuletic, Lukin (Harvard/MIT), "High-fidelity entangling gates and nonlocal circuits with neu… · 2026-04-28 · https://arxiv.org/abs/2604.25987
 [G] Perrin, Roger, Pupillo (Univ. Strasbourg/CNRS, QPERFECT SAS), "Correlated Atom Loss as a Resource for Quantum Error Correction", arXiv:2603.24237 (2026-03): fast correlated-loss de… · 2026-03 · https://arxiv.org/html/2603.24237

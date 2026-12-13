@@ -867,7 +867,17 @@
      }
     ]
    },
-   "records": [],
+   "records": [
+    {
+     "key": "t_bitflip",
+     "num": 3600.0,
+     "unit": "s",
+     "text": "Helium product page, chip-level specs, read 13 Dec 2026; the chip, the photon number and the phase-flip time are not stated; the figure matches the Helium 2 measurement of Sep 2025 (33-60 min, 95% CI)",
+     "scope": "builder's product figure, a lower bound («> 1 hour measured bit-flip time»; the protected axis of a cat qubit, not a T1)",
+     "date": "2026",
+     "url": "https://alice-bob.com/platform"
+    }
+   ],
    "codes": [
     "cat_repetition",
     "two-legged-cat"
@@ -9330,7 +9340,7 @@
     "control": "room-temperature RF; cryo-CMOS flux control demonstrated Mar 2026 (16 flux channels per ASIC)",
     "control_placement": "room-temp + cryo-CMOS (demo)",
     "readout": "multiplexed dispersive; dynamic circuits in production",
-    "err_2q_median": "2.03e-3 median CZ error (IBM dashboard snapshot read at press; isolated RB; backend not named); second source: calibration mean 2.9e-3 over 25 chosen qubits of ibm_fez (Sci. Rep. 2026), not a median",
+    "err_2q_median": "2.03e-3 median CZ error (IBM dashboard snapshot read at press; isolated RB; backend not named); second source: calibration mean 2.9e-3 over 25 chosen qubits of ibm_fez (Sci. Rep. 2026), not a median; IBM's roadmap page lists Heron (156 qubits, revision not named) at EPLG 2.64e-3 (IBM roadmap page, Dec 2026; the digest read 2.54e-3 there on 20 Nov 2026) - a live layer-fidelity figure of another class, not a target and not comparable with the isolated-RB median",
     "err_2q_best": "",
     "readout_error": "1.67e-2",
     "t1": "",
@@ -11898,7 +11908,7 @@
     "control_placement": "room-temp",
     "readout": "multiplexed dispersive, 240 ns pulse at 99.94% on a test chip",
     "err_2q_median": "5e-3 (99.5% median 2Q, early characterization, Amazon Braket launch blog, Jul 2025; protocol not named); IQM's 99.93% CZ (40 h mean) was measured on a separate 2-qubit test chip",
-    "err_2q_best": "",
+    "err_2q_best": "1.5e-3 (the maximum over pairs, «up to 99.85%»; IQM Resonance page for Crystal 54, Dec 2026; protocol not named)",
     "readout_error": "6e-4 test chip",
     "t1": "",
     "t2": "",
@@ -12113,8 +12123,8 @@
     "control": "room-temperature RF",
     "control_placement": "room-temp",
     "readout": "dispersive",
-    "err_2q_median": "not published for this system",
-    "err_2q_best": "",
+    "err_2q_median": "4.9e-3 (99.51% median CZ across 30 qubit pairs; IQM QPU page, «Latest results for 20-qubit Quantum Processors», Dec 2026; protocol not named on the page)",
+    "err_2q_best": "1.8e-3 (best pair, 99.82 ± 0.02 %; the same table; protocol not named)",
     "readout_error": "",
     "t1": "",
     "t2": "",
@@ -19296,7 +19306,7 @@
     "control": "room-temperature RF; ABAA junction frequency trimming (the 97.4% targeting-yield figure is not in the cited page)",
     "control_placement": "room-temp",
     "readout": "dispersive (fidelity not in the release)",
-    "err_2q_median": "9e-3 (99.1% median 2Q)",
+    "err_2q_median": "5e-3 (99.5% median 2Q over the whole device; Rigetti 3Q26 results, Nov 2026; protocol not named); 4e-3 (99.6%) on an 80-qubit sublattice and 3e-3 (99.7%) on a 50-qubit sublattice (the same release; medians over chosen sublattices, not best pairs); 9e-3 (99.1% median) at launch (Amazon Braket blog, Apr 2026)",
     "err_2q_best": "",
     "readout_error": "",
     "t1": "",
@@ -19308,16 +19318,16 @@
     "realtime": "none",
     "roadmap": "~1,000 qubits at ~99.9% 2Q in ~3 years (~2029); the 100+ qubits at 99.5% by end-2025 promise was missed",
     "role": "",
-    "gate_evidence": "figure",
+    "gate_evidence": "none",
     "decoder_mode": "none",
-    "err_2q_median_num": 0.009,
+    "err_2q_median_num": null,
     "flags": [
      "roadmap-missed"
     ],
     "qubits_accessible": null,
     "gate_evidence_derived": true,
     "decoder_mode_derived": true,
-    "benchmarked": true
+    "benchmarked": false
    }
   },
   {
@@ -33503,7 +33513,7 @@
     "control": "SLM/AOD laser control",
     "control_placement": "optics (room temperature)",
     "readout": "fluorescence imaging",
-    "err_2q_median": "2.7e-3 post-selected on atom retention (CZ 99.73(3)%, one atom pair, 2024 research array); unconditioned 6.5e-3 (99.35(4)%); not stated for the NQCC Sqale",
+    "err_2q_median": "2.7e-3 post-selected on atom retention (CZ 99.73(3)%, one atom pair, 2024 research array); unconditioned 6.5e-3 (99.35(4)%); not stated for the NQCC Sqale; for its 2024 two-logical-qubit run on Sqale Infleqtion gives a median 5.2e-3 (99.48%) after post-selection for atom loss (Infleqtion blog, Sep 2026; protocol and pair count not named)",
     "err_2q_best": "2.7e-3 post-selected on atom retention (one pair; unconditioned 6.5e-3)",
     "readout_error": "",
     "t1": "",

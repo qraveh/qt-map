@@ -6,7 +6,7 @@ status: demonstrated
 since: 2003
 one_line: A shared collective motional mode entangles any pair in one trap, giving genuine all-to-all connectivity at the price of gate time growing with chain length.
 verdict: Real all-to-all to ~30 benchmarked ions and ~100 claimed; IonQ's 10,000-ions-on-one-chip target for 2027 has no published heating, gate-time or mode-spectrum data behind it.
-updated: 2026-09-30
+updated: 2026-12-13
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -27,9 +27,9 @@ N ions carry N motional modes in a fixed bandwidth, so mode spacing falls as ~1/
 | 2025-10 | 2Q error 8.4×10⁻⁵, electronic gate, no cooling | IonQ/Oxford Ionics | [D][102] |
 | 2026-06 | qLDPC memory break-even within error bars, 3.95±0.68 s (one code) vs 3.84±0.48 s physical (revised Sep 2026) | IonQ | [D][109] |
 
-Tempo: 100 ions, #AQ 64, no gate time [C][101]. Dominant term: gate time, not fidelity.
+Tempo: 100 ions, #AQ 64, no gate time [C][101]. Dominant term: gate time, not fidelity. All-pairs evidence thins as the chain grows: AQT's LYNX characterised all 276 pairs of a 24-ion register at a mean two-qubit error of 2.84(8)×10⁻³, but at 31 ions only 10 pairs were measured, at 10(1)×10⁻³ [P][975].
 
-The chain's motional modes can also serve as a bosonic register rather than only as a gate bus. A three-ion ¹⁷¹Yb⁺ chain encoded a scalar field in one set of transverse modes (2.80–3.05 MHz) and evolved it with spin–phonon gates, avoiding the truncation of bosons into qubits, while Mølmer–Sørensen gates used the other transverse set so that the two do not interfere; measured phonon occupations matched simulation up to eight quanta per mode, and a fourth bosonic mode had to run in a separate circuit [D][884]. The register is short-lived: motional coherence is ≲ 10 ms against ≈ 1.5 s of idle spin coherence [D][884].
+The chain's motional modes can also serve as a bosonic register rather than only as a gate bus. A three-ion ¹⁷¹Yb⁺ chain encoded a scalar field in one set of transverse modes (2.80–3.05 MHz) and evolved it with spin–phonon gates, avoiding the truncation of bosons into qubits, while Mølmer–Sørensen gates used the other transverse set so that the two do not interfere; measured phonon occupations matched simulation up to eight quanta per mode, and a fourth bosonic mode had to run in a separate circuit [D][884]. The register is short-lived: motional coherence is ≲ 10 ms against ≈ 1.5 s of idle spin coherence [D][884]. A shared mode can also carry entropy out, not only information across: in a two-ion ⁴⁰Ca⁺ crystal a 620 µs Raman sideband pulse mapped a first-order dephasing error of a logical qubit held in one ion onto one phonon of the 1.3 MHz radial rocking mode, and 90 µs of sympathetic cooling on the second ion removed it with no measurement, over 9 cycles in 29 ms [D][1017].
 
 The 100-ion Tempo chain is a company claim; the largest independently benchmarked chain is 30 ions. Not published: Tempo's two-qubit gate time and per-pair fidelity, beyond #AQ 64 and a "99.9% fidelity" headline; KISTI's Tempo-100 contract value; and any heating, mode-spectrum or interconnect data that reconciles IonQ's 10,000-ions-on-one-chip 2027 target with the chain-length trade-off.
 
@@ -75,3 +75,5 @@ Confirm if IonQ publishes Tempo gate times and per-pair fidelities, or ships 256
 [301] US Department of Commerce, Bureau of Industry and Security, “Commerce Control List Additions and Revisions; Implementation of Controls on Advanced Technologies Consistent With Controls Implemented by International Partners,” *Federal Register*, vol. 89, p. 72926, Sep. 6, 2024. [Online]. Available: https://www.federalregister.gov/documents/2024/09/06/2024-19633/commerce-control-list-additions-and-revisions-implementation-of-controls-on-advanced-technologies [G]
 [326] IonQ, “IonQ Announces Record Second Quarter 2026 Revenues, Growing 287% YoY,” Aug. 5, 2026. [Online]. Available: https://www.ionq.com/news/ionq-announces-record-second-quarter-2026-revenues-growing-287-yoy [C]
 [884] A. T. Than *et al.*, “Quantum field theory dynamics on a spin–phonon quantum computer,” *Nat. Phys.*, Sep. 2026, doi: [10.1038/s41567-026-03402-4](https://doi.org/10.1038/s41567-026-03402-4). [arXiv:2509.11477](https://arxiv.org/abs/2509.11477). [D]
+[975] A. Erhard, G. Jacob, M. Hettrich, P. C. Holz, J. Ulmanis, and T. Feldker, “LYNX - A trapped-ion quantum information processor,” [arXiv:2610.32518](https://arxiv.org/abs/2610.32518), Oct. 2026. [P]
+[1017] Y. Li *et al.*, “Beating the break-even point with autonomous quantum error correction,” [arXiv:2504.16746](https://arxiv.org/abs/2504.16746), Apr. 2025. [D]

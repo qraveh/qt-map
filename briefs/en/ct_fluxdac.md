@@ -6,7 +6,7 @@ status: demonstrated
 since: 2026
 one_line: SFQ on-chip flux digital-to-analogue converters that hold each qubit's or coupler's DC bias at the mK stage, replacing one room-temperature wire per bias with a multiplexed on-chip network.
 verdict: Proven at 200–300 bias wires for a several-thousand-qubit annealer; the January 2026 fluxonium result is one device with coherence but no gate fidelity, no crosstalk matrix and no peer review.
-updated: 2026-09-30
+updated: 2026-12-13
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -18,7 +18,7 @@ Error structure is coherent — bias-setting error, crosstalk, drift — not rel
 
 ## Physics & limits
 The scaling argument is about duty cycle, not power efficiency. Each switching event dissipates ~I_cΦ₀, but a flux bias is reprogrammed on a calibration cadence, not a gate cadence, so thousands of latched channels sit quiescent inside a millikelvin budget that could not host one continuously driven line — unlike SFQ gate control, which pulses at circuit rates. A resource review puts SFQ control at ~1.6 µW/qubit against 2–23 mW/qubit for 4 K cryo-CMOS [S][550][G:CRYOCMOS-POWER-CONFLICT].
-The floor is bias resolution and stability, not coherence. The least significant flux step fixes a residual detuning; thermal cycling and trapped vortices move the working point; and every stored quantum couples magnetically to its neighbours, which is where crosstalk originates. Moving the floor needs low-power SFQ families (ERSFQ — energy-efficient rapid SFQ — and eSFQ) without static bias resistors, finer quantisation, and shielding that keeps the DAC network's fields off the qubit chip.
+The floor is bias resolution and stability, not coherence. The least significant flux step fixes a residual detuning; thermal cycling and trapped vortices move the working point; and every stored quantum couples magnetically to its neighbours, which is where crosstalk originates. Moving the floor needs low-power SFQ families (ERSFQ — energy-efficient rapid SFQ — and eSFQ) without static bias resistors, finer quantisation, and shielding that keeps the DAC network's fields off the qubit chip. A resistive switch shows what the superconducting latch saves. imec's 22 nm FDSOI cryo-CMOS multiplexer at 10 mK routes a transmon's flux bias with no significant added flux noise (white term ≈ 15 nΦ₀/√Hz, against a reference qubit), but holding ±0.2 Φ₀ drives 0.23 mA through an on-resistance of ~5.3 Ω: about 0.28 µW of Joule heating, up to 5 mK at the mixing chamber and ~30% off T1; its authors offer it for sequential device testing, not for running a processor [D][1024].
 
 ## Engineering state of the art
 | Year | Figure | Who | Tag/key |
@@ -87,3 +87,4 @@ Milestones (12–24 months): D-Wave publishes a multi-qubit Φ-DAC result with a
 [550] S. Kawabata, “Integration and Resource Estimation of Cryoelectronics for Superconducting Fault-Tolerant Quantum Computers,” [arXiv:2601.03922](https://arxiv.org/abs/2601.03922), Jan. 2026. [S]
 [575] SeeQC, Inc., “Form S-4 Registration Statement (SeeQC, Inc. / Allegro Merger Corp.),” U.S. Securities and Exchange Commission, May 2026. [Online]. Available: https://www.sec.gov/Archives/edgar/data/1779977/000121390026061108/ea0278139-04.htm [G]
 [576] SkyWater Technology, “SkyWater Technology Reports Fourth Quarter and Full Fiscal Year 2025 Results,” U.S. Securities and Exchange Commission, Feb. 2026. [Online]. Available: https://www.sec.gov/Archives/edgar/data/1819974/000181997426000005/skyt-20251228xex991.htm [G]
+[1024] L. Fallik *et al.*, “CryoCMOS RF multiplexer for superconducting qubit control, readout and flux biasing at millikelvin temperatures with picowatt power consumption,” *npj Quantum Inf.*, 2026, doi: [10.1038/s41534-026-01424-7](https://doi.org/10.1038/s41534-026-01424-7). [arXiv:2603.16608](https://arxiv.org/abs/2603.16608). [D]

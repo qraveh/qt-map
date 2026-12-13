@@ -6,7 +6,7 @@ status: demonstrated
 since: 1999
 one_line: "Photonic dual-rail qubit in arrival-time bins or waveguide path; loss is the dominant error, and it is heralded — an erasure at a known location — rather than a silent error."
 verdict: "The two halves have diverged: path encoding won on chip (PsiQuantum Omega), time-bin survives in fibre, because an on-chip delay costs 0.27 dB per ns. No fusion logical qubit by 2028 leaves it a communication encoding."
-updated: 2026-09-03
+updated: 2026-12-13
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -17,6 +17,8 @@ One photon, two orthogonal modes: two arrival-time bins, or two waveguides. Noth
 ## Physics & limits
 The floor is a loss budget, not an infidelity: every interferometer, coupler and switch removes amplitude, and the two halves of this node price it differently. A 1 ns time bin needs ~0.15 m of on-chip delay at group index 2, which at PsiQuantum's measured 1.8 ± 0.2 dB/m SiN loss [D][169] costs ~0.27 dB — over half a ~0.5 dB per-photon budget, against ~0.04 mdB in fibre. That is why chips are path-encoded and fibres time-bin encoded — one node only in the abstract. The erasure advantage needs a trusted herald: Omega's median on-chip detector efficiency is 93.4% [D][169], so about one heralded event in fifteen is an unflagged loss entering the code as ordinary error.
 
+Over distance the two halves need different servos. Path-encoded entanglement was sent chip to chip through 80 km of two-core fibre, and it held a Bell-state fidelity of 85.7 ± 0.2% only with the relative phase between the two signal paths actively locked, using residual pump light as the reference; the authors name the fragility of phase coherence between spatial modes as what had kept path encoding off long links, and describe time-bin encoding as the robust one in fibre networks [D][1045].
+
 ## Engineering state of the art
 
 | Date | Figure | Who | Tag |
@@ -26,6 +28,8 @@ The floor is a loss budget, not an infidelity: every interferometer, coupler and
 | 2026-06-26 | Unencoded 6-ring loss threshold 0.38–0.82% | Löbl et al. | [S][264] |
 
 No logical qubit exists in this encoding, and the threshold it must meet is disputed: 2.7% per photon for a boosted 6-ring and 17.4% for a {7,4}-encoded state [S][179] against 0.38–0.82% unencoded [S][264] — an order of magnitude apart, unreconciled [G:FBQC-THRESHOLD-CONFLICT-2026].
+
+Time-bin modes can be synthesised on demand from one stored excitation: a cold-atom memory read a single 175 ns Gaussian pulse out as two, five or ten equal pulses at a storage-and-retrieval efficiency of 91(1)–93(1)%, and stored and retrieved two successive pulses at 86(1)% [P][1035]. The shaping is in amplitude only — phase shifts between the bins are anticipated, not shown — and the data were taken with coherent pulses of about one photon on average, so this is mode synthesis and not yet the preparation of a time-bin qubit [P][1035].
 
 The main report's "waveguide loss 0.5 dB/m" is not the Omega single-mode silicon-nitride figure, 1.8 ± 0.2 dB/m [G:PSIQ-OMEGA-METRICS-2025]. Loss thresholds for 6-ring fusion differ by an order of magnitude between sources, unreconciled [G:FBQC-THRESHOLD-CONFLICT-2026]. No platform has demonstrated syndrome extraction with heralded loss. The 0.27 dB per nanosecond of on-chip delay is derived from published loss figures, not measured. Not published: whether Toshiba's 2025–26 deployments use time-bin encoding; its public pages do not say so [420].
 
@@ -71,3 +75,5 @@ Confirm by 2027: a hardware syndrome cycle consuming heralded loss as an erasure
 [418] J. Brendel, N. Gisin, W. Tittel, and H. Zbinden, “Pulsed Energy-Time Entangled Twin-Photon Source for Quantum Communication,” *Phys. Rev. Lett.*, vol. 82, no. 12, pp. 2594–2597, Mar. 1999, doi: [10.1103/PhysRevLett.82.2594](https://doi.org/10.1103/PhysRevLett.82.2594). [arXiv:quant-ph/9809034](https://arxiv.org/abs/quant-ph/9809034). [D]
 [419] F. Ewert and P. van Loock, “3/4-Efficient Bell Measurement with Passive Linear Optics and Unentangled Ancillae,” *Phys. Rev. Lett.*, vol. 113, no. 14, Art. no. 140403, Sep. 2014, doi: [10.1103/PhysRevLett.113.140403](https://doi.org/10.1103/PhysRevLett.113.140403). [arXiv:1403.4841](https://arxiv.org/abs/1403.4841). [S]
 [420] Toshiba Europe, “News Hub - The Latest Quantum Security News from Toshiba,” Toshiba Quantum Technology. [Online]. Available: https://www.toshiba.eu/quantum/news/ [C]
+[1035] J. Mohan *et al.*, “Deterministic photon waveform adaptation for quantum connectivity,” [arXiv:2609.26889](https://arxiv.org/abs/2609.26889), Sep. 2026. [P]
+[1045] D. Roux *et al.*, “Chip-to-chip entanglement distribution over 80-km multicore fiber link,” [arXiv:2604.26791](https://arxiv.org/abs/2604.26791), Apr. 2026. [D]

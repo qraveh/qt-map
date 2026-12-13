@@ -6,7 +6,7 @@ status: demonstrated
 since: 2012
 one_line: "Electron or hole spin in a lithographically gated dot; exchange gives deterministic ns-scale two-qubit gates on a CMOS die."
 verdict: "Only carrier fabricated on a 300 mm line at scale, but two-qubit fidelity has sat at 99.0–99.6% on foundry devices for a year and no array above 12 qubits has published all-pairs numbers."
-updated: 2026-09-30
+updated: 2026-12-13
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -47,6 +47,10 @@ Best demonstrated as of 3 Sep 2026: two-qubit fidelity 99.04–99.56% on a 300 m
 The dominant error term today is not decoherence but calibration drift: 54 dots need hundreds of interdependent voltages, and the tune-up surface limits array size, not T2.
 
 The first germanium array beyond a quasi-one-dimensional layout, a 6×6 hole-dot grid with one shared ('merged') barrier gate and individual plunger gates (QuTech, October 2026), formed 34 of its 36 dots, reached 30 coherently and ran 10 qubits placed sparsely, driven and read out five at a time; the sparse placement cut crosstalk 42× and gave simultaneous single-qubit Clifford fidelities above 99% [P][898].
+
+Parallel single-qubit operation is now characterised on silicon. In a five-qubit ²⁸Si/SiGe array driven through one shared microwave line (RIKEN), every qubit driven alone reached a π/2-gate fidelity above 99.99% with 83–125 ns gates, and four of the five stayed above 99.9% with all five driven at once, at 250 ns and at 500 ns per gate; the authors attribute the loss to decoherence induced by the higher microwave power [D][1033]. The device is a laboratory array patterned by electron-beam lithography, with 800 ppm residual ²⁹Si, T2* ≈ 10.3 µs and Hahn-echo T2 ≈ 60 µs, far below the foundry coherence quoted above: the single-qubit fidelity and the coherence figures on this page come from different devices.
+
+Germanium dots can also be stacked. In a heterostructure with two strained Ge quantum wells, about 10 nm and 16 nm thick and separated by a 10 nm SiGe barrier, a vertical 2×2 hole-spin array (QuTech, December 2026) shuttled spins coherently within and between the layers and gave native single-qubit gate fidelities of 98.99–99.72% at all four sites, with no systematic dependence on the layer; the out-of-plane g-factor, however, was 6.82–6.88 in the upper well and 10.55–10.59 in the lower [P][1036].
 
 ## Manufacturing, materials & supply chain
 
@@ -154,3 +158,5 @@ Open questions. (1) Is 99.5%-class two-qubit fidelity reproducible across all pa
 [766] S. F. Neyens *et al.*, “Probing single electrons across 300-mm spin qubit wafers,” *Nature*, vol. 629, no. 8010, pp. 80–85, May 2024, doi: [10.1038/s41586-024-07275-6](https://doi.org/10.1038/s41586-024-07275-6). [D]
 [888] Y.-C. Zhou *et al.*, “High-fidelity geometric quantum gates exceeding 99.9% in germanium quantum dots,” [arXiv:2609.33251](https://arxiv.org/abs/2609.33251), Sep. 2026. [P]
 [898] A. S. Ivlev *et al.*, “Sparse qubit operation in a 6×6 quantum dot array,” [arXiv:2610.07683](https://arxiv.org/abs/2610.07683), Oct. 2026. [P]
+[1033] Y.-H. Wu *et al.*, “Simultaneous high-fidelity single-qubit gates in a spin qubit array,” *Nat. Phys.*, 2026, doi: [10.1038/s41567-026-03466-2](https://doi.org/10.1038/s41567-026-03466-2). [arXiv:2507.11918](https://arxiv.org/abs/2507.11918). [D]
+[1036] D. Denora *et al.*, “A Vertically Stacked Semiconductor Spin Qubit Array,” [arXiv:2612.15143](https://arxiv.org/abs/2612.15143), Dec. 2026. [P]

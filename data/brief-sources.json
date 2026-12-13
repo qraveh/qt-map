@@ -10271,6 +10271,1337 @@
    "date": "2026-09",
    "section": "3.2",
    "verified": true
+  },
+  "arxiv:2611.14358": {
+   "authors": [
+    "M. V. Bastrakova",
+    "D. S. Pashin",
+    "V. A. Vozhakov",
+    "N. V. Klenov",
+    "I. I. Soloviev"
+   ],
+   "n_authors": 5,
+   "title": "High-speed control of a fluxonium qubit via picosecond pulses from Josephson digital circuits",
+   "journal": "Phys. Rev. Applied",
+   "volume": "26",
+   "issue": "5",
+   "article": "054055",
+   "date": "2026-11-19",
+   "doi": "10.1103/3fwq-zn71",
+   "arxiv": "2611.14358",
+   "kind": "journal",
+   "url": "https://arxiv.org/abs/2611.14358",
+   "verified": true
+  },
+  "arxiv:2611.17562": {
+   "authors": [
+    "V. Vozhakov",
+    "M. Bastrakova",
+    "A. Liniov",
+    "D. Kulandin",
+    "N. Klenov",
+    "I. Soloviev"
+   ],
+   "n_authors": 6,
+   "title": "DRAG-Inspired Single Flux Quantum Control of Superconducting Qubits",
+   "journal": "",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026-11-12",
+   "doi": "",
+   "arxiv": "2611.17562",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2611.17562",
+   "verified": true
+  },
+  "arxiv:2611.22166": {
+   "authors": [
+    "Chenyin Sun",
+    "Yu Xu",
+    "Zihua Chen",
+    "Dayu Li",
+    "Tianzuo Sun",
+    "Chen Zha",
+    "Yuan Li",
+    "Jin Lin",
+    "Lei Jiang",
+    "Tao Rong",
+    "Tao Jiang",
+    "Shaoyu Zhan",
+    "Xueshen Wang",
+    "Shijian Wang",
+    "Wenhui Cao",
+    "Yeru Wang",
+    "Xiaomin Wang",
+    "Ming Gong",
+    "Yulin Wu",
+    "Yuhuai Li",
+    "Gang Wu",
+    "Hui Deng",
+    "Kai Yan",
+    "Sirui Cao",
+    "Futian Liang",
+    "Fusheng Chen",
+    "Qingling Zhu",
+    "Yangsen Ye",
+    "Hao Rong",
+    "Shaojun Guo",
+    "Haoran Qian",
+    "Haibin Zhang",
+    "Yisen Hu",
+    "Shaowei Li",
+    "Jinjin Li",
+    "Cheng-Zhi Peng",
+    "Xiaobo Zhu",
+    "Jian-Wei Pan"
+   ],
+   "n_authors": 38,
+   "title": "Demonstration of a Qubit Control Scheme Compatible with Superconducting Digital Signals",
+   "journal": "",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026-11-17",
+   "doi": "",
+   "arxiv": "2611.22166",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2611.22166",
+   "verified": true
+  },
+  "arxiv:2611.41325": {
+   "authors": [
+    "Lucas A. Rogers",
+    "Oleg Mukhanov",
+    "Maxim G. Vavilov"
+   ],
+   "n_authors": 3,
+   "title": "Reduced leakage in single-qubit transmon gates driven by single flux quantum pulses",
+   "journal": "",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026-11-30",
+   "doi": "",
+   "arxiv": "2611.41325",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2611.41325",
+   "verified": true
+  },
+  "doi:10.1088/1361-6668/aeba29": {
+   "authors": [
+    "Sasan Razmkhah",
+    "D Scott Holmes",
+    "Massoud Pedram"
+   ],
+   "n_authors": 3,
+   "title": "Inductorless fast phase logic: enabling two-order-of-magnitude density scaling for superconductor VLSI",
+   "journal": "Supercond. Sci. Technol.",
+   "volume": "39",
+   "issue": "11",
+   "article": "115010",
+   "date": "2026-11-09",
+   "doi": "10.1088/1361-6668/aeba29",
+   "arxiv": "",
+   "kind": "journal",
+   "url": "https://iopscience.iop.org/article/10.1088/1361-6668/aeba29",
+   "verified": true
+  },
+  "arxiv:2504.16746": {
+   "authors": [
+    "Yi Li",
+    "Qingyuan Mei",
+    "Qing-Xuan Jie",
+    "Weizhou Cai",
+    "Yue Li",
+    "Zhiyuan Liu",
+    "Zi-Jie Chen",
+    "Zihan Xie",
+    "Xu Cheng",
+    "Xingyu Zhao",
+    "Zhenghao Luo",
+    "Mengxiang Zhang",
+    "Xu-Bo Zou",
+    "Chang-Ling Zou",
+    "Yiheng Lin",
+    "Jiangfeng Du"
+   ],
+   "n_authors": 16,
+   "title": "Beating the break-even point with autonomous quantum error correction",
+   "journal": "",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2025-04-23",
+   "doi": "",
+   "arxiv": "2504.16746",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2504.16746",
+   "verified": true
+  },
+  "arxiv:2509.26042": {
+   "authors": [
+    "Zhongchu Ni",
+    "Ling Hu",
+    "Yanyan Cai",
+    "Libo Zhang",
+    "Jiasheng Mai",
+    "Xiaowei Deng",
+    "Pan Zheng",
+    "Song Liu",
+    "Shi-Biao Zheng",
+    "Yuan Xu",
+    "Dapeng Yu"
+   ],
+   "n_authors": 11,
+   "title": "Extending qubit lifetime beyond break-even and enhancing quantum sensing by autonomous quantum error correction",
+   "journal": "Nat. Phys.",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026",
+   "doi": "10.1038/s41567-026-03493-z",
+   "arxiv": "2509.26042",
+   "kind": "journal",
+   "url": "https://arxiv.org/abs/2509.26042",
+   "verified": true
+  },
+  "arxiv:2611.08444": {
+   "authors": [
+    "Armando Angrisani",
+    "Hela Mhiri"
+   ],
+   "n_authors": 2,
+   "title": "Polynomial-time classical simulation of boson and fermion sampling under thermal loss",
+   "journal": "",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026-11-05",
+   "doi": "",
+   "arxiv": "2611.08444",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2611.08444",
+   "verified": true
+  },
+  "arxiv:2611.01434": {
+   "authors": [
+    "Youngrong Lim"
+   ],
+   "n_authors": 1,
+   "title": "Boson sampling is fragile to loss",
+   "journal": "",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026-11-01",
+   "doi": "",
+   "arxiv": "2611.01434",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2611.01434",
+   "verified": true
+  },
+  "arxiv:2610.41890": {
+   "authors": [
+    "Leon C. Camenzind",
+    "Ik Kyeong Jin",
+    "Yi-Hsien Wu",
+    "Akito Noiri",
+    "Kenta Takeda",
+    "Takashi Nakajima",
+    "Takashi Kobayashi",
+    "Giordano Scappucci",
+    "Seigo Tarucha"
+   ],
+   "n_authors": 9,
+   "title": "Control–Noise Trade-offs in Industrially Integrated ²⁸Si/SiGe Spin-1/2 Qubits",
+   "journal": "",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026-10-30",
+   "doi": "",
+   "arxiv": "2610.41890",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2610.41890",
+   "verified": true
+  },
+  "doi:10.1088/1361-6668/aeaddc": {
+   "authors": [
+    "Hyoung Kug Kim",
+    "Kiho Kim",
+    "Jeongmin Shim",
+    "Sunje Kim",
+    "Insu Jeon",
+    "Dae Seok Han",
+    "Hyeokshin Kwon",
+    "Chungsun Lee",
+    "Geunyong Kim",
+    "Eun-A Kim",
+    "Dongmin Kim",
+    "Jaeho Shin",
+    "Dae-Yun Kim"
+   ],
+   "title": "Improvement of Josephson junction uniformity via early‐stage junction formation for scalable qubit production",
+   "journal": "Supercond. Sci. Technol.",
+   "volume": "39",
+   "issue": "10",
+   "article": "105020",
+   "date": "2026-10-13",
+   "doi": "10.1088/1361-6668/aeaddc",
+   "arxiv": "",
+   "kind": "journal",
+   "url": "https://iopscience.iop.org/article/10.1088/1361-6668/aeaddc",
+   "verified": true
+  },
+  "arxiv:2610.34485": {
+   "authors": [
+    "Ambrose Yang",
+    "Alexander M. Young",
+    "Paal H. Prestegaard",
+    "Atharv Joshi",
+    "Matthew S. Ai",
+    "Q. Rumman Rahman",
+    "Faranak Bahrami",
+    "Matthew P. Bland",
+    "Jui-Lin Niu",
+    "Ourania-Maria Glezakou-Elbert",
+    "Ray D. Chang",
+    "Jocelyn Liu",
+    "Zhengyi Lu",
+    "Robert J. Cava",
+    "Nathalie P. de Leon",
+    "Andrew A. Houck"
+   ],
+   "title": "Real-Time Correlation of Relaxation, Dephasing, and Two-level System Dynamics in Transmon Qubits",
+   "journal": "",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026-10-25",
+   "doi": "",
+   "arxiv": "2610.34485",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2610.34485",
+   "verified": true
+  },
+  "arxiv:2610.21435": {
+   "authors": [
+    "L. Richard",
+    "N. Bruckmoser",
+    "J. Feigl",
+    "D. Bunch",
+    "A. Bhattacharjee",
+    "L. Koch",
+    "I. Tsitsilin",
+    "V. P. Bader",
+    "H. Hu",
+    "L. Södergren",
+    "S. Filipp"
+   ],
+   "title": "Accurate gap control of 3D-integrated superconducting quantum circuits using asymmetric indium architecture and multi-angle flip-chip bonding",
+   "journal": "",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026-10-16",
+   "doi": "",
+   "arxiv": "2610.21435",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2610.21435",
+   "verified": true
+  },
+  "arxiv:2611.26735": {
+   "authors": [
+    "Lillian B. Hughes Wyatt",
+    "Azmain A. Hossain",
+    "Yifei Yan",
+    "Austin J. Minnich"
+   ],
+   "title": "Atomic layer etching of niobium via alternating O2 and H2/SF6 plasma exposures",
+   "journal": "",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026-11-19",
+   "doi": "",
+   "arxiv": "2611.26735",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2611.26735",
+   "verified": true
+  },
+  "arxiv:2611.33854": {
+   "authors": [
+    "Joaquin Minguzzi",
+    "John Clai Owens",
+    "Maximilien F. Debbas",
+    "Ana Valdés-Curiel",
+    "Ming-Han Chou",
+    "Haifeng Qiao",
+    "Shahriar Aghaeimeibodi",
+    "Oskar Painter",
+    "Matthew H. Matheny",
+    "Loren J. Swenson"
+   ],
+   "title": "Reproducible distributions of energy-relaxation times in superconducting qubits from broadband SWAP spectroscopy",
+   "journal": "",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026-11-25",
+   "doi": "",
+   "arxiv": "2611.33854",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2611.33854",
+   "verified": true
+  },
+  "arxiv:2610.21853": {
+   "authors": [
+    "Mathieu Féchant",
+    "Philipp Lenhard",
+    "Nicolas Gosling",
+    "Ritika Dhundhwal",
+    "Denis Bénâtre",
+    "Wolfgang Wernsdorfer",
+    "Thomas Reisinger",
+    "Ioan M. Pop"
+   ],
+   "title": "Superconducting circuits host two-level systems with lifetimes exceeding one second",
+   "journal": "",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026-10-15",
+   "doi": "",
+   "arxiv": "2610.21853",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2610.21853",
+   "verified": true
+  },
+  "arxiv:2610.11540": {
+   "authors": [
+    "Ake Köhne",
+    "Stavros Efthymiou",
+    "Joanna Majsak",
+    "Jadwiga Wilkens",
+    "Bram Evert",
+    "Andrew D. Patterson",
+    "Jonas Helsen",
+    "Markus Heinrich",
+    "Ingo Roth"
+   ],
+   "title": "Quickly extracting fidelity decay rates in random circuit benchmarking experiments",
+   "journal": "",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026-10-09",
+   "doi": "",
+   "arxiv": "2610.11540",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2610.11540",
+   "verified": true
+  },
+  "arxiv:2611.07388": {
+   "authors": [
+    "Yusheng Zhao",
+    "Han Wang",
+    "Mingrui Jing",
+    "Zhongyi Ni",
+    "Hongshun Yao",
+    "Xin Wang",
+    "Jie Wang",
+    "Jinguo Liu"
+   ],
+   "title": "Certifying the Rydberg-exposure limit of a globally driven controlled-Z gate",
+   "journal": "",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026-11-06",
+   "doi": "",
+   "arxiv": "2611.07388",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2611.07388",
+   "verified": true
+  },
+  "doi:10.1103/jgdt-d61y": {
+   "authors": [
+    "Jacopo De Santis",
+    "Balázs Dura-Kovács",
+    "Mehmet Öncü",
+    "Adrien Bouscal",
+    "Dimitrios Vasileiadis",
+    "Johannes Zeiher"
+   ],
+   "title": "Realization of a Cavity-Coupled Rydberg Array",
+   "journal": "Phys. Rev. X",
+   "volume": "16",
+   "issue": "4",
+   "article": "041039",
+   "date": "2026-11-12",
+   "doi": "10.1103/jgdt-d61y",
+   "arxiv": "2602.12152",
+   "kind": "journal",
+   "url": "https://journals.aps.org/prx/abstract/10.1103/jgdt-d61y",
+   "verified": true
+  },
+  "arxiv:2611.40634": {
+   "authors": [
+    "Bálint Sárközi",
+    "Ming Lai Chan",
+    "Beatrice Polacchi",
+    "Jacob Esmann Poulsen",
+    "Matthias Christian Löbl",
+    "Zhe Liu",
+    "Martin Hayhurst Appel",
+    "Nikolai Bart",
+    "Arne Ludwig",
+    "Alexey Tiranov",
+    "Anders Søndberg Sørensen",
+    "Peter Lodahl"
+   ],
+   "title": "Deterministic Multiphoton Entanglement Towards Fault Tolerance",
+   "journal": "",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026-12-01",
+   "doi": "",
+   "arxiv": "2611.40634",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2611.40634",
+   "verified": true
+  },
+  "arxiv:2610.19304": {
+   "authors": [
+    "Shawn Geller",
+    "Tongyu Zhao",
+    "Alex Kwiatkowski",
+    "Scott Glancy",
+    "Raymond W. Simmonds",
+    "Emanuel Knill"
+   ],
+   "title": "Leakage benchmarking with decohering subgroups in the presence of preparation and measurement errors",
+   "journal": "",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026-10-13",
+   "doi": "",
+   "arxiv": "2610.19304",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2610.19304",
+   "verified": true
+  },
+  "doi:10.1103/g3nf-fp61": {
+   "authors": [
+    "Etienne Daum",
+    "Benedikt Berlitz",
+    "Steffen Deck",
+    "Alexey V. Ustinov",
+    "Jürgen Lisenfeld"
+   ],
+   "title": "Parasitic Two-Level Systems in Merged-Element Transmon Qubits",
+   "journal": "Phys. Rev. Applied",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026-10-16",
+   "doi": "10.1103/g3nf-fp61",
+   "arxiv": "2509.22593",
+   "kind": "journal",
+   "url": "https://arxiv.org/abs/2509.22593",
+   "verified": true
+  },
+  "doi:10.1038/s41467-026-78373-4": {
+   "authors": [
+    "Y. Gao",
+    "A. Galicia",
+    "J. D. Da Costa Jesus",
+    "Y. Liu",
+    "Y. Haddad",
+    "D. A. Volkov",
+    "J. R. Guimarães",
+    "H. Bhardwaj",
+    "M. Jerger",
+    "M. Neis",
+    "B. Li",
+    "F. A. Cárdenas-López",
+    "F. Motzoi",
+    "P. A. Bushev",
+    "R. Barends"
+   ],
+   "title": "Ultrafast single-qubit gates through multi-photon transition removal",
+   "journal": "Nat. Commun.",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2025-11-27",
+   "doi": "10.1038/s41467-026-78373-4",
+   "arxiv": "2511.22365",
+   "kind": "journal",
+   "url": "https://arxiv.org/abs/2511.22365",
+   "verified": true
+  },
+  "arxiv:2610.41524": {
+   "authors": [
+    "Stefan N. van den Hoven",
+    "Love A. Pettersson",
+    "Anders S. Sørensen",
+    "Stefano Paesani"
+   ],
+   "title": "High-efficiency photonic GHZ measurements with linear optics",
+   "journal": "",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026-10-30",
+   "doi": "",
+   "arxiv": "2610.41524",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2610.41524",
+   "verified": true
+  },
+  "arxiv:2610.10705": {
+   "authors": [
+    "Lukas Hartung",
+    "Pierre Barral",
+    "Noah Glachman",
+    "George Toh",
+    "Jacob H. Davidson",
+    "Sagnik Saha",
+    "Alexander Chuang",
+    "Matthew C. Cambria",
+    "Madison Sutula",
+    "Alexander Abulnaga",
+    "Julia Brevoord",
+    "John Chiaverini",
+    "Ian Counts",
+    "Aos Dabbagh",
+    "Christian Dangel",
+    "Skylar Deckoff-Jones",
+    "Chawina De-Eknamkul",
+    "Jonathan Dietz",
+    "Riley Forst",
+    "Prithvi Gundlapalli",
+    "Jeonghoon Ha",
+    "Michael Haas",
+    "Ezekiel Meulbroek",
+    "Andrea Mucchietto",
+    "Daniel Riedel",
+    "Jonah Sachs",
+    "Jeremy Sage",
+    "Mikhail Shalaev",
+    "Harriet Shi",
+    "Denis Sukachev",
+    "Yichao Yu",
+    "Christopher Monroe",
+    "Nicholas Mondrik",
+    "Mihir Bhaskar",
+    "Bart Machielse",
+    "Matteo Pompili",
+    "Carsten Robens",
+    "David Levonian"
+   ],
+   "title": "Quantum Networking at the Speed of Quantum Computation: Kilohertz Entanglement in a Heterogeneous Quantum System",
+   "journal": "",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026-10-09",
+   "doi": "",
+   "arxiv": "2610.10705",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2610.10705",
+   "verified": true
+  },
+  "doi:10.1038/s41534-026-01424-7": {
+   "authors": [
+    "L. Fallik",
+    "S. Balamurali",
+    "A. Caglar",
+    "R. Acharya",
+    "J. Van Damme",
+    "Ts. Ivanov",
+    "S. Massar",
+    "R. Asanovski",
+    "A. M. Vadiraj",
+    "M. Mongillo",
+    "J. Craninckx",
+    "A. Grill",
+    "D. Wan",
+    "A. Potočnik",
+    "K. De Greve"
+   ],
+   "title": "CryoCMOS RF multiplexer for superconducting qubit control, readout and flux biasing at millikelvin temperatures with picowatt power consumption",
+   "journal": "npj Quantum Inf.",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026",
+   "doi": "10.1038/s41534-026-01424-7",
+   "arxiv": "2603.16608",
+   "kind": "journal",
+   "url": "https://doi.org/10.1038/s41534-026-01424-7",
+   "verified": true,
+   "n_authors": 15
+  },
+  "doi:10.1109/tqe.2026.3746905": {
+   "authors": [
+    "Bowen Liu",
+    "Zhaoran Rena Huang"
+   ],
+   "title": "A Cryogenic Hybrid Photonic/CMOS Controller Architecture for Scalable Superconducting Qubit Control",
+   "journal": "IEEE Trans. Quantum Eng.",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026",
+   "doi": "10.1109/TQE.2026.3746905",
+   "arxiv": "2606.10114",
+   "kind": "journal",
+   "url": "https://doi.org/10.1109/TQE.2026.3746905",
+   "verified": true,
+   "n_authors": 2
+  },
+  "doi:10.1103/d6k4-4xrz": {
+   "authors": [
+    "Hugo Thomas",
+    "Ulysse Chabaud",
+    "Pierre-Emmanuel Emeriau"
+   ],
+   "title": "Learning photonic quantum states",
+   "journal": "",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026",
+   "doi": "10.1103/d6k4-4xrz",
+   "arxiv": "2510.07240",
+   "kind": "journal",
+   "url": "https://doi.org/10.1103/d6k4-4xrz",
+   "verified": true,
+   "n_authors": 3
+  },
+  "arxiv:2609.10834": {
+   "authors": [
+    "A. Pelteku",
+    "D. Reitz",
+    "M. Covington",
+    "A. Frederick",
+    "H. Adebayo",
+    "K. D. Hillaire",
+    "N. Mitran",
+    "Z. Steffen",
+    "R. Schwartz",
+    "Z. Stegen",
+    "J. X. Przybysz",
+    "J. Yager",
+    "C. Walter",
+    "T. Graves",
+    "D. Meyer",
+    "J. Clark",
+    "G. R. Boyd",
+    "A. Pesetski"
+   ],
+   "title": "Programmable CMOS DAC Operating in Cryogenic Environments for Controlling Superconducting Qubits",
+   "journal": "",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026-09",
+   "doi": "",
+   "arxiv": "2609.10834",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2609.10834",
+   "verified": true,
+   "n_authors": 18
+  },
+  "arxiv:2610.25498": {
+   "authors": [
+    "Mohamed Gharib",
+    "Rami Rasheedi",
+    "Salma Abdelzaher",
+    "Henry Shi",
+    "Mike Hammer",
+    "Llorenç Fanals-i-Batllori",
+    "Aldo Pena Perez",
+    "Antonino Miceli",
+    "Inna Partin-Vaisband"
+   ],
+   "title": "Cryogenic Recharacterization of a Commercial 22 nm FD-SOI Foundry Standard-Cell Library",
+   "journal": "",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026-10-18",
+   "doi": "",
+   "arxiv": "2610.25498",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2610.25498",
+   "verified": true,
+   "n_authors": 9
+  },
+  "arxiv:2611.23448": {
+   "authors": [
+    "Qirui Zhang",
+    "Ben Toby",
+    "He Wang",
+    "Benjamin Lienhard",
+    "David Blaauw",
+    "Dennis Sylvester"
+   ],
+   "title": "Compute Before You Digitize: ADC-less Mixed-Signal Processing for Scalable Cryogenic Qubit Readout",
+   "journal": "",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026-11-17",
+   "doi": "",
+   "arxiv": "2611.23448",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2611.23448",
+   "verified": true,
+   "n_authors": 6
+  },
+  "arxiv:2611.34135": {
+   "authors": [
+    "Niklas Lamberty",
+    "Dileep V. Reddy",
+    "Aishi Barua",
+    "Martin J. Stevens",
+    "Tim J. Bartley"
+   ],
+   "title": "Real-Time Cryo-CMOS Photon-Number Readout from a Single SNSPD",
+   "journal": "",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026-11-25",
+   "doi": "",
+   "arxiv": "2611.34135",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2611.34135",
+   "verified": true,
+   "n_authors": 5
+  },
+  "arxiv:2612.15901": {
+   "authors": [
+    "J. P. Marceaux",
+    "Akel Hashim",
+    "Neelay Fruitwala",
+    "Kenneth Rudinger",
+    "K. Birgitta Whaley",
+    "Kevin Young"
+   ],
+   "title": "Optimal regulation of quantum gate fidelity with linear-quadratic-Gaussian control",
+   "journal": "",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026-12-09",
+   "doi": "",
+   "arxiv": "2612.15901",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2612.15901",
+   "verified": true,
+   "n_authors": 6
+  },
+  "arxiv:2612.12122": {
+   "authors": [
+    "Jiaxiang Wang",
+    "Steven A. Diaz",
+    "Zachary J. Wall",
+    "Michael Bareian",
+    "Elijah Mossman",
+    "Wesley C. Campbell",
+    "Eric R. Hudson"
+   ],
+   "title": "Fast, High-Fidelity Qubit State Preparation and Measurement",
+   "journal": "",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026-12-07",
+   "doi": "",
+   "arxiv": "2612.12122",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2612.12122",
+   "verified": true,
+   "n_authors": 7
+  },
+  "doi:10.1038/s41567-026-03466-2": {
+   "authors": [
+    "Yi-Hsien Wu",
+    "Leon C. Camenzind",
+    "Patrick Bütler",
+    "Ik Kyeong Jin",
+    "Akito Noiri",
+    "Kenta Takeda",
+    "Takashi Nakajima",
+    "Takashi Kobayashi",
+    "Giordano Scappucci",
+    "Hsi-Sheng Goan",
+    "Seigo Tarucha"
+   ],
+   "title": "Simultaneous high-fidelity single-qubit gates in a spin qubit array",
+   "journal": "Nat. Phys.",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026",
+   "doi": "10.1038/s41567-026-03466-2",
+   "arxiv": "2507.11918",
+   "kind": "journal",
+   "url": "https://www.nature.com/articles/s41567-026-03466-2",
+   "verified": true
+  },
+  "arxiv:2612.15143": {
+   "authors": [
+    "Dario Denora",
+    "Pietro Borghi",
+    "Marion Bassi",
+    "Naoual El Yazidi",
+    "Michèle Jakob",
+    "Lucas E. A. Stehouwer",
+    "Setareh Kazemzadeh",
+    "Giordano Scappucci",
+    "Stefano Bosco",
+    "Menno Veldhorst"
+   ],
+   "title": "A Vertically Stacked Semiconductor Spin Qubit Array",
+   "journal": "",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026-12-09",
+   "doi": "",
+   "arxiv": "2612.15143",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2612.15143",
+   "verified": true
+  },
+  "arxiv:2612.17313": {
+   "authors": [
+    "Yu-Cheng Duan",
+    "Huai-Fei Liang",
+    "Zi-Feng Li",
+    "Hao-Nan Lin",
+    "Zhou-Chen Deng",
+    "Qi Zhang",
+    "Xiang-Can Cheng",
+    "You Li",
+    "Tai-Ran Hu",
+    "Le-Tian Zheng",
+    "Yi-Chen Zhu",
+    "Tian-Cheng Zhang",
+    "Qian Tan",
+    "Jun Rui",
+    "Rui Lin",
+    "Ming-Cheng Chen",
+    "Yu-Hao Deng",
+    "Chao-Yang Lu",
+    "Jian-Wei Pan"
+   ],
+   "title": "Three-dimensional coherent transport of neutral-atom qubit arrays",
+   "journal": "",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026-12-10",
+   "doi": "",
+   "arxiv": "2612.17313",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2612.17313",
+   "verified": true
+  },
+  "arxiv:2609.26889": {
+   "authors": [
+    "Jeffrey Mohan",
+    "Jérémy Berroir",
+    "Filippo Borselli",
+    "David Libault",
+    "Ferhat Loubar",
+    "Kilian Müller",
+    "Jed Rowland",
+    "Félix Hoffet",
+    "Eleni Diamanti",
+    "Tom Darras",
+    "Tommaso Mazzoni",
+    "Julien Laurat"
+   ],
+   "title": "Deterministic photon waveform adaptation for quantum connectivity",
+   "journal": "",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026-09-22",
+   "doi": "",
+   "arxiv": "2609.26889",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2609.26889",
+   "verified": true
+  },
+  "doi:10.1103/bkxk-dt49": {
+   "authors": [
+    "Xiaoyu Cheng",
+    "Benyamin Shnirman",
+    "Alexandra Köpf",
+    "Guangcanlan Yang",
+    "Hong X. Tang",
+    "Hadiseh Alaeian",
+    "Tilman Pfau",
+    "Robert Löw"
+   ],
+   "title": "Collective Strong Coupling of Thermal Atoms to Integrated Microring Resonators",
+   "journal": "",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026",
+   "doi": "10.1103/bkxk-dt49",
+   "arxiv": "2604.24509",
+   "kind": "journal",
+   "url": "https://doi.org/10.1103/bkxk-dt49",
+   "verified": true
+  },
+  "arxiv:2510.26860": {
+   "authors": [
+    "Zarije Ademi",
+    "Marion Bassi",
+    "Cécile X. Yu",
+    "Stefan D. Oosterhout",
+    "Yuta Matsumoto",
+    "Sander L. de Snoo",
+    "Amir Sammak",
+    "Lieven M. K. Vandersypen",
+    "Giordano Scappucci",
+    "Corentin Déprez",
+    "Menno Veldhorst"
+   ],
+   "title": "Distributing entanglement between distant semiconductor qubit registers using a shared-control shuttling link",
+   "journal": "",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2025-10-30",
+   "doi": "",
+   "arxiv": "2510.26860",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2510.26860",
+   "verified": true,
+   "note": "published version per intake row: doi 10.1038/s41565-026-02319-6 (Nature Nanotechnology), not readable; journal fields not verified"
+  },
+  "arxiv:2602.06587": {
+   "authors": [
+    "Anna Soper",
+    "Danial Shadmany",
+    "Adam L. Shaw",
+    "Lukas Palm",
+    "David I. Schuster",
+    "Jonathan Simon"
+   ],
+   "title": "Stability, degeneracy, and scalability of a 600-site cavity array microscope",
+   "journal": "",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026-08-20",
+   "doi": "",
+   "arxiv": "2602.06587",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2602.06587",
+   "verified": true,
+   "note": "v2; published version per intake row: doi 10.1103/9cwp-ppp2 (APS, PRX by the URL), journal fields not verified"
+  },
+  "arxiv:2604.26791": {
+   "authors": [
+    "Damien Roux",
+    "Giulia Guarda",
+    "Mujtaba Zahidy",
+    "Yunhong Ding",
+    "Siyan Zhou",
+    "Domenico Ribezzo",
+    "Battulga Munkhbat",
+    "Francesco Da Ros",
+    "Davide Bacco",
+    "Caterina Vigliar"
+   ],
+   "title": "Chip-to-chip entanglement distribution over 80-km multicore fiber link",
+   "journal": "",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026-04-29",
+   "doi": "",
+   "arxiv": "2604.26791",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2604.26791",
+   "verified": true,
+   "note": "published version per intake row: doi 10.1103/594z-74r2 (APS), journal fields not verified"
+  },
+  "arxiv:2611.12098": {
+   "authors": [
+    "Zhihao Zhang",
+    "Shuaifan Cao",
+    "Xinyang Yu",
+    "Yanyan Chen",
+    "Yueyang Min",
+    "Yingzhou Li",
+    "Zhongcheng Yu",
+    "Lei Feng",
+    "Xiaopeng Li"
+   ],
+   "title": "A Universal Fault-Tolerant Quantum Computing Architecture with Globally Driven Atom Arrays",
+   "journal": "",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026-11-09",
+   "doi": "",
+   "arxiv": "2611.12098",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2611.12098",
+   "verified": true
+  },
+  "arxiv:2612.13470": {
+   "authors": [
+    "Kieran Dalton",
+    "Nessim Dridi",
+    "Vivek Dhande",
+    "Zih-Yang Chen",
+    "Dante Colao Zanuz",
+    "Ilya Besedin",
+    "Andreas Wallraff"
+   ],
+   "title": "Microwave Drive and Flux Bias of Superconducting Qubits with a Single Line per Qubit",
+   "journal": "",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026-12-08",
+   "doi": "",
+   "arxiv": "2612.13470",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2612.13470",
+   "verified": true
+  },
+  "arxiv:2610.27137": {
+   "authors": [
+    "Chunyang Ding",
+    "Chuyao Tong",
+    "Paul Varosy",
+    "Nikitha Jain",
+    "Ziyi Zhao",
+    "Eric I. Rosenthal",
+    "Konrad W. Lehnert",
+    "David I. Schuster"
+   ],
+   "title": "Active isolation of transmon readout with a tunable inductive bridge",
+   "journal": "",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026-10-19",
+   "doi": "",
+   "arxiv": "2610.27137",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2610.27137",
+   "verified": true
+  },
+  "arxiv:2611.34235": {
+   "authors": [
+    "Christopher Corlett",
+    "Noah Linden",
+    "Paul Skrzypczyk"
+   ],
+   "title": "Ancilla-Assisted Accelerated Readout of Transmon Qubits",
+   "journal": "",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026-11-26",
+   "doi": "",
+   "arxiv": "2611.34235",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2611.34235",
+   "verified": true
+  },
+  "arxiv:2611.06119": {
+   "authors": [
+    "Mark Koch"
+   ],
+   "title": "Classical Clifford+T Sampling without Computing Marginals",
+   "journal": "EPTCS",
+   "volume": "456",
+   "issue": "",
+   "article": "",
+   "date": "2026",
+   "doi": "10.4204/EPTCS.456.8",
+   "arxiv": "2611.06119",
+   "kind": "journal",
+   "url": "https://arxiv.org/abs/2611.06119",
+   "verified": true,
+   "pages": "207–218"
+  },
+  "arxiv:2611.08180": {
+   "authors": [
+    "Yassine Hamoudi",
+    "Yvan Le Borgne",
+    "Shrinidhi Teganahally Sridhara"
+   ],
+   "title": "Quantum Advantage with Sign-Free Proofs: An Oracle Separation between StoqMA and MA",
+   "journal": "",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026-11-06",
+   "doi": "",
+   "arxiv": "2611.08180",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2611.08180",
+   "verified": true
+  },
+  "doi:10.1103/6kzz-gld6": {
+   "authors": [
+    "Yuan-De Jin",
+    "Zheng-Fei Ye",
+    "Wen-Long Ma"
+   ],
+   "title": "Direct characterization of classical dephasing noise for a qubit",
+   "journal": "",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026",
+   "doi": "10.1103/6kzz-gld6",
+   "arxiv": "2604.25705",
+   "kind": "journal",
+   "url": "https://doi.org/10.1103/6kzz-gld6",
+   "verified": true
+  },
+  "doi:10.1038/s43246-026-01393-6": {
+   "authors": [
+    "Hirotaka Hara",
+    "Lukas Baker",
+    "Axel Leblanc",
+    "Shingen Miura",
+    "Keita Ishihara",
+    "Melissa Mikalsen",
+    "Patrick J. Strohbeen",
+    "Jacob Issokson",
+    "Masaaki Tanaka",
+    "Javad Shabani",
+    "Le Duc Anh"
+   ],
+   "title": "Interplay of superconductivity and ferromagnetism in ferromagnetic-semiconductor-based Josephson junctions",
+   "journal": "Commun. Mater.",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026",
+   "doi": "10.1038/s43246-026-01393-6",
+   "arxiv": "2603.17101",
+   "kind": "journal",
+   "url": "https://doi.org/10.1038/s43246-026-01393-6",
+   "verified": true
+  },
+  "arxiv:2611.14968": {
+   "authors": [
+    "Manas Verma",
+    "Anand Ithepalli",
+    "Amit Rohan Rajapurohita",
+    "Eegene Clara Chung",
+    "David A. Garcia-Wetten",
+    "Naomi Pieczulewski",
+    "Danqing Wang",
+    "John G. Wright",
+    "Archit Shah",
+    "Jimy Encomendero",
+    "Rishabh Singh",
+    "Chandrashekar Savant",
+    "Hangwang Yang",
+    "Anthony Hyatt",
+    "Jaehong Choi",
+    "Thomas Varghese",
+    "Kushagra Aggarwal",
+    "Paul B. Welander",
+    "Apurva Mehta",
+    "David Schuster",
+    "Valla Fatemi",
+    "Gregory D. Fuchs",
+    "Michael C. Hamilton",
+    "Hong X. Tang",
+    "David A. Muller",
+    "Huili Grace Xing",
+    "Debdeep Jena"
+   ],
+   "title": "Nitride crystalline barrier epitaxial SIS Josephson junctions by MBE",
+   "journal": "",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026-11-13",
+   "doi": "",
+   "arxiv": "2611.14968",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2611.14968",
+   "verified": true
+  },
+  "doi:10.1103/n2qr-9p7z": {
+   "authors": [
+    "Alex A. Chapple",
+    "Boris M. Varbanov",
+    "Alexander McDonald",
+    "Alexandre Blais"
+   ],
+   "title": "Measurement-induced state transitions across the fluxonium qubit landscape",
+   "journal": "",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026",
+   "doi": "10.1103/n2qr-9p7z",
+   "arxiv": "2604.08515",
+   "kind": "journal",
+   "url": "https://doi.org/10.1103/n2qr-9p7z",
+   "verified": true
+  },
+  "arxiv:2612.07454": {
+   "authors": [
+    "Diane Zink",
+    "Louis Vignoli"
+   ],
+   "title": "Hardware-Aware Scheduling and Resource Estimates with qLDPC Codes on Neutral-Atom Arrays",
+   "journal": "",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026-12-04",
+   "doi": "",
+   "arxiv": "2612.07454",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2612.07454",
+   "verified": true
+  },
+  "doi:10.21203/rs.3.rs-11789687/v1": {
+   "authors": [
+    "Alex Kaloyeros",
+    "Natasha Tabassum",
+    "Spyros Gallis"
+   ],
+   "title": "Nanostructure-engineered telecom quantum platform with room-temperature optical quantum coherence",
+   "journal": "Research Square",
+   "volume": "",
+   "issue": "",
+   "article": "",
+   "date": "2026",
+   "doi": "10.21203/rs.3.rs-11789687/v1",
+   "arxiv": "2601.11879",
+   "kind": "preprint",
+   "url": "https://doi.org/10.21203/rs.3.rs-11789687/v1",
+   "verified": true
   }
  },
  "briefs": {
@@ -10432,6 +11763,18 @@
    {
     "work": "report:N13#0",
     "grade": "D"
+   },
+   {
+    "work": "arxiv:2611.07388",
+    "grade": "S"
+   },
+   {
+    "work": "doi:10.1103/jgdt-d61y",
+    "grade": "D"
+   },
+   {
+    "work": "arxiv:2610.40329",
+    "grade": "P"
    }
   ],
   "cavity": [
@@ -10462,6 +11805,10 @@
    {
     "work": "report:B12#0",
     "grade": "C"
+   },
+   {
+    "work": "arxiv:2509.26042",
+    "grade": "P"
    }
   ],
   "code_aft": [
@@ -10898,6 +12245,10 @@
    {
     "work": "arxiv:2610.01923",
     "grade": "P"
+   },
+   {
+    "work": "arxiv:2610.41524",
+    "grade": "S"
    }
   ],
   "code_highrate": [
@@ -11042,6 +12393,14 @@
    {
     "work": "arxiv:2610.05222",
     "grade": "P"
+   },
+   {
+    "work": "arxiv:2611.06119",
+    "grade": "S"
+   },
+   {
+    "work": "arxiv:2611.12098",
+    "grade": "S"
    }
   ],
   "code_mitig": [
@@ -11242,6 +12601,10 @@
    {
     "work": "report:X1#0",
     "grade": "S"
+   },
+   {
+    "work": "arxiv:2612.07454",
+    "grade": "S"
    }
   ],
   "code_surface": [
@@ -11360,6 +12723,14 @@
    {
     "work": "arxiv:2610.01923",
     "grade": "P"
+   },
+   {
+    "work": "arxiv:2610.21853",
+    "grade": "P"
+   },
+   {
+    "work": "arxiv:2602.21293",
+    "grade": "D"
    }
   ],
   "ct_base": [
@@ -11492,6 +12863,30 @@
    {
     "work": "arxiv:2610.07393",
     "grade": "P"
+   },
+   {
+    "work": "doi:10.1038/s41534-026-01424-7",
+    "grade": "D"
+   },
+   {
+    "work": "doi:10.1109/tqe.2026.3746905",
+    "grade": "S"
+   },
+   {
+    "work": "arxiv:2609.10834",
+    "grade": "C"
+   },
+   {
+    "work": "arxiv:2610.25498",
+    "grade": "P"
+   },
+   {
+    "work": "arxiv:2611.23448",
+    "grade": "P"
+   },
+   {
+    "work": "arxiv:2610.26413",
+    "grade": "P"
    }
   ],
   "ct_eo": [
@@ -11526,6 +12921,10 @@
    {
     "work": "report:P12#0",
     "grade": "P"
+   },
+   {
+    "work": "doi:10.1109/tqe.2026.3746905",
+    "grade": "S"
    }
   ],
   "ct_fluxdac": [
@@ -11583,6 +12982,10 @@
    },
    {
     "work": "arxiv:2605.25948",
+    "grade": "D"
+   },
+   {
+    "work": "doi:10.1038/s41534-026-01424-7",
     "grade": "D"
    }
   ],
@@ -11832,6 +13235,10 @@
    {
     "work": "arxiv:2609.28294",
     "grade": "P"
+   },
+   {
+    "work": "arxiv:2610.40329",
+    "grade": "P"
    }
   ],
   "ct_pic_trap": [
@@ -11948,6 +13355,22 @@
    {
     "work": "arxiv:2609.31280",
     "grade": "P"
+   },
+   {
+    "work": "arxiv:2612.13470",
+    "grade": "P"
+   },
+   {
+    "work": "arxiv:2512.18171",
+    "grade": "D"
+   },
+   {
+    "work": "arxiv:2610.11540",
+    "grade": "P"
+   },
+   {
+    "work": "doi:10.1038/s41567-026-03466-2",
+    "grade": "D"
    }
   ],
   "ct_sfq": [
@@ -12054,6 +13477,30 @@
    {
     "work": "arxiv:2610.02333",
     "grade": "P"
+   },
+   {
+    "work": "arxiv:2611.22166",
+    "grade": "P"
+   },
+   {
+    "work": "doi:10.1088/1361-6668/aeba29",
+    "grade": "S"
+   },
+   {
+    "work": "arxiv:2611.17562",
+    "grade": "S"
+   },
+   {
+    "work": "arxiv:2611.41325",
+    "grade": "S"
+   },
+   {
+    "work": "arxiv:2611.14358",
+    "grade": "S"
+   },
+   {
+    "work": "doi:10.1088/1361-6668/aeaeb2",
+    "grade": "D"
    }
   ],
   "ct_vio": [
@@ -12210,6 +13657,10 @@
    {
     "work": "report:S33#1",
     "grade": "C"
+   },
+   {
+    "work": "arxiv:2612.17313",
+    "grade": "P"
    }
   ],
   "cx_bus": [
@@ -12264,6 +13715,14 @@
    {
     "work": "doi:10.1038/s41567-026-03402-4",
     "grade": "D"
+   },
+   {
+    "work": "report:I59#0",
+    "grade": "P"
+   },
+   {
+    "work": "arxiv:2504.16746",
+    "grade": "D"
    }
   ],
   "cx_crossbar": [
@@ -12286,6 +13745,10 @@
    {
     "work": "https://www.quantum-machines.co/qubit-types/semiconductor-spin-qubits",
     "grade": "C"
+   },
+   {
+    "work": "doi:10.1038/s41567-026-03466-2",
+    "grade": "D"
    }
   ],
   "cx_lr": [
@@ -12732,6 +14195,14 @@
    {
     "work": "arxiv:2610.07683",
     "grade": "P"
+   },
+   {
+    "work": "arxiv:2510.26860",
+    "grade": "D"
+   },
+   {
+    "work": "arxiv:2612.15143",
+    "grade": "P"
    }
   ],
   "cx_switch": [
@@ -12843,6 +14314,10 @@
    },
    {
     "work": "doi:10.1038/s41586-026-10628-y",
+    "grade": "D"
+   },
+   {
+    "work": "arxiv:2512.18171",
     "grade": "D"
    }
   ],
@@ -13036,6 +14511,10 @@
    {
     "work": "https://www.riverlane.com/press-release/riverlane-publishes-qec-technology-roadmap",
     "grade": "R"
+   },
+   {
+    "work": "arxiv:2602.21293",
+    "grade": "D"
    }
   ],
   "dec_nn": [
@@ -13185,6 +14664,10 @@
    },
    {
     "work": "arxiv:2609.31280",
+    "grade": "P"
+   },
+   {
+    "work": "arxiv:2612.15901",
     "grade": "P"
    }
   ],
@@ -13440,6 +14923,10 @@
    {
     "work": "https://quantumcircuits.com/dual-resonator-qubits-breakthrough",
     "grade": "C"
+   },
+   {
+    "work": "arxiv:2610.19304",
+    "grade": "P"
    }
   ],
   "enc_eo": [
@@ -13686,6 +15173,10 @@
    {
     "work": "https://github.com/quantumlib/stim/blob/main/doc/gates.md",
     "grade": "C"
+   },
+   {
+    "work": "arxiv:2504.16746",
+    "grade": "D"
    }
   ],
   "enc_opt": [
@@ -13838,6 +15329,14 @@
    {
     "work": "https://www.toshiba.eu/quantum/news",
     "grade": "C"
+   },
+   {
+    "work": "arxiv:2604.26791",
+    "grade": "D"
+   },
+   {
+    "work": "arxiv:2609.26889",
+    "grade": "P"
    }
   ],
   "fab_3d": [
@@ -14096,6 +15595,10 @@
    {
     "work": "arxiv:2601.03922",
     "grade": "S"
+   },
+   {
+    "work": "arxiv:2610.41890",
+    "grade": "P"
    }
   ],
   "fab_diamond": [
@@ -14117,6 +15620,10 @@
    },
    {
     "work": "https://thequantuminsider.com/2026/07/10/8-quantum-computing-companies-working-with-nv-centre-in-diamond-technology",
+    "grade": "P"
+   },
+   {
+    "work": "arxiv:2610.26413",
     "grade": "P"
    }
   ],
@@ -14152,6 +15659,14 @@
    {
     "work": "https://www.federalregister.gov/documents/2024/09/06/2024-19633/implementation-of-additional-export-controls-certain-advanced-computing-items-supercomputer-and",
     "grade": "G"
+   },
+   {
+    "work": "doi:10.1038/s43246-026-01393-6",
+    "grade": "D"
+   },
+   {
+    "work": "arxiv:2611.14968",
+    "grade": "P"
    }
   ],
   "fab_optics": [
@@ -14226,6 +15741,10 @@
    {
     "work": "report:N24#0",
     "grade": "R"
+   },
+   {
+    "work": "arxiv:2602.06587",
+    "grade": "D"
    }
   ],
   "fab_pic": [
@@ -14344,6 +15863,18 @@
    {
     "work": "https://www.photonicsonline.com/doc/an-openly-accessible-foundry-process-aims-to-accelerate-quantum-commercial-realities-0001",
     "grade": "R"
+   },
+   {
+    "work": "doi:10.1103/d6k4-4xrz",
+    "grade": "D"
+   },
+   {
+    "work": "doi:10.1103/bkxk-dt49",
+    "grade": "D"
+   },
+   {
+    "work": "doi:10.21203/rs.3.rs-11789687/v1",
+    "grade": "P"
    }
   ],
   "fab_sc": [
@@ -14398,6 +15929,42 @@
    {
     "work": "https://www.patsnap.com/resources/blog/rd-blog/quantum-computing-patent-landscape",
     "grade": "P"
+   },
+   {
+    "work": "arxiv:2610.34485",
+    "grade": "P"
+   },
+   {
+    "work": "arxiv:2610.21853",
+    "grade": "P"
+   },
+   {
+    "work": "doi:10.1088/1361-6668/aeaddc",
+    "grade": "D"
+   },
+   {
+    "work": "arxiv:2610.21435",
+    "grade": "P"
+   },
+   {
+    "work": "arxiv:2611.33854",
+    "grade": "P"
+   },
+   {
+    "work": "arxiv:2611.26735",
+    "grade": "P"
+   },
+   {
+    "work": "arxiv:2610.12227",
+    "grade": "P"
+   },
+   {
+    "work": "doi:10.1088/1361-6668/aeaeb2",
+    "grade": "G"
+   },
+   {
+    "work": "doi:10.1103/g3nf-fp61",
+    "grade": "D"
    }
   ],
   "fab_stm": [
@@ -14552,6 +16119,14 @@
    {
     "work": "report:S7#0",
     "grade": "D"
+   },
+   {
+    "work": "arxiv:2611.14358",
+    "grade": "S"
+   },
+   {
+    "work": "doi:10.1103/n2qr-9p7z",
+    "grade": "S"
    }
   ],
   "fluxq": [
@@ -14636,6 +16211,10 @@
    {
     "work": "report:N24#0",
     "grade": "R"
+   },
+   {
+    "work": "arxiv:2611.08180",
+    "grade": "S"
    }
   ],
   "g_bos": [
@@ -14984,6 +16563,10 @@
    {
     "work": "doi:10.1038/s41586-024-07275-6",
     "grade": "D"
+   },
+   {
+    "work": "arxiv:2610.07393",
+    "grade": "P"
    }
   ],
   "g_fusion": [
@@ -15006,6 +16589,10 @@
    {
     "work": "report:P4#0",
     "grade": "D"
+   },
+   {
+    "work": "arxiv:2610.41524",
+    "grade": "S"
    }
   ],
   "g_lointer": [
@@ -15111,6 +16698,18 @@
    },
    {
     "work": "arxiv:2609.35447",
+    "grade": "P"
+   },
+   {
+    "work": "doi:10.1103/d6k4-4xrz",
+    "grade": "D"
+   },
+   {
+    "work": "arxiv:2611.08444",
+    "grade": "P"
+   },
+   {
+    "work": "arxiv:2611.01434",
     "grade": "P"
    }
   ],
@@ -15224,6 +16823,10 @@
    {
     "work": "arxiv:2610.03586",
     "grade": "P"
+   },
+   {
+    "work": "report:I59#0",
+    "grade": "P"
    }
   ],
   "g_mwspin": [
@@ -15254,6 +16857,10 @@
    {
     "work": "arxiv:2609.33251",
     "grade": "P"
+   },
+   {
+    "work": "doi:10.1038/s41567-026-03466-2",
+    "grade": "D"
    }
   ],
   "g_ryd": [
@@ -15320,6 +16927,22 @@
    {
     "work": "report:N13#0",
     "grade": "D"
+   },
+   {
+    "work": "arxiv:2611.12098",
+    "grade": "S"
+   },
+   {
+    "work": "arxiv:2610.40329",
+    "grade": "P"
+   },
+   {
+    "work": "arxiv:2611.07388",
+    "grade": "S"
+   },
+   {
+    "work": "arxiv:2611.06613",
+    "grade": "P"
    }
   ],
   "g_rydanalog": [
@@ -15418,6 +17041,10 @@
    {
     "work": "arxiv:2609.37766",
     "grade": "P"
+   },
+   {
+    "work": "arxiv:2611.06613",
+    "grade": "P"
    }
   ],
   "g_tc": [
@@ -15476,6 +17103,10 @@
    {
     "work": "https://patents.google.com/patent/us11727297/en",
     "grade": "G"
+   },
+   {
+    "work": "arxiv:2611.22166",
+    "grade": "P"
    }
   ],
   "ic_atomcavity": [
@@ -15534,6 +17165,14 @@
    {
     "work": "doi:10.1038/s41467-024-50355-4",
     "grade": "D"
+   },
+   {
+    "work": "arxiv:2602.06587",
+    "grade": "D"
+   },
+   {
+    "work": "doi:10.1103/jgdt-d61y",
+    "grade": "D"
    }
   ],
   "ic_cryolink": [
@@ -15576,6 +17215,10 @@
    {
     "work": "https://bluefors.com/products/kide-cryogenic-platform",
     "grade": "C"
+   },
+   {
+    "work": "arxiv:2611.12481",
+    "grade": "P"
    }
   ],
   "ic_fanout": [
@@ -15688,6 +17331,10 @@
    {
     "work": "https://thequantuminsider.com/2026/04/14/quandela-photonic-quantum-hpc",
     "grade": "C"
+   },
+   {
+    "work": "arxiv:2604.26791",
+    "grade": "D"
    }
   ],
   "ic_ionphoton": [
@@ -15738,6 +17385,10 @@
    {
     "work": "report:I24#0",
     "grade": "R"
+   },
+   {
+    "work": "arxiv:2610.10705",
+    "grade": "P"
    }
   ],
   "ic_mcm": [
@@ -15870,6 +17521,14 @@
    {
     "work": "doi:10.1038/s41567-026-03211-9",
     "grade": "D"
+   },
+   {
+    "work": "arxiv:2610.26413",
+    "grade": "P"
+   },
+   {
+    "work": "arxiv:2610.21435",
+    "grade": "P"
    }
   ],
   "ic_spinphoton": [
@@ -15900,6 +17559,14 @@
    {
     "work": "report:I16#0",
     "grade": "D"
+   },
+   {
+    "work": "arxiv:2610.10705",
+    "grade": "P"
+   },
+   {
+    "work": "arxiv:2610.41524",
+    "grade": "S"
    }
   ],
   "ic_transducer": [
@@ -15965,6 +17632,14 @@
    },
    {
     "work": "arxiv:2602.12773",
+    "grade": "P"
+   },
+   {
+    "work": "arxiv:2610.12227",
+    "grade": "P"
+   },
+   {
+    "work": "arxiv:2611.12481",
     "grade": "P"
    }
   ],
@@ -16095,6 +17770,14 @@
    },
    {
     "work": "report:I26#0",
+    "grade": "P"
+   },
+   {
+    "work": "arxiv:2504.16746",
+    "grade": "P"
+   },
+   {
+    "work": "report:I59#0",
     "grade": "P"
    }
   ],
@@ -16240,6 +17923,22 @@
    {
     "work": "report:P12#0",
     "grade": "P"
+   },
+   {
+    "work": "arxiv:2609.26889",
+    "grade": "P"
+   },
+   {
+    "work": "arxiv:2609.29736",
+    "grade": "P"
+   },
+   {
+    "work": "arxiv:2611.01434",
+    "grade": "S"
+   },
+   {
+    "work": "arxiv:2611.08444",
+    "grade": "S"
    }
   ],
   "qd_spin": [
@@ -16358,6 +18057,14 @@
    {
     "work": "arxiv:2610.07683",
     "grade": "P"
+   },
+   {
+    "work": "doi:10.1038/s41567-026-03466-2",
+    "grade": "D"
+   },
+   {
+    "work": "arxiv:2612.15143",
+    "grade": "P"
    }
   ],
   "ro_disp": [
@@ -16412,6 +18119,22 @@
    {
     "work": "https://quantware.com/news/quantware-raises-178-million",
     "grade": "C"
+   },
+   {
+    "work": "arxiv:2602.21293",
+    "grade": "D"
+   },
+   {
+    "work": "arxiv:2611.34235",
+    "grade": "S"
+   },
+   {
+    "work": "arxiv:2610.27137",
+    "grade": "P"
+   },
+   {
+    "work": "doi:10.1038/s41534-026-01424-7",
+    "grade": "D"
    }
   ],
   "ro_erasure": [
@@ -16546,6 +18269,10 @@
    {
     "work": "https://github.com/quantumlib/stim/blob/main/doc/gates.md",
     "grade": "P"
+   },
+   {
+    "work": "arxiv:2610.19304",
+    "grade": "P"
    }
   ],
   "ro_fluor": [
@@ -16611,6 +18338,10 @@
    },
    {
     "work": "https://postquantum.com/quantum-ecosystem/trapped-ion-quantum-ecosystem",
+    "grade": "P"
+   },
+   {
+    "work": "arxiv:2612.12122",
     "grade": "P"
    }
   ],
@@ -16862,6 +18593,18 @@
    {
     "work": "https://www.ibm.com/quantum/blog/qdc-2025",
     "grade": "C"
+   },
+   {
+    "work": "arxiv:2610.11540",
+    "grade": "P"
+   },
+   {
+    "work": "doi:10.1103/6kzz-gld6",
+    "grade": "S"
+   },
+   {
+    "work": "arxiv:2509.26042",
+    "grade": "D"
    }
   ],
   "ro_s2c": [
@@ -16887,6 +18630,14 @@
    },
    {
     "work": "https://quantumwire.com",
+    "grade": "P"
+   },
+   {
+    "work": "arxiv:2510.26860",
+    "grade": "P"
+   },
+   {
+    "work": "arxiv:2612.15143",
     "grade": "P"
    }
   ],
@@ -16990,6 +18741,14 @@
    {
     "work": "arxiv:2609.29736",
     "grade": "P"
+   },
+   {
+    "work": "arxiv:2611.34135",
+    "grade": "P"
+   },
+   {
+    "work": "doi:10.1103/d6k4-4xrz",
+    "grade": "D"
    }
   ],
   "squeezed": [
@@ -17016,6 +18775,14 @@
    {
     "work": "arxiv:2609.35447",
     "grade": "P"
+   },
+   {
+    "work": "arxiv:2611.01434",
+    "grade": "S"
+   },
+   {
+    "work": "arxiv:2611.08444",
+    "grade": "S"
    }
   ],
   "src_resource": [
@@ -17042,6 +18809,10 @@
    {
     "work": "doi:10.1038/s41567-026-03471-5",
     "grade": "D"
+   },
+   {
+    "work": "arxiv:2611.40634",
+    "grade": "P"
    }
   ],
   "transmon": [
@@ -17288,6 +19059,38 @@
    {
     "work": "arxiv:2609.31280",
     "grade": "P"
+   },
+   {
+    "work": "doi:10.1103/g3nf-fp61",
+    "grade": "D"
+   },
+   {
+    "work": "doi:10.1038/s41467-026-78373-4",
+    "grade": "D"
+   },
+   {
+    "work": "arxiv:2610.19304",
+    "grade": "P"
+   },
+   {
+    "work": "arxiv:2512.18171",
+    "grade": "D"
+   },
+   {
+    "work": "arxiv:2610.12227",
+    "grade": "P"
+   },
+   {
+    "work": "arxiv:2610.21853",
+    "grade": "P"
+   },
+   {
+    "work": "arxiv:2610.34485",
+    "grade": "P"
+   },
+   {
+    "work": "arxiv:2611.33854",
+    "grade": "P"
    }
   ],
   "code_nonabelian": [
@@ -17394,6 +19197,10 @@
    {
     "work": "arxiv:2610.20889",
     "grade": "P"
+   },
+   {
+    "work": "doi:10.1103/jgdt-d61y",
+    "grade": "D"
    }
   ],
   "fab_cryo_atom": [
@@ -17636,6 +19443,10 @@
    {
     "work": "report:S20#0",
     "grade": "C"
+   },
+   {
+    "work": "arxiv:2611.26735",
+    "grade": "P"
    }
   ],
   "g_ddhf": [

@@ -6,7 +6,7 @@ status: demonstrated
 since: 2023
 one_line: One excitation shared between two modes; loss leaves the code space and is heralded as a located erasure, not an unknown Pauli.
 verdict: The cleanest error channel in superconducting hardware (≈0.5% erasure, 0.03% residual Pauli per CZ), bought with 2× the modes; unproven above eight qubits. Demote if no dual-rail device shows a coded Λ > 2 by end-2027.
-updated: 2026-09-30
+updated: 2026-12-13
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -34,6 +34,8 @@ The energy scale is one quantum — a 6 GHz microwave or 1.5 µm optical photon 
 The measured hierarchy is the point: a Yale double-post cavity gave erasure at 3.981(3) ms⁻¹ against in-code-space dephasing below 0.17 ms⁻¹ [D][403]; AWS's transmon pair, erasure 2.19(2)×10⁻³ per single-qubit gate with residual ~40× lower and millisecond code-space coherence from far shorter-lived transmons [D][400].
 
 Four floors are intrinsic: rail asymmetry, whose differential frequency shift dephases the code space and does not improve with lifetime; false negatives, re-entering as invisible leakage (3.7% [D][404], 6–8% in the qutrit variant [D][405]); heating out of the single-excitation manifold; and the check's own exposure. Only longer lifetimes, matched shifts and faster checks move them.
+
+The two leaked levels of a two-transmon dual-rail qubit do not behave alike. NIST's leakage benchmarking, which resolves them, gives per Clifford step a leakage of 0.00825–0.00895 to |gg⟩ and 0.00148–0.00184 to |ee⟩, and a return to the code space of 0.00001–0.00038 from |gg⟩ against 0.01146–0.01462 from |ee⟩ (68% confidence intervals) [P][1041]. Population lost to the ground state stays out, while population in the doubly excited state comes back at more than 1% per step, so the premise that a leaked qubit stays flagged holds for one level and not for the other.
 
 ## Engineering state of the art
 
@@ -146,3 +148,4 @@ Open questions. (1) Does the erasure fraction hold under two-qubit gates at dept
 [409] M. Abdel-Kareem, “D-Wave Demonstrates Two-Qubit Gate Breakthrough for Dual-Rail Erasure Qubits in Nature,” Quantum Computing Report, Aug. 6, 2026. [Online]. Available: https://quantumcomputingreport.com/d-wave-demonstrates-two-qubit-gate-breakthrough-for-dual-rail-erasure-qubits-in-nature/ [R]
 [410] D. Biswas *et al.*, “Bias-Preserving Gates and Quantum Error Correction With Dual-Rail Cat Codes,” [arXiv:2607.00786](https://arxiv.org/abs/2607.00786), Jul. 2026. [S]
 [411] Quantum Circuits, “What are Quantum Circuits' Dual-Rail Qubits and Why are They a Breakthrough?,” Sep. 17, 2024. [Online]. Available: https://quantumcircuits.com/dual-resonator-qubits-breakthrough/ [C]
+[1041] S. Geller *et al.*, “Leakage benchmarking with decohering subgroups in the presence of preparation and measurement errors,” [arXiv:2610.19304](https://arxiv.org/abs/2610.19304), Oct. 2026. [P]

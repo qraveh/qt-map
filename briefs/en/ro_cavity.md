@@ -6,7 +6,7 @@ status: emerging
 since: 2022
 one_line: Tweezer atoms at the antinodes of a high-finesse cavity send their fluorescence into one mode, counted in tens of microseconds while light shifts protect the neighbours — a mid-circuit readout ten times faster than the camera.
 verdict: The only neutral-atom readout measured below 100 µs with the rest of the register coherent, but on five atoms, with 8% loss and no gate in the same apparatus; it displaces camera imaging only if a cavity array reads tens of qubits per cycle at the 99.9% the single-atom result shows.
-updated: 2026-11-07
+updated: 2026-12-13
 ---
 
 C = cooperativity, 4g²/κγ — the ratio of an atom's scattering into the cavity mode to its scattering into free space; SPCM = single-photon counting module; AOD = acousto-optic deflector; Purcell enhancement = the faster emission of an atom whose transition is resonant with a cavity mode.
@@ -34,7 +34,7 @@ Best demonstrated as of 7 Nov 2026: four of five rubidium qubits measured mid-ci
 | 2026-07 | 21 Rb atoms in a cavity of cooperativity 125 ± 13; one-atom hyperfine readout 99.925% in 4 µs, survival 99.996% | Tsinghua / BAQIS | [P][921] |
 | 2026-10 | Rydberg array in a high-cooperativity cavity: 3 mV/cm rms residual field; ground–Rydberg readout in 7.5 µs at 3% / 5% infidelity | UC Berkeley | [P][922] |
 
-Dominant error term: recoil heating and depumping during the probe (bright-state infidelity and loss); the whole sequence of about 300 µs is then limited by slow microwave pulses, not by the readout [P][920].
+Dominant error term: recoil heating and depumping during the probe (bright-state infidelity and loss); the whole sequence of about 300 µs is then limited by slow microwave pulses, not by the readout [P][920]. A second route to the same hardware comes from the Rydberg side: the cavity-coupled array of ⁸⁷Rb tweezers of De Santis et al. shows coherent Rydberg Rabi oscillations inside the cavity and uses the dispersive shift of the cavity resonance as an atom-number probe, but only for the ensemble — no site-resolved or single-shot readout and no readout time [D][1003].
 
 ## Manufacturing, materials & supply chain
 
@@ -85,4 +85,5 @@ Open questions: (1) can several atoms be read in one cavity mode at once, by fre
 [920] T.-C. Lee *et al.*, “Rapid cavity-based mid-circuit measurement and feedforward in a neutral atom array,” [arXiv:2606.24869](https://arxiv.org/abs/2606.24869), Jun. 2026. [P]
 [921] J. Ye *et al.*, “Controlling atom array in an ultra-high-cooperativity optical cavity,” [arXiv:2607.04090](https://arxiv.org/abs/2607.04090), Jul. 2026. [P]
 [922] T. Xiang *et al.*, “A Rydberg atom array coupled to a high-cooperativity optical cavity,” [arXiv:2610.20889](https://arxiv.org/abs/2610.20889), Oct. 2026. [P]
+[1003] J. De Santis *et al.*, “Realization of a Cavity-Coupled Rydberg Array,” *Phys. Rev. X*, vol. 16, no. 4, Art. no. 041039, Nov. 2026, doi: [10.1103/jgdt-d61y](https://doi.org/10.1103/jgdt-d61y). [arXiv:2602.12152](https://arxiv.org/abs/2602.12152). [D]
 

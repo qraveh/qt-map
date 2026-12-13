@@ -1,0 +1,213 @@
+{
+ "date": "2026-12-13",
+ "source": "the editor's word of 13 Dec 2026 in the intake thread («пусть фабл пройдётся по брифам, по привязкам к существующим страницам, и по \"другому\"»; his answers to the nine open questions) — the weekly brief pass over the digest's queue since 6 Oct 2026",
+ "changelog": {
+  "en": "Sixty-one technology briefs gain this autumn's results from the papers themselves, among them shuttling of spin qubits between two stacked germanium layers, a 48-spin exchange-only array benchmarked across the whole chip, and autonomous error correction past break-even. New best records: 6.8 ns single-qubit gates on a transmon, 4.05 ns on a gallium-arsenide spin qubit, 10 µs preparation of a barium ion, and a 105 ns shuttle between spin-qubit registers. Rigetti's Cepheus-1-108Q, IQM's 20- and 54-qubit processors, IBM Heron r2 and Infleqtion Sqale carry their newest two-qubit figures; those with no named measurement protocol are no longer ranked. From the news: QuiX Quantum joins the €50 million P4Q photonic pilot line; SaxonQ received a seven-figure investment from Saxony's technology fund in November 2025.",
+  "ru": "Шестьдесят один бриф технологий пополнился результатами этой осени, прочитанными по самим статьям, — среди них перенос спиновых кубитов между двумя уложенными слоями германия, массив из 48 спинов с одним только обменом, проверенный по всему чипу, и автономная коррекция ошибок за точкой безубыточности. Новые лучшие записи: однокубитные вентили за 6,8 нс на трансмоне и за 4,05 нс на спиновом кубите в арсениде галлия, приготовление иона бария за 10 мкс и перенос между регистрами спиновых кубитов за 105 нс. У Rigetti Cepheus-1-108Q, 20- и 54-кубитных процессоров IQM, IBM Heron r2 и Infleqtion Sqale — свежие двухкубитные цифры; те, у которых не назван протокол измерения, больше не ранжируются. Из новостей: QuiX Quantum вошла в фотонную пилотную линию P4Q на 50 млн евро; SaxonQ получила в ноябре 2025 года семизначную инвестицию технологического фонда Саксонии.",
+  "he": "שישים ואחד תדריכי טכנולוגיה התעדכנו בתוצאות הסתיו הזה, כפי שנקראו במאמרים עצמם — ביניהן העברת קיוביטי ספין בין שתי שכבות גרמניום מוערמות, מערך של 48 ספינים בשליטת חילוף בלבד שנבדק על פני השבב כולו, ותיקון שגיאות אוטונומי מעבר לנקודת האיזון. שיאים חדשים: שערי קיוביט יחיד ב-6.8 ננו-שנייה בטרנסמון וב-4.05 ננו-שנייה בקיוביט ספין בגליום ארסניד, הכנת יון בריום ב-10 מיקרו-שנייה, והעברה בין אוגרי קיוביטי ספין ב-105 ננו-שנייה. ל-Rigetti Cepheus-1-108Q, למעבדי 20 ו-54 הקיוביטים של IQM, ל-IBM Heron r2 ול-Infleqtion Sqale נתוני שני-קיוביט עדכניים; אלה שפרוטוקול המדידה שלהם אינו נקוב אינם מדורגים עוד. מן החדשות: QuiX Quantum הצטרפה לקו הפיילוט הפוטוני P4Q בהיקף 50 מיליון אירו; SaxonQ קיבלה בנובמבר 2025 השקעה בת שבע ספרות מקרן הטכנולוגיה של סקסוניה."
+ },
+ "items": [
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "rigetti-cepheus-1-108q"
+   },
+   "fields": {
+    "err_2q_median": "5e-3 (99.5% median 2Q over the whole device; Rigetti 3Q26 results, Nov 2026; protocol not named); 4e-3 (99.6%) on an 80-qubit sublattice and 3e-3 (99.7%) on a 50-qubit sublattice (the same release; medians over chosen sublattices, not best pairs); 9e-3 (99.1% median) at launch (Amazon Braket blog, Apr 2026)",
+    "err_2q_median_num": ""
+   },
+   "note": "Two-qubit figure re-read at its source and classed by the comparability rule (WP2): a number is ranked only when the protocol is named; otherwise the figure stays in the text with its condition (brief pass of 13 Dec 2026, the editor's word «…и по \"другому\"»).",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1838359/000110465926125152/rgti-ex99d1.htm"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "ibm-heron-r2"
+   },
+   "fields": {
+    "err_2q_median": "2.03e-3 median CZ error (IBM dashboard snapshot read at press; isolated RB; backend not named); second source: calibration mean 2.9e-3 over 25 chosen qubits of ibm_fez (Sci. Rep. 2026), not a median; IBM's roadmap page lists Heron (156 qubits, revision not named) at EPLG 2.64e-3 (IBM roadmap page, Dec 2026; the digest read 2.54e-3 there on 20 Nov 2026) - a live layer-fidelity figure of another class, not a target and not comparable with the isolated-RB median"
+   },
+   "note": "Two-qubit figure re-read at its source and classed by the comparability rule (WP2): a number is ranked only when the protocol is named; otherwise the figure stays in the text with its condition (brief pass of 13 Dec 2026, the editor's word «…и по \"другому\"»).",
+   "sources": [
+    "https://www.ibm.com/quantum/roadmap"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "iqm-garnet-20"
+   },
+   "fields": {
+    "err_2q_median": "4.9e-3 (99.51% median CZ across 30 qubit pairs; IQM QPU page, «Latest results for 20-qubit Quantum Processors», Dec 2026; protocol not named on the page)",
+    "err_2q_best": "1.8e-3 (best pair, 99.82 ± 0.02 %; the same table; protocol not named)"
+   },
+   "note": "Two-qubit figure re-read at its source and classed by the comparability rule (WP2): a number is ranked only when the protocol is named; otherwise the figure stays in the text with its condition (brief pass of 13 Dec 2026, the editor's word «…и по \"другому\"»).",
+   "sources": [
+    "https://iqm.tech/technology/qpu"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "infleqtion-sqale"
+   },
+   "fields": {
+    "err_2q_median": "2.7e-3 post-selected on atom retention (CZ 99.73(3)%, one atom pair, 2024 research array); unconditioned 6.5e-3 (99.35(4)%); not stated for the NQCC Sqale; for its 2024 two-logical-qubit run on Sqale Infleqtion gives a median 5.2e-3 (99.48%) after post-selection for atom loss (Infleqtion blog, Sep 2026; protocol and pair count not named)"
+   },
+   "note": "Two-qubit figure re-read at its source and classed by the comparability rule (WP2): a number is ranked only when the protocol is named; otherwise the figure stays in the text with its condition (brief pass of 13 Dec 2026, the editor's word «…и по \"другому\"»).",
+   "sources": [
+    "https://infleqtion.com/blog/demonstration-of-30-logical-qubits-on-sqale/"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "iqm-emerald-54"
+   },
+   "fields": {
+    "err_2q_best": "1.5e-3 (the maximum over pairs, «up to 99.85%»; IQM Resonance page for Crystal 54, Dec 2026; protocol not named)"
+   },
+   "note": "Two-qubit figure re-read at its source and classed by the comparability rule (WP2): a number is ranked only when the protocol is named; otherwise the figure stays in the text with its condition (brief pass of 13 Dec 2026, the editor's word «…и по \"другому\"»).",
+   "sources": [
+    "https://iqm.tech/products/iqm-resonance"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "technology",
+    "id": "g_exch"
+   },
+   "fields": {
+    "record": "g_exch · err_2q_parallel · typical",
+    "num": 0.00032,
+    "unit": "fraction"
+   },
+   "note": "Technology record set from the paper's own text: «HRL 48-spin exchange-only array, mirror RB over all 48 spins: 'an effective system-level error of ϵF = 3.2×10−4 per exchange'; parallel XEB on disjoint subgraphs averages 2.2e-4» (brief pass of 13 Dec 2026).",
+   "sources": [
+    "https://arxiv.org/abs/2610.07393"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "technology",
+    "id": "ro_fluor"
+   },
+   "fields": {
+    "record": "ro_fluor · t_reset · best",
+    "num": 1e-05,
+    "unit": "s"
+   },
+   "note": "Technology record set from the paper's own text: «133Ba+: 'Hyperfine-resolved optical pumping prepares the ion in one of the two qubit states with an infidelity of (7 +7/-3) x 10^-6 in 10 us'» (brief pass of 13 Dec 2026).",
+   "sources": [
+    "https://arxiv.org/abs/2612.12122"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "technology",
+    "id": "cx_shuttle"
+   },
+   "fields": {
+    "record": "cx_shuttle · t_move_layer · best",
+    "num": 1.05e-07,
+    "unit": "s"
+   },
+   "note": "Technology record set from the paper's own text: «Ge hole spins, shared-control shuttling link between two registers: diabatic shuttling with a recovery pulse cuts 'the transfer time between registers, from 6.7 μs ... to 105 ns for a one-way shuttle between D3 and D4'» (brief pass of 13 Dec 2026).",
+   "sources": [
+    "https://www.nature.com/articles/s41565-026-02319-6"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "technology",
+    "id": "transmon"
+   },
+   "fields": {
+    "record": "transmon · t1q · best",
+    "num": 6.8e-09,
+    "unit": "s"
+   },
+   "note": "Technology record set from the paper's own text: «Single transmon driven with doubly recursive DRAG pulses: 'fidelities above 99.98% at 6.8 ns pulse duration in both X and X/2 gates'; total leakage error below 2.0e-5» (brief pass of 13 Dec 2026).",
+   "sources": [
+    "https://www.nature.com/articles/s41467-026-78373-4"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "technology",
+    "id": "qd_spin"
+   },
+   "fields": {
+    "record": "qd_spin · t1q · best",
+    "num": 4.05e-09,
+    "unit": "s"
+   },
+   "note": "Technology record set from the paper's own text: «GaAs triple-dot flopping-mode qubit: 'a π/2 gate fidelity of 99.56% with a 4.05 ns gate time'; electrically driven Rabi frequencies above 100 MHz» (brief pass of 13 Dec 2026).",
+   "sources": [
+    "https://www.nature.com/articles/s41534-026-01400-1"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "technology",
+    "id": "defect"
+   },
+   "fields": {
+    "record": "defect · t1q · best",
+    "num": 1.8e-08,
+    "unit": "s"
+   },
+   "note": "Technology record set from the paper's own text: «SiV- electron spin in a diamond nanophotonic cavity (IonQ ion-SiV link): 'The duration of a π pulse is 18 ns, corresponding to a Rabi frequency of approximately 2π × 28 MHz'» (brief pass of 13 Dec 2026).",
+   "sources": [
+    "https://arxiv.org/abs/2610.10705"
+   ]
+  },
+  {
+   "kind": "statement",
+   "subject": {
+    "type": "organisation",
+    "id": "quix-quantum"
+   },
+   "fields": {
+    "event": "funding",
+    "date": "2026-11-04"
+   },
+   "note": "QuiX Quantum takes part in P4Q as an industrial user; the release puts no amount on QuiX's own share. P4Q is «a €50 million European pilot-line initiative co-funded by the EU Chips Joint Undertaking and national funding authorities», «coordinated by the University of Twente», «Running from April 2026 through March 2029», and it «brings together 29 research and industrial partners from twelve European countries»; «As an industrial user within P4Q, QuiX Quantum is helping translate system-level requirements» (QuiX Quantum press release, Enschede, 4 Nov 2026, headline «QuiX Quantum Advances Europe's Industrial Quantum Computing Ambitions Through €50M P4Q Initiative», checked 13 Dec 2026 at the owner's page). The digest's date 16 Nov 2026 was the day the news page was read. Recorded as a statement; no register change.",
+   "sources": [
+    "https://www.quixquantum.com/news/quix-quantum-advances-europes-industrial-quantum-computing-ambitions",
+    "https://quixquantum.com/news"
+   ],
+   "intake": "60290c84668e1ef8"
+  },
+  {
+   "kind": "statement",
+   "subject": {
+    "type": "organisation",
+    "id": "saxonq"
+   },
+   "fields": {
+    "event": "funding",
+    "date": "2025-11"
+   },
+   "note": "«The TGFS Technologiegründerfonds Sachsen is investing a seven-figure sum in SAXON Q GmbH.»; «SAXON Q is currently preparing a larger funding round» (SaxonQ press release, dated November 2025 on the owner's page, no day given; checked 13 Dec 2026). The amount is not stated. The digest's date 16 Nov 2026 was the day the investors page was read: the event is a year older. Recorded as a statement; no register change.",
+   "sources": [
+    "https://www.saxonq.com/news/tgfs-invests-in-saxon-q/",
+    "https://saxonq.com/investors"
+   ],
+   "intake": "da32845c7f7af98b"
+  }
+ ]
+}

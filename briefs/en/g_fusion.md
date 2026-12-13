@@ -6,7 +6,7 @@ status: demonstrated
 since: 2005
 one_line: "Probabilistic Bell-basis measurement on two photons — 50% unboosted, 75% with ancillae — whose failure is heralded and erases one of the two measured outcomes; the entangling primitive of fusion-based photonics."
 verdict: "Real: single fusions at 99.22% Bell fidelity on chip, 99.72% chip-to-chip (PsiQuantum, 2025-02). Unproven: any chained fusion network with an end-to-end success rate. Demote if no multi-fusion result is published by 2028."
-updated: 2026-09-03
+updated: 2026-12-13
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -16,6 +16,8 @@ A Bell-basis measurement — beamsplitter, phase shifters, number-resolving dete
 
 ## Physics & limits
 The 50% ceiling is a linear-optics bound (Calsamiglia & Lütkenhaus 2001): passive optics with vacuum ancillae distinguishes at most two of the four Bell states, and the ancilla photons that raise it to 75% and beyond must themselves survive. The operating figure is success probability × transmission²; loss turns a success into heralded failure at best, an undetected error at worst. The gate is not the problem: 99.22 ± 0.12% on chip, 99.72 ± 0.04% chip-to-chip over 42 m at ~2 K [D][169][G:PSIQ-OMEGA-METRICS-2025]. The floor is the path around it — SiN 1.8 ± 0.2 dB/m, BTO switch 100 mdB, fibre-to-chip 52 mdB, on-chip SNSPD 93.4% median [D][169] — and failure itself: a 2026 re-analysis puts a logical-error floor at zero loss, so all-linear-optics designs need very large distance, while emitter-mediated fusion tolerates 7.0–7.3% [S][264][G:SPARROW-SUBTHRESHOLD-2026-06].
+
+Fusion need not be pairwise. A 2026 proposal sends four dual-rail photons through two four-mode Hadamard interferometers and projects them onto a four-photon GHZ state with success probability 9/32 and no ancillae, against 1/8 for earlier linear-optical schemes; for n photons the proven lower bound scales as about 0.572ⁿ (numerically about 0.6192ⁿ up to n = 30) against 0.5ⁿ, and an adaptive variant whose failures still leave stabiliser states succeeds with probability 3/16 [S][1023]. It is theory only, with no experiment.
 
 ## Engineering state of the art
 
@@ -69,3 +71,4 @@ Confirm by 2027: a published network of ≥3 chained fusions with end-to-end suc
 [264] M. C. Löbl, L. A. M. Pettersson, J. Dragašević, S. X. Chen, and O. A. D. Sandberg, “The subthreshold issue of fusion-based quantum computing,” [arXiv:2606.28490](https://arxiv.org/abs/2606.28490), Jun. 2026. [S]
 [419] F. Ewert and P. van Loock, “3/4-Efficient Bell Measurement with Passive Linear Optics and Unentangled Ancillae,” *Phys. Rev. Lett.*, vol. 113, no. 14, Art. no. 140403, Sep. 2014, doi: [10.1103/PhysRevLett.113.140403](https://doi.org/10.1103/PhysRevLett.113.140403). [arXiv:1403.4841](https://arxiv.org/abs/1403.4841). [S]
 [451] D. E. Browne and T. Rudolph, “Resource-Efficient Linear Optical Quantum Computation,” *Phys. Rev. Lett.*, vol. 95, no. 1, Art. no. 010501, Jun. 2005, doi: [10.1103/PhysRevLett.95.010501](https://doi.org/10.1103/PhysRevLett.95.010501). [S]
+[1023] S. N. van den Hoven, L. A. Pettersson, A. S. Sørensen, and S. Paesani, “High-efficiency photonic GHZ measurements with linear optics,” [arXiv:2610.41524](https://arxiv.org/abs/2610.41524), Oct. 2026. [S]

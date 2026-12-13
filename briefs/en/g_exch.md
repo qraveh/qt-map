@@ -6,7 +6,7 @@ status: demonstrated
 since: 2018
 one_line: Voltage-pulsed Heisenberg exchange between neighbouring or shuttled spins in gate-defined dots or donors — the only entangling mechanism that needs nothing but CMOS gate electrodes.
 verdict: Best exchange CNOT is 9×10⁻⁴ (HRL, 18 qubits) and foundry pairs sit at 99.0–99.6%, but ~80% of two-qubit error is calibration rather than physics, and no device past eight qubits publishes all-pairs fidelity.
-updated: 2026-09-30
+updated: 2026-12-13
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -20,7 +20,7 @@ Baseband voltage control, room temperature but moving cryogenic; error coherent,
 J rises exponentially as the barrier is lowered and tunes electrically from near zero to tens of MHz; gate time goes as 1/J, which is why measured gates land at 58–500 ns for 10–90 MHz exchange. The exponential is the liability: the lever that makes J fast makes δJ/J large under gate-voltage and charge-trap noise, so there is a working point rather than a maximum — push J up and charge noise dephases the gate, pull it down and the longer pulse does. Hence HRL's finding that roughly 80% of two-qubit error is extrinsic control and calibration, not decoherence [D][190]. Beneath that sit the residual ²⁹Si bath, 1/f charge noise at the oxide interface and small valley splitting, which makes leakage a first-class error. Moving the floor needs ²⁸Si enrichment, better interfaces, and a controller that keeps 1/f noise off the barrier gates.
 
 ## Engineering state of the art
-Best exchange gate: HRL's exchange-only CNOT at 9×10⁻⁴ best reproducible, 3×10⁻³ mean across 18 qubits formed from 54 dots, single-qubit mean 2×10⁻⁴, sequenced by a 4 K controller in commercial 130 nm RF CMOS [D][190]. At foundry scale Diraq and imec report 99.04–99.56% two-qubit and 99.9% SPAM on 300 mm SiMOS [D][189]. The shuttled variant adds a weight-four parity check at 97.7% per 1.2 µm round trip, motion and idling supplying about a quarter of its error [D][349]. SQC's 11-qubit donor device is different in kind: nuclear spins hyperfine-coupled to a shared electron, registers linked by exchange [D][192]. Nothing beyond eight qubits publishes all-pairs fidelity.
+Best exchange gate: HRL's exchange-only CNOT at 9×10⁻⁴ best reproducible, 3×10⁻³ mean across 18 qubits formed from 54 dots, single-qubit mean 2×10⁻⁴, sequenced by a 4 K controller in commercial 130 nm RF CMOS [D][190]. At foundry scale Diraq and imec report 99.04–99.56% two-qubit and 99.9% SPAM on 300 mm SiMOS [D][189]. The shuttled variant adds a weight-four parity check at 97.7% per 1.2 µm round trip, motion and idling supplying about a quarter of its error [D][349]. SQC's 11-qubit donor device is different in kind: nuclear spins hyperfine-coupled to a shared electron, registers linked by exchange [D][192]. Nothing beyond eight qubits publishes all-pairs fidelity. The widest benchmark grades the two-spin exchange pulse, not an encoded gate: mirror randomised benchmarking over all 48 spins of an HRL array, run as one total-spin-zero subspace under the 4 K controller, loses 3.2×10⁻⁴ of fidelity per exchange pulse [P][900]. An encoded CNOT takes 37 such pulses, and the paper's own additive estimate is about 1% per CNOT — some three times the 18-qubit mean above — though it calls that model "very rough" because the measured error includes coherent contributions.
 
 | Year | Figure | Who | Tag+key |
 |---|---|---|---|
@@ -28,6 +28,7 @@ Best exchange gate: HRL's exchange-only CNOT at 9×10⁻⁴ best reproducible, 3
 | 2025-12 | 11 donor qubits, registers linked by exchange | Silicon Quantum Computing | [D][192] |
 | 2026-05 | Shuttled-spin CZ 98.86% in 58 ns | QuTech | [D][193] |
 | 2026-07 | Exchange-only CNOT 9×10⁻⁴ best, 18 qubits | HRL Laboratories | [D][190] |
+| 2026-10 | 3.2×10⁻⁴ per exchange pulse (not per encoded gate), mirror RB over 48 spins | HRL Laboratories | [P][900] |
 
 ## Manufacturing, materials & supply chain
 It needs only gate electrodes and voltage pulses, so it rides existing lines: Intel 300 mm EUV (>24,000 devices per wafer [D][199]; 96% tune-up yield on 232 devices of one wafer [D][766]), imec 300 mm, GlobalFoundries 22FDX, STMicroelectronics FD-SOI. Two concentrations matter — GlobalFoundries has folded the modality into one business unit behind a USD 375 M CHIPS letter of intent [C][353], and Quantum Machines' control stack sits under Diraq, HRL, imec, Equal1, Sandia and the UK NQCC [C][449]. Export exposure is direct: the 2024-09-06 BIS rule created ECCN 3A901.a for CMOS circuits *designed* to run at or below 4.5 K — a design-intent test, so a cryo-CMOS controller design file of the HRL type is itself controlled [G][301].
@@ -93,3 +94,4 @@ Falsifiable in 12–24 months: confirm/demote that a foundry device publishes al
 [449] Quantum Machines, “Semiconductor Spin Qubits,” Aug. 11, 2026. [Online]. Available: https://www.quantum-machines.co/qubit-types/semiconductor-spin-qubits/ [C]
 [450] D. Garisto, “Underdog 'spin qubits' leap forward in race to a useful quantum computer,” *Nature*, vol. 656, no. 8127, pp. 280–281, Aug. 2026, doi: [10.1038/d41586-026-02357-z](https://doi.org/10.1038/d41586-026-02357-z). [P]
 [766] S. F. Neyens *et al.*, “Probing single electrons across 300-mm spin qubit wafers,” *Nature*, vol. 629, no. 8010, pp. 80–85, May 2024, doi: [10.1038/s41586-024-07275-6](https://doi.org/10.1038/s41586-024-07275-6). [D]
+[900] HRL Quantum Team and Microsoft collaborators, “Benchmarking exchange-only control of a 48-spin singlet manifold,” [arXiv:2610.07393](https://arxiv.org/abs/2610.07393), Oct. 2026. [P]

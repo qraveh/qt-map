@@ -6,13 +6,15 @@ status: demonstrated
 since: 2013
 one_line: One logical qubit in the total-spin subspace of three exchange-coupled spins (exchange-only) or two spins plus a field gradient (singlet–triplet), driven entirely by baseband voltage pulses, with leakage as the price of removing microwave control.
 verdict: The only spin encoding that has run error correction with no room-temperature real-time electronics; it costs three dots per qubit and a leakage channel, and its headline code result is bit-flip only.
-updated: 2026-09-04
+updated: 2026-12-13
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
 
 ## Identity & lineage
 Two or three spins in adjacent dots encode one qubit in a subspace of fixed total spin, every gate a pulse of Heisenberg exchange — baseband voltage, never a microwave tone. The basis is DiVincenzo, Bacon, Kempe, Burkard and Whaley, Nature 408, 339 (2000): exchange alone implements any circuit, so local single-qubit drive disappears [S][416]. Scaled three-dot demonstrations date from about 2013. Attributes: affinity — fully composite, the opposite pole from the bare spin; error — leakage plus coherent exchange error, no control modality or fabrication of its own.
+
+The encoding need not stop at three spins: the same exchange-only control can take the whole total-spin-zero space of N spins as its computational space, in which the states a three-spin encoding counts as leakage are computational states [P][900].
 
 ## Physics & limits
 Three spins span eight states and the qubit uses two, so population leaks into the spin-3/2 manifold, invisible to a Pauli-frame decoder unless converted into detectable error. That is the encoding-specific floor: 0.015% per Clifford for always-on two-exchange operation against a 0.029% single-exchange average [D][417]. In return it is a decoherence-free subspace against uniform field noise, but exchange depends exponentially on barrier voltage, so charge noise enters the gate. Neither term dominates: HRL attributes roughly 80% of its CNOT error to extrinsic control and calibration [D][190]. Sweet-spot operation, always-on pulsing (1.9 versus 2.7 pulses per Clifford [D][417]) and cold calibration move it.

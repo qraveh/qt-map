@@ -6,7 +6,7 @@ status: demonstrated
 since: 2016
 one_line: "Hyperfine ground-state qubit in a single rubidium or caesium atom held by a far-detuned optical tweezer, moved on demand."
 verdict: "Identical, free, transportable qubits with second-scale coherence; the binding constraints are trap-laser watts, millisecond imaging and atom loss — not fabrication."
-updated: 2026-09-30
+updated: 2026-12-13
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -23,7 +23,7 @@ The trap sets the scaling law. Holding a laser-cooled atom costs roughly 0.5–1
 
 Coherence is not the constraint. Hyperfine clock states are first-order magnetically insensitive: T2 = 12.6(1) s in a 6,100-atom Cs array [D][138]; T2 = 1.09(3) s in Rb *while a magneto-optical trap ran 0.5 m away*, against a shielded 1.34(4) s [D][144]. Against a millisecond cycle both are enormous.
 
-The floor is atom loss. Background-gas collisions and photon-scattering heating give a tweezer-limited lifetime near 60 s in a room-temperature cell [D][144]; loss runs ~0.09% per two-qubit gate [D][134], and over 80% of leakage in a logical circuit is loss [D][4]. That is the defining asymmetry: the dominant error announces itself. Moving the floor takes cryogenic vacuum, reloading during computation (300,000 atoms/s into tweezers, >30,000 initialised qubits/s [D][144]) or a species change — alkalis buy the simplest laser system and the best-characterised Rydberg structure but lack the manifolds that make erasure conversion and loss-free imaging native in Sr/Yb.
+The floor is atom loss. Background-gas collisions and photon-scattering heating give a tweezer-limited lifetime near 60 s in a room-temperature cell [D][144]; loss runs ~0.09% per two-qubit gate [D][134], and over 80% of leakage in a logical circuit is loss [D][4]. That is the defining asymmetry: the dominant error announces itself. Moving the floor takes cryogenic vacuum, reloading during computation (300,000 atoms/s into tweezers, >30,000 initialised qubits/s [D][144]) or a species change — alkalis buy the simplest laser system and the best-characterised Rydberg structure but lack the manifolds that make erasure conversion and loss-free imaging native in Sr/Yb. Rydberg decay, the other loss channel, is set by the radiation environment and the laser, not the species: behind 35 K and 4 K shields the Rydberg lifetime is about 406 µs and decay contributes 2.7×10⁻⁴ to a 316 ns CZ of raw fidelity 99.76(8)%, with atomic motion (1.26×10⁻³) dominant [P][925]; for a globally driven CZ the Rydberg exposure Ω_max·T_R cannot fall below 2.9312 whatever the pulse shape, with loss ≈ Γ·T_R, and the time-optimal pulse (≈2.957) already sits near that floor [S][1002]. Tweezer lifetime survives a cavity in the same vacuum: 322(3) s under continuous cooling for ⁸⁷Rb in a cavity-coupled Rydberg array [D][1003].
 
 ## Engineering state of the art
 
@@ -129,3 +129,6 @@ Watch: Infleqtion's Q4 2026 report against the 30-logical claim; a QuEra Libra m
 [330] Pasqal, “Pasqal brings qubit control on-chip, advancing the path to fault-tolerant quantum computing at scale,” Aug. 10, 2026. [Online]. Available: https://www.pasqal.com/news/pasqal-brings-qubit-control-on-chip-advancing-the-path-to-fault-tolerant-quantum-computing-at-scale/ [C]
 [331] Pasqal, “Newsroom.” [Online]. Available: https://www.pasqal.com/newsroom/ [C]
 [332] Infleqtion, “Infleqtion Reports Record Q2 Revenue, Raises 2026 Outlook as Quantum Commercialization Accelerates,” Aug. 12, 2026. [Online]. Available: https://ir.infleqtion.com/news-events/press-releases/detail/201/infleqtion-reports-record-q2-revenue-raises-2026-outlook-as-quantum-commercialization-accelerates [G]
+[925] J. Jin, D. Seo, Y. Shi, Y. Lu, J. D. Thompson, and W. S. Bakr, “High-fidelity universal quantum gates in a cryogenic atom array,” [arXiv:2610.40329](https://arxiv.org/abs/2610.40329), Oct. 2026. [P]
+[1002] Y. Zhao *et al.*, “Certifying the Rydberg-exposure limit of a globally driven controlled-Z gate,” [arXiv:2611.07388](https://arxiv.org/abs/2611.07388), Nov. 2026. [S]
+[1003] J. De Santis *et al.*, “Realization of a Cavity-Coupled Rydberg Array,” *Phys. Rev. X*, vol. 16, no. 4, Art. no. 041039, Nov. 2026, doi: [10.1103/jgdt-d61y](https://doi.org/10.1103/jgdt-d61y). [arXiv:2602.12152](https://arxiv.org/abs/2602.12152). [D]

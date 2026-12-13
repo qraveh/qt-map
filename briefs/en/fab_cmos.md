@@ -6,7 +6,7 @@ status: demonstrated
 since: 2022
 one_line: Industrial 300 mm CMOS lines fabricating quantum-dot spin qubits, cryo-CMOS controllers and superconducting wiring; the only qubit manufacturing route with wafer-scale yield statistics.
 verdict: Uniformity is proven (96% device yield, sub-nm CD); fidelity is not yet a foundry deliverable. Demote if no 300 mm device with >20 qubits and all-pairs 2Q ≥ 99.5% appears by end-2027.
-updated: 2026-09-30
+updated: 2026-12-13
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -38,7 +38,7 @@ As the code sees it: coherent, calibratable error (HRL attributes about 80% of C
 
 ## Engineering state of the art
 
-Best demonstrated: four Diraq/imec unit cells, every operation above 99% (1Q 99.97%, CZ 99.04–99.56%, SPAM 99.95% at 100 µs), gate-set tomography, September 2025 [D][189][G:IMEC-300MM-2025]. Typical at scale: Intel's 232 twelve-dot devices on one wafer gave 99.8% dot and 96% full-device yield, May 2024 [D][766]; unmodified 22FDX gave 28–40% "good dot" yield over 1,024 dots, January 2025 [D][767]; imec's eight-qubit array validated one pair of four, July 2026 [D][197].
+Best demonstrated: four Diraq/imec unit cells, every operation above 99% (1Q 99.97%, CZ 99.04–99.56%, SPAM 99.95% at 100 µs), gate-set tomography, September 2025 [D][189][G:IMEC-300MM-2025]. Typical at scale: Intel's 232 twelve-dot devices on one wafer gave 99.8% dot and 96% full-device yield, May 2024 [D][766]; unmodified 22FDX gave 28–40% "good dot" yield over 1,024 dots, January 2025 [D][767]; imec's eight-qubit array validated one pair of four, July 2026 [D][197]. Intel-fabricated ²⁸Si/SiGe three-qubit devices with micromagnets, measured at RIKEN against a five-qubit reference from RIKEN's own cleanroom, reached primitive π/2-gate fidelities at the 99.99% level with a narrower qubit-to-qubit spread of operating microwave power (±0.81 dB against ±2.31 dB) and Hahn-echo times near 200 µs against about 70 µs; the price of the in-line micromagnet, set farther from the quantum well, is a 7.7 dB higher median drive power [P][1011].
 
 | year | figure | who | tag+key |
 |---|---|---|---|
@@ -172,3 +172,4 @@ Open questions: can valley splitting and charge noise be made wafer-uniform, or 
 [802] R. Acharya *et al.*, “Multiplexed superconducting qubit control at millikelvin temperatures with a low-power cryo-CMOS multiplexer,” *Nat. Electron.*, vol. 6, no. 11, pp. 900–909, Nov. 2023, doi: [10.1038/s41928-023-01033-8](https://doi.org/10.1038/s41928-023-01033-8). [D]
 [803] H. Bennie, “Quantum Motion Announces Record Integration of Quantum Devices and Partnership with Semiconductor Manufacturer, GlobalFoundries,” quantummotion.com, Jan. 6, 2025. [Online]. Available: https://quantummotion.com/partnership-with-globalfoundries/ [C]
 [804] Quobly, “Quobly Raises €115M Series A to Industrialize Silicon Quantum Computing,” HPCwire, Jun. 3, 2026. [Online]. Available: https://www.hpcwire.com/off-the-wire/quobly-raises-e115m-series-a-to-industrialize-silicon-quantum-computing/ [P]
+[1011] L. C. Camenzind *et al.*, “Control–Noise Trade-offs in Industrially Integrated ²⁸Si/SiGe Spin-1/2 Qubits,” [arXiv:2610.41890](https://arxiv.org/abs/2610.41890), Oct. 2026. [P]

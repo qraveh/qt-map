@@ -6,7 +6,7 @@ status: demonstrated
 since: 2023
 one_line: בדיקה, באמצעות קיוביט עזר או פלואורסצנציה, האם קיוביט עודנו במרחב הקוד שלו; היא מסמנת דעיכה או דליפה כמחיקה ממוקמת בלי לקרוא את המצב הלוגי.
 verdict: הבדיקה פתורה בטרנסמונים (384 ns, שארית 6×10⁻⁴); לא פתורים שיעור המחיקות תחת שערים דו-קיוביטיים, השליליים השגויים ומס זמן המחזור. להוריד בדרגה אם עד סוף 2027 אף מערכת מחיקה לא תציג Λ > 2 לוגי.
-updated: 2026-09-30
+updated: 2026-12-13
 ---
 
 Λ = מקדם דיכוי השגיאות לכל צעד במרחק הקוד; QBI = DARPA Quantum Benchmarking Initiative (שלב A — רעיון → B — תוכנית מו״פ → C — אימות ותיקוף (V&V) ממשלתיים); G1–G7 = מחלקות היעדים של הדוח (ראו "שחקנים וכלכלה").
@@ -32,6 +32,8 @@ updated: 2026-09-30
 כל בדיקה עולה חשיפה אחת ל-T₁: AWS מודדת מחיקה של 2.54(1)×10⁻² לכל בדיקה של 384 ns לעומת שגיאה שיורית בלתי מגולה של 6.0(2)×10⁻⁴; היחס ביניהן, הטיית המחיקה של 42(1), הוא מה שמעניין קוד [D][85].
 
 שלוש רצפות הן מהותיות. שליליים שגויים חוזרים אל הקוד כדליפה: שיעור השליליים השגויים של Yale, 3.7%, כפול שיעור המחיקה שלה נותן שיעור מחיקות מוחמצות של 9.0(5)×10⁻⁴ [D][404]; אצל AWS הם שגיאת ההפרדה של הקריאה, ≈0.8% [D][85]. פעולה חוזרת (back-action): אי-התאמה שיורית ב-χ גורמת לדה-פאזה של הקיוביט ב-8(3)×10⁻⁵ לכל בדיקה, וטון הקריאה מקצר את זמן חיי המחיקה למחצית כל עוד הוא פועל [D][85]. זמן: באטומים בדיקת 20 µs מתארכת ל-420 µs כאשר אוכלוסיית רידברג חייבת לדעוך לפני הדימות — ומכאן 56(4)% משגיאות השער החד-קיוביטי אך רק ≈33% משגיאות השער הדו-קיוביטי מומרות [D][141]. הקוד רואה מחיקה ממוקמת p_e, שארית פאולי ≈p_e/40 וזנב דליפה לא מבושר ≈FN×p_e; תחת ערוץ זה סף קוד המשטח הוא 4.15% [S][8], וקודים למחיקה מוטה מגיעים ל-8.2–10.3% [S][643]. הרצפה זזה עם T₁ ארוך יותר, קריאה חזקה יותר, ובאטומים — גילוי מהיר יותר של דליפת רידברג.
+
+מפרט של בדיקת מחיקה עשוי להישען על פחות נתונים מכפי שנראה. בהתאמה של NIST לקיוביט מסילה כפולה על שני טרנסמונים, האילוצים היחידים שהגיעו לרוויה היו אלה שעל הסתברויות תוצאות הקריאה במצב המעורר פעמיים: למצב הזה הגיעה אוכלוסייה כה מועטה, שלדברי המחברים יש «בסיס מועט מאוד» להסקת ההסתברויות האלה [P][1041]. לכן הסתברות הגילוי של רמת דליפה שמאוכלסת לעיתים נדירות עלולה להיקבע בגבולות שהונחו בניתוח ולא במדידה.
 
 ## מצב ההנדסה העדכני
 
@@ -147,3 +149,4 @@ updated: 2026-09-30
 [646] M. Swayne, “Quantum Circuits Inc. Quietly Raises $26.5 Million,” The Quantum Insider, May 29, 2024. [Online]. Available: https://thequantuminsider.com/2024/05/29/quantum-circuits-inc-quietly-raises-26-5-million/ [P]
 [647] Quantum Circuits, Inc., “Quantum Circuits Secures More Than $60 Million in Series B Investment,” PR Newswire, Aug. 15, 2024. [Online]. Available: https://www.prnewswire.com/news-releases/quantum-circuits-secures-more-than-60-million-in-series-b-investment-302221428.html [C]
 [648] D-Wave Quantum Inc., “D-Wave Completes Acquisition of Quantum Circuits Inc., Creating World's Leading Quantum Computing Company,” Business Wire, Jan. 19, 2026. [Online]. Available: https://www.businesswire.com/news/home/20260119513563/en/D-Wave-Completes-Acquisition-of-Quantum-Circuits-Inc.-Creating-Worlds-Leading-Quantum-Computing-Company [C]
+[1041] S. Geller *et al.*, “Leakage benchmarking with decohering subgroups in the presence of preparation and measurement errors,” [arXiv:2610.19304](https://arxiv.org/abs/2610.19304), Oct. 2026. [P]

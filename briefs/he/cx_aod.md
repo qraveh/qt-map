@@ -6,7 +6,7 @@ status: demonstrated
 since: 2022
 one_line: "מסיטים אקוסטו-אופטיים מוצלבים מזיזים מלקחיים אופטיים כדי להסיע אטומים בין אזורי אחסון, שזירה וקריאה, ב-~99.95% להזזה."
 verdict: "ממשי: 610 µm ב-1.6 ms בהישרדות של 99.95%; 448 אטומים תחת בקרה סובלנית לתקלות. לא מאומת: רוחב הפס של ערוצי ה-AOD מעבר ל-10⁴ אטומים. להוריד בדרגה אם עד 2028 אף מערכת מחולקת לאזורים של >10³ אטומים לא תריץ תיקון שגיאות עם זיכרון ארוך."
-updated: 2026-09-30
+updated: 2026-12-13
 ---
 
 Λ = מקדם דיכוי השגיאות לכל צעד במרחק הקוד; QBI = DARPA Quantum Benchmarking Initiative (שלב A — רעיון → B — תוכנית מו״פ → C — אימות ותיקוף (V&V) ממשלתיים); G1–G7 = מחלקות היעדים של הדוח (ראו "שחקנים וכלכלה").
@@ -22,6 +22,8 @@ updated: 2026-09-30
 שני שעונים תוחמים הזזה: זמן המעבר האקוסטי על פני מפתח האלומה קובע כמה מהר יכול התדר להשתנות (µs למפתחים של מילימטרים), והתדר הרדיאלי של המלכודת קובע כמה מהר יכול האטום להאיץ בלי להתחמם עד כדי בריחה. השני הוא השולט — שגיאת ההובלה היא אובדן בשחרור ובלכידה מחדש, המונע בטלטלה (jerk) של המסלול, ולכן פרופילים של טלטלה מינימלית ומלכודות מעבר עמוקות יותר, ולא אלקטרוניקה מהירה יותר, הם שקונים נאמנות. נמדד: 610 µm ב-1.6 ms ב-99.95%, 270 µm ב-400 µs ב-99.8% [D][138].
 
 הקוהרנטיות אינה המגבלה כאן: ה-$T_2$ של הקיוביט העל-דק הוא 12.6 s באותו מערך של 6,100 אטומים [D][138], ו-1.09(3) s בניתוק דינמי במערכת של 3,000 אטומים הנטענת מחדש ברציפות [D][144]. לכן החתימה היא אובדן — הניתן לגילוי בדימות, ומכאן ניתן להמרה למחיקה, ויותר מ-80% מכל הדליפה; כששימש כבדיקת-על (supercheck) בפענוח בלמידת מכונה הוא נתן דיכוי של 2.14(13)× במעבר d=3→5 [D][4][G:HARVARD-LOSS-QEC-2025]. מה שמזיז את הרצפה: מסלולים של טלטלה מינימלית, מלכודות מעבר עמוקות יותר, ועדשה אקוסטו-אופטית המוסיפה את הממד הצירי — לעת עתה מחקר תכנון ללא אטומים [S][503].
+
+הממד הצירי הודגם מאז בהתקן אחר, אפנן אור מרחבי (SLM) שההולוגרמות שלו מתעדכנות תמונה אחר תמונה: קיוביטי ⁸⁷Rb שהוסעו לאורך הציר האופטי שמרו על 98.5% מניגודיות הד הספין של מערך ייחוס נייח לאורך מסלול מצטבר של 30 µm, ובלוקים של אטומי ⁸⁸Sr הוחלפו דרך מישורים בגובה 22 µm מעל המערך ומתחתיו בשרידות של מעל 99.8% לאטום [P][1029]. בכ-1 ms לתמונת הולוגרמה נמשכו 30 ה-µm האלה 78 ms, לאט בהרבה מהסעה ב-AOD.
 
 ## מצב ההנדסה העדכני
 
@@ -104,3 +106,4 @@ updated: 2026-09-30
 [332] Infleqtion, “Infleqtion Reports Record Q2 Revenue, Raises 2026 Outlook as Quantum Commercialization Accelerates,” Aug. 12, 2026. [Online]. Available: https://ir.infleqtion.com/news-events/press-releases/detail/201/infleqtion-reports-record-q2-revenue-raises-2026-outlook-as-quantum-commercialization-accelerates [G]
 [503] Z. Guo, R. A. van Herk, E. J. Vredenbregt, and S. J. Kokkelmans, “Acousto-optic lens for 3D shuttling of atoms in a neutral atom quantum computer,” [arXiv:2510.09398](https://arxiv.org/abs/2510.09398), Oct. 2025. [S]
 [504] Gooch & Housego (G&H), “G&H Acousto-Optic Deflectors Referenced in Nature Papers Demonstrating 3,000 & 6,100 Qubit Quantum Systems,” G&H, Mar. 2026. [Online]. Available: https://gandh.com/news-and-resources/g-and-h-acousto-optic-deflectors-in-nature-papers [P]
+[1029] Y.-C. Duan *et al.*, “Three-dimensional coherent transport of neutral-atom qubit arrays,” [arXiv:2612.17313](https://arxiv.org/abs/2612.17313), Dec. 2026. [P]

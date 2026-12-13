@@ -6,7 +6,7 @@ status: demonstrated
 since: 2012
 one_line: "A continuous-variable optical mode with one quadrature below vacuum noise; the carrier for GKP and cluster-state photonics, where integration loss, not nonlinearity, sets the ceiling."
 verdict: "Real: 1.4 dB directly measured on TFLN, 15 dB in bulk optics. Unproven: GKP effective squeezing beyond 0.62 dB on chip against ~9.75 dB needed. Demote if no on-chip GKP figure above 2 dB by 2028."
-updated: 2026-09-30
+updated: 2026-12-13
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -17,7 +17,7 @@ An optical mode whose vacuum fluctuations are redistributed between conjugate qu
 ## Physics & limits
 Squeezing is a loss thermometer: the medium can produce arbitrarily strong quadrature reduction, but every dB of loss between generation and detection pulls the measured value toward vacuum, so the number describes the optical path, not the squeezer. Hence 15 dB in bulk optics [D][344] against 1.4 dB measured on chip, over 10 dB once a 4 dB homodyne loss budget is subtracted [D][345]. Do not conflate raw quadrature squeezing with the *effective* squeezing of a GKP grid state, which folds in non-Gaussian preparation fidelity as well as loss: fault tolerance prices the latter at ~9.75 dB against 0.62 dB on chip [D][174]. Only lower loss, better coupling and higher detection efficiency move it.
 
-The molecular vibronic-spectrum application of Gaussian boson sampling with squeezed light is a linear statistic of the output; the characteristic function of displaced squeezed vacuum is computable exactly in polynomial time, so the spectrum is classically estimable to the experiment's additive accuracy [P][889].
+The molecular vibronic-spectrum application of Gaussian boson sampling with squeezed light is a linear statistic of the output; the characteristic function of displaced squeezed vacuum is computable exactly in polynomial time, so the spectrum is classically estimable to the experiment's additive accuracy [P][889]. Loss bounds the sampling claim as well: two 2026 proofs give polynomial-time classical sampling of Gaussian boson sampling with equal, bounded squeezing in every input mode at any fixed transmission below one, on average over Haar-random interferometers, so a detected photon number that grows with system size does not by itself show hardness [S][1019][S][1018]. With only some inputs squeezed and the rest in vacuum, the first proof needs η·cosh(2r) < 1 [S][1019]; the second covers a thermal bath too [S][1018]. Both are asymptotic, with bounds that grow steeply as loss falls.
 
 ## Engineering state of the art
 
@@ -71,3 +71,5 @@ Confirm by 2028: on-chip GKP effective squeezing above 2 dB with its loss budget
 [344] H. Vahlbruch, M. Mehmet, K. Danzmann, and R. Schnabel, “Detection of 15 dB Squeezed States of Light and their Application for the Absolute Calibration of Photoelectric Quantum Efficiency,” *Phys. Rev. Lett.*, vol. 117, no. 11, Art. no. 110801, Sep. 2016, doi: [10.1103/PhysRevLett.117.110801](https://doi.org/10.1103/PhysRevLett.117.110801). [D]
 [345] X. Shi *et al.*, “Squeezed Light Generation in Periodically Poled Thin-Film Lithium Niobate Waveguides,” [arXiv:2508.08599](https://arxiv.org/abs/2508.08599), Aug. 2025. [D]
 [889] B. Seron, H. Thomas, E. Araujo, A. Arkhipov, C. Oh, and L. Novo, “Efficient classical algorithm for estimating linear statistics of Boson Sampling,” [arXiv:2609.35447](https://arxiv.org/abs/2609.35447), Sep. 2026. [P]
+[1018] A. Angrisani and H. Mhiri, “Polynomial-time classical simulation of boson and fermion sampling under thermal loss,” [arXiv:2611.08444](https://arxiv.org/abs/2611.08444), Nov. 2026. [S]
+[1019] Y. Lim, “Boson sampling is fragile to loss,” [arXiv:2611.01434](https://arxiv.org/abs/2611.01434), Nov. 2026. [S]

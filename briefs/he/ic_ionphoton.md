@@ -6,7 +6,7 @@ status: demonstrated
 since: 2007
 one_line: "שזירה מבושרת בין יון לפוטון, דרך סיב אופטי, מחברת מלכודות יונים נפרדות למכונה אחת; הקצב הטוב ביותר שפורסם הוא 250 s⁻¹, מול צורך של ~10⁴ s⁻¹."
 verdict: "ממשי: זוגות בל מרוחקים בקצב 9.7–250 s⁻¹, בנאמנות 94–97%, ו-CZ בטלפורטציה של 86%. לא מאומת: הטענה של IonQ למערכות מרושתות אינה נושאת קצב או נאמנות. להוריד בדרגה אם עד סוף 2028 שום קצב לא יעלה על 10³ s⁻¹."
-updated: 2026-11-07
+updated: 2026-12-13
 ---
 
 Λ = מקדם דיכוי השגיאות לכל צעד במרחק הקוד; QBI = DARPA Quantum Benchmarking Initiative (שלב A — רעיון → B — תוכנית מו״פ → C — אימות ותיקוף (V&V) ממשלתיים); G1–G7 = מחלקות היעדים של הדוח (ראו "שחקנים וכלכלה").
@@ -19,7 +19,7 @@ updated: 2026-11-07
 
 ## פיזיקה וגבולות
 
-הקצב הוא הבעיה כולה. הסתברות ההצלחה לכל ניסיון מתנהגת כ-η², כאשר η היא הזווית המרחבית של האיסוף × יחס ההסתעפות × הצימוד לסיב × נצילות הגלאי, משום ששני הפוטונים חייבים לשרוד; פי שניים ב-η הם פי ארבעה בקצב. עם אובייקטיבים במרחב חופשי η עומדת על אחוזים בודדים, ולכן הקצבים שפורסמו הם 9.7 s⁻¹ על פני קישור של 2 m [D][115] ו-250 s⁻¹ בשיא [D][116], מול ~10⁴ s⁻¹ שמחזור תיקון שגיאות היה צורך — פער של 40× במקרה הטוב, שנסגר ריבועית דרך האיסוף, לא דרך האלקטרוניקה.
+הקצב הוא הבעיה כולה. הסתברות ההצלחה לכל ניסיון מתנהגת כ-η², כאשר η היא הזווית המרחבית של האיסוף × יחס ההסתעפות × הצימוד לסיב × נצילות הגלאי, משום ששני הפוטונים חייבים לשרוד; פי שניים ב-η הם פי ארבעה בקצב. עם אובייקטיבים במרחב חופשי η עומדת על אחוזים בודדים, ולכן הקצבים שפורסמו הם 9.7 s⁻¹ על פני קישור של 2 m [D][115] ו-250 s⁻¹ בשיא [D][116], מול ~10⁴ s⁻¹ שמחזור תיקון שגיאות היה צורך — פער של 40× במקרה הטוב, שנסגר ריבועית דרך האיסוף, לא דרך האלקטרוניקה. התלות ב-η² אינה הכרחית: כאשר הפוטון של היון מוחזר מזיכרון של חסר-סיליקון במהוד ננו-פוטוני ביהלום, פוטון יחיד שנגלה מבשר את הזוג, ההצלחה לינארית ביעילות האיסוף ואפשר לעורר את היון בהסתברות קרובה לאחת; קישור יון–SiV שנבנה כך סיפק זוגות בל בקצב 1.03(1) kHz בנאמנות 87.9(7)% — פי ארבעה משיא יון–יון, אך בין יון לזיכרון מצב מוצק, לא בין שני יונים [P][1034].
 
 הנאמנות היא התקציב הבריא יותר: נראות ההתאבכות הדו-פוטונית, ספירות החושך והריצוד של הגלאים, ותנועה שיורית של היונים מגבילים את הנאמנות המבושרת ל-94–97% [D][115], [116]. מכיוון שהכישלונות מבושרים, השגיאה שהקוד רואה היא אובדן, ולכן η נמוכה עולה בתפוקה, לא באי-נאמנות — ערוץ מחיקה בשכבת החיבור הבין-מודולי. מה שמזיז את הרצפה: הגברה במהוד (פרסל), איסוף משולב במוליכי גל במלכודות על שבבים פוטוניים, המרת תדר לתחום הטלקום, ריבוב פולטים בכל מודול, וזיכרונות קוונטיים המאפשרים לצבור ניסיונות במקום לחזור עליהם בסנכרון נוקשה.
 
@@ -102,3 +102,4 @@ updated: 2026-11-07
 [301] US Department of Commerce, Bureau of Industry and Security, “Commerce Control List Additions and Revisions; Implementation of Controls on Advanced Technologies Consistent With Controls Implemented by International Partners,” *Federal Register*, vol. 89, p. 72926, Sep. 6, 2024. [Online]. Available: https://www.federalregister.gov/documents/2024/09/06/2024-19633/commerce-control-list-additions-and-revisions-implementation-of-controls-on-advanced-technologies [G]
 [589] IonQ, “IonQ Achieves Key Photonic Interconnect Milestone, Demonstrating Networked Quantum Systems Using Entanglement,” Apr. 14, 2026. [Online]. Available: https://www.ionq.com/news/ionq-achieves-key-photonic-interconnect-milestone-demonstrating-networked-quantum-systems-using-entanglement [C]
 [776] IonQ, “IonQ Completes Acquisition of Lightsynq, Accelerating Quantum Computing and Networking Roadmap,” Jun. 3, 2025. [Online]. Available: https://www.ionq.com/news/ionq-completes-acquisition-of-lightsynq-accelerating-quantum-computing-and [C]
+[1034] L. Hartung *et al.*, “Quantum Networking at the Speed of Quantum Computation: Kilohertz Entanglement in a Heterogeneous Quantum System,” [arXiv:2610.10705](https://arxiv.org/abs/2610.10705), Oct. 2026. [P]

@@ -6,7 +6,7 @@ status: theory
 since: 2030
 one_line: "A fault-tolerant code assembled from destructive linear-optical fusions on pre-made photonic resource states, tolerating 2.7–17.4% photon loss in theory and never run end-to-end."
 verdict: "Real: loss thresholds derived in simulation, 2.7% (boosted 6-ring) to 17.4% ({7,4} encoded). Unproven: any hardware run of the scheme; only components exist. Demote if no fusion-lattice demonstration by 2029."
-updated: 2026-09-30
+updated: 2026-12-13
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -15,7 +15,7 @@ updated: 2026-09-30
 A fault-tolerant architecture with no deterministic two-qubit gate: pre-made photonic resource states are consumed by destructive linear-optical fusions, and the code lives in the pattern of which fusions succeeded, failed or reported loss. Bartolucci, Birchall, Bombín and colleagues at PsiQuantum formalised it with thresholds in 2023 [S][179]. It replaces GKP-bosonic concatenation as photonics' route to fault tolerance. Attributes: flying photons, no native control modality and no clock of its own; pure-loss errors, no manufacturing precursor beyond fusion and resource-state generation.
 
 ## Physics & limits
-Loss is the design variable: a lost photon turns a fusion into a heralded erasure at a known location; an intrinsic failure erases one of its two outcomes, and the decoder routes around both. Hence unusually high tolerances — 2.7% loss per photon with a boosted 6-ring, 17.4% with a {7,4}-encoded state of ~168 photons nobody can make [S][179]. The catch sits below threshold. A 2026 re-analysis shows fusion failure alone, at zero physical loss, leaves a logical-error floor shrinking only with code distance, so being under threshold says nothing about the overhead for 10⁻¹⁰; emitter-mediated fusion raises the threshold to 7.0–7.3% against an unencoded 6-ring's 0.38–0.82% [S][264][G:SPARROW-SUBTHRESHOLD-2026-06]. Moving the floor takes lower-loss photonics, boosted fusion, or emitters.
+Loss is the design variable: a lost photon turns a fusion into a heralded erasure at a known location; an intrinsic failure erases one of its two outcomes, and the decoder routes around both. Hence unusually high tolerances — 2.7% loss per photon with a boosted 6-ring, 17.4% with a {7,4}-encoded state of ~168 photons nobody can make [S][179]. The catch sits below threshold. A 2026 re-analysis shows fusion failure alone, at zero physical loss, leaves a logical-error floor shrinking only with code distance, so being under threshold says nothing about the overhead for 10⁻¹⁰; emitter-mediated fusion raises the threshold to 7.0–7.3% against an unencoded 6-ring's 0.38–0.82% [S][264][G:SPARROW-SUBTHRESHOLD-2026-06]. Moving the floor takes lower-loss photonics, boosted fusion, or emitters. Many-body fusion lowers the overhead as well: a four-photon GHZ measurement on two four-mode Hadamard interferometers succeeds with probability 9/32 against 1/8, which cuts the 3-GHZ cost of the {2,2}-Shor-encoded 6-ring from 1,520 to about 1,140 and of the {2,2}-Shor-encoded 4-star from 256 to about 100, and a line decomposition of the Raussendorf lattice built on it tolerates a photon distinguishability of 7.36% against 4%, with half the emitters (theory) [S][1023].
 
 ## Engineering state of the art
 
@@ -72,3 +72,4 @@ Fusion networks need not carry a whole computation: a 2026 construction confines
 [687] R. Neeman, “Quantum Technology Atlas,” ed. 2026.09, Qodeh, Sep. 2026, §3.2. [D]
 [688] P. Thomas, L. Ruscio, O. Morin, and G. Rempe, “Fusion of deterministically generated photonic graph states,” *Nature*, vol. 629, no. 8012, pp. 567–572, May 2024, doi: [10.1038/s41586-024-07357-5](https://doi.org/10.1038/s41586-024-07357-5). [D]
 [893] F. Burt *et al.*, “Loss-tolerant distributed lattice surgery using fusion networks,” [arXiv:2610.01923](https://arxiv.org/abs/2610.01923), Oct. 2026. [P]
+[1023] S. N. van den Hoven, L. A. Pettersson, A. S. Sørensen, and S. Paesani, “High-efficiency photonic GHZ measurements with linear optics,” [arXiv:2610.41524](https://arxiv.org/abs/2610.41524), Oct. 2026. [S]
