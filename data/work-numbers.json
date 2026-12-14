@@ -1,5 +1,5 @@
 {
- "next": 1065,
+ "next": 1076,
  "works": [
   {
    "n": 1,
@@ -9084,6 +9084,110 @@
     "t:a measurement free quantum error correction protocol for sup"
    ],
    "label": "RGW26"
+  },
+  {
+   "n": 1065,
+   "ids": [
+    "arxiv:2611.40935",
+    "u:arxiv:2611.40935",
+    "t:error tolerant gate set for single ion logical qubits"
+   ],
+   "label": "DMP+26"
+  },
+  {
+   "n": 1066,
+   "ids": [
+    "doi:10.1103/physrevlett.127.010504",
+    "arxiv:2005.10910",
+    "u:arxiv:2005.10910",
+    "t:designing codes around interactions the case of a spin"
+   ],
+   "label": "Gro21"
+  },
+  {
+   "n": 1067,
+   "ids": [
+    "doi:10.1103/prxquantum.5.020355",
+    "arxiv:2401.04271",
+    "u:arxiv:2401.04271",
+    "t:fault tolerant quantum computation using large spin cat code"
+   ],
+   "label": "OBG+24"
+  },
+  {
+   "n": 1068,
+   "ids": [
+    "arxiv:2602.22883",
+    "u:arxiv:2602.22883",
+    "t:spin cat qubit with biased noise in an optical tweezer array"
+   ],
+   "label": "KST+26"
+  },
+  {
+   "n": 1069,
+   "ids": [
+    "doi:10.1038/s41586-022-04539-x",
+    "arxiv:2106.10326",
+    "u:arxiv:2106.10326",
+    "t:single electrons on solid neon as a solid state qubit platfo"
+   ],
+   "label": "ZKZ+22"
+  },
+  {
+   "n": 1070,
+   "ids": [
+    "doi:10.1038/s41567-023-02247-5",
+    "arxiv:2210.12337",
+    "u:arxiv:2210.12337",
+    "t:electron charge qubit with 0 1 millisecond coherence time"
+   ],
+   "label": "ZLC+23"
+  },
+  {
+   "n": 1071,
+   "ids": [
+    "doi:10.1038/s41567-026-03529-4",
+    "arxiv:2503.23738",
+    "u:arxiv:2503.23738",
+    "t:coherent manipulation of interacting electron qubits on soli"
+   ],
+   "label": "LHH+26"
+  },
+  {
+   "n": 1072,
+   "ids": [
+    "arxiv:2503.01847",
+    "u:arxiv:2503.01847",
+    "t:surface morphology assisted trapping of strongly coupled ele"
+   ],
+   "label": "ZSM25"
+  },
+  {
+   "n": 1073,
+   "ids": [
+    "arxiv:2605.31185",
+    "u:arxiv:2605.31185",
+    "t:fast coherent control of a charge qubit on solid neon with a"
+   ],
+   "label": "WTG+26"
+  },
+  {
+   "n": 1074,
+   "ids": [
+    "arxiv:2502.01005",
+    "u:arxiv:2502.01005",
+    "t:solid neon as a noise resilient host for electron qubits abo"
+   ],
+   "label": "LWD+25"
+  },
+  {
+   "n": 1075,
+   "ids": [
+    "arxiv:2507.20476",
+    "u:arxiv:2507.20476",
+    "t:electron charge coherence on a solid neon surface"
+   ],
+   "label": "LZCJ25"
   }
  ]
 }

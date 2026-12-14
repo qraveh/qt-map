@@ -1680,6 +1680,22 @@
    "url": "https://arxiv.org/abs/2005.07602",
    "verified": true
   },
+  "arxiv:2005.10910": {
+   "authors": [
+    "Jonathan A. Gross"
+   ],
+   "n_authors": 1,
+   "title": "Designing codes around interactions: The case of a spin",
+   "journal": "Phys. Rev. Lett.",
+   "volume": "127",
+   "article": "010504",
+   "date": "2021",
+   "doi": "10.1103/PhysRevLett.127.010504",
+   "arxiv": "2005.10910",
+   "kind": "journal",
+   "url": "https://arxiv.org/abs/2005.10910",
+   "verified": true
+  },
   "arxiv:2006.10817": {
    "authors": [
     "Jeffrey A. Grover",
@@ -2076,6 +2092,33 @@
    "arxiv": "2106.07414",
    "kind": "journal",
    "url": "https://arxiv.org/abs/2106.07414",
+   "verified": true
+  },
+  "arxiv:2106.10326": {
+   "authors": [
+    "Xianjing Zhou",
+    "Gerwin Koolstra",
+    "Xufeng Zhang",
+    "Ge Yang",
+    "Xu Han",
+    "Brennan Dizdar",
+    "Xinhao Li",
+    "Ralu Divan",
+    "Wei Guo",
+    "Kater W. Murch",
+    "David I. Schuster",
+    "Dafei Jin"
+   ],
+   "n_authors": 12,
+   "title": "Single electrons on solid neon as a solid-state qubit platform",
+   "journal": "Nature",
+   "volume": "605",
+   "pages": "46–50",
+   "date": "2022",
+   "doi": "10.1038/s41586-022-04539-x",
+   "arxiv": "2106.10326",
+   "kind": "journal",
+   "url": "https://arxiv.org/abs/2106.10326",
    "verified": true
   },
   "arxiv:2107.00628": {
@@ -2658,6 +2701,33 @@
    "arxiv": "2210.11505",
    "kind": "journal",
    "url": "https://arxiv.org/abs/2210.11505",
+   "verified": true
+  },
+  "arxiv:2210.12337": {
+   "authors": [
+    "Xianjing Zhou",
+    "Xinhao Li",
+    "Qianfan Chen",
+    "Gerwin Koolstra",
+    "Ge Yang",
+    "Brennan Dizdar",
+    "Yizhong Huang",
+    "Christopher S. Wang",
+    "Xu Han",
+    "Xufeng Zhang",
+    "David I. Schuster",
+    "Dafei Jin"
+   ],
+   "n_authors": 12,
+   "title": "Electron charge qubit with 0.1 millisecond coherence time",
+   "journal": "Nat. Phys.",
+   "volume": "20",
+   "pages": "116–122",
+   "date": "2023-10-26",
+   "doi": "10.1038/s41567-023-02247-5",
+   "arxiv": "2210.12337",
+   "kind": "journal",
+   "url": "https://arxiv.org/abs/2210.12337",
    "verified": true
   },
   "arxiv:2211.06703": {
@@ -3315,6 +3385,26 @@
    "url": "https://arxiv.org/abs/2312.14060",
    "verified": true
   },
+  "arxiv:2401.04271": {
+   "authors": [
+    "Sivaprasad Omanakuttan",
+    "Vikas Buchemmavari",
+    "Jonathan A. Gross",
+    "Ivan H. Deutsch",
+    "Milad Marvian"
+   ],
+   "n_authors": 5,
+   "title": "Fault-tolerant quantum computation using large spin-cat codes",
+   "journal": "PRX Quantum",
+   "volume": "5",
+   "article": "020355",
+   "date": "2024",
+   "doi": "10.1103/PRXQuantum.5.020355",
+   "arxiv": "2401.04271",
+   "kind": "journal",
+   "url": "https://arxiv.org/abs/2401.04271",
+   "verified": true
+  },
   "arxiv:2401.10325": {
    "authors": [
     "Shraddha Anand",
@@ -3916,6 +4006,27 @@
    "url": "https://arxiv.org/abs/2501.10710",
    "verified": true
   },
+  "arxiv:2502.01005": {
+   "authors": [
+    "Xinhao Li",
+    "Christopher S. Wang",
+    "Brennan Dizdar",
+    "Yizhong Huang",
+    "Yutian Wen",
+    "Wei Guo",
+    "Xufeng Zhang",
+    "Xu Han",
+    "Xianjing Zhou",
+    "Dafei Jin"
+   ],
+   "n_authors": 10,
+   "title": "Solid neon as a noise-resilient host for electron qubits above 100 mK",
+   "date": "2025-02-03",
+   "arxiv": "2502.01005",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2502.01005",
+   "verified": true
+  },
   "arxiv:2502.14787": {
    "authors": [
     "Yue Wu",
@@ -3963,6 +4074,20 @@
    "arxiv": "2502.20558",
    "kind": "journal",
    "url": "https://arxiv.org/abs/2502.20558",
+   "verified": true
+  },
+  "arxiv:2503.01847": {
+   "authors": [
+    "Kaiwen Zheng",
+    "Xingrui Song",
+    "Kater W. Murch"
+   ],
+   "n_authors": 3,
+   "title": "Surface morphology assisted trapping of strongly coupled electron-on-neon charge states",
+   "date": "2025-03-03",
+   "arxiv": "2503.01847",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2503.01847",
    "verified": true
   },
   "arxiv:2503.10601": {
@@ -4041,6 +4166,25 @@
    "arxiv": "2503.14798",
    "kind": "preprint",
    "url": "https://arxiv.org/abs/2503.14798",
+   "verified": true
+  },
+  "arxiv:2503.23738": {
+   "authors": [
+    "Xinhao Li",
+    "Yizhong Huang",
+    "Xu Han",
+    "Xianjing Zhou",
+    "Amir Yacoby",
+    "Dafei Jin"
+   ],
+   "n_authors": 6,
+   "title": "Coherent manipulation of interacting electron qubits on solid neon",
+   "journal": "Nat. Phys.",
+   "date": "2026-11-25",
+   "doi": "10.1038/s41567-026-03529-4",
+   "arxiv": "2503.23738",
+   "kind": "journal",
+   "url": "https://arxiv.org/abs/2503.23738",
    "verified": true
   },
   "arxiv:2504.15725": {
@@ -4257,6 +4401,21 @@
    "arxiv": "2506.22600",
    "kind": "preprint",
    "url": "https://arxiv.org/abs/2506.22600",
+   "verified": true
+  },
+  "arxiv:2507.20476": {
+   "authors": [
+    "Xinhao Li",
+    "Shan Zou",
+    "Qianfan Chen",
+    "Dafei Jin"
+   ],
+   "n_authors": 4,
+   "title": "Electron charge coherence on a solid neon surface",
+   "date": "2025-07-28",
+   "arxiv": "2507.20476",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2507.20476",
    "verified": true
   },
   "arxiv:2508.08599": {
@@ -4683,6 +4842,20 @@
    "url": "https://arxiv.org/abs/2602.21293",
    "verified": true
   },
+  "arxiv:2602.22883": {
+   "authors": [
+    "Toshi Kusano",
+    "Kosuke Shibata",
+    "Yoshiro Takahashi"
+   ],
+   "n_authors": 11,
+   "title": "Spin-cat qubit with biased noise in an optical tweezer array",
+   "date": "2026-02-26",
+   "arxiv": "2602.22883",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2602.22883",
+   "verified": true
+  },
   "arxiv:2603.07548": {
    "authors": [
     "Tommaso Faorlin",
@@ -4964,6 +5137,27 @@
    "arxiv": "2605.30935",
    "kind": "preprint",
    "url": "https://arxiv.org/abs/2605.30935",
+   "verified": true
+  },
+  "arxiv:2605.31185": {
+   "authors": [
+    "Jun Wang",
+    "Yiran Tian",
+    "Ivan Grytsenko",
+    "Asher Jennings",
+    "Beatriz Pérez González",
+    "Xianjing Zhou",
+    "Hirotaka Terai",
+    "Dafei Jin",
+    "Monica Benito",
+    "Erika Kawakami"
+   ],
+   "n_authors": 10,
+   "title": "Fast coherent control of a charge qubit on solid neon with a spin-qubit-compatible resonator",
+   "date": "2026-05-29",
+   "arxiv": "2605.31185",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2605.31185",
    "verified": true
   },
   "arxiv:2606.03500": {
@@ -6426,6 +6620,32 @@
    "arxiv": "2611.40634",
    "kind": "preprint",
    "url": "https://arxiv.org/abs/2611.40634",
+   "verified": true
+  },
+  "arxiv:2611.40935": {
+   "authors": [
+    "Kyle DeBry",
+    "Agustin Valdes Martinez",
+    "Alexandra Plocki",
+    "Gabriel J. Gregory",
+    "Timothy J. Burke",
+    "Xiaoyang Shi",
+    "Ethan R. Clements",
+    "David Reens",
+    "William J. Setzer",
+    "May E. Kim",
+    "Jameson O'Reilly",
+    "John Chiaverini",
+    "Isaac L. Chuang",
+    "Colin D. Bruzewicz",
+    "Robert McConnell"
+   ],
+   "n_authors": 15,
+   "title": "Error-tolerant gate set for single-ion logical qubits",
+   "date": "2026-11-30",
+   "arxiv": "2611.40935",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2611.40935",
    "verified": true
   },
   "arxiv:2611.41325": {
@@ -15118,6 +15338,36 @@
     "grade": "G"
    }
   ],
+  "e_neon": [
+   {
+    "work": "arxiv:2106.10326",
+    "grade": "D"
+   },
+   {
+    "work": "arxiv:2210.12337",
+    "grade": "D"
+   },
+   {
+    "work": "arxiv:2503.23738",
+    "grade": "D"
+   },
+   {
+    "work": "arxiv:2503.01847",
+    "grade": "P"
+   },
+   {
+    "work": "arxiv:2605.31185",
+    "grade": "P"
+   },
+   {
+    "work": "arxiv:2502.01005",
+    "grade": "P"
+   },
+   {
+    "work": "arxiv:2507.20476",
+    "grade": "S"
+   }
+  ],
   "enc_bare": [
    {
     "work": "report:S2#0",
@@ -15670,6 +15920,32 @@
    {
     "work": "doi:10.1038/s41586-024-07275-6",
     "grade": "D"
+   }
+  ],
+  "enc_spincat": [
+   {
+    "work": "arxiv:2611.40935",
+    "grade": "P"
+   },
+   {
+    "work": "arxiv:2005.10910",
+    "grade": "S"
+   },
+   {
+    "work": "arxiv:2401.04271",
+    "grade": "S"
+   },
+   {
+    "work": "arxiv:2503.13908",
+    "grade": "P"
+   },
+   {
+    "work": "arxiv:2602.22883",
+    "grade": "P"
+   },
+   {
+    "work": "arxiv:2504.16746",
+    "grade": "P"
    }
   ],
   "enc_timebin": [

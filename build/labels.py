@@ -26,7 +26,7 @@ SHORT.update({
 })
 # the six technologies of the T2 discovery of 6 Nov 2026 (local writer job 20261107-1)
 SHORT.update({
-'code_nonabelian':('Non-Abelian anyons','Неабелевы энионы','אניונים לא-אבליים'),'dec_auton':('Autonomous QEC','Автономная коррекция','תיקון אוטונומי'),'g_rip':('RIP gate (fluxonium)','RIP-вентиль (флаксониум)','שער RIP (פלוקסוניום)'),
+'code_nonabelian':('Non-Abelian anyons','Неабелевы энионы','אניונים לא-אבליים'),'dec_auton':('Autonomous QEC','Автономная коррекция','תיקון אוטונומי'),'enc_spincat':('Spin-cat','Спиновый кот','חתול ספיני'),'e_neon':('Electron on neon','Электрон на неоне','אלקטרון על ניאון'),'g_rip':('RIP gate (fluxonium)','RIP-вентиль (флаксониум)','שער RIP (פלוקסוניום)'),
 'ct_fdm':('FDM gate drive','Частотное мультиплекс.','הנעת שערים FDM'),'ro_dualspecies':('Dual-species ancilla','Анцилла другого сорта','קיוביט עזר מסוג שני'),
 'ro_cavity':('Cavity readout','Считывание через резонатор','קריאה במהוד'),'fab_cryo_atom':('Cryogenic atom array','Криогенный массив','מערך אטומים קריוגני'),
 })

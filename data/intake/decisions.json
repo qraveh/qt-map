@@ -812,10 +812,11 @@
   },
   "40d9be05c1012f76": {
    "file": "map-gaps-candidates.csv",
-   "date": "2026-12-13",
-   "by": "editor",
-   "decision": "approved",
-   "reason": "the editor's word of 13 Dec 2026: «в остальном согласен с рекомендациями» — a new L1 station, electron qubits on solid neon"
+   "date": "2026-12-14",
+   "by": "session",
+   "decision": "applied",
+   "reason": "the editor's approval of 13 Dec 2026 («в остальном согласен с рекомендациями») and his answer 4 of 14 Dec 2026: written as the technology `e_neon` (layer 1, alternate carrier on sc) with its brief in three languages, read at arXiv:2503.23738v5 and the works it builds on",
+   "change": "data/changes/2026-12-14.json#8"
   },
   "41c040c9065cc43c": {
    "file": "amendment-candidates.csv",
@@ -2627,10 +2628,11 @@
   },
   "ec6db02341b64f54": {
    "file": "map-gaps-candidates.csv",
-   "date": "2026-12-13",
-   "by": "editor",
-   "decision": "approved",
-   "reason": "the editor's word of 13 Dec 2026: «в остальном согласен с рекомендациями» — a new L2 encoding, the spin-cat logical qubit in one trapped ion"
+   "date": "2026-12-14",
+   "by": "session",
+   "decision": "applied",
+   "reason": "the editor's approval of 13 Dec 2026 («в остальном согласен с рекомендациями») and his answer 4 of 14 Dec 2026: written as the technology `enc_spincat` (layer 2, alternate on ion_qccd and ion_chain) with its brief in three languages; the paper's ion is ⁴⁰Ca⁺ (D₅/₂, J = 5/2)",
+   "change": "data/changes/2026-12-14.json#7"
   },
   "eccf8ca04566a660": {
    "file": "amendment-candidates.csv",

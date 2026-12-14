@@ -2,9 +2,9 @@
  "date": "2026-12-14",
  "source": "the editor's answers of 14 Dec 2026 to the four questions of the brief pass of 13 Dec («согласен с рекомендациями»; Google Doc «Atlas — проход по брифам 13.12.2026 — решения»)",
  "changelog": {
-  "en": "The rule that ranks a two-qubit figure only when its measurement protocol is named now applies to every machine alike: IQM's 54-qubit processor and Rigetti's Cepheus-1-36Q leave the ranking as Cepheus-1-108Q did, their figures kept in the text. The spin-shuttling technology is renamed to say it covers both conveyor and bucket-brigade transport. A new technology joins the decoder layer: autonomous error correction, which repairs errors with no measurement at all — an engineered operation returns the qubit to its code and a reset element carries the error away. It has passed the break-even point three times, by 4–18%, always on one logical qubit; Nord Quantique's grid-state machines run on it alone. A new machine: Shunkai at the Institute for Molecular Science in Okazaki, Japan's first full-stack neutral-atom quantum computer, operating since August 2026 on Infleqtion's processor with Hitachi's software stack — about 50 qubits at first, about 500 planned, no error figures published.",
-  "ru": "Правило, по которому двухкубитная цифра ранжируется только при названном протоколе измерения, теперь применено ко всем машинам одинаково: 54-кубитный процессор IQM и Rigetti Cepheus-1-36Q выходят из ранжирования, как до них Cepheus-1-108Q, а их цифры остаются в тексте. Технология перемещения спинов переименована: она охватывает и конвейер, и «пожарную цепочку». В слое декодера появилась новая технология — автономная коррекция ошибок, исправляющая ошибки вовсе без измерения: специально построенная операция возвращает кубит в его код, а сбрасываемый элемент уносит ошибку. Точку безубыточности она прошла трижды, на 4–18%, всегда на одном логическом кубите; машины Nord Quantique на решёточных состояниях работают только на ней. Новая машина: Shunkai в Институте молекулярных наук (Окадзаки) — первый в Японии полностековый квантовый компьютер на нейтральных атомах; он работает с августа 2026 года на процессоре Infleqtion с программным стеком Hitachi — поначалу около 50 кубитов, в планах около 500, данных об ошибках не опубликовано.",
-  "he": "הכלל שלפיו נתון שני-קיוביט מדורג רק כאשר פרוטוקול המדידה שלו נקוב חל כעת על כל המכונות באותה מידה: המעבד בן 54 הקיוביטים של IQM ו-Rigetti Cepheus-1-36Q יוצאים מן הדירוג כפי שיצא Cepheus-1-108Q, והנתונים שלהם נשארים בטקסט. טכנולוגיית הסעת הספינים קיבלה שם חדש: היא מכסה גם מסוע וגם שרשרת דליים. טכנולוגיה חדשה מצטרפת לשכבת המפענח: תיקון שגיאות אוטונומי, המתקן שגיאות בלי מדידה כלל — פעולה מתוכננת מחזירה את הקיוביט אל הקוד שלו, ורכיב שמתאפס נושא את השגיאה החוצה. היא חצתה את נקודת האיזון שלוש פעמים, ב-4–18%, תמיד בקיוביט לוגי אחד; מכונות מצבי הסריג של Nord Quantique פועלות רק עליה. מכונה חדשה: Shunkai במכון למדע מולקולרי (IMS) באוקזאקי — מחשב הקוונטים המלא (full-stack) הראשון ביפן על אטומים נייטרליים; הוא פועל מאוגוסט 2026 על המעבד של Infleqtion עם ערימת התוכנה של Hitachi — כ-50 קיוביטים בתחילה, כ-500 בתכנון, ונתוני שגיאה לא פורסמו."
+  "en": "The rule that ranks a two-qubit figure only when its measurement protocol is named now applies to every machine alike: IQM's 54-qubit processor and Rigetti's Cepheus-1-36Q leave the ranking as Cepheus-1-108Q did, their figures kept in the text. The spin-shuttling technology is renamed to say it covers both conveyor and bucket-brigade transport. A new technology joins the decoder layer: autonomous error correction, which repairs errors with no measurement at all — an engineered operation returns the qubit to its code and a reset element carries the error away. It has passed the break-even point three times, by 4–18%, always on one logical qubit; Nord Quantique's grid-state machines run on it alone. A new machine: Shunkai at the Institute for Molecular Science in Okazaki, Japan's first full-stack neutral-atom quantum computer, operating since August 2026 on Infleqtion's processor with Hitachi's software stack — about 50 qubits at first, about 500 planned, no error figures published. A new encoding: the spin-cat logical qubit, held in the two extreme projections of the large spin of one ion, so that a dephasing error lands on an inner level of the same ion and can be corrected or detected there; a gate set with a two-ion entangling gate reached an error of 1.9×10⁻⁵ when no erasure was flagged, at the price of 6.3% of trials flagged per gate (preprint, November 2026). A new qubit carrier: a single electron on a film of solid neon inside a superconducting circuit, used as a charge qubit — coherence of about 0.1 ms and 99.97% single-qubit gates in 2023, and in 2026 the first directly coupled pairs and triples of such electrons, with no two-qubit fidelity yet.",
+  "ru": "Правило, по которому двухкубитная цифра ранжируется только при названном протоколе измерения, теперь применено ко всем машинам одинаково: 54-кубитный процессор IQM и Rigetti Cepheus-1-36Q выходят из ранжирования, как до них Cepheus-1-108Q, а их цифры остаются в тексте. Технология перемещения спинов переименована: она охватывает и конвейер, и «пожарную цепочку». В слое декодера появилась новая технология — автономная коррекция ошибок, исправляющая ошибки вовсе без измерения: специально построенная операция возвращает кубит в его код, а сбрасываемый элемент уносит ошибку. Точку безубыточности она прошла трижды, на 4–18%, всегда на одном логическом кубите; машины Nord Quantique на решёточных состояниях работают только на ней. Новая машина: Shunkai в Институте молекулярных наук (Окадзаки) — первый в Японии полностековый квантовый компьютер на нейтральных атомах; он работает с августа 2026 года на процессоре Infleqtion с программным стеком Hitachi — поначалу около 50 кубитов, в планах около 500, данных об ошибках не опубликовано. Новое кодирование: спиновый кошачий логический кубит, хранимый в двух крайних проекциях большого спина одного иона, так что ошибка дефазировки попадает на внутренний уровень того же иона и там исправляется или обнаруживается; набор вентилей с двухионным запутывающим вентилем достиг ошибки 1.9×10⁻⁵ в испытаниях без пометки о стирании ценой 6.3% помеченных испытаний на вентиль (препринт, ноябрь 2026). Новый носитель кубита: одиночный электрон на плёнке твёрдого неона внутри сверхпроводниковой схемы, используемый как зарядовый кубит, — когерентность около 0.1 ms и однокубитные вентили 99.97% в 2023 году, а в 2026 году первые напрямую связанные пары и тройки таких электронов, пока без измеренной точности двухкубитного вентиля.",
+  "he": "הכלל שלפיו נתון שני-קיוביט מדורג רק כאשר פרוטוקול המדידה שלו נקוב חל כעת על כל המכונות באותה מידה: המעבד בן 54 הקיוביטים של IQM ו-Rigetti Cepheus-1-36Q יוצאים מן הדירוג כפי שיצא Cepheus-1-108Q, והנתונים שלהם נשארים בטקסט. טכנולוגיית הסעת הספינים קיבלה שם חדש: היא מכסה גם מסוע וגם שרשרת דליים. טכנולוגיה חדשה מצטרפת לשכבת המפענח: תיקון שגיאות אוטונומי, המתקן שגיאות בלי מדידה כלל — פעולה מתוכננת מחזירה את הקיוביט אל הקוד שלו, ורכיב שמתאפס נושא את השגיאה החוצה. היא חצתה את נקודת האיזון שלוש פעמים, ב-4–18%, תמיד בקיוביט לוגי אחד; מכונות מצבי הסריג של Nord Quantique פועלות רק עליה. מכונה חדשה: Shunkai במכון למדע מולקולרי (IMS) באוקזאקי — מחשב הקוונטים המלא (full-stack) הראשון ביפן על אטומים ניטרליים; הוא פועל מאוגוסט 2026 על המעבד של Infleqtion עם ערימת התוכנה של Hitachi — כ-50 קיוביטים בתחילה, כ-500 בתכנון, ונתוני שגיאה לא פורסמו. קידוד חדש: הקיוביט הלוגי מסוג חתול ספיני, המוחזק בשתי ההטלות הקיצוניות של הספין הגדול של יון אחד, כך ששגיאת דה-פאזה נוחתת ברמה פנימית של אותו יון ושם ניתן לתקן אותה או לגלות אותה; ערכת שערים עם שער שזירה בין שני יונים הגיעה לשגיאה של 1.9×10⁻⁵ כאשר לא סומנה מחיקה, במחיר של 6.3% ניסיונות מסומנים בכל שער (קדם-פרסום, נובמבר 2026). נושא קיוביט חדש: אלקטרון יחיד על שכבת ניאון מוצק בתוך מעגל מוליך-על, המשמש כקיוביט מטען — קוהרנטיות של כ-0.1 ms ושערי קיוביט יחיד ב-99.97% ב-2023, וב-2026 הזוגות והשלשות הראשונים של אלקטרונים כאלה הנצמדים ישירות, עדיין ללא נאמנות נמדדת של שער שני-קיוביטים."
  },
  "items": [
   {
@@ -172,6 +172,86 @@
     "https://infleqtion.com/newsroom/announcements/infleqtion-collaboration-with-japan-moonshot-program-achieves-major-milestone-shunkai-neutral-atom-quantum-computer-now-operational/",
     "https://infleqtion.com/blog/how-neutral-atoms-became-a-frontrunner-in-the-quantum-race/"
    ]
+  },
+  {
+   "kind": "add",
+   "subject": {
+    "type": "map",
+    "id": "enc_spincat"
+   },
+   "fields": {
+    "what": "Spin-cat encoding (one atom's large-spin manifold) — layer 2, alternate on ion_qccd and ion_chain, status E, since 2025",
+    "grade": "P",
+    "layer": 2,
+    "paths": [
+     "ion_qccd",
+     "ion_chain"
+    ],
+    "status": "E",
+    "since": 2025
+   },
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2611.40935"
+    },
+    {
+     "url": "https://arxiv.org/abs/2503.13908"
+    },
+    {
+     "url": "https://arxiv.org/abs/2504.16746"
+    },
+    {
+     "url": "https://arxiv.org/abs/2005.10910"
+    },
+    {
+     "url": "https://arxiv.org/abs/2401.04271"
+    },
+    {
+     "url": "https://arxiv.org/abs/2602.22883"
+    }
+   ],
+   "note": "The editor's approval of 13 Dec 2026 (intake row ec6db02341b64f54, «a new L2 encoding, the spin-cat logical qubit in one trapped ion») carried out on his answer 4 of 14 Dec 2026. Read at the texts of arXiv:2611.40935 and 2503.13908: the ion is ⁴⁰Ca⁺ and the code lives in the J = 5/2 manifold of its metastable D₅/₂ level, not in a nuclear spin; the ¹⁷³Yb (I = 5/2) spin-cat exists in neutral atoms only (arXiv:2602.22883) and is recorded in the brief without an atom path. Requires ion and g_ms; replaces-pairs with enc_zeeman and enc_omg. Four new works numbered 1065–1068."
+  },
+  {
+   "kind": "add",
+   "subject": {
+    "type": "map",
+    "id": "e_neon"
+   },
+   "fields": {
+    "what": "Electron on solid neon (charge qubit) — layer 1, alternate carrier on sc, status E, since 2022",
+    "grade": "D",
+    "layer": 1,
+    "paths": [
+     "sc"
+    ],
+    "status": "E",
+    "since": 2022
+   },
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2503.23738"
+    },
+    {
+     "url": "https://arxiv.org/abs/2106.10326"
+    },
+    {
+     "url": "https://arxiv.org/abs/2210.12337"
+    },
+    {
+     "url": "https://arxiv.org/abs/2502.01005"
+    },
+    {
+     "url": "https://arxiv.org/abs/2503.01847"
+    },
+    {
+     "url": "https://arxiv.org/abs/2507.20476"
+    },
+    {
+     "url": "https://arxiv.org/abs/2605.31185"
+    }
+   ],
+   "note": "The editor's approval of 13 Dec 2026 (intake row 40d9be05c1012f76, «a new L1 station, electron qubits on solid neon») carried out on his answer 4 of 14 Dec 2026. Placed as an alternate carrier on the superconducting architecture, whose other layers it uses (microwave control, dispersive readout through a superconducting resonator, cross-resonance gates, superconducting lithography); requires fab_sc and ro_disp; a replaces-pair with transmon. The Nature Physics paper of 2026 (doi 10.1038/s41567-026-03529-4) was read at its arXiv version 2503.23738v5; it reports no two-qubit fidelity. Seven new works numbered 1069–1075."
   }
  ]
 }
