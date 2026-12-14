@@ -1192,6 +1192,16 @@ infleqtion-illinois,code,code_highrate,primary,
 infleqtion-illinois,decoder,dec_nn,primary,
 infleqtion-illinois,interconnect,none,primary,"monolithic, single module"
 infleqtion-illinois,fab,fab_optics,primary,
+infleqtion-shunkai,carrier,alkali,primary,
+infleqtion-shunkai,encoding,enc_hf,primary,
+infleqtion-shunkai,gate,g_ryd,primary,
+infleqtion-shunkai,connect,cx_aod,primary,
+infleqtion-shunkai,control,ct_laser,primary,
+infleqtion-shunkai,readout,ro_img,primary,
+infleqtion-shunkai,code,none,primary,no code (NISQ)
+infleqtion-shunkai,decoder,none,primary,"no decoder, and no deployment-mode axis"
+infleqtion-shunkai,interconnect,none,primary,"monolithic, single module"
+infleqtion-shunkai,fab,fab_optics,primary,
 planqc-maqcs,carrier,ae_atom,primary,
 planqc-maqcs,encoding,enc_opt,primary,optical narrow-line qubit (Sr clock)
 planqc-maqcs,gate,g_ryd,primary,

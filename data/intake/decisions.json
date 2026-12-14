@@ -2441,10 +2441,16 @@
   },
   "d5eaf6e4c8de844f": {
    "file": "machine-candidates.csv",
-   "date": "2026-12-13",
-   "by": "editor",
-   "decision": "approved",
-   "reason": "the editor's word of 13 Dec 2026: «в остальном согласен с рекомендациями» — a new machine, Infleqtion Shunkai (Japan), DEPLOYED per the owner"
+   "date": "2026-12-14",
+   "by": "session",
+   "decision": "applied",
+   "reason": "the editor's approval of 13 Dec 2026 («в остальном согласен с рекомендациями») and his answer 4 of 14 Dec 2026: the machine infleqtion-shunkai (DEPLOYED, Aug 2026), read at the owner's release (IMS, 24 Aug 2026) and Infleqtion's of the same day",
+   "change": "data/changes/2026-12-14.json#6",
+   "verified": {
+    "url": "https://infleqtion.com/blog/how-neutral-atoms-became-a-frontrunner-in-the-quantum-race/",
+    "quote_found": true,
+    "checked": "2026-12-14"
+   }
   },
   "d756eafd5cb6c9bf": {
    "file": "amendment-candidates.csv",

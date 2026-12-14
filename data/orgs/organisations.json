@@ -2212,6 +2212,7 @@
    "url": "infleqtion.com",
    "note": "",
    "machines": [
+    "infleqtion-shunkai",
     "infleqtion-sqale",
     "infleqtion-illinois"
    ],
@@ -2225,27 +2226,31 @@
    "stations": [
     {
      "id": "alkali",
-     "machines": 2
+     "machines": 3
     },
     {
      "id": "enc_hf",
-     "machines": 2
+     "machines": 3
     },
     {
      "id": "g_ryd",
-     "machines": 2
+     "machines": 3
     },
     {
      "id": "cx_aod",
-     "machines": 2
+     "machines": 3
     },
     {
      "id": "ct_laser",
-     "machines": 2
+     "machines": 3
     },
     {
      "id": "ro_img",
-     "machines": 2
+     "machines": 3
+    },
+    {
+     "id": "fab_optics",
+     "machines": 3
     },
     {
      "id": "code_highrate",
@@ -2256,15 +2261,15 @@
      "machines": 2
     },
     {
-     "id": "fab_optics",
-     "machines": 2
-    },
-    {
      "id": "dec_gpu",
      "machines": 1
     }
    ],
    "hosts": [
+    {
+     "machine": "infleqtion-shunkai",
+     "host_org": "Institute for Molecular Science (IMS), National Institutes of Natural Sciences, Okazaki - lead developer and site; Infleqtion supplied the QPU stack, Hitachi the software stack"
+    },
     {
      "machine": "infleqtion-sqale",
      "host_org": "National Quantum Computing Centre (NQCC) - the UK's only operational 100-qubit system; vendor HQ Boulder, CO"

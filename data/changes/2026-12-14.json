@@ -2,9 +2,9 @@
  "date": "2026-12-14",
  "source": "the editor's answers of 14 Dec 2026 to the four questions of the brief pass of 13 Dec («согласен с рекомендациями»; Google Doc «Atlas — проход по брифам 13.12.2026 — решения»)",
  "changelog": {
-  "en": "The rule that ranks a two-qubit figure only when its measurement protocol is named now applies to every machine alike: IQM's 54-qubit processor and Rigetti's Cepheus-1-36Q leave the ranking as Cepheus-1-108Q did, their figures kept in the text. The spin-shuttling technology is renamed to say it covers both conveyor and bucket-brigade transport. A new technology joins the decoder layer: autonomous error correction, which repairs errors with no measurement at all — an engineered operation returns the qubit to its code and a reset element carries the error away. It has passed the break-even point three times, by 4–18%, always on one logical qubit; Nord Quantique's grid-state machines run on it alone.",
-  "ru": "Правило, по которому двухкубитная цифра ранжируется только при названном протоколе измерения, теперь применено ко всем машинам одинаково: 54-кубитный процессор IQM и Rigetti Cepheus-1-36Q выходят из ранжирования, как до них Cepheus-1-108Q, а их цифры остаются в тексте. Технология перемещения спинов переименована: она охватывает и конвейер, и «пожарную цепочку». В слое декодера появилась новая технология — автономная коррекция ошибок, исправляющая ошибки вовсе без измерения: специально построенная операция возвращает кубит в его код, а сбрасываемый элемент уносит ошибку. Точку безубыточности она прошла трижды, на 4–18%, всегда на одном логическом кубите; машины Nord Quantique на решёточных состояниях работают только на ней.",
-  "he": "הכלל שלפיו נתון שני-קיוביט מדורג רק כאשר פרוטוקול המדידה שלו נקוב חל כעת על כל המכונות באותה מידה: המעבד בן 54 הקיוביטים של IQM ו-Rigetti Cepheus-1-36Q יוצאים מן הדירוג כפי שיצא Cepheus-1-108Q, והנתונים שלהם נשארים בטקסט. טכנולוגיית הסעת הספינים קיבלה שם חדש: היא מכסה גם מסוע וגם שרשרת דליים. טכנולוגיה חדשה מצטרפת לשכבת המפענח: תיקון שגיאות אוטונומי, המתקן שגיאות בלי מדידה כלל — פעולה מתוכננת מחזירה את הקיוביט אל הקוד שלו, ורכיב שמתאפס נושא את השגיאה החוצה. היא חצתה את נקודת האיזון שלוש פעמים, ב-4–18%, תמיד בקיוביט לוגי אחד; מכונות מצבי הסריג של Nord Quantique פועלות רק עליה."
+  "en": "The rule that ranks a two-qubit figure only when its measurement protocol is named now applies to every machine alike: IQM's 54-qubit processor and Rigetti's Cepheus-1-36Q leave the ranking as Cepheus-1-108Q did, their figures kept in the text. The spin-shuttling technology is renamed to say it covers both conveyor and bucket-brigade transport. A new technology joins the decoder layer: autonomous error correction, which repairs errors with no measurement at all — an engineered operation returns the qubit to its code and a reset element carries the error away. It has passed the break-even point three times, by 4–18%, always on one logical qubit; Nord Quantique's grid-state machines run on it alone. A new machine: Shunkai at the Institute for Molecular Science in Okazaki, Japan's first full-stack neutral-atom quantum computer, operating since August 2026 on Infleqtion's processor with Hitachi's software stack — about 50 qubits at first, about 500 planned, no error figures published.",
+  "ru": "Правило, по которому двухкубитная цифра ранжируется только при названном протоколе измерения, теперь применено ко всем машинам одинаково: 54-кубитный процессор IQM и Rigetti Cepheus-1-36Q выходят из ранжирования, как до них Cepheus-1-108Q, а их цифры остаются в тексте. Технология перемещения спинов переименована: она охватывает и конвейер, и «пожарную цепочку». В слое декодера появилась новая технология — автономная коррекция ошибок, исправляющая ошибки вовсе без измерения: специально построенная операция возвращает кубит в его код, а сбрасываемый элемент уносит ошибку. Точку безубыточности она прошла трижды, на 4–18%, всегда на одном логическом кубите; машины Nord Quantique на решёточных состояниях работают только на ней. Новая машина: Shunkai в Институте молекулярных наук (Окадзаки) — первый в Японии полностековый квантовый компьютер на нейтральных атомах; он работает с августа 2026 года на процессоре Infleqtion с программным стеком Hitachi — поначалу около 50 кубитов, в планах около 500, данных об ошибках не опубликовано.",
+  "he": "הכלל שלפיו נתון שני-קיוביט מדורג רק כאשר פרוטוקול המדידה שלו נקוב חל כעת על כל המכונות באותה מידה: המעבד בן 54 הקיוביטים של IQM ו-Rigetti Cepheus-1-36Q יוצאים מן הדירוג כפי שיצא Cepheus-1-108Q, והנתונים שלהם נשארים בטקסט. טכנולוגיית הסעת הספינים קיבלה שם חדש: היא מכסה גם מסוע וגם שרשרת דליים. טכנולוגיה חדשה מצטרפת לשכבת המפענח: תיקון שגיאות אוטונומי, המתקן שגיאות בלי מדידה כלל — פעולה מתוכננת מחזירה את הקיוביט אל הקוד שלו, ורכיב שמתאפס נושא את השגיאה החוצה. היא חצתה את נקודת האיזון שלוש פעמים, ב-4–18%, תמיד בקיוביט לוגי אחד; מכונות מצבי הסריג של Nord Quantique פועלות רק עליה. מכונה חדשה: Shunkai במכון למדע מולקולרי (IMS) באוקזאקי — מחשב הקוונטים המלא (full-stack) הראשון ביפן על אטומים נייטרליים; הוא פועל מאוגוסט 2026 על המעבד של Infleqtion עם ערימת התוכנה של Hitachi — כ-50 קיוביטים בתחילה, כ-500 בתכנון, ונתוני שגיאה לא פורסמו."
  },
  "items": [
   {
@@ -153,6 +153,24 @@
    "note": "The decoder cell was the Atlas gap ∅G-auton (no classical decoder: autonomous stabilisation); it now names the technology recorded for it (the editor's answer 1 of 14 Dec 2026).",
    "sources": [
     "https://arxiv.org/html/2607.06718v1"
+   ]
+  },
+  {
+   "kind": "add",
+   "subject": {
+    "type": "machine",
+    "id": "infleqtion-shunkai"
+   },
+   "fields": {
+    "status": "DEPLOYED",
+    "status_date": "Aug 2026",
+    "physical_qubits_num": "50"
+   },
+   "note": "Shunkai, the neutral-atom machine of the Institute for Molecular Science (Okazaki), Prof. Kenji Ohmori's Moonshot Goal 6 project: «Japan's First Full-Stack Neutral-Atom Quantum Computer “Shunkai” Is Operational»; «Shunkai will use approximately 50 qubits in its early stage, and will expand its scale to approximately 500 qubits»; developed by IMS «with Hitachi, Ltd. for the software stack and with Infleqtion, Inc. for the Quantum Processing Unit (QPU) stack» (IMS, 24 Aug 2026); «Infleqtion contributed its quantum processing unit to the program» (Infleqtion, 24 Aug 2026); «In Japan, our processor powers Shunkai» (Infleqtion blog, 20 Nov 2026). Filed under Infleqtion, the QPU supplier the register knows, as riken-fujitsu-256q is filed under Fujitsu; IMS is named as host. The atom species, the gate mechanism and every error figure are unstated: the layer cells from encoding to gate are copied from infleqtion-sqale and graded inferred. The editor's approval of 13 Dec 2026 (intake row d5eaf6e4c8de844f), carried out on his answer 4 of 14 Dec 2026.",
+   "sources": [
+    "https://www.ims.ac.jp/en/news/2026/08/0824.html",
+    "https://infleqtion.com/newsroom/announcements/infleqtion-collaboration-with-japan-moonshot-program-achieves-major-milestone-shunkai-neutral-atom-quantum-computer-now-operational/",
+    "https://infleqtion.com/blog/how-neutral-atoms-became-a-frontrunner-in-the-quantum-race/"
    ]
   }
  ]

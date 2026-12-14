@@ -33298,6 +33298,226 @@
    }
   },
   {
+   "id": "infleqtion-shunkai",
+   "name": "Shunkai (IMS, Okazaki)",
+   "org": "IMS (Ohmori group) + Infleqtion (QPU) + Hitachi (software)",
+   "org_id": "Infleqtion",
+   "country": "Japan",
+   "family": "ATOM",
+   "map_path": "atom_rb",
+   "status": "DEPLOYED",
+   "status_date": "Aug 2026",
+   "physical_qubits_num": 50,
+   "access": "on-prem at the Institute for Molecular Science (IMS), Okazaki; to be partly opened to external users for application development and error-correction research (no date stated); no cloud access stated",
+   "units": {
+    "built": "1",
+    "in_service": "1",
+    "evidence": "https://www.ims.ac.jp/en/news/2026/08/0824.html — IMS (operational, announced 24 Aug 2026)"
+   },
+   "layers": {
+    "1": [
+     {
+      "node": "alkali",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "neutral atoms held in optical tweezers (IMS, 24 Aug 2026); the species is not stated - the alkali cell follows the QPU supplier's sibling machine infleqtion-sqale (caesium)",
+      "evidence": {
+       "type": "press-technical",
+       "url": "https://www.ims.ac.jp/en/news/2026/08/0824.html",
+       "locator": "Fig. 1 and the paragraph on optical tweezers",
+       "verified": false
+      }
+     }
+    ],
+    "2": [
+     {
+      "node": "enc_hf",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "not stated; copied from the sibling infleqtion-sqale (the QPU is Infleqtion's)",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://infleqtion.com/newsroom/announcements/infleqtion-collaboration-with-japan-moonshot-program-achieves-major-milestone-shunkai-neutral-atom-quantum-computer-now-operational/",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "3": [
+     {
+      "node": "g_ryd",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "not stated (IMS: quantum calculations by irradiating the atoms with microwaves or laser light); the Rydberg entangling gate is copied from the sibling infleqtion-sqale",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://www.ims.ac.jp/en/news/2026/08/0824.html",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "4": [
+     {
+      "node": "cx_aod",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "optical-tweezer array; IMS: neutral-atom machines entangle arbitrary qubits by moving the atoms during a computation",
+      "evidence": {
+       "type": "press-technical",
+       "url": "https://www.ims.ac.jp/en/news/2026/08/0824.html",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "5": [
+     {
+      "node": "ct_laser",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "laser light and microwaves (IMS); optics (room temperature)",
+      "evidence": {
+       "type": "press-technical",
+       "url": "https://www.ims.ac.jp/en/news/2026/08/0824.html",
+       "locator": "",
+       "verified": true
+      }
+     }
+    ],
+    "6": [
+     {
+      "node": "ro_img",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "fluorescence of each atom observed with a camera (IMS)",
+      "evidence": {
+       "type": "press-technical",
+       "url": "https://www.ims.ac.jp/en/news/2026/08/0824.html",
+       "locator": "",
+       "verified": true
+      }
+     }
+    ],
+    "7": [
+     {
+      "node": "none",
+      "role": "primary",
+      "gap": false,
+      "state": "none",
+      "summary": "no code run published; error detection and correction is the goal of the project's second stage (to Mar 2031)",
+      "evidence": {
+       "type": "press-technical",
+       "url": "https://www.ims.ac.jp/en/news/2026/08/0824.html",
+       "locator": "",
+       "verified": true
+      }
+     }
+    ],
+    "8": [
+     {
+      "node": "none",
+      "role": "primary",
+      "gap": false,
+      "state": "none",
+      "summary": "no decoder; no QEC run published",
+      "evidence": {
+       "type": "press-technical",
+       "url": "https://www.ims.ac.jp/en/news/2026/08/0824.html",
+       "locator": "",
+       "verified": true
+      }
+     }
+    ],
+    "9": [
+     {
+      "node": "none",
+      "role": "primary",
+      "gap": false,
+      "state": "none",
+      "summary": "monolithic, single module; no interconnect stated",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://www.ims.ac.jp/en/news/2026/08/0824.html",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "10": [
+     {
+      "node": "fab_optics",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "room-temperature optical and vacuum assembly: tweezers formed by focusing laser light with an objective lens (IMS)",
+      "evidence": {
+       "type": "press-technical",
+       "url": "https://www.ims.ac.jp/en/news/2026/08/0824.html",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ]
+   },
+   "records": [],
+   "codes": [],
+   "evidence_counts": {
+    "verified": 4,
+    "total": 10
+   },
+   "refs": [
+    {
+     "url": "https://infleqtion.com/newsroom/announcements/infleqtion-collaboration-with-japan-moonshot-program-achieves-major-milestone-shunkai-neutral-atom-quantum-computer-now-operational/",
+     "title": "Infleqtion Collaboration with Japan Moonshot Program Achieves Major Milestone",
+     "kind": "press"
+    },
+    {
+     "url": "https://www.ims.ac.jp/en/news/2026/08/0824.html",
+     "title": "Japan's First Full-Stack Neutral-Atom Quantum Computer “Shunkai” Is Operational",
+     "kind": "press"
+    }
+   ],
+   "profile": {
+    "qubit_type": "neutral atom in an optical-tweezer array (species not stated)",
+    "gate_mechanism": "not stated (IMS: computation by irradiating the atoms with microwaves or laser light)",
+    "connectivity": "optical-tweezer array; IMS describes neutral-atom machines as entangling arbitrary qubits by moving the atoms during a computation (not stated for Shunkai runs)",
+    "degree": "",
+    "control": "laser and microwave control",
+    "control_placement": "optics (room temperature)",
+    "readout": "fluorescence of each atom imaged with a camera",
+    "err_2q_median": "not published",
+    "err_2q_best": "",
+    "readout_error": "",
+    "t1": "",
+    "t2": "",
+    "t_2q": "",
+    "t_meas": "",
+    "best_logical": "none (target of the project: a fault-tolerant machine with 10,000 physical qubits and error detection and correction by Mar 2031)",
+    "decoder": "none",
+    "realtime": "none",
+    "roadmap": "about 50 qubits at first, about 500 later; the second stage of the Ohmori Moonshot project (from Apr 2026) aims at a neutral-atom fault-tolerant computer with 10,000 physical qubits and error detection and correction, available to external users, by the end of FY2030 (Mar 2031); Shunkai to be joined to the IMS shared supercomputer facility as a quantum-GPU hybrid centre; collaboration with Yaqumo planned (IMS, 24 Aug 2026)",
+    "role": "",
+    "gate_evidence": "none",
+    "decoder_mode": "none",
+    "err_2q_median_num": null,
+    "flags": [
+     "no-published-error-rates",
+     "species-not-stated-path-provisional"
+    ],
+    "qubits_accessible": null,
+    "gate_evidence_derived": true,
+    "decoder_mode_derived": true,
+    "benchmarked": false
+   }
+  },
+  {
    "id": "infleqtion-sqale",
    "name": "Sqale",
    "org": "Infleqtion",
@@ -46283,6 +46503,7 @@
     "harvard-448",
     "harvard-continuous-3000",
     "infleqtion-illinois",
+    "infleqtion-shunkai",
     "infleqtion-sqale",
     "msu-rb-50q",
     "pasqal-centaurus-500",
@@ -46599,6 +46820,7 @@
     "harvard-continuous-3000",
     "icfo-quione",
     "infleqtion-illinois",
+    "infleqtion-shunkai",
     "infleqtion-sqale",
     "msu-rb-50q",
     "pasqal-centaurus-500",
@@ -46756,6 +46978,7 @@
     "hanyuan-2",
     "harvard-448",
     "infleqtion-illinois",
+    "infleqtion-shunkai",
     "infleqtion-sqale",
     "msu-rb-50q",
     "pasqal-centaurus-500",
@@ -47229,6 +47452,7 @@
     "harvard-448",
     "harvard-continuous-3000",
     "infleqtion-illinois",
+    "infleqtion-shunkai",
     "infleqtion-sqale",
     "ionq-aria",
     "ionq-ba133-qldpc-testbed",
@@ -47411,6 +47635,7 @@
     "harvard-continuous-3000",
     "icfo-quione",
     "infleqtion-illinois",
+    "infleqtion-shunkai",
     "infleqtion-sqale",
     "msu-rb-50q",
     "pasqal-centaurus-500",
@@ -47775,6 +48000,7 @@
     "hanyuan-2",
     "harvard-448",
     "infleqtion-illinois",
+    "infleqtion-shunkai",
     "infleqtion-sqale",
     "msu-rb-50q",
     "pasqal-centaurus-500",
@@ -48208,6 +48434,7 @@
     "harvard-continuous-3000",
     "icfo-quione",
     "infleqtion-illinois",
+    "infleqtion-shunkai",
     "infleqtion-sqale",
     "msu-rb-50q",
     "pasqal-centaurus-500",

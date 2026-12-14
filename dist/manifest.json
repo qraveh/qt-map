@@ -5,49 +5,49 @@
  "edition": "2026.09",
  "languages": {
   "en": {
-   "bytes": 7954116,
+   "bytes": 7958519,
    "dir": "ltr",
    "folder": "",
    "fragment": "lang/en.js",
    "path": "Quantum-Technology-Atlas-2026.09.html",
-   "record_pages": 429,
+   "record_pages": 430,
    "records": {
     "architecture": 17,
-    "machine": 193,
+    "machine": 194,
     "organisation": 91,
     "technology": 124
    },
-   "sha256": "676eea4e958e1133da4a2322f3cb4c2409ca430232eb1796d2f380e201fc9e26"
+   "sha256": "bfcb993f230313827b51a0f696f6595f0a902f07a4b3977e6d52efc5ae86eb49"
   },
   "he": {
-   "bytes": 8770132,
+   "bytes": 8774542,
    "dir": "rtl",
    "folder": "he/",
    "fragment": "lang/he.js",
    "path": "he/Quantum-Technology-Atlas-2026.09.html",
-   "record_pages": 429,
+   "record_pages": 430,
    "records": {
     "architecture": 17,
-    "machine": 193,
+    "machine": 194,
     "organisation": 91,
     "technology": 124
    },
-   "sha256": "4177e617733423761520e6a04220dcb2ee93cec920bc587ab7ed50868c6d7e77"
+   "sha256": "2701074fd805864aac6951553a9c1b6999c368d440b9648c70390e0e4e084064"
   },
   "ru": {
-   "bytes": 9727921,
+   "bytes": 9732352,
    "dir": "ltr",
    "folder": "ru/",
    "fragment": "lang/ru.js",
    "path": "ru/Quantum-Technology-Atlas-2026.09.html",
-   "record_pages": 429,
+   "record_pages": 430,
    "records": {
     "architecture": 17,
-    "machine": 193,
+    "machine": 194,
     "organisation": 91,
     "technology": 124
    },
-   "sha256": "e62ae4ca8e11c6410993966d475dae5d11cfe5a5cbeb8dac84803c5b05cfd421"
+   "sha256": "94673ac62d6a54ac96bbdabb11e9de382747e0ddef6447740abf15258303f1e8"
   }
  },
  "main": "Quantum-Technology-Atlas-2026.09.html",
