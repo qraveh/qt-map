@@ -11919,16 +11919,16 @@
     "realtime": "demonstrator only",
     "roadmap": "fault tolerance by 2030, scaling to 1 M physical qubits",
     "role": "",
-    "gate_evidence": "figure",
+    "gate_evidence": "none",
     "decoder_mode": "none",
-    "err_2q_median_num": 0.005,
+    "err_2q_median_num": null,
     "flags": [
      "test-chip-vs-system"
     ],
     "qubits_accessible": null,
     "gate_evidence_derived": true,
     "decoder_mode_derived": true,
-    "benchmarked": true
+    "benchmarked": false
    }
   },
   {
@@ -19538,7 +19538,7 @@
     "control": "room-temperature RF",
     "control_placement": "room-temp",
     "readout": "dispersive",
-    "err_2q_median": "5e-3 (99.5% median 2Q)",
+    "err_2q_median": "5e-3 (99.5% median 2Q; protocol not named)",
     "err_2q_best": "",
     "readout_error": "",
     "t1": "",
@@ -19550,14 +19550,14 @@
     "realtime": "none",
     "roadmap": "108Q",
     "role": "",
-    "gate_evidence": "figure",
+    "gate_evidence": "none",
     "decoder_mode": "none",
-    "err_2q_median_num": 0.005,
+    "err_2q_median_num": null,
     "flags": [],
     "qubits_accessible": null,
     "gate_evidence_derived": true,
     "decoder_mode_derived": true,
-    "benchmarked": true
+    "benchmarked": false
    }
   },
   {

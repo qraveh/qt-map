@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-14",
+ "source": "the editor's answers of 14 Dec 2026 to the four questions of the brief pass of 13 Dec («согласен с рекомендациями»; Google Doc «Atlas — проход по брифам 13.12.2026 — решения»)",
+ "changelog": {
+  "en": "The rule that ranks a two-qubit figure only when its measurement protocol is named now applies to every machine alike: IQM's 54-qubit processor and Rigetti's Cepheus-1-36Q leave the ranking as Cepheus-1-108Q did, their figures kept in the text. The spin-shuttling technology is renamed to say it covers both conveyor and bucket-brigade transport.",
+  "ru": "Правило, по которому двухкубитная цифра ранжируется только при названном протоколе измерения, теперь применено ко всем машинам одинаково: 54-кубитный процессор IQM и Rigetti Cepheus-1-36Q выходят из ранжирования, как до них Cepheus-1-108Q, а их цифры остаются в тексте. Технология перемещения спинов переименована: она охватывает и конвейер, и «пожарную цепочку».",
+  "he": "הכלל שלפיו נתון שני-קיוביט מדורג רק כאשר פרוטוקול המדידה שלו נקוב חל כעת על כל המכונות באותה מידה: המעבד בן 54 הקיוביטים של IQM ו-Rigetti Cepheus-1-36Q יוצאים מן הדירוג כפי שיצא Cepheus-1-108Q, והנתונים שלהם נשארים בטקסט. טכנולוגיית הסעת הספינים קיבלה שם חדש: היא מכסה גם מסוע וגם שרשרת דליים."
+ },
+ "items": [
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "iqm-emerald-54"
+   },
+   "fields": {
+    "err_2q_median_num": ""
+   },
+   "old": {
+    "err_2q_median_num": "0.005"
+   },
+   "note": "The comparability rule (WP2), applied to every machine alike (the editor's answer 3 of 14 Dec 2026): a two-qubit figure with no named protocol (class P-sur) is not ranked; the figure stays in the text with its condition.",
+   "sources": [
+    "https://aws.amazon.com/blogs/quantum-computing/amazon-braket-launches-new-54-qubit-superconducting-quantum-processor-from-iqm/"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "rigetti-cepheus-1-36q"
+   },
+   "fields": {
+    "err_2q_median": "5e-3 (99.5% median 2Q; protocol not named)",
+    "err_2q_median_num": ""
+   },
+   "old": {
+    "err_2q_median": "5e-3 (99.5% median 2Q)",
+    "err_2q_median_num": "0.005"
+   },
+   "note": "The comparability rule (WP2), applied to every machine alike (the editor's answer 3 of 14 Dec 2026): a two-qubit figure with no named protocol (class P-sur) is not ranked; the figure stays in the text with its condition.",
+   "sources": [
+    "https://www.datacenterdynamics.com/en/news/rigetti-makes-its-36-qubit-cepheus-1-36q-quantum-computer-available-in-the-cloud/"
+   ]
+  },
+  {
+   "kind": "rename",
+   "subject": {
+    "type": "technology",
+    "id": "cx_shuttle"
+   },
+   "fields": {
+    "name": "Spin shuttling (conveyor and bucket-brigade)",
+    "name_ru": "Перемещение спинов (конвейер и «пожарная цепочка»)",
+    "name_he": "הסעת ספינים (מסוע ושרשרת דליים)"
+   },
+   "old": {
+    "name": "Spin shuttling (conveyor mode)",
+    "name_ru": "Перемещение спинов (конвейерный режим)",
+    "name_he": "הסעת ספינים (מצב מסוע)"
+   },
+   "note": "The editor's answer 2 of 14 Dec 2026: the technology's description already covers bucket-brigade hopping (widened in the brief pass of 13 Dec 2026); the name now says so. The id is unchanged; ro_disp, fab_cryo_atom and ic_multidie keep their names.",
+   "sources": []
+  }
+ ]
+}

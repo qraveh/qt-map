@@ -1,12 +1,12 @@
 ---
 id: cx_shuttle
-name: Spin shuttling (conveyor mode)
+name: Spin shuttling (conveyor and bucket-brigade)
 layer: "4 Connectivity / transport"
 status: emerging
 since: 2025
 one_line: "Coherent transport of a spin qubit along a gate-defined conveyor, buying distance and layout sparsity with a dephasing budget rather than with wiring."
 verdict: "Transport is no longer the limiting error in a shuttling circuit; the static exchange gates are. Demote if no 300 mm foundry conveyor link reaches 99% per 10 µm by end-2027."
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
