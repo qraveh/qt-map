@@ -741,7 +741,7 @@ nordquantique-gkp,connect,cx_nn,primary,
 nordquantique-gkp,control,ct_rt,primary,
 nordquantique-gkp,readout,ro_disp,primary,
 nordquantique-gkp,code,code_bosonic,primary,square-lattice GKP with autonomous error correction
-nordquantique-gkp,decoder,∅G-auton,primary,autonomous stabilisation and analog decoding
+nordquantique-gkp,decoder,dec_auton,primary,autonomous stabilisation and analog decoding
 nordquantique-gkp,interconnect,none,primary,"monolithic, single module"
 nordquantique-gkp,fab,fab_3d,primary,
 nordquantique-gkp,fab,fab_sc,alternate,
@@ -752,7 +752,7 @@ nordquantique-tesseract,connect,cx_nn,primary,
 nordquantique-tesseract,control,ct_rt,primary,
 nordquantique-tesseract,readout,ro_disp,primary,
 nordquantique-tesseract,code,code_bosonic,primary,two-mode tesseract GKP code
-nordquantique-tesseract,decoder,∅G-auton,primary,autonomous stabilisation and analog decoding
+nordquantique-tesseract,decoder,dec_auton,primary,autonomous stabilisation and analog decoding
 nordquantique-tesseract,interconnect,none,primary,"monolithic, single module"
 nordquantique-tesseract,fab,fab_3d,primary,
 nordquantique-tesseract,fab,fab_sc,alternate,

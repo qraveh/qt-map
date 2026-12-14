@@ -2,9 +2,9 @@
  "date": "2026-12-14",
  "source": "the editor's answers of 14 Dec 2026 to the four questions of the brief pass of 13 Dec («согласен с рекомендациями»; Google Doc «Atlas — проход по брифам 13.12.2026 — решения»)",
  "changelog": {
-  "en": "The rule that ranks a two-qubit figure only when its measurement protocol is named now applies to every machine alike: IQM's 54-qubit processor and Rigetti's Cepheus-1-36Q leave the ranking as Cepheus-1-108Q did, their figures kept in the text. The spin-shuttling technology is renamed to say it covers both conveyor and bucket-brigade transport.",
-  "ru": "Правило, по которому двухкубитная цифра ранжируется только при названном протоколе измерения, теперь применено ко всем машинам одинаково: 54-кубитный процессор IQM и Rigetti Cepheus-1-36Q выходят из ранжирования, как до них Cepheus-1-108Q, а их цифры остаются в тексте. Технология перемещения спинов переименована: она охватывает и конвейер, и «пожарную цепочку».",
-  "he": "הכלל שלפיו נתון שני-קיוביט מדורג רק כאשר פרוטוקול המדידה שלו נקוב חל כעת על כל המכונות באותה מידה: המעבד בן 54 הקיוביטים של IQM ו-Rigetti Cepheus-1-36Q יוצאים מן הדירוג כפי שיצא Cepheus-1-108Q, והנתונים שלהם נשארים בטקסט. טכנולוגיית הסעת הספינים קיבלה שם חדש: היא מכסה גם מסוע וגם שרשרת דליים."
+  "en": "The rule that ranks a two-qubit figure only when its measurement protocol is named now applies to every machine alike: IQM's 54-qubit processor and Rigetti's Cepheus-1-36Q leave the ranking as Cepheus-1-108Q did, their figures kept in the text. The spin-shuttling technology is renamed to say it covers both conveyor and bucket-brigade transport. A new technology joins the decoder layer: autonomous error correction, which repairs errors with no measurement at all — an engineered operation returns the qubit to its code and a reset element carries the error away. It has passed the break-even point three times, by 4–18%, always on one logical qubit; Nord Quantique's grid-state machines run on it alone.",
+  "ru": "Правило, по которому двухкубитная цифра ранжируется только при названном протоколе измерения, теперь применено ко всем машинам одинаково: 54-кубитный процессор IQM и Rigetti Cepheus-1-36Q выходят из ранжирования, как до них Cepheus-1-108Q, а их цифры остаются в тексте. Технология перемещения спинов переименована: она охватывает и конвейер, и «пожарную цепочку». В слое декодера появилась новая технология — автономная коррекция ошибок, исправляющая ошибки вовсе без измерения: специально построенная операция возвращает кубит в его код, а сбрасываемый элемент уносит ошибку. Точку безубыточности она прошла трижды, на 4–18%, всегда на одном логическом кубите; машины Nord Quantique на решёточных состояниях работают только на ней.",
+  "he": "הכלל שלפיו נתון שני-קיוביט מדורג רק כאשר פרוטוקול המדידה שלו נקוב חל כעת על כל המכונות באותה מידה: המעבד בן 54 הקיוביטים של IQM ו-Rigetti Cepheus-1-36Q יוצאים מן הדירוג כפי שיצא Cepheus-1-108Q, והנתונים שלהם נשארים בטקסט. טכנולוגיית הסעת הספינים קיבלה שם חדש: היא מכסה גם מסוע וגם שרשרת דליים. טכנולוגיה חדשה מצטרפת לשכבת המפענח: תיקון שגיאות אוטונומי, המתקן שגיאות בלי מדידה כלל — פעולה מתוכננת מחזירה את הקיוביט אל הקוד שלו, ורכיב שמתאפס נושא את השגיאה החוצה. היא חצתה את נקודת האיזון שלוש פעמים, ב-4–18%, תמיד בקיוביט לוגי אחד; מכונות מצבי הסריג של Nord Quantique פועלות רק עליה."
  },
  "items": [
   {
@@ -61,6 +61,99 @@
    },
    "note": "The editor's answer 2 of 14 Dec 2026: the technology's description already covers bucket-brigade hopping (widened in the brief pass of 13 Dec 2026); the name now says so. The id is unchanged; ro_disp, fab_cryo_atom and ic_multidie keep their names.",
    "sources": []
+  },
+  {
+   "kind": "add",
+   "subject": {
+    "type": "map",
+    "id": "dec_auton"
+   },
+   "fields": {
+    "what": "Autonomous error correction (measurement-free recovery) — layer 8, alternate on cat, status E, since 2021",
+    "grade": "D",
+    "layer": 8,
+    "paths": [
+     "cat"
+    ],
+    "status": "E",
+    "since": 2021
+   },
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2509.26042"
+    },
+    {
+     "url": "https://arxiv.org/abs/2509.22191"
+    },
+    {
+     "url": "https://arxiv.org/abs/2510.19794"
+    },
+    {
+     "url": "https://arxiv.org/abs/2004.09322"
+    },
+    {
+     "url": "https://arxiv.org/abs/2310.11400"
+    },
+    {
+     "url": "https://arxiv.org/abs/2302.06707"
+    },
+    {
+     "url": "https://arxiv.org/abs/2504.16746"
+    },
+    {
+     "url": "https://arxiv.org/abs/2503.13908"
+    },
+    {
+     "url": "https://arxiv.org/abs/2010.09681"
+    },
+    {
+     "url": "https://arxiv.org/abs/1907.11729"
+    },
+    {
+     "url": "https://arxiv.org/abs/2409.13025"
+    },
+    {
+     "url": "https://arxiv.org/abs/2506.22600"
+    },
+    {
+     "url": "https://arxiv.org/abs/2611.25095"
+    }
+   ],
+   "note": "The editor's answer 1 of 14 Dec 2026 (option (a) of the research note «Atlas — автономная коррекция ошибок (вопрос 3), исследование 13.12.2026»): a layer-8 alternate on the cat architecture. Three results past break-even on binomial codes in 3D cavities (gains 1.18, 1.04, ≈1.05), one logical qubit each, no logical gate; the rule of 6 Nov 2026 (hardware of two or more qubits) is met by the letter (three cavities + four transmons; two transmons; two ions). Eight new bibliography records, numbers 1057–1064; Putterman et al. and DeBry et al. were already [80] and [396]. Closes the map gap G-auton. ro_reset joins the cat architecture's layer 6 as an alternate, since dec_auton requires it; the ro_reset brief says so in three languages. Its centrality score, 7.4 (tier 3), was set by analogy with the other single-architecture layer-8 alternates (dec_tn 7.8, dec_fpga 7.4, dec_rl 6.7); ranks below it move down by one."
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "nordquantique-gkp"
+   },
+   "fields": {
+    "st_decoder": "dec_auton"
+   },
+   "old": {
+    "st_decoder": "∅G-auton"
+   },
+   "note": "The decoder cell was the Atlas gap ∅G-auton (no classical decoder: autonomous stabilisation); it now names the technology recorded for it (the editor's answer 1 of 14 Dec 2026).",
+   "sources": [
+    "https://arxiv.org/html/2607.06718v1"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "nordquantique-tesseract"
+   },
+   "fields": {
+    "st_decoder": "dec_auton"
+   },
+   "old": {
+    "st_decoder": "∅G-auton"
+   },
+   "note": "The decoder cell was the Atlas gap ∅G-auton (no classical decoder: autonomous stabilisation); it now names the technology recorded for it (the editor's answer 1 of 14 Dec 2026).",
+   "sources": [
+    "https://arxiv.org/html/2607.06718v1"
+   ]
   }
  ]
 }

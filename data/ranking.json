@@ -399,218 +399,223 @@
   "score": 7.4,
   "tier": 3
  },
- "enc_hf": {
+ "dec_auton": {
   "rank": 81,
+  "score": 7.4,
+  "tier": 3
+ },
+ "enc_hf": {
+  "rank": 82,
   "score": 7.2,
   "tier": 3
  },
  "fluxonium": {
-  "rank": 82,
-  "score": 6.7,
-  "tier": 3
- },
- "squeezed": {
   "rank": 83,
   "score": 6.7,
   "tier": 3
  },
- "fluxq": {
+ "squeezed": {
   "rank": 84,
   "score": 6.7,
   "tier": 3
  },
- "code_fusion": {
+ "fluxq": {
   "rank": 85,
   "score": 6.7,
   "tier": 3
  },
- "dec_rl": {
+ "code_fusion": {
   "rank": 86,
   "score": 6.7,
   "tier": 3
  },
- "ic_fanout": {
+ "dec_rl": {
   "rank": 87,
+  "score": 6.7,
+  "tier": 3
+ },
+ "ic_fanout": {
+  "rank": 88,
   "score": 6.6,
   "tier": 3
  },
  "ct_vio": {
-  "rank": 88,
-  "score": 6.4,
-  "tier": 3
- },
- "g_rip": {
   "rank": 89,
   "score": 6.4,
   "tier": 3
  },
- "ct_ionaod": {
+ "g_rip": {
   "rank": 90,
+  "score": 6.4,
+  "tier": 3
+ },
+ "ct_ionaod": {
+  "rank": 91,
   "score": 6.2,
   "tier": 3
  },
  "ic_multidie": {
-  "rank": 91,
+  "rank": 92,
   "score": 5.8,
   "tier": 3
  },
  "g_mbq": {
-  "rank": 92,
-  "score": 5.7,
-  "tier": 3
- },
- "cx_crossbar": {
   "rank": 93,
   "score": 5.7,
   "tier": 3
  },
- "ro_qcap": {
+ "cx_crossbar": {
   "rank": 94,
   "score": 5.7,
   "tier": 3
  },
- "ro_reset": {
+ "ro_qcap": {
   "rank": 95,
+  "score": 5.7,
+  "tier": 3
+ },
+ "ro_reset": {
+  "rank": 96,
   "score": 5.6,
   "tier": 3
  },
  "enc_spin_ld": {
-  "rank": 96,
+  "rank": 97,
   "score": 5.5,
   "tier": 3
  },
  "ct_eo": {
-  "rank": 97,
-  "score": 5.2,
-  "tier": 3
- },
- "ic_fibre": {
   "rank": 98,
   "score": 5.2,
   "tier": 3
  },
- "fab_3d": {
+ "ic_fibre": {
   "rank": 99,
   "score": 5.2,
   "tier": 3
  },
- "code_mitig": {
+ "fab_3d": {
   "rank": 100,
+  "score": 5.2,
+  "tier": 3
+ },
+ "code_mitig": {
+  "rank": 101,
   "score": 5.0,
   "tier": 3
  },
  "g_rydanalog": {
-  "rank": 101,
+  "rank": 102,
   "score": 4.6,
   "tier": 3
  },
  "ro_homodyne": {
-  "rank": 102,
+  "rank": 103,
   "score": 4.5,
   "tier": 3
  },
  "enc_opt": {
-  "rank": 103,
-  "score": 4.4,
-  "tier": 3
- },
- "g_lointer": {
   "rank": 104,
   "score": 4.4,
   "tier": 3
  },
- "g_ddhf": {
+ "g_lointer": {
   "rank": 105,
   "score": 4.4,
   "tier": 3
  },
- "fab_qphard": {
+ "g_ddhf": {
   "rank": 106,
   "score": 4.4,
   "tier": 3
  },
- "donor": {
+ "fab_qphard": {
   "rank": 107,
-  "score": 4.2,
+  "score": 4.4,
   "tier": 3
  },
- "defect": {
+ "donor": {
   "rank": 108,
   "score": 4.2,
   "tier": 3
  },
- "enc_bare": {
+ "defect": {
   "rank": 109,
   "score": 4.2,
   "tier": 3
  },
- "enc_eo": {
+ "enc_bare": {
   "rank": 110,
   "score": 4.2,
   "tier": 3
  },
- "enc_parity": {
+ "enc_eo": {
   "rank": 111,
   "score": 4.2,
   "tier": 3
  },
- "g_cr": {
+ "enc_parity": {
   "rank": 112,
   "score": 4.2,
   "tier": 3
  },
- "g_anneal": {
+ "g_cr": {
   "rank": 113,
   "score": 4.2,
   "tier": 3
  },
- "g_cv": {
+ "g_anneal": {
   "rank": 114,
   "score": 4.2,
   "tier": 3
  },
- "cx_bus": {
+ "g_cv": {
   "rank": 115,
   "score": 4.2,
   "tier": 3
  },
- "fab_mbe": {
+ "cx_bus": {
   "rank": 116,
   "score": 4.2,
   "tier": 3
  },
- "enc_gr": {
+ "fab_mbe": {
   "rank": 117,
   "score": 4.2,
   "tier": 3
  },
- "fab_bulk": {
+ "enc_gr": {
   "rank": 118,
   "score": 4.2,
   "tier": 3
  },
- "ro_fluxro": {
+ "fab_bulk": {
   "rank": 119,
+  "score": 4.2,
+  "tier": 3
+ },
+ "ro_fluxro": {
+  "rank": 120,
   "score": 3.0,
   "tier": 3
  },
  "g_mwspin": {
-  "rank": 120,
-  "score": 1.7,
-  "tier": 3
- },
- "fab_stm": {
   "rank": 121,
   "score": 1.7,
   "tier": 3
  },
- "fab_diamond": {
+ "fab_stm": {
   "rank": 122,
   "score": 1.7,
   "tier": 3
  },
- "enc_timebin": {
+ "fab_diamond": {
   "rank": 123,
+  "score": 1.7,
+  "tier": 3
+ },
+ "enc_timebin": {
+  "rank": 124,
   "score": 1.0,
   "tier": 3
  }

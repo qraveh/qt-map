@@ -14294,10 +14294,10 @@
     ],
     "8": [
      {
-      "node": "∅G-auton",
+      "node": "dec_auton",
       "role": "primary",
-      "gap": true,
-      "state": "gap",
+      "gap": false,
+      "state": "station",
       "summary": "no classical decoder: autonomous, feed-forward-free stabilisation with analog closest-vector-problem decoding",
       "evidence": {
        "type": "architecture-paper",
@@ -14584,10 +14584,10 @@
     ],
     "8": [
      {
-      "node": "∅G-auton",
+      "node": "dec_auton",
       "role": "primary",
-      "gap": true,
-      "state": "gap",
+      "gap": false,
+      "state": "station",
       "summary": "no classical decoder: autonomous stabilisation with heralded discard; no real-time decoder",
       "evidence": {
        "type": "architecture-paper",
@@ -46964,6 +46964,13 @@
     "ustc-jiuzhang4",
     "xanadu-aurora",
     "xanadu-borealis"
+   ],
+   "alternate": []
+  },
+  "dec_auton": {
+   "primary": [
+    "nordquantique-gkp",
+    "nordquantique-tesseract"
    ],
    "alternate": []
   },

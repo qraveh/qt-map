@@ -1,5 +1,5 @@
 {
- "next": 1057,
+ "next": 1065,
  "works": [
   {
    "n": 1,
@@ -3296,7 +3296,9 @@
    "ids": [
     "doi:10.1038/s41567-026-03315-2",
     "u:nature:s41567-026-03315-2",
-    "t:error correction of a logical qubit encoded in a single atom"
+    "t:error correction of a logical qubit encoded in a single atom",
+    "arxiv:2503.13908",
+    "u:arxiv:2503.13908"
    ],
    "label": "D+26"
   },
@@ -9004,6 +9006,84 @@
     "t:direct characterization of classical dephasing noise for a q"
    ],
    "label": "JYM26"
+  },
+  {
+   "n": 1057,
+   "ids": [
+    "doi:10.1103/nvbm-97vs",
+    "arxiv:2510.19794",
+    "u:arxiv:2510.19794",
+    "t:passive quantum error correction of photon loss at breakeven"
+   ],
+   "label": "SGXW26"
+  },
+  {
+   "n": 1058,
+   "ids": [
+    "doi:10.1038/s41586-021-03257-0",
+    "arxiv:2004.09322",
+    "u:arxiv:2004.09322",
+    "t:protecting a bosonic qubit with autonomous quantum error cor"
+   ],
+   "label": "GBL+21"
+  },
+  {
+   "n": 1059,
+   "ids": [
+    "doi:10.1038/s41567-026-03528-5",
+    "arxiv:2509.22191",
+    "u:arxiv:2509.22191",
+    "t:extension of coherence time beyond breakeven point using onl"
+   ],
+   "label": "SXZ+26"
+  },
+  {
+   "n": 1060,
+   "ids": [
+    "doi:10.1103/physrevlett.132.150607",
+    "arxiv:2310.11400",
+    "u:arxiv:2310.11400",
+    "t:autonomous quantum error correction of gottesman kitaev pres"
+   ],
+   "label": "LLS+24"
+  },
+  {
+   "n": 1061,
+   "ids": [
+    "doi:10.1038/s41467-024-45858-z",
+    "arxiv:2302.06707",
+    "u:arxiv:2302.06707",
+    "t:autonomous error correction of a single logical qubit using "
+   ],
+   "label": "LRP+24"
+  },
+  {
+   "n": 1062,
+   "ids": [
+    "doi:10.1038/s41567-020-0824-x",
+    "arxiv:1907.11729",
+    "u:arxiv:1907.11729",
+    "t:exponential suppression of bit flips in a qubit encoded in a"
+   ],
+   "label": "LVP+20"
+  },
+  {
+   "n": 1063,
+   "ids": [
+    "arxiv:2506.22600",
+    "u:arxiv:2506.22600",
+    "t:demonstration of measurement free universal fault tolerant q"
+   ],
+   "label": "BPF+25"
+  },
+  {
+   "n": 1064,
+   "ids": [
+    "arxiv:2611.25095",
+    "u:arxiv:2611.25095",
+    "t:a measurement free quantum error correction protocol for sup"
+   ],
+   "label": "RGW26"
   }
  ]
 }
