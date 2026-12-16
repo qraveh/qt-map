@@ -6,7 +6,7 @@ status: demonstrated
 since: 1995
 one_line: "Single Yb⁺/Ba⁺/Ca⁺ ions in rf traps, entangled through shared motional modes; the highest-fidelity and slowest qubit in commercial service."
 verdict: "Fidelity leader and the only platform running dozens of corrected logical qubits, but throughput is set by transport and cooling, not gates; 2D scaling unproven until Sol (2027)."
-updated: 2026-12-13
+updated: 2026-12-16
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -48,7 +48,7 @@ The second concentration is optical: TOPTICA (> €140 M revenue, ~600 staff) su
 
 Per-ion optical addressing is what fails to scale linearly: Helios needs at least seven laser wavelengths alongside 1,228 electrode drives [D][97]. Readout is cheap — fluorescence onto a PMT or camera in ≈ 10 µs, non-destructive and natively mid-circuit. Latency demands are mild: IonQ assumes 1–5 ms syndrome cycles [D][111], inside NVQLink-class round trips [C][324][G:NVQLINK-2025].
 
-The wall moves with N. At 10³ it is drive-source count and optical-table area; the WISE study argues a fully connected 1,000-ion machine could run from ~200 sources with in-trap switching electronics, at 40–2,600 gate layers per second [S][325][G:WISE-ARCH-2023] — paper design, no chip built. At 10⁴ it is inter-module: remote entanglement stands at 9.7 s⁻¹ over 2 m (Bell 96.9%) [D][115] and 250 s⁻¹ in a lab [D][116] against ~10⁴ s⁻¹ needed. At 10⁶ it is yield and laser power. Gate generation and microwave control belong to the sibling briefs.
+The wall moves with N. At 10³ it is drive-source count and optical-table area; the WISE study argues a fully connected 1,000-ion machine could run from ~200 sources with in-trap switching electronics, at 40–2,600 gate layers per second [S][325][G:WISE-ARCH-2023] — paper design, no chip built. At 10⁴ it is inter-module: photon-mediated entanglement stands at 9.7 s⁻¹ between two traps 2 m apart (Bell 96.9%) [D][115] and at 250 s⁻¹ between two ions in one trap [D][116] against ~10⁴ s⁻¹ needed. At 10⁶ it is yield and laser power. Gate generation and microwave control belong to the sibling briefs.
 
 ## Role in the stack
 

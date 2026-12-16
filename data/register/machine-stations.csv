@@ -909,7 +909,7 @@ ionq-ba133-qldpc-testbed,decoder,∅G-beam,primary,search decoder for qLDPC
 ionq-ba133-qldpc-testbed,interconnect,none,primary,"monolithic, single module"
 ionq-ba133-qldpc-testbed,fab,fab_trap,primary,
 ionq-oxford-quartet,carrier,ion,primary,
-ionq-oxford-quartet,encoding,enc_hf,primary,
+ionq-oxford-quartet,encoding,enc_hf,primary,family default; the encoding is not published for QUARTET (the 2024 control paper used a 40Ca+ Zeeman qubit on a research trap)
 ionq-oxford-quartet,gate,g_elec,primary,
 ionq-oxford-quartet,connect,cx_bus,primary,
 ionq-oxford-quartet,connect,cx_qccd,alternate,
@@ -1016,7 +1016,7 @@ umd-duke-ion,control,ct_ionaod,primary,free-space AOM/AOD laser addressing for i
 umd-duke-ion,readout,ro_fluor,primary,
 umd-duke-ion,code,∅G-subsystem,primary,subsystem codes have no fitting station
 umd-duke-ion,decoder,∅G-lut,primary,"logic table on the two Z stabilisers, applied in post-processing — no Atlas station (gap G-lut)"
-umd-duke-ion,interconnect,ic_ionphoton,primary,
+umd-duke-ion,interconnect,ic_ionphoton,primary,"a declared exception: the photonic link was shown on a separate Duke apparatus (two co-trapped Ba+ ions in one trap), not on this machine; no link between modules"
 umd-duke-ion,fab,fab_trap,primary,
 tsinghua-512-ion,carrier,ion,primary,
 tsinghua-512-ion,encoding,enc_hf,primary,
@@ -1310,12 +1310,12 @@ xanadu-aurora,decoder,dec_relaybp,alternate,
 xanadu-aurora,interconnect,ic_fibre,primary,
 xanadu-aurora,fab,fab_pic,primary,
 quandela-belenos,carrier,photon,primary,
-quandela-belenos,encoding,enc_timebin,primary,
+quandela-belenos,encoding,enc_timebin,primary,"the encoding is not published for Belenos; the predecessor Ascella is path-encoded (dual-rail), its time bins demultiplexed into spatial modes"
 quandela-belenos,encoding,enc_dualrail,alternate,
 quandela-belenos,gate,g_fusion,primary,
 quandela-belenos,gate,src_resource,alternate,
 quandela-belenos,connect,cx_switch,primary,
-quandela-belenos,control,ct_eo,primary,
+quandela-belenos,control,ct_eo,primary,"nearest technology: the chip of the Ascella prototype uses thermo-optic phase shifters, not electro-optic modulators; not published for Belenos"
 quandela-belenos,readout,ro_spd,primary,
 quandela-belenos,code,none,primary,no code (NISQ)
 quandela-belenos,decoder,none,primary,"no decoder, and no deployment-mode axis"
@@ -1500,10 +1500,10 @@ dwave-advantage2,code,∅G-qac,primary,quantum annealing correction has no fitti
 dwave-advantage2,decoder,none,primary,"no decoder, and no deployment-mode axis"
 dwave-advantage2,interconnect,none,primary,"monolithic, single module"
 dwave-advantage2,fab,fab_sc,primary,
-qilimanjaro,carrier,fluxq,primary,
+qilimanjaro,carrier,fluxq,primary,nearest technology: the vendor calls its analog chips fluxonium-based; the fluxonium station stands on the gate-model superconducting path
 qilimanjaro,encoding,none,primary,no encoding layer (analog and sampling machines)
 qilimanjaro,gate,g_anneal,primary,
-qilimanjaro,connect,undisclosed,primary,connectivity not published (coherent annealer; QPUs co-developed with QuantWare)
+qilimanjaro,connect,undisclosed,primary,connectivity not published (coherent annealer)
 qilimanjaro,control,undisclosed,primary,"control stack not published beyond ""analog control"""
 qilimanjaro,readout,undisclosed,primary,readout not disclosed
 qilimanjaro,code,none,primary,no code (NISQ)
@@ -1954,7 +1954,7 @@ quandela-canopus-24,interconnect,none,primary,"monolithic, single module"
 quandela-canopus-24,fab,∅G-twofab,primary,one machine needs two L10 nodes
 aqt-lynx,carrier,ion,primary,
 aqt-lynx,encoding,enc_zeeman,primary,
-aqt-lynx,gate,g_ms,primary,
+aqt-lynx,gate,g_ms,primary,"nearest technology: a light-shift ZZ gate on the axial centre-of-mass mode, not a Mølmer–Sørensen gate (arXiv:2610.32518, App. A1)"
 aqt-lynx,connect,cx_bus,primary,
 aqt-lynx,control,ct_ionaod,primary,
 aqt-lynx,readout,ro_fluor,primary,
@@ -2026,7 +2026,7 @@ iqsc-fluxonium-22,code,none,primary,no code (NISQ)
 iqsc-fluxonium-22,decoder,none,primary,"no decoder, and no deployment-mode axis"
 iqsc-fluxonium-22,interconnect,none,primary,"monolithic, single module"
 iqsc-fluxonium-22,fab,fab_sc,primary,tantalum on sapphire; Manhattan junctions; external fabrication facilities acknowledged
-ustc-2024-atom-array,carrier,alkali,primary,rubidium per the press; species not in the abstract
+ustc-2024-atom-array,carrier,alkali,primary,87Rb per the preprint's main text; the abstract names no species
 ustc-2024-atom-array,encoding,undisclosed,primary,the sources read say nothing of the qubit encoding
 ustc-2024-atom-array,gate,none,primary,no entangling gate shown in the sources verified
 ustc-2024-atom-array,connect,cx_aod,primary,"nearest technology: rearrangement by AI-generated SLM holograms, not AODs"

@@ -1,0 +1,13 @@
+# results_20261216-2 — the single suite on the build of review R3's second tranche (cloud thread, 16 Dec 2026)
+
+`VV_PAGE=<abs path>/dist/Quantum-Technology-Atlas-2026.09.html python runner.py single --out results_20261216-2/` run from `build/audit/vv/` on the dist of the commit that carries this folder (English page, sha256 3d9eace1a869fb11…), with a Playwright 1.63 venv (Chromium of `/opt/pw-browsers`) in the cloud (`PLAYWRIGHT_BROWSERS_PATH=/opt/pw-browsers`).
+
+| suite | states | disagreements | seconds | note |
+|---|---|---|---|---|
+| single | 402 | 0 | ≈ 260 | every lens value, every architecture, every technology, every machine alone — the same states as results_20261216 |
+
+**What changed.** No oracle, driver, generator or UI code: `build/editions.py` gains one ERRATA entry and nothing else under `build/` moves. The graph keeps its 126 technologies and 592 edges; one description and one record of `ic_ionphoton` now say that the 250 s⁻¹ record was set between two ions in one trap. The register keeps its 194 machines and 2,112 cells, and no station's technology or role changes (eight station notes are written or reworded): 70 cells are no longer verified and four are (858 verified, 924 before), eleven ranked two-qubit figures are emptied and two filled (31 ranked, 40 before), and the machine records go from 180 to 174. So the lit sets are those of results_20261216; the suite runs because the change-impact matrix asks it when a graph attribute changes with the machine rows. The oracle's self-test (`test_oracle.py`): 9 tests OK.
+
+`single.console.txt` holds 144 lines `Failed to load resource: net::ERR_FILE_NOT_FOUND`: the pictures, which the cloud clone does not have (`dist/media/` is filled at deploy, `build/DEPLOY.md`), as in results_20261216.
+
+**The other checks of this change**, all on the same tree: the build twice, byte for byte the same `dist/` (1,312 files); `edges_check` 0 errors; `links_check` and `links_check --records` PASS (864 files, 89,845 links); `briefs_meta_check` 0 differences; `records_check` 0 denials; `text_lint` 0 findings; `machines_json_check` PASS; `propagate --check` OK; `brief_refs --check` OK; `media --check` 0 problems; `manifest --check`, `zenodo_meta --check` and `sources --check` up to date; `table_check` 0 problems; `tablenum_check` 0 findings; `tables_test` 16 tests, 0 failed; `sort_check` PASS (9 views, 90 tables, 504 sortable columns); `refs_check` the 32 findings of the base and no new one. `c2_smoke` and `mobile_check` were not run: no page chrome, card markup or UI code changed since their run on the first tranche.

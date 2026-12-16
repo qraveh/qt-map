@@ -4,7 +4,7 @@
  "reviewer": "a deep review of the live Atlas by ChatGPT (package AR-20261215-F1 of 15 Dec 2026, its final checkpoint, received by mail): a decision brief, 18 issue records (Q01–Q18), 28 machine findings (M1–M28), recommendations for the 126 technology briefs, an attribution triage of 124 machine–source pairs behind 384 verified cells, and derived tables — a research review of the data and texts, not a line-by-line check of the references",
  "edition_reviewed": "the live Atlas at 19c3893 (edition 2026.09 and its updates, data through 14 Dec 2026)",
  "verdict_quoted": "«All dispositions are proposals for the integrator.»",
- "editor_verdict": "«Всё стоящее внеси в атлас» (15 Dec 2026): every finding checked against the data and, where it names a figure, against the primary source on 16 Dec 2026; what held up is applied in data/changes/2026-12-16.json; the open work packages and the proposed machines wait for the editor",
+ "editor_verdict": "«Всё стоящее внеси в атлас» (15 Dec 2026): every finding checked against the data and, where it names a figure, against the primary source on 16 Dec 2026; what held up is applied in data/changes/2026-12-16.json in two commits (the findings, then the first-order register rows and the pairs of a source and a machine); the open work packages, twenty doubt items (four of the first pass, sixteen of the second) and the proposed machines wait for the editor",
  "findings": [
   {
    "id": "R3-Q01",
@@ -26,12 +26,14 @@
    "claim": "A verified station cell shows that its source supports the technology, not that the source names the machine: 124 machine–source pairs behind 384 verified cells have no verified attribution in the references table, 29 of them (104 cells) with an adverse verdict; support and attribution should be shown apart, and no grade should change without a decision and a locator.",
    "verdict": "confirmed in principle (the Atlas's own definition of a verified cell is «seen to show that technology in that machine») and in count (reproduced from the register at 19c3893: 262 pairs behind 926 verified cells; 124 pairs and 384 cells without a verified attribution — adverse 29/104, undecided 10/43, organisation only 35/131, unreachable 2/9, no row for the source 48/97)",
    "class": "B",
-   "disposition": "partly fixed; the package stays open. Decided in this pass, each with its locator: Ocelot's Nature article and its preprint (✗ → ✅: neither uses the product name, and Amazon's announcement of 27 Feb 2025 links its results «on Ocelot» to the article; the machine's page had listed no verified reference); Willow's below-threshold paper (? → ✅ on Google's own citation of it as the Willow processor's reference); the AlphaQubit 2 and cultivation papers (✅ at the full text); the Snake-optimiser paper (its benchmark is Sycamore-72's: the row is removed and the cell re-sourced); IQM Emerald (carrier, gate and connectivity cells re-sourced to the Braket launch post; control, readout and the alternate GPU-decoder cell no longer marked verified, and Halocene's GPU-decoder cell likewise); Nord Quantique's Tesseract (re-sourced to the company's technical paper; nearest-neighbour coupling and the alternate fabrication cell no longer marked verified); Helios (three cells verified at the two 2026 preprints, which join its references). Verified cells 926 → 924 of 2,112. After this pass 112 pairs and 347 cells remain without a verified attribution (adverse 24/90, undecided 8/33, organisation only 31/119, unreachable 2/9, no row for the source 47/96 — five of those pairs are the same paper under another address). Not decided here, among others: Helios's beam-steering cell against the system paper, and the Sycamore-54 and Zuchongzhi 2.1 pairs. Showing support and attribution apart on the page is with Q11.",
-   "fix_commit": "r3-2026-12-15 (16 Dec 2026)",
+   "disposition": "fixed for every pair with an adverse verdict; the package stays open for the others. First pass, each decision with its locator: Ocelot's Nature article and its preprint (✗ → ✅: neither uses the product name, and Amazon's announcement of 27 Feb 2025 links its results «on Ocelot» to the article; the machine's page had listed no verified reference); Willow's below-threshold paper (? → ✅ on Google's own citation of it as the Willow processor's reference); the AlphaQubit 2 and cultivation papers (✅ at the full text); the Snake-optimiser paper (its benchmark is Sycamore-72's: the row is removed and the cell re-sourced); IQM Emerald (carrier, gate and connectivity cells re-sourced to the Braket launch post; control, readout and the alternate GPU-decoder cell no longer marked verified, and Halocene's GPU-decoder cell likewise); Nord Quantique's Tesseract (re-sourced to the company's technical paper; nearest-neighbour coupling and the alternate fabrication cell no longer marked verified); Helios (three cells verified at the two 2026 preprints, which join its references). Verified cells 926 → 924 of 2,112. Second pass (16 Dec 2026): all 24 pairs that still stood adverse are decided. Eighteen were read under this finding by two independent readers, each retrieving the passages that answer name and device queries - not every page: a statement that a paper does not name a machine holds for the pages read, which its row in the references table lists. Six of them name the machine in the text, or the builder ties the paper to it, and become listed references (✗ → ✅): arXiv:2403.00910 for D-Wave Advantage and for Advantage2, arXiv:2607.25941 for IBM Heron r3, arXiv:2412.15165 for QuEra Gemini, arXiv:2501.07085 for BAQIS Dongling, and arXiv:2606.03884 for Microsoft Majorana 2 on Microsoft's own word (its blog of 2 Jun 2026 calls it the technical paper on Majorana 2). Twelve do not name it: ten are filed as organisation only (AQT IBEX Q1, eleQtron JION, IQM Star 24, Quantum Motion QM-One, the 2014 design paper on both D-Wave rows, the architecture paper and the decoder paper on IBM Blue Jay and on Cockatoo) and two keep the adverse verdict (QUDORA, Diraq with imec). Six more pairs were met with the register rows of Q09 and do not name their machine either: Quandela Belenos with the Ascella paper, QUARTET with the 2024 control paper, Superion 256 with the resource estimate, Alice & Bob Graphene with the LDPC-cat paper, IQM Halocene and IQM Emerald with the tile-code paper; for the last three the builder's releases were fetched, and they tie no paper to the machine. The cells that rested on those 18 pairs lose the mark, each with a sentence on what its source describes, and Dongling's carrier and gate cells with them, because its paper says neither transmon nor coupler. Where a document that names the machine shows the technology, the cell is re-sourced to it and keeps the mark (Cockatoo's link at IBM's release of 10 Jun 2025, Graphene's cat-qubit encoding at Alice & Bob's release of 4 Dec 2024, QUARTET's carrier cell at the report of its installation, Superion 256's carrier and gate cells at IonQ's launch release). In the second pass seventy cells lost the mark and four gained it: verified cells go from 924 to 858 of 2,112. After the second pass 86 pairs and 251 cells remain without a verified attribution, none adverse: undecided 8/33, organisation only 30/114, unreachable 2/9, no row for the source 46/95. Open: those pairs (among them Helios's beam-steering cell against the system paper, the Sycamore-54 and Zuchongzhi 2.1 pairs, and Kookaburra's pair with the decoder paper, which names it) - an organisation-only verdict was mostly given at the abstract page, and the full text may name the machine, as it did for six pairs here; and re-sourcing to the builder's own pages the cells of the six machines that now have no verified cell (Belenos, IBEX Q1, Blue Jay, Star 24, JION, XAPHIRO). Showing support and attribution apart on the page is with Q11.",
+   "fix_commit": "r3-2026-12-15, both commits (16 Dec 2026)",
    "pages": [
     "machine record pages (references, station cells)",
-    "§8.2 (verified cells)",
-    "data/register/machine-refs-verified.csv"
+    "§8.1 (verified cells per family)",
+    "§8.7 (verified share per layer, machines with no verified cell)",
+    "data/register/machine-refs-verified.csv",
+    "data/register/machine-stations-evidence.csv"
    ]
   },
   {
@@ -126,12 +128,18 @@
   {
    "id": "R3-Q09",
    "claim": "37 register rows carry first-order actions (a backend, date, source or operating point to separate), both Nighthawk rows among them; 68 second-order and 89 third-order rows follow. Each first-order row needs a decision backed by a source.",
-   "verdict": "accepted as a work list; the five first-order rows checked at their sources in this pass (aws-ocelot, google-willow, iqm-emerald-54, quantinuum-helios, xanadu-aurora) were all confirmed",
+   "verdict": "accepted as a work list and worked through for the first order: all 37 first-order rows re-read at their sources on 16 Dec 2026 (five in the first pass, 32 in the second). In every one of them something the review pointed at was confirmed at the source; what the register now says is in each row's item of the change ledger, with the quote. Three second-order rows whose ranked figure fails the same rule were taken with them (Kaveri, the Moscow rubidium prototype, Helix).",
    "class": "B",
-   "disposition": "partly fixed (5 of 37, under Q03, Q04, Q05 and Q08) — open: the 32 other first-order rows, the two Nighthawk rows first; the second- and third-order rows are not adjudicated.",
-   "fix_commit": "r3-2026-12-15 (16 Dec 2026)",
+   "disposition": "fixed for the first-order rows. A two-qubit figure is ranked only when it is a median or a mean over a built device under a named protocol: eleven ranked figures left the ranking and stay in the text as what they are, two entered it from their papers (IQM Garnet, BAQIS Shenglian), and both Nighthawk rows carry the figures of IBM's table of systems (7.4e-3 and 3.4e-3) in place of an unsourced 3.7e-3. Counts, records and cells were corrected at their sources on 36 rows (among them Aria 25 qubits, Boson 4's bit-flip lifetime under its own key, the 20 s parity lifetime moved off Majorana 1, the 2,024-atom assembly moved off the Harvard/MIT machine, Belenos's 6.2e-2 returned to Ascella, Universal Quantum's 64 withdrawn). The medians of H1 and H2 moved and no verdict or forecast range did (the errata entry of 16 Dec 2026 names each number). Left to the editor as doubt items of the ledger: seven built devices that keep a ranked figure of the surrogate class, on which H2's verdict rests (without Aria alone or Gemini alone it would read «not supported», without all seven «supported»); the name, count and status of Alice & Bob Graphene; QUARTET's count of 32; Dongling's 130 against the paper's 105; the technology that nine rows should hold in one of their layers; the key `rate`, which holds six different quantities. Open: the 68 second-order rows less the three taken here, and the 89 third-order rows.",
+   "fix_commit": "r3-2026-12-15, both commits (16 Dec 2026)",
    "pages": [
-    "machine record pages"
+    "machine record pages",
+    "§7.10",
+    "§8.1",
+    "§8.3",
+    "§8.4 H1, H2, Figure 8.1",
+    "§8.5 F2",
+    "§3.1 (two evidence cells)"
    ]
   },
   {
@@ -161,9 +169,9 @@
   {
    "id": "R3-Q12",
    "claim": "Width and error should be aligned before a frontier is computed: of 40 frontier inputs three use the accessible width; H2's outcome changes with what is included; 40 of 128 H6 comparisons lack inputs.",
-   "verdict": "not adjudicated (the counts are the reviewer's; the wording and rule of each hypothesis are frozen with the edition)",
+   "verdict": "partly confirmed on 16 Dec 2026: H2's dependence on what is included was reproduced with the generator's own rule on the register after the second pass - «partly supported» as ranked (the three large medians span ×3.0), «not supported» without IonQ Aria alone or without QuEra Gemini alone, «supported» without the seven figures of the surrogate class. The other counts are the reviewer's and were not re-derived; the wording and rule of each hypothesis are frozen with the edition.",
    "class": "A",
-   "disposition": "open — the editor's call for the next edition: a width source and a gate protocol per frontier point, a sensitivity line for H2, the non-evaluable H6 pairs printed.",
+   "disposition": "open — the editor's call. For this edition: whether the seven surrogate-class figures of built devices stay ranked (the ledger's doubt item ranked-surrogate-figures). For the next edition: a width source and a gate protocol per frontier point, a sensitivity line for H2, the non-evaluable H6 pairs printed.",
    "fix_commit": null,
    "pages": [
     "§8.3",
@@ -176,7 +184,7 @@
    "claim": "56 score cells compare platforms on evidence of different kinds; the current fit, a conditional forecast and feasibility should be separate fields, each cell with an acceptance condition.",
    "verdict": "not adjudicated — the scores are the editor's judgement",
    "class": "A",
-   "disposition": "open — the editor's tier.",
+   "disposition": "open — the editor's tier. In the second pass the two evidence cells of §3.1 that repeated register figures corrected under Q09 were reworded (Sqale's 2.7e-3 is a post-selected figure on one atom pair of a 2024 research array; the 6.2e-2 is Ascella's, not Belenos's); the scores beside them, 4 and 2, were not touched.",
    "fix_commit": null,
    "pages": [
     "§3",
@@ -241,10 +249,13 @@
    "claim": "Recommendations for each of the 126 technology briefs (the review's technology cards).",
    "verdict": "applied where a recommendation is tied to a confirmed finding; the others are not adjudicated one by one",
    "class": "B",
-   "disposition": "partly applied (21 briefs changed in three languages under Q03–Q08, Q10 and M12) — open: the remaining recommendations, for the weekly brief pass.",
-   "fix_commit": "r3-2026-12-15 (16 Dec 2026)",
+   "disposition": "partly applied (21 briefs changed in three languages under Q03–Q08, Q10 and M12; in the second pass the ion–photon brief, the trapped-ion brief and §2 of the report, where the 250 s⁻¹ record read as a rate between two traps and was set between two ions in one trap, and the reset record of dispersive readout, which filed a decay constant as a duration) — open: the remaining recommendations, for the weekly brief pass.",
+   "fix_commit": "r3-2026-12-15, both commits (16 Dec 2026)",
    "pages": [
-    "technology briefs"
+    "technology briefs",
+    "§2.3",
+    "§7.8",
+    "§7.9"
    ]
   },
   {
@@ -279,10 +290,10 @@
   {
    "id": "R3-M4",
    "claim": "Quandela's Ascella, a named cloud processor (6 photons, 12 modes; arXiv:2306.00874; https://www.quandela.com/products-and-services/cloud/), which the register mentions only under Belenos and Lucy while ten of their cells cite its paper.",
-   "verdict": "source not re-read in this pass; confirmed in the register: ten verified cells of quandela-belenos cite the Ascella paper, whose own row in the references table calls it the predecessor's and is marked adverse",
+   "verdict": "confirmed in the register (ten verified cells of quandela-belenos cited the Ascella paper, whose own row in the references table calls it the predecessor's and is marked adverse); in the second pass the Belenos row was re-read at Quandela's release of 22 May 2025, under Q09",
    "class": "coverage",
-   "disposition": "not added — recommended for a row: it would give those ten cells their true host (see Q02); a new machine is the editor's tier and is added only on his word.",
-   "fix_commit": null,
+   "disposition": "not added — a new machine is the editor's tier and is added only on his word. In the second pass the ten Belenos cells that rested on the Ascella paper lost the mark and the 6.2e-2 left the row, so the register no longer gives Ascella's results to Belenos; a row for Ascella would give those results their host.",
+   "fix_commit": "r3-2026-12-15, second commit (16 Dec 2026)",
    "pages": []
   },
   {
@@ -335,9 +346,11 @@
    "claim": "VTT's 20-qubit stage of October 2023, upgraded to the 50-qubit machine of March 2025: a predecessor of vtt-q50, not a second machine. Sources: https://www.vttresearch.com/en/news-and-ideas/finland-launches-20-qubit-quantum-computer-development-towards-more-powerful-quantum , https://www.vttresearch.com/en/news-and-ideas/vtt-and-iqm-launch-first-50-qubit-quantum-computer-developed-europe",
    "verdict": "confirmed at VTT's release of 4 Mar 2025 (the 20-qubit computer completed in 2023 was upgraded to 50 qubits in the project's third phase)",
    "class": "coverage",
-   "disposition": "not applied — recommended as a sentence in the status of vtt-q50, no new row.",
-   "fix_commit": null,
-   "pages": []
+   "disposition": "applied — a sentence in the status of vtt-q50 says that the 20-qubit computer of 2023 was an earlier stage of the same machine, with VTT's release of 4 Mar 2025 as a new verified reference; no new row.",
+   "fix_commit": "r3-2026-12-15, second commit (16 Dec 2026)",
+   "pages": [
+    "machine record page of vtt-q50"
+   ]
   },
   {
    "id": "R3-M11",
@@ -520,5 +533,5 @@
   "the cat-path dependency on the reset technology, which the Atlas's own edges check had been printing as a warning",
   "the Nord Quantique roll-up: one stale station entry among 91 organisations"
  ],
- "integrator_note": "Class `coverage` marks a machine the review proposes for the register: not an error of the Atlas, and the editor's to decide. The package's derived tables (route schedules, score cells, design studies, sensitivity runs) are the reviewer's own models and were not re-derived; findings that rest on them alone (Q11–Q13) are filed as open with that note. Where a verdict says «source not re-read», the reviewer's source is named as given and was not opened in this pass. The package is private and stays out of the repository: each claim above is the integrator's short wording of the finding."
+ "integrator_note": "Class `coverage` marks a machine the review proposes for the register: not an error of the Atlas, and the editor's to decide. The package's derived tables (route schedules, score cells, design studies, sensitivity runs) are the reviewer's own models and were not re-derived; findings that rest on them alone (Q11–Q13) are filed as open with that note. Where a verdict says «source not re-read», the reviewer's source is named as given and was not opened in this pass. The package is private and stays out of the repository: each claim above is the integrator's short wording of the finding. In the second pass the register rows and the pairs of a source and a machine were read by reading agents in bounded batches, a second agent re-read every quote that was applied, and the integrator applied a row only with its quote found at the source; papers were read by retrieval of the passages that answer the questions asked, not page by page, and an absence is recorded as an absence in the pages read."
 }

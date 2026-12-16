@@ -1178,14 +1178,14 @@
  {
   "node": "ro_disp",
   "key": "t_reset",
-  "num": 2.5e-08,
+  "num": null,
   "unit": "s",
-  "text": "IBM Nighthawk r2: activating the reset coupler pulls effective T1 from ~200 us median 'down to roughly 25 nanoseconds'",
+  "text": "IBM Nighthawk r2: no duration of the reset step is published; the dissipative reset pulls the qubit's effective T1 'down to roughly 25 nanoseconds' and cuts 'idle time between circuit runs to as little as a single microsecond'",
   "scope": "best",
   "date": "2026-08",
   "url": "https://www.ibm.com/quantum/blog/nighthawk-r2",
   "tag": "C",
-  "note": "25 ns is the effective T1 during the pulse, not a measured reset duration; no reset error published."
+  "note": "Honest null: 25 ns is a decay constant while the reset coupler is on and 1 us an idle time between shots; neither is the length of the reset step. Initialisation error about 25x lower, no absolute figure."
  },
  {
   "node": "ro_disp",

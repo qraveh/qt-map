@@ -5,8 +5,8 @@ layer: "9 Interconnect"
 status: demonstrated
 since: 2007
 one_line: "Heralded ion–photon entanglement over fibre links separate ion traps into one machine; best published rate 250 s⁻¹ against a ~10⁴ s⁻¹ need."
-verdict: "Real: remote Bell pairs at 9.7–250 s⁻¹, 94–97% fidelity, teleported CZ 86%. Unverified: IonQ's networked-systems claim carries no rate or fidelity. Demote if nothing exceeds 10³ s⁻¹ by end-2028."
-updated: 2026-12-13
+verdict: "Real: photon-mediated Bell pairs at 9.7 s⁻¹ between two traps and at 250 s⁻¹ between two ions in one trap, 94–97% fidelity, teleported CZ 86%. Unverified: IonQ's networked-systems claim carries no rate or fidelity. Demote if nothing exceeds 10³ s⁻¹ by end-2028."
+updated: 2026-12-16
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -19,7 +19,7 @@ Attributes. **Mobility: flying** — the photon, not the ion, carries entangleme
 
 ## Physics & limits
 
-The rate is the whole problem. Success probability per attempt goes as η², where η is collection solid angle × branching ratio × fibre coupling × detector efficiency, since both photons must survive; two in η is four in rate. With free-space objectives η sits in the low per cent, so published rates are 9.7 s⁻¹ over a 2-m link [D][115] and 250 s⁻¹ at the record [D][116] against the ~10⁴ s⁻¹ a QEC cycle would consume — 40× at best, closing quadratically through collection, not electronics. The η² scaling is not intrinsic: when the ion's photon is reflected from a silicon-vacancy memory in a diamond nanophotonic cavity, a single detected photon heralds the pair, success is linear in collection efficiency and the ion can be excited with near-unit probability; an ion–SiV link built this way delivered Bell pairs at 1.03(1) kHz with 87.9(7)% fidelity — four times the ion–ion record, though between an ion and a solid-state memory, not two ions [P][1034].
+The rate is the whole problem. Success probability per attempt goes as η², where η is collection solid angle × branching ratio × fibre coupling × detector efficiency, since both photons must survive; two in η is four in rate. With free-space objectives η sits in the low per cent, so published rates are 9.7 s⁻¹ over a 2-m link [D][115] and 250 s⁻¹ at the record, set between two ions in one trap [D][116], against the ~10⁴ s⁻¹ a QEC cycle would consume — 40× at best, closing quadratically through collection, not electronics. The η² scaling is not intrinsic: when the ion's photon is reflected from a silicon-vacancy memory in a diamond nanophotonic cavity, a single detected photon heralds the pair, success is linear in collection efficiency and the ion can be excited with near-unit probability; an ion–SiV link built this way delivered Bell pairs at 1.03(1) kHz with 87.9(7)% fidelity — four times the ion–ion record, though between an ion and a solid-state memory, not two ions [P][1034].
 
 Fidelity is the healthier budget: two-photon interference visibility, detector dark counts and jitter, and residual ion motion cap heralded fidelity at 94–97% [D][115], [116]. Because failures are heralded, the error the code sees is loss, so low η costs throughput, not infidelity — an erasure channel at the interconnect layer. What moves the floor: cavity (Purcell) enhancement, waveguide-integrated collection in photonic-chip traps, telecom frequency conversion, emitter multiplexing per module, and quantum memories that let attempts accumulate rather than retry in lockstep.
 
@@ -29,7 +29,7 @@ Best demonstrated is a distributed computation, not just a Bell pair: Oxford ran
 
 | Year | Figure | Who | Tag+key |
 |---|---|---|---|
-| 2024 | Remote entanglement rate record, 250 s⁻¹ with sympathetic cooling; the fidelity bound ≥ 93.7(1.3)% was measured at 79 s⁻¹ | Duke/Maryland | [D][116] |
+| 2024 | Photon-mediated entanglement rate record, 250 s⁻¹ between two ions in one trap, with sympathetic cooling; the fidelity bound ≥ 93.7(1.3)% was measured at 79 s⁻¹ | Duke/Maryland | [D][116] |
 | 2025-02 | 2-m link: remote Bell 96.89(8)% at 9.7 s⁻¹, teleported CZ 86.2(9)% | Oxford | [D][115] |
 | 2025-06 | Lightsynq (photonic interconnect + quantum memory, >20 patents and applications) acquired | IonQ | [C][776] |
 | 2026-04 | Two commercial ion systems linked; no rate, fidelity or distance disclosed | IonQ | [C][589] |
