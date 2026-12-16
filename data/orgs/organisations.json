@@ -3121,6 +3121,10 @@
      "machines": 2
     },
     {
+     "id": "dec_auton",
+     "machines": 2
+    },
+    {
      "id": "fab_sc",
      "machines": 2
     },

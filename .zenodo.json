@@ -2552,6 +2552,18 @@
     {
       "identifier": "10.48550/arXiv.2507.20476",
       "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2610.24077",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2612.02257",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2612.22522",
+      "relation": "cites"
     }
   ],
   "publication_date": "2026-09-30"

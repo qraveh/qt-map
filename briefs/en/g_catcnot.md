@@ -6,7 +6,7 @@ status: empty slot
 since: 2030
 one_line: A direct entangling gate between two dissipative cat qubits that keeps the exponential bit-flip suppression intact through the interaction — theory only.
 verdict: Undemonstrated as of 2026-09-04; demote every cat-code qubit-count estimate if no two-cat gate shows measured bias preservation by 2028.
-updated: 2026-09-04
+updated: 2026-12-16
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -22,11 +22,11 @@ No cat–cat entangling gate exists in hardware as of 2026-09-04.
 
 | Date | Figure | Who | Tag |
 |---|---|---|---|
-| 2025-02 | Cat–transmon CX at n̄ = 2: bit-flip 3.5(4)×10⁻³, phase-flip 9.6(4)×10⁻² → bias > 25 under the gate, > 30 idle | AWS/Caltech (Ocelot) | [D][80] |
+| 2025-02 | Cat–transmon CX at n̄ = 2, per 3 µs cycle of two gates: bit-flip 3.5(4)×10⁻³, phase-flip 9.6(4)×10⁻² → bias > 25 under the gate, > 30 idle | AWS/Caltech (Ocelot) | [D][80] |
 | 2026-07 | Unitary cat–cat CNOT proposed; <10⁻⁶ logical memory claimed, distance 7 / 13 cats | Ye et al. | [S][81] |
 | 2030 | 2,000 cats → 100 logical at 10⁻⁶, requiring ≥13-min bit-flip during a CNOT | Alice & Bob | [R][412] |
 
-The neighbour shows the budget's shape: Ocelot's 2.8 µs cycle moved logical error only from 1.75(2)% at distance 3 to 1.65(3)% at distance 5, because per-CX phase-flip is already ~10⁻¹ [D][80].
+The neighbour shows the budget's shape: Ocelot's 2.8 µs cycle moved logical error only from 1.75(2)% at distance 3 to 1.65(3)% at distance 5, because the phase-flip per 3 µs cycle of two CX gates is already ~10⁻¹ [D][80].
 
 The <10⁻⁶ logical-memory claim in [81] rests on assumed component lifetimes and nonlinearity precision, with no independent replication and no measured gate as of 2026-09-04. The roadmap page [412] attaches the "13 minutes" bit-flip requirement to the Graphene chip without saying whether it holds idle or under a gate. No experimental group has reported an attempt at a cat–cat entangling gate.
 

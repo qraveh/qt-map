@@ -741,7 +741,7 @@ nordquantique-gkp,connect,cx_nn,primary,
 nordquantique-gkp,control,ct_rt,primary,
 nordquantique-gkp,readout,ro_disp,primary,
 nordquantique-gkp,code,code_bosonic,primary,square-lattice GKP with autonomous error correction
-nordquantique-gkp,decoder,dec_auton,primary,autonomous stabilisation and analog decoding
+nordquantique-gkp,decoder,dec_auton,primary,autonomous stabilisation: sBs rounds closed by an unconditional reset of the auxiliary transmon; no decoder
 nordquantique-gkp,interconnect,none,primary,"monolithic, single module"
 nordquantique-gkp,fab,fab_3d,primary,
 nordquantique-gkp,fab,fab_sc,alternate,
@@ -752,7 +752,7 @@ nordquantique-tesseract,connect,cx_nn,primary,
 nordquantique-tesseract,control,ct_rt,primary,
 nordquantique-tesseract,readout,ro_disp,primary,
 nordquantique-tesseract,code,code_bosonic,primary,two-mode tesseract GKP code
-nordquantique-tesseract,decoder,dec_auton,primary,autonomous stabilisation and analog decoding
+nordquantique-tesseract,decoder,dec_auton,primary,autonomous two-mode stabilisation; flags from a mid-circuit measurement serve only to discard shots afterwards
 nordquantique-tesseract,interconnect,none,primary,"monolithic, single module"
 nordquantique-tesseract,fab,fab_3d,primary,
 nordquantique-tesseract,fab,fab_sc,alternate,
@@ -828,6 +828,7 @@ quantinuum-helios,code,code_highrate,primary,
 quantinuum-helios,code,code_color,alternate,
 quantinuum-helios,code,code_magic,alternate,
 quantinuum-helios,code,code_detect,alternate,error-detection-only codes
+quantinuum-helios,code,code_qldpc,alternate,"Bring's [[30,8,3]] code, a hyperbolic surface code of a constant-rate qLDPC family"
 quantinuum-helios,decoder,dec_gpu,primary,
 quantinuum-helios,decoder,dec_mwpm,alternate,
 quantinuum-helios,interconnect,none,primary,"monolithic, single module"

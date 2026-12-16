@@ -6,7 +6,7 @@ status: demonstrated
 since: 2024
 one_line: Commercial CMOS ASICs inside the cryostat that synthesise qubit control waveforms and bias next to the qubits, replacing room-temperature racks and their coaxial lines.
 verdict: Proven end-to-end on 18 spin qubits and at room-temperature parity on 156 transmons for flux only; the binding constraint is milliwatts per qubit against a 2 W 4 K plant. Demote if nothing drives >50 qubits end-to-end by end-2027.
-updated: 2026-12-13
+updated: 2026-12-16
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -28,7 +28,7 @@ Rank 5 of 111; shared by the superconducting and spin architectures.
 
 ## Physics & limits
 
-The floor is a heat budget, not a coherence time. Plants are small: 2 W at 4 K (Bluefors XLD1000sl), 24 W (IBM Goldeneye concept), 200 W (Fermilab Colossus) [S][550]. The only power attached to a working two-qubit gate is IBM's 23 mW per qubit [D][296]; the same review's optimistic case is 5 mW, its lowest demonstrations under 2 mW [S][550]. A 2 W plant thus holds ~87 qubits at 23 mW, ~1,000 at 2 mW. A post-layout model locates the milliwatts: in a full-waveform 4 K channel three 8-bit 2 GHz DACs take 3.021 of 3.448 mW, and moving waveform synthesis out to shared optical templates, leaving an event-rate coefficient DAC of 0.0592 mW, brings the modelled channel to 0.905 mW at 1,000 channels — simulation, not silicon [S][1025].
+The floor is a heat budget, not a coherence time. Plants are small: 2 W at 4 K (Bluefors XLD1000sl), 24 W (IBM Goldeneye concept), 200 W (Fermilab Colossus) [S][550]. Two measured powers are attached to a working two-qubit gate: on an NV-centre register at 6 K, 45 mW for the electron-spin controller and 17 mW for the nuclear-spin controller during driving, 12 mW idle [P][968], and on transmons IBM's 23 mW per qubit [D][296]; the same review's optimistic case is 5 mW, its lowest demonstrations under 2 mW [S][550]. A 2 W plant thus holds ~87 qubits at 23 mW, ~1,000 at 2 mW. A post-layout model locates the milliwatts: in a full-waveform 4 K channel three 8-bit 2 GHz DACs take 3.021 of 3.448 mW, and moving waveform synthesis out to shared optical templates, leaving an event-rate coefficient DAC of 0.0592 mW, brings the modelled channel to 0.905 mW at 1,000 channels — simulation, not silicon [S][1025].
 
 At millikelvin the regime changes kind: baseband, duty-cycled cells that hold a gate voltage and refresh it — 18 nW per cell for 100 mV pulses at 100 mK [D][549], ~20 nW MHz⁻¹ per cell at 7 mK [D][551]. A passive switch sits lower still: the 10 mK multiplexer draws 200 pW static at 0.55 V and 108 fJ per switching event, with insertion loss under 2 dB and isolation above 30 dB up to 8 GHz; on the feedline it left T1 unchanged and cost only a small loss of echo coherence, but a 0.23 mA flux bias through it dissipated about 0.28 µW and cut T1 by ~30% [D][1024].
 

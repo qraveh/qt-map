@@ -1,0 +1,1040 @@
+{
+ "date": "2026-12-16",
+ "source": "external review R3 of 15 Dec 2026 — a deep review of the live Atlas by ChatGPT, package AR-20261215-F1, filed finding by finding in data/reviews/R3-2026-12-15.json — applied on the editor's word of 15 Dec 2026 («Всё стоящее внеси в атлас»); every applied finding re-read at its primary source by the project thread on 16 Dec 2026",
+ "changelog": {
+  "en": "An outside review of the Atlas was checked against the sources, finding by finding, and what held up was applied. A machine's card now tells the codes that were run on it from the codes its builder only plans: counted that way, fifty built machines have run an error-correcting code and five only name one. Reaction time is shown only where a loop with a decoder inside was closed on that very architecture — on two architectures, not nine. Google's two Willow experiments are told apart: the 2024 run measured the error-suppression factor Λ = 2.14; the 2026 run reached 7.72×10⁻⁴ per cycle and reports no Λ. On AWS's Ocelot the 9.6% phase-flip belongs to a 3 µs cycle of two gates, not to one gate. Quantinuum's Helios gains its 2026 results: the first distance series on trapped ions, and a decoder whose output steers the run — the sixth machine to do so. The two loss thresholds of fusion-based photonics, 2.7% and 17.4%, are each tied to their own paper and resource state. Nord Quantique's two-mode result is told with its conditions. New in December 2026: the first logical gates inside a bivariate bicycle code, on a 36-qubit processor from Zhejiang University and Tsinghua University (preprint).",
+  "ru": "Внешняя рецензия на Атлас проверена по первоисточникам, находка за находкой; подтвердившееся внесено. Карточка машины теперь различает коды, запущенные на ней, и коды, которые её создатель только планирует: при таком счёте код коррекции ошибок запускали на пятидесяти построенных машинах, а пять лишь называют его. Время реакции показано только там, где контур с декодером внутри замкнут на самой этой архитектуре, — у двух архитектур, а не у девяти. Два эксперимента Google на Willow разведены: в 2024 году измерен коэффициент подавления ошибок Λ = 2.14, в 2026-м достигнута ошибка 7.72×10⁻⁴ за цикл, а Λ не сообщается. У Ocelot (AWS) 9.6% переворотов фазы относятся к циклу длиной 3 µs из двух вентилей, а не к одному вентилю. Helios (Quantinuum) получил результаты 2026 года: первую для ионов в ловушках серию по расстоянию кода и декодер, чей результат управляет ходом вычисления, — это шестая такая машина. Два порога потерь фотонных схем на слияниях, 2.7% и 17.4%, привязаны каждый к своей статье и своему ресурсному состоянию. Двухмодовый результат Nord Quantique изложен вместе с его условиями. Новое в декабре 2026 года: первые логические вентили внутри bivariate bicycle-кода — на 36-кубитном процессоре Zhejiang University и Tsinghua University (препринт).",
+  "he": "סקירה חיצונית של האטלס נבדקה מול המקורות, ממצא אחר ממצא, ומה שאושר הוכנס. כרטיס המכונה מבחין כעת בין קודים שהורצו עליה לבין קודים שהבונה שלה רק מתכנן: בספירה כזו, קוד לתיקון שגיאות הורץ על חמישים מכונות בנויות, וחמש רק נוקבות בשמו. זמן התגובה מוצג רק במקום שבו לולאה שיש בה מפענח נסגרה על אותה ארכיטקטורה עצמה — בשתי ארכיטקטורות ולא בתשע. שני הניסויים של Google על Willow מופרדים: בריצת 2024 נמדד מקדם דיכוי השגיאות Λ = 2.14; ריצת 2026 הגיעה ל-7.72×10⁻⁴ למחזור ואינה מדווחת על Λ. ב-Ocelot של AWS, 9.6% היפוכי פאזה שייכים למחזור של 3 µs ובו שני שערים, ולא לשער אחד. Helios של Quantinuum קיבל את תוצאות 2026: סדרת המרחקים הראשונה ביונים לכודים, ומפענח שתוצאתו מכוונת את מהלך הריצה — המכונה השישית שעושה זאת. שני ספי האובדן של חישוב פוטוני מבוסס היתוך, 2.7% ו-17.4%, משויכים כל אחד למאמר שלו ולמצב המשאב שלו. התוצאה הדו-אופנית של Nord Quantique מוצגת יחד עם תנאיה. חדש בדצמבר 2026: השערים הלוגיים הראשונים בתוך קוד bivariate-bicycle, על מעבד בן 36 קיוביטים של Zhejiang University ו-Tsinghua University, בקדם-פרסום."
+ },
+ "items": [
+  {
+   "kind": "update",
+   "subject": {
+    "type": "generator",
+    "id": "machines_json"
+   },
+   "fields": {
+    "codes_run": "data/machines.json carries for each machine, beside `codes` (the ids of all its rows in the code table), `codes_run` — the ids of the rows whose `use` is `demonstrated`; the field is defined in data/register/machine-codes.md"
+   },
+   "note": "Review R3, finding Q01 (confirmed): §8 and the machine cards showed a code a builder designates for a machine as a code the machine ran. The code table already told the two apart in its `use` column; the join dropped the column.",
+   "sources": []
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "generator",
+    "id": "machines_chapter"
+   },
+   "fields": {
+    "§8.4 H4, result": "«70 of 194 machines list a code — 50 of them devices that have run one, 5 built devices whose builder names a code that has not been run on them, 11 announced or planned machines whose roadmap names one, 4 component demonstrations or rows of status other»; a second series, «share that has run a code» by cohort (2023 29 %, 2024 29 %, 2025 30 %, 2026 17 %); the verdict sentence adds how the last cohort's run share stands against the first's",
+    "§0 takeaway (iii) and every use of {{N_CODE_RUN}}": "built devices with at least one code row of use `demonstrated` (50)",
+    "§8.5 F3, basis": "«cumulative count of machines that list a code, by cohort …» in the three languages"
+   },
+   "old": {
+    "§8.4 H4, result": "«55 of them devices that have run it»: every built device with a row in the code table, designations included",
+    "§8.5 F3, basis": "«cumulative count of code-running machines by cohort …» (the series counts machines that list a code)"
+   },
+   "note": "Review R3, finding Q01. The five built devices that carry designations only: Alice & Bob Helium, IBM Quantum Loon, QuantWare Contralto-A17, Yaqumo's neutral-ytterbium QPU and Photonic's Entanglement First modules. The reviewer's own count agrees (55 linked, 50 demonstrated). The hypothesis's test and rule are frozen with the edition and stay as written: the test counts machines with at least one code in the code table, and the verdict stays «partly supported». F3's ranges are unchanged; its «now» moves with the loop count (see quantinuum-helios).",
+   "sources": []
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "generator",
+    "id": "cards"
+   },
+   "fields": {
+    "machine card": "two lines in place of «codes»: «codes run» (rows of use `demonstrated`) and «codes planned» (codes the builder's architecture or roadmap designates for the machine, not run on it), each with its tooltip, in English, Russian and Hebrew"
+   },
+   "note": "Review R3, finding Q01: the card listed designations and demonstrations under one label.",
+   "sources": []
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "quantinuum-helios"
+   },
+   "fields": {
+    "gate_mechanism": "laser Molmer-Sorensen RZZ(pi/2); arbitrary-angle ZZ; 8 operation zones process a batch of up to 16 qubits; two-qubit gates run in four of the eight zones, four pairs at a time: the four-ion crystals are then shifted one zone, re-cooled (~300 us) and the other four pairs gated; ~70 us per gate",
+    "err_2q_median": "7.9(2)e-4 zone-averaged 2Q RB infidelity: randomized benchmarking on the 8 pairs of one batch, held in the 8 operation zones (leakage 2.4(1)e-4 included; the eight individual values run from 6.1(5)e-4 to 8.8(6)e-4 in arXiv:2511.05465 v1, Table A2); cycle benchmarking 8.1(2)e-4",
+    "readout_error": "SPAM 3.3(5)e-4 averaged over the zones with the standard measurement (|0> 5.2(9)e-4, |1> 1.4(5)e-4; Nature 655, 81 (2026), abstract, Fig. 4i and Methods); 12(1)e-4 with the leakage-detecting ternary measurement; the arXiv v1 of the same paper (arXiv:2511.05465) gave 4.8(6)e-4 and 17(1)e-4",
+    "best_logical": "iceberg [[2m,2m-2,2]] concatenated to effective d=4: 94 logical qubits entangled in a GHZ state with fidelity 0.949(+7/−9) using leakage-heralded readout at 25% acceptance (0.87(1) without; «∼95%» in the main text; arXiv:2602.22211 SI Table VI), 50 error-detected logical qubits at break-even and 48 error-corrected logical qubits (2:1) out of 98 physical; logical gates cycle-benchmarked at ~1e-4; logical fidelity 99.9995% (five errors per million operations) on Helios, 21 Oct 2026 — the owner's claim of a 100× reduction vs the best published result in any other modality; the release of 19 Oct 2026 ties the 99.9995% to «a well-known “color code”»: the d=7 triangular colour-code memory of arXiv:2610.24077 (preprint), 5(+4/−2)e-6 per round from 3 failures in 29,000 shots of 20 rounds (Table I), beside 5.5(4)e-4 at d=3 and 3.8(+1.0/−0.8)e-5 at d=5, Λ = 12(+3/−2), decoded offline; in the same preprint transversal logical two-qubit Clifford benchmarking at d=3 and d=5 gives 7(1)e-4 and 7(3)e-5 per Clifford against 9.5(+0.6/−1.4)e-4 unencoded; a universal gate set on Bring's code [[30,8,3]] — eight logical qubits in 30 physical — with S and T gates teleported from a [[7,1,3]] block and the branch decisions decoded on a GPU during the run (arXiv:2612.02257, preprint of 1 Dec 2026; Quantinuum blog, 2 Dec 2026): T–T† mirror circuit 83.5(12)% code-block fidelity, Toffoli truth-table agreement 64.6(14)% on the 75.3% of shots kept after discarding leakage and T-preparation flags; the authors state the aim as integration in one architecture, not break-even",
+    "decoder": "colour-code memory decoded offline (Tesseract, Frontier, CNN and RTT decoders); Bring's code decoded during the run by BP+OSD on an NVIDIA Grace Hopper GPU: 67 us median decoding time on a three-round memory over NVQLink, logical error 5.4x below the undecoded value (Nov 2025); correlated decoding of logical circuits with feed-forward at a 1.17 ms median processing time per decoder call, 11.54 ms at the 99th percentile (Dec 2026 preprint)",
+    "realtime": "in-loop on Bring's code (GPU BP+OSD decides the branches of teleported gates during the run; the final decode of the Toffoli run is offline); offline for the colour-code memory",
+    "gate_evidence": "device-benchmark",
+    "decoder_mode": "feed-forward",
+    "records": [
+     "changed: spam — note: «a secondary analysis gives 4.8e-4» → «the arXiv v1 of the paper gave 4.8(6)e-4»",
+     "changed: t_move_layer — scope: «typical (average time per circuit layer)» → «typical (average time per layer; depth-10 program on all 98 qubits)»; note: «~5e4x a superconducting 1.1 us cycle; not re-fetched» → «a layer of physical gates with its transport and cooling, not a QEC round; the Dec 2026 Bring's-code preprint (arXiv:2612.02257) takes 40 ms as the depth-1 circuit time»",
+     "changed: err_2q_parallel — scope: «typical across all pairs with 8 zones active» → «typical (2Q RB on the 8 pairs of one batch in the 8 operation zones, gated four at a time; leakage included)»",
+     "changed: t_decode 6.7e-5 — scope: «typical (BP-OSD median on a GH200 over NVQLink)» → «typical (BP+OSD median decoding time on a GH200, three-round memory on Bring's code)»; date: «2026» → «Nov 2025»; url: «https://www.nature.com/articles/s41586-026-10676-4» → «https://developer.nvidia.com/blog/nvidia-nvqlink-architecture-integrates-accelerated-computing-with-quantum-processors/»; note: «5.4x LER gain; not re-fetched» → «logical error 5.4x below the undecoded value; the link's round trip, 3.84 us mean, is reported separately»",
+     "new: t_decode 1.17e-3 s — typical (median processing time per decoder call: detector formation, decoding and return of the correction); Dec 2026; https://arxiv.org/abs/2612.02257; note: 61,428 calls in 31,600 shots; 95th percentile 6.99 ms, 99th 11.54 ms, longest 34.17 ms; the time the circuit waits for a correction is left unreported"
+    ],
+    "stations": [
+     "gate / g_ms — usage: «laser MS RZZ(π/2), arbitrary-angle ZZ; zone-averaged 2Q RB infidelity 7.9(2)×10⁻⁴ on the 8 pairs of a batch, 1Q 2.5×10⁻⁵; t_2q ≈ 70 µs; gates applied in four of the eight operation zones at a time (Jun 2026)»",
+     "readout / ro_fluor — usage: «fluorescence, destructive per ion; SPAM infidelity 3.3(5)×10⁻⁴ (Nature; the arXiv v1 of the paper gave 4.8(6)×10⁻⁴); mid-circuit measure + reset, with sub-millisecond latency added when a measurement decides later operations»",
+     "code / code_color — usage: «triangular colour-code memories at d=3, 5 and 7 and transversal logical two-qubit Clifford benchmarking at d=3 and 5, decoded offline (preprint, Oct 2026): logical error per round down to 5(+4/−2)×10⁻⁶ at d=7, Λ = 12(+3/−2) (source read 16 Dec 2026)»; source https://arxiv.org/abs/2610.24077 (was https://www.nature.com/articles/s41586-026-10676-4); locator «Abstract; Table I»; verification 🔎 → ✅",
+     "code / code_magic — usage: «encoded T resource states prepared in a [[7,1,3]] block by a flagged Hadamard-measurement circuit and consumed by gate teleportation into Bring's code; shots with a preparation flag are discarded (preprint, Dec 2026; source read 16 Dec 2026)»; source https://arxiv.org/abs/2612.02257 (was https://www.nature.com/articles/s41586-026-10676-4); locator «Abstract; Sec. II B»; verification 🔎 → ✅",
+     "decoder / dec_gpu — usage: «BP+OSD on an NVIDIA Grace Hopper GPU (CUDA-Q QEC) decoding Bring's code during the run: 67 µs median decoding time on a three-round memory over NVQLink (Nov 2025, NVIDIA blog); correlated decoding of logical circuits with feed-forward at a 1.17 ms median processing time per decoder call (preprint, Dec 2026; source read 16 Dec 2026)»; source https://arxiv.org/abs/2612.02257 (was https://www.nature.com/articles/s41586-026-10676-4); locator «Abstract; Sec. III B; Sec. IV; Fig. 1»; verification 🔎 → ✅",
+     "new station code / code_qldpc (alternate) — usage: «Bring's [[30,8,3]] hyperbolic code, eight logical qubits in 30 physical: three-round memory with GPU decoding (Nov 2025); universal gate set with S and T gates teleported from a [[7,1,3]] block and branch decisions decoded during the run, post-selected, no break-even claimed (preprint, Dec 2026; source read 16 Dec 2026)»; architecture-paper; source https://arxiv.org/abs/2612.02257; locator «Abstract; Table I; Sec. V»; ✅"
+    ],
+    "references": "the two 2026 preprints join the machine's verified references (paper, ✅): arXiv:2610.24077 (its abstract: «triangular color codes with distances d = 3, 5, and 7 on Quantinuum's Helios trapped-ion quantum processor») and arXiv:2612.02257 (its abstract: «A low-latency link connects Quantinuum Helios, a 98-qubit trapped-ion quantum processor, to an NVIDIA GPU»); four verified cells cited them while the references table had no row for either",
+    "2q class note": "the 8 pairs of one batch are benchmarked, each held in one of the 8 operation zones; the gate beams act in four zones at a time, so the figure is a mean over 8 pairs, not over all qubit pairs"
+   },
+   "old": {
+    "gate_mechanism": "laser Molmer-Sorensen RZZ(pi/2); arbitrary-angle ZZ; 8 high-fidelity gate zones, up to 8 two-qubit gates in parallel",
+    "err_2q_median": "7.9(2)e-4 average 2Q RB infidelity over all 8 operation zones (gates in parallel; leakage counted)",
+    "readout_error": "SPAM 4.8(6)e-4 averaged over the zones with the standard measurement (|0> 8(1)e-4, |1> 1.6(5)e-4; Helios system paper arXiv:2511.05465 v1, abstract and Table II; 17(1)e-4 with the leakage-detecting ternary measurement); the 3.3(5)e-4 credited to the Nature version (17 Jun 2026) is not in arXiv v1 and was not re-read",
+    "best_logical": "iceberg [[2m,2m-2,2]] concatenated to effective d=4: 94 logical qubits entangled in a GHZ state with fidelity 0.949(+7/−9) using leakage-heralded readout at 25% acceptance (0.87(1) without; «∼95%» in the main text; arXiv:2602.22211 SI Table VI), 50 error-detected logical qubits at break-even and 48 error-corrected logical qubits (2:1) out of 98 physical; logical gates cycle-benchmarked at ~1e-4; logical fidelity 99.9995% (five errors per million operations) on Helios, 21 Oct 2026 — the owner's claim of a 100× reduction vs the best published result in any other modality; the release of 19 Oct 2026 ties the 99.9995% to «a well-known “color code”»: the d=7 triangular colour-code memory of arXiv:2610.24077, 5(+4/−2)e-6 per round (3 failures in 29,000 shots, Table I); a universal fault-tolerant gate set on Bring's code [[30,8,3]] — eight logical qubits in 30 physical — paired with the [[7,1,3]] Steane code, with real-time correlated decoding (Quantinuum blog, 2 Dec 2026; arXiv:2612.02257)",
+    "decoder": "Frontier (offline); GPU-accelerated BP-OSD over NVQLink at median 67 us round trip, 5.4x LER gain",
+    "realtime": "offline for the record; GPU real-time demonstrated",
+    "gate_evidence": "",
+    "decoder_mode": ""
+   },
+   "note": "Review R3, finding Q03 (confirmed: the Atlas's Helios comparison lagged the machine's 2026 results), every figure re-read at its source on 16 Dec 2026. The two-qubit figure is the mean of randomized benchmarking on the eight pairs of one batch, gated four at a time, leakage included: «across all pairs» over-read it. SPAM takes the journal version's 3.3(5)e-4 with its per-state values; this closes the doubt item of 28 Nov 2026 (review R2, A.6), which had left the Nature figure unread. The 67 µs GPU decode is dated to the NVIDIA blog of 17 Nov 2025 and scoped as it was measured: the decoding time per call on a three-round memory of Bring's code, with no measured loop. The preprint of 1 Dec 2026 (arXiv:2612.02257) ran a universal gate set on Bring's [[30,8,3]] code with the branch decisions of teleported gates decoded on a GPU during the run: decoder_mode becomes feed-forward, and Helios is the sixth machine whose decoding acts in the loop (H4's count 5 → 6; ten are needed for «supported», so the verdict stays «partly supported»). gate_evidence is stated as device-benchmark: the figure is the system paper's own benchmark on the device, which the derived class had read as a vendor figure. No t_ff record is filed for Helios: the preprint reports the processing time per decoder call, not the interval from the measurement to the conditioned operation. A new alternate station on code_qldpc (Bring's code is a hyperbolic surface code of constant rate) takes the register from 2,111 cells to 2,112; the stations code_color, code_magic and dec_gpu are re-sourced to the two 2026 preprints and verified.",
+   "sources": [
+    "https://www.nature.com/articles/s41586-026-10676-4",
+    "https://arxiv.org/abs/2511.05465",
+    "https://arxiv.org/abs/2610.24077",
+    "https://arxiv.org/abs/2612.02257",
+    "https://developer.nvidia.com/blog/nvidia-nvqlink-architecture-integrates-accelerated-computing-with-quantum-processors/"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine-code",
+    "id": "quantinuum-helios/stellated_dodecahedron_css"
+   },
+   "fields": {
+    "best_instance": "[[30,8,3]] Bring's code with a universal gate set (preprint, Dec 2026): automorphism and fold-transversal Clifford gates plus S and T gates teleported from a [[7,1,3]] block, decoded during the run — block error per layer of Clifford gates 0.719(45)% against 10.79(48)% undecoded (correction applied after the final readout); with feed-forward from the decoder: T–T† mirror circuit 83.5(12)% code-block fidelity, Toffoli truth-table agreement 64.6(14)% on the 75.3% of shots accepted (leakage and T-preparation flags discarded); no break-even claimed",
+    "decoder": "BP+OSD on an NVIDIA Grace Hopper GPU during the run, correlated over the circuit's spacetime history, with feed-forward of the branch decisions (median 1.17 ms processing time per decoder call); the Toffoli run's final decode offline",
+    "scope": "memory;logic",
+    "by": "builder with partners: NVIDIA + Perimeter Institute + Quantinuum",
+    "url": "https://arxiv.org/abs/2612.02257",
+    "note": "Brown, Durso-Sabina, Stephen et al. (Quantinuum, Perimeter Institute, NVIDIA), arXiv:2612.02257v1 (1 Dec 2026): a hyperbolic surface code on a {5,5} tiling of a genus-4 surface, of a constant-rate qLDPC family; syndrome-extraction rounds per gate: 0 for the automorphism and Hadamard-type gates, 1 for the fold-transversal gate, d+1 = 4 for a teleported S or T; the origami, T–T† and weight-8 runs are decoded over their full history during execution, the Toffoli run decodes its seven branch decisions live and its final outcome offline; leakage repumping on throughout | also 2025: 8-logical memory, 3 QEC rounds, 0.925 ± 0.38% logical error against 4.95 ± 0.67% undecoded (5.4x), BP+OSD at a 67 us median decoding time over NVQLink — NVIDIA technical blog of 17 Nov 2025 (https://developer.nvidia.com/blog/nvidia-nvqlink-architecture-integrates-accelerated-computing-with-quantum-processors/); Quantinuum's blog of 16 Mar 2026 confirms 'Bring's code' on Helios"
+   },
+   "old": {
+    "best_instance": "[[30,8,3]] Bring code, 8-logical memory, 3 QEC rounds: 0.925(38)% logical error vs 4.95(67)% undecoded (5.4x)",
+    "decoder": "real-time GPU BP+OSD over NVQLink (67 us median) with feed-forward",
+    "scope": "memory",
+    "by": "builder with partners: NVIDIA + Quantinuum",
+    "url": "https://developer.nvidia.com/blog/nvidia-nvqlink-architecture-integrates-accelerated-computing-with-quantum-processors",
+    "note": "NVIDIA tech blog (Nov 17 2025) with data; Quantinuum blog (Mar 16 2026) confirms 'Brings' code' on Helios. This is the register's 'GPU-accelerated BP-OSD 67 us, 5.4x' decoder claim - it belongs to Bring's code, not to iceberg/[[4,2,2]]"
+   },
+   "note": "Review R3, finding Q03: the row held the 2025 memory figure in a notation («0.925(38)%») the source does not print and credited it with feed-forward. The best instance is now the December 2026 run with a universal gate set and decoding during the run; the 2025 three-round memory stays as a further instance with the blog's own figures.",
+   "sources": [
+    "https://arxiv.org/abs/2612.02257",
+    "https://developer.nvidia.com/blog/nvidia-nvqlink-architecture-integrates-accelerated-computing-with-quantum-processors/"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine-code",
+    "id": "quantinuum-helios/triangular_color"
+   },
+   "fields": {
+    "best_instance": "triangular colour codes d=3, 5 and 7 memory (13, 37 and 73 qubits per experiment, one 20-round point per distance): logical error per round 5.5(4)e-4, 3.8(+1.0/−0.8)e-5 and 5(+4/−2)e-6 (d=7: 3 failures in 29,000 shots, Tesseract decoder), suppression factor Λ = 12(+3/−2); transversal logical two-qubit Clifford benchmarking at d=3 and 5: 7(1)e-4 and 7(3)e-5 per Clifford against 9.5(+0.6/−1.4)e-4 unencoded, Λ = 9(+8/−4)",
+    "scope": "memory;logic",
+    "note": "Lavasani, Reed et al. (Quantinuum), arXiv:2610.24077v1 (Oct 2026); the source of the 99.9995% logical fidelity of Quantinuum's release of 19 Oct 2026 (1 − 5e-6 per round; the release links the same paper as a Quantinuum-hosted PDF and gives no arXiv id); 6, 2 and 1 experiments run in parallel per shot at d=3, 5 and 7; the Clifford runs extract syndromes after every 7 logical Cliffords and are decoded offline with Tesseract (the abstract prints Λ = 9(+8/−3)); leakage repumping lowers the logical error 4× at d=3 and 8× at d=5 (no figure for d=7)"
+   },
+   "old": {
+    "best_instance": "triangular colour codes d=3, 5 and 7 memory (13, 37 and 73 qubits per experiment, 20 rounds): logical error per round 5.5(4)e-4, 3.8(+1.0/−0.8)e-5 and 5(+4/−2)e-6 (d=7: 3 failures in 29,000 shots, Tesseract decoder), suppression factor Λ = 12(+3/−2)",
+    "scope": "memory",
+    "note": "Lavasani, Reed et al. (Quantinuum), arXiv:2610.24077v1 (Oct 2026); the source of the 99.9995% logical fidelity of Quantinuum's release of 19 Oct 2026 (1 − 5e-6 per round; the release links the same paper as a Quantinuum-hosted PDF and gives no arXiv id); 6, 2 and 1 experiments run in parallel per shot at d=3, 5 and 7"
+   },
+   "note": "Review R3, finding Q03: the row now says that each distance rests on one 20-round point and that the preprint also benchmarks transversal two-qubit Clifford gates at d = 3 and 5 (scope memory;logic).",
+   "sources": [
+    "https://arxiv.org/abs/2610.24077"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine-code",
+    "id": "quantinuum-helios/steane"
+   },
+   "fields": {
+    "note": "Perlin/He et al.; same paper also ran on H2-1 and H2-2 | also 2026: [[7,1,3]] blocks as the resource states for S and T gates teleported into Bring's code, the T states prepared by a flagged Hadamard-measurement circuit (arXiv:2612.02257)"
+   },
+   "old": {
+    "note": "Perlin/He et al.; same paper also ran on H2-1 and H2-2"
+   },
+   "note": "Review R3, finding Q03: the [[7,1,3]] blocks of the December 2026 run, the resource states of the S and T gates teleported into Bring's code, are noted on the row.",
+   "sources": [
+    "https://arxiv.org/abs/2612.02257"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "map",
+    "id": "ion"
+   },
+   "fields": {
+    "attribute «Helios (98 q) 2Q / SPAM»": "7.9×10⁻⁴ / 3.3×10⁻⁴ (2026-06, the Nature version)"
+   },
+   "old": {
+    "attribute «Helios (98 q) 2Q / SPAM»": "7.9×10⁻⁴ / 4.8×10⁻⁴ (2025-11, arXiv v1)"
+   },
+   "note": "Review R3, finding Q03: the technology-level figures follow the machine row.",
+   "sources": [
+    "https://www.nature.com/articles/s41586-026-10676-4",
+    "https://arxiv.org/abs/2511.05465"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "map",
+    "id": "ro_fluor"
+   },
+   "fields": {
+    "description (EN, RU, HE)": "«… SPAM 3.3×10⁻⁴ on Helios.»",
+    "attribute «Helios SPAM»": "3.3×10⁻⁴ (Nature version; the arXiv v1 gave 4.8×10⁻⁴), 2026-06",
+    "record spam · typical": "3.3e-4 (2026-06) — «average infidelities of ... 3.3(5) x 10-4 for state preparation and measurement (SPAM)»",
+    "record reset_err · typical (a null)": "its note names 3.3(5)e-4"
+   },
+   "old": {
+    "description (EN, RU, HE)": "«… SPAM 4.8×10⁻⁴ on Helios.»",
+    "attribute «Helios SPAM»": "4.8×10⁻⁴, 2025-11",
+    "record spam · typical": "4.8e-4 (2025-11)"
+   },
+   "note": "Review R3, finding Q03: the journal version of the system paper supersedes the arXiv v1 figure; both are named.",
+   "sources": [
+    "https://www.nature.com/articles/s41586-026-10676-4",
+    "https://arxiv.org/abs/2511.05465"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "map",
+    "id": "g_ms"
+   },
+   "fields": {
+    "record err_2q_parallel · typical, note": "mean of randomized benchmarking on the 8 pairs of one batch, leakage included; the gate beams act in four of the eight operation zones at a time, so the figure is zone-averaged and no fixed-lattice full-width layer"
+   },
+   "note": "Review R3, finding Q03.",
+   "sources": [
+    "https://www.nature.com/articles/s41586-026-10676-4"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "map",
+    "id": "code_color"
+   },
+   "fields": {
+    "description (EN, RU, HE)": "«~1.9× the surface code's teraquop memory footprint in simulation (1,250 against 650 physical qubits per logical at 0.1% noise)»",
+    "new attribute": "«Λ over d = 3, 5, 7, memory (Quantinuum Helios; preprint, decoded offline)» — 12(+3/−2); 5(+4/−2)×10⁻⁶ per round at d=7 (3 failures in 29,000 shots), 2026-10",
+    "new attribute (2)": "«transversal logical two-qubit Clifford at d=3 and d=5 (Quantinuum Helios; preprint, decoded offline)» — 7(1)×10⁻⁴ and 7(3)×10⁻⁵ per Clifford; 9.5(+0.6/−1.4)×10⁻⁴ unencoded, 2026-10",
+    "brief (EN, RU, HE)": "the footprint sentence says what was simulated and compared; a paragraph, two record rows and the actors, evidence and outlook paragraphs take the Helios result with its limits (one 20-round point per distance, three failures in 29,000 shots at d = 7, offline decoding, leakage repumping); work [1076]"
+   },
+   "old": {
+    "description (EN, RU, HE)": "«~1.9× the surface-code footprint»"
+   },
+   "note": "Review R3, finding Q03 and the technology card for code_color: the «1.9×» was printed as an area factor; it is the ratio of two simulated teraquop memory footprints. The brief's verdict line is left as the editor wrote it, although the Helios data now bear on its wording (reported to the editor).",
+   "sources": [
+    "https://arxiv.org/abs/2610.24077"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "map",
+    "id": "code_qldpc"
+   },
+   "fields": {
+    "new attribute": "«Bring's [[30,8,3]] hyperbolic code on Helios: universal gate set, decoded during the run (preprint)» — block error per layer of Clifford gates 0.719(45)% vs 10.79(48)% undecoded; Toffoli truth table 64.6(14)% on the 75.3% of shots kept, 2026-12",
+    "brief (EN, RU, HE)": "a record row for Bring's code; the code is placed on this technology as a constant-rate hyperbolic surface code; work [1077]"
+   },
+   "note": "Review R3, finding Q03: Bring's code had no technology of its own on the map; it is a non-local constant-rate qLDPC code and joins this node (the alternate Helios station follows).",
+   "sources": [
+    "https://arxiv.org/abs/2612.02257"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "map",
+    "id": "code_aft"
+   },
+   "fields": {
+    "new attribute": "«syndrome rounds per logical gate on hardware (Bring's [[30,8,3]] code, Helios; preprint)» — 0 per automorphism gate, 1 per fold-transversal gate, d+1 = 4 per teleported S or T, 2026-12",
+    "brief (EN, RU, HE)": "verdict line, records table, evidence, actors and outlook: the loop of transversal gate, correlated decoding and feed-forward was closed once, on one distance-3 block of ions, post-selected and with no break-even claimed; the open signal is the same loop at higher distance, across blocks and without post-selection"
+   },
+   "old": {
+    "brief, verdict line": "«… the correlated-decoding half is a proof plus simulation. No run has closed transversal gate, correlated decode and feed-forward in real time.»"
+   },
+   "note": "Review R3, finding Q03. The verdict line is corrected only where the December 2026 preprint makes it false; its judgement is the editor's and is reported to him with the old and the new wording.",
+   "sources": [
+    "https://arxiv.org/abs/2612.02257"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "map",
+    "id": "dec_gpu"
+   },
+   "fields": {
+    "description (EN, RU, HE)": "«Link round trip 3.84 µs mean; on Helios, BP+OSD on a GPU decodes a three-round memory in a 67 µs median (logical error 5.4× below undecoded, 2025) and logical circuits with feed-forward at a 1.17 ms median per decoder call (preprint, 2026); platform-agnostic layer.»",
+    "attributes": "«NVQLink RoCE round trip» 3.84 µs mean; 3.96 µs maximum over 1,000 samples (2025-11); new «BP+OSD decoding time, three-round memory on Bring's code (Helios + GH200)» 67 µs median (2025-11); new «processing time per decoder call, correlated decoding of logical circuits with feed-forward (Helios; preprint)» 1.17 ms median; 6.99 ms at the 95th percentile, 11.54 ms at the 99th; 34.17 ms longest (2026-12)",
+    "records": "t_decode · typical 6.7e-5 s: date 2025-10 → 2025-11, the note says what the figure spans; new t_decode · typical 1.17e-3 s (2026-12, grade P)",
+    "brief (EN, RU, HE)": "verdict line, physics, records table, evidence, actors and outlook: the 67 µs is a decoding time on a three-round memory, not a measured loop; the December 2026 preprint adds a distribution of processing times and the first use of the decoder's output inside a run; the IQM and Zurich Instruments demonstrator is an announced project with no measurement published"
+   },
+   "old": {
+    "description (EN, RU, HE)": "«3.84 µs round trip; Helios+GH200 BP+OSD median 67 µs (5.4× LER gain); platform-agnostic layer.»",
+    "brief, verdict line": "«… the only published decode is BP+OSD on Quantinuum's Helios at 67 µs median …»"
+   },
+   "note": "Review R3, findings Q03 and Q05: the 67 µs and the 3.84 µs were added into a «round trip» that no source measured, and the IQM demonstrator stood as delivered. The verdict line is corrected only where it had become false (reported to the editor with both wordings).",
+   "sources": [
+    "https://developer.nvidia.com/blog/nvidia-nvqlink-architecture-integrates-accelerated-computing-with-quantum-processors/",
+    "https://arxiv.org/abs/2612.02257",
+    "https://quantumcomputingreport.com/iqm-and-zurich-instruments-develop-real-time-qec-via-nvidia-nvqlink/"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "map",
+    "id": "ct_ionlaser"
+   },
+   "fields": {
+    "record t_ff · typical (a null), note": "the December 2026 run of Bring's code on Helios closed a loop with a decoder inside and reports the processing time per decoder call (1.17 ms median), leaving the interval from measurement to the conditioned operation unreported"
+   },
+   "note": "Review R3, findings Q03 and Q05: the null stays a null and says why.",
+   "sources": [
+    "https://arxiv.org/abs/2612.02257"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "text",
+    "id": "report/report_{EN,RU,HE}.md, report/paths/ion_qccd.{en,ru,he}.md"
+   },
+   "fields": {
+    "§0 takeaway 1, headline": "«Error suppression that improves as the code grows … has been shown for a stored qubit on one platform in a peer-reviewed publication and on a second in a preprint, and for a full set of logical operations on none.» A sentence on the October 2026 colour-code series on Helios follows, with its limits [I61]",
+    "§0, superconducting summary": "«the only platform with a peer-reviewed scaling memory»",
+    "§2 trapped ions": "the paragraph «No Λ-type distance scaling on any ion system; the nearest is one concatenation step in Helix» is rewritten: the first distance series (colour-code memories at d = 3, 5, 7, Λ = 12 (+3/−2), transversal two-qubit Cliffords at d = 3 and 5, decoded offline) [I61], the December 2026 run of Bring's code [I62], and Helix as two points",
+    "§5 real-time decoding": "a sentence on the GPU decoding of branch decisions on Helios (1.17 ms median per decoder call against a 40 ms depth-1 circuit time, one distance-3 block; preprint) [I62]",
+    "§9 and data/sources.json": "new works [I61] (arXiv:2610.24077) and [I62] (arXiv:2612.02257), numbered 1076 and 1077",
+    "QCCD narrative": "«Helios, the largest, holds the best two-qubit error, 7.9×10⁻⁴ — the mean of randomized benchmarking on the eight pairs held in its operation zones, leakage included» and the 2026 colour-code and Bring's-code results"
+   },
+   "old": {
+    "§0 takeaway 1, headline": "«… has been shown for a stored qubit on one platform, and for a full set of logical operations on none.»",
+    "§0, superconducting summary": "«the only platform with a scaling memory»",
+    "§2 trapped ions": "«No Λ-type distance scaling on any ion system; the nearest is one concatenation step in Helix …»",
+    "QCCD narrative": "«… holds the best median two-qubit error, 7.9×10⁻⁴ across all pairs»"
+   },
+   "note": "Review R3, finding Q03: the report's headline said a scaling memory existed on one platform; since October 2026 a preprint reports a distance series on trapped ions. The change is the smallest that keeps the sentence true, with the preprint's status and limits stated; the headline is the editor's and is reported to him with both wordings.",
+   "sources": [
+    "https://arxiv.org/abs/2610.24077",
+    "https://arxiv.org/abs/2612.02257"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "aws-ocelot"
+   },
+   "fields": {
+    "gate_mechanism": "noise-biased cat-transmon CX with chi-matching; CX gates 292-552 ns; CX^2 characterisation cycle 3 us, QEC cycle 2.8 us",
+    "t_2q": "CX gates 292-552 ns across the eight ancilla-cat pairs (the 3 us is the CX^2 characterisation cycle, the QEC cycle is 2.8 us)",
+    "records": [
+     "removed: err_2q_parallel 9.6e-2 dimensionless — typical (CX phase-flip per cycle; bit-flip 3.5e-3, bias >25); Feb 2025; https://www.nature.com/articles/s41586-025-08642-7"
+    ],
+    "stations": [
+     "gate / g_bos — usage: «noise-biased cat–transmon CX, ancilla in |g⟩+|f⟩ with χ-matching; CX gates 292–552 ns; per 3 µs characterisation cycle of two CX gates (one ancilla–cat pair, n̄ = 2): bit-flip 3.5(4)e-3, phase-flip 9.6(4)e-2 — not an error per CX»"
+    ],
+    "references": "the Nature article and its preprint ✗ → ✅: neither uses the name Ocelot, and Amazon's announcement of 27 Feb 2025 links «published the results of our measurements on Ocelot» to the article; the machine's page listed no verified reference before"
+   },
+   "old": {
+    "gate_mechanism": "noise-biased cat-transmon CX with chi-matching; CX cycle 3 us, QEC cycle 2.8 us",
+    "t_2q": "3.0e-6"
+   },
+   "note": "Review R3, finding Q04 (confirmed at the paper): the 9.6(4)×10⁻² phase-flip probability at n̄ = 2 belongs to a 3 µs characterisation cycle of one ancilla–cat pair that holds two CX gates (504 ns together); it is neither an error per CX nor the error of the 2.8 µs error-correction cycle, and it is not halved into a per-gate figure. The record err_2q_parallel is removed, since no two-qubit gate error is published; t_2q gives the CX durations (292–552 ns across the eight ancilla–cat pairs) in place of the cycle length, and the gate cell's summary says the same. Attribution pairs A005 and A018 of the review: the paper is the chip's own, named so by its builder, and the two reference rows are verified on that bridge.",
+   "sources": [
+    "https://www.nature.com/articles/s41586-025-08642-7",
+    "https://www.amazon.science/blog/amazon-announces-ocelot-quantum-chip"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "map",
+    "id": "enc_cat"
+   },
+   "fields": {
+    "attribute": "«phase-flip per 3 µs cycle of two CX gates (Ocelot)» — 9.6(4)×10⁻² at n̄=2 (bit-flip 3.5(4)×10⁻³), one ancilla–cat pair; bias > 25 under the gates, > 30 idle",
+    "briefs enc_cat, g_catcnot, code_bosonic (EN, RU, HE)": "every «per CX» of this figure reads «per 3 µs cycle of two CX gates»; the storage lifetime under the gates (63(2) µs against 68(2) µs idle) is named"
+   },
+   "old": {
+    "attribute": "«phase-flip per CX (Ocelot)» — 9.6(4)×10⁻² at n̄=2 (bit-flip 3.5(4)×10⁻³); bias > 25 under the gate, > 30 idle"
+   },
+   "note": "Review R3, finding Q04.",
+   "sources": [
+    "https://www.nature.com/articles/s41586-025-08642-7"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "map",
+    "id": "code_bosonic"
+   },
+   "fields": {
+    "description (EN, RU, HE)": "«… LDPC-cat assumes κ₁/κ₂ = 10⁻⁴ (phase-flip 0.11% per idle step, 1.6% per CNOT); Ocelot measures ~10% per 3 µs cycle of two CX gates.»",
+    "attribute «LDPC-cat estimate»": "758 cats → 100 logical at 10⁻⁸ (assumes κ₁/κ₂ = 10⁻⁴: phase-flip 0.11% idle, 1.6% per CNOT, n̄ = 11)"
+   },
+   "old": {
+    "description (EN, RU, HE)": "«… LDPC-cat assumes 0.1% phase-flip (measured ~10%).»",
+    "attribute «LDPC-cat estimate»": "758 cats → 100 logical at 10⁻⁸ (assumes 0.1% phase-flip)"
+   },
+   "note": "Review R3, finding Q04: the comparison set a measured cycle probability against an assumed idle-step probability. The estimate's own assumption is now quoted: 0.11% per idle step and per measurement and 1.6% per CNOT, so the measured 9.6% per cycle of two gates stands against about 1.6% per gate assumed.",
+   "sources": [
+    "https://www.nature.com/articles/s41586-025-08642-7",
+    "https://arxiv.org/abs/2401.09541"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "text",
+    "id": "report/report_{EN,RU,HE}.md, report/paths/cat.{en,ru,he}.md"
+   },
+   "fields": {
+    "§2 cat qubits": "«the phase-flip is 9.6(4)×10⁻² per 3 µs cycle of two CX gates at n̄=2»",
+    "§7 numeric gaps (generated sentence, build/make_sections.py)": "«cat phase-flip ~10⁻¹ per 3 µs cycle of two CX gates vs 1.6×10⁻² per CNOT assumed»",
+    "cat narrative": "«… a phase-flip of 9.6(4)×10⁻² against a bit-flip of 3.5(4)×10⁻³ per 3 µs cycle of two CX gates at n̄ = 2 … Ocelot's 9.6×10⁻² is a phase-flip probability per 3 µs characterisation cycle of two CX gates»"
+   },
+   "old": {
+    "§2 cat qubits": "«the phase-flip is 9.6(4)×10⁻² per CX at n̄=2»",
+    "§7 numeric gaps (generated sentence, build/make_sections.py)": "«cat phase-flip ~10⁻¹ per CX vs 10⁻³ assumed»",
+    "cat narrative": "«… with CX phase-flip 9.6(4)×10⁻² against bit-flip 3.5(4)×10⁻³ … Ocelot's 9.6×10⁻² is a phase-flip rate per error-correction cycle»"
+   },
+   "note": "Review R3, finding Q04: one figure carried three denominators in the Atlas (per CX, per error-correction cycle, per cycle); the source has one.",
+   "sources": [
+    "https://www.nature.com/articles/s41586-025-08642-7",
+    "https://arxiv.org/abs/2401.09541"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "map",
+    "id": "t_ff"
+   },
+   "fields": {
+    "definition (data/graph_data.py RECDEF; EN, RU, HE)": "the time from the end of the last measurement a decision depends on to the start of the operation conditioned on it, with the loop closed on hardware; each record names what it spans — a loop (outcomes decoded and an operation conditioned on the decoder's result), a feed-forward (an operation conditioned on raw outcomes, no decoder) or a decoder latency (a result returned, nothing fed back) — and the architecture it was measured on; only a loop enters an architecture's derived reaction time",
+    "records": "ct_rt · typical 6.3e-5 s (Google, d=5 on the 72-qubit processor): span decode, on sc; ct_rt · best 9.6e-6 s (Rigetti Ankaa-2 with an FPGA decoder: 6.5 µs decoding + 3.1 µs communication and control, a conditional X on a physical qubit after nine rounds): span loop, on sc; ct_laser · best 5e-6 s (a 5 µs processing wait in a 45 µs measurement-and-feedforward cycle, cavity readout on a five-atom array): span feedforward, on atom_rb; ct_eo · typical 1e-6 → 9.76e-7 s (Aurora: «the full signal chain latency» from the homodyne pulse to the updated phase, decoder included): span loop, on ph_cv"
+   },
+   "old": {
+    "definition": "none: the key held a decoder latency, a processing wait and a clock period side by side",
+    "records": "ct_eo · typical 1e-6 s («one clock cycle»)"
+   },
+   "note": "Review R3, finding Q05 (confirmed): the derived reaction time read every t_ff record as a closed loop and lent it to each architecture that shares the control technology — nine architectures showed a loop, three of them (cat, dual-rail, superconducting) Google's decoder latency without feedback. The records are re-read and labelled; none is deleted.",
+   "sources": [
+    "https://arxiv.org/abs/2408.13687",
+    "https://arxiv.org/abs/2410.05202",
+    "https://arxiv.org/abs/2606.24869",
+    "https://www.nature.com/articles/s41586-024-08406-9"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "generator",
+    "id": "graph_data, make_sections, cards, map_js"
+   },
+   "fields": {
+    "derived reaction time (data/graph_data.py compute)": "an architecture's loop is a t_ff record of span `loop` measured on that architecture; other spans are listed as stages; a record measured on another architecture is not lent",
+    "§7.4 clock table": "the reaction-time column shows «—» where neither a loop nor a floor exists; a paragraph computed from the data names the architectures with a published loop, the published stages and why a loop can be shorter than its floor",
+    "§7.10 comparison": "a machine's feed-forward latency is compared with a loop of its architecture, never with the floor",
+    "architecture card and inspector label": "«no published loop time with a decoder on this architecture» (EN, RU, HE)"
+   },
+   "old": {
+    "architecture card and inspector label": "«no published measurement→operation loop»"
+   },
+   "note": "Review R3, finding Q05. Effect on the page: a published loop on 2 of the 17 architectures (superconducting 9.6 µs, continuous-variable photonic 976 ns) where 9 were shown (superconducting, cat and dual-rail 63 µs; the three atom architectures 5 µs; the three photonic ones 1 µs); the floors are unchanged. The reviewer's four «loop below floor» cases reduce to one, which the paragraph explains. In §7.10, 34 machines publish one of the seven numbers (35 before) and 8 a clock term (9 before).",
+   "sources": []
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "iqm-emerald-54"
+   },
+   "fields": {
+    "readout": "multiplexed dispersive",
+    "readout_error": "",
+    "t_meas": "",
+    "best_logical": "none run on IQM hardware; the 20-qubit real-time QEC demonstrator that IQM and Zurich Instruments set out to build on NVIDIA NVQLink is a separate system, and its under-4 us latency is the link's stated figure, not a measured loop",
+    "realtime": "none on this machine; a separate 20-qubit demonstrator is being built",
+    "records": [
+     "removed: err_2q_parallel 5e-3 dimensionless — typical (median 2Q at 54 q, 99.5%); Jul 2025; https://iqm.tech/technology/roadmap/; note: not on the cited roadmap page - not re-fetched",
+     "removed: err_2q_parallel 7e-4 dimensionless — best (99.93% CZ over 40 h on a 2-qubit test chip); Aug 2025; https://arxiv.org/abs/2508.16437; note: test chip, not a system median",
+     "removed: spam 6e-4 dimensionless — best published superconducting readout (>99.94% in 240 ns); Aug 2025; https://arxiv.org/abs/2508.16437",
+     "removed: t_ff 4e-6 s — best for a European superconducting vendor (end-to-end real-time QEC loop, 20 q); Mar 2026; https://quantumcomputingreport.com/iqm-and-zurich-instruments-develop-real-time-qec-via-nvidia-nvqlink/"
+    ],
+    "stations": [
+     "carrier / transmon — usage: «superconducting transmon qubits; 54 qubits, Amazon Braket GA 21 Jul 2025; median 1Q 99.93% (early characterisation)»; evidence type press-technical (was architecture-paper-figure); source https://aws.amazon.com/blogs/quantum-computing/amazon-braket-launches-new-54-qubit-superconducting-quantum-processor-from-iqm/ (was https://arxiv.org/abs/2508.16437); locator «'built using superconducting transmon qubits arranged in a square lattice'; 'median single-qubit gate fidelity of 99.93%'»",
+     "gate / g_tc — usage: «tunable couplers, native CZ; median 2Q 99.5% at 54 q (Jul 2025, early characterisation)»; evidence type press-technical (was architecture-paper-figure); source https://aws.amazon.com/blogs/quantum-computing/amazon-braket-launches-new-54-qubit-superconducting-quantum-processor-from-iqm/ (was https://arxiv.org/abs/2508.16437); locator «'interconnected via tunable couplers'; 'uses the CZ gate as its native two-qubit operation'; 'median two-qubit gate fidelity of 99.5%'»",
+     "connect / cx_nn — usage: «square lattice (IQM Crystal topology), couplers between nearest neighbours; degree 4 is the interior value of the lattice»; evidence type press-technical (was technical-whitepaper); source https://aws.amazon.com/blogs/quantum-computing/amazon-braket-launches-new-54-qubit-superconducting-quantum-processor-from-iqm/ (was https://iqm.tech/technology/roadmap/); locator «'superconducting transmon qubits arranged in a square lattice'; 'interconnected via tunable couplers'»",
+     "control / ct_rt — usage: «room-temperature RF control (IQM); no source that names this machine describes its control electronics; the 20-qubit real-time QEC demonstrator that IQM and Zurich Instruments set out to build on NVIDIA NVQLink (Mar 2026) is a separate system»; evidence type inferred (was architecture-paper-figure); source https://iqm.tech/technology/roadmap/ (was https://arxiv.org/abs/2508.16437); locator «»; verification ✅ → 🔎",
+     "readout / ro_disp — usage: «multiplexed dispersive readout (IQM); 240 ns at 99.94% is a 2-qubit test chip, not this system»; evidence type inferred (was architecture-paper-figure); source https://iqm.tech/technology/roadmap/ (was https://arxiv.org/abs/2508.16437); locator «»; verification ✅ → 🔎",
+     "decoder / none — usage: «no decoder deployed on Emerald; the real-time QEC demonstrator that IQM and Zurich Instruments set out to build on NVIDIA NVQLink (Mar 2026) uses a separate 20-qubit processor»",
+     "decoder / dec_gpu — usage: «not deployed on this machine: GPU decoding over NVIDIA NVQLink with Zurich Instruments ZQCS is a demonstrator project on a separate 20-qubit IQM processor (launched Mar 2026); the under-4 µs is the stated end-to-end latency of the link, and no measured loop is published»; locator «'have launched a joint project to build a real-time Quantum Error Correction (QEC) demonstrator'; 'The system utilizes IQM's 20-qubit superconducting quantum processor'»; verification ✅ → 🔎"
+    ]
+   },
+   "old": {
+    "readout": "multiplexed dispersive, 240 ns pulse at 99.94% on a test chip",
+    "readout_error": "6e-4 test chip",
+    "t_meas": "2.4e-7",
+    "best_logical": "none run on IQM hardware; a 20-qubit real-time QEC demonstrator closed the loop end-to-end in <4 us",
+    "realtime": "demonstrator only"
+   },
+   "note": "Review R3, finding Q05 (confirmed): the row carried figures of other objects — a 240 ns readout at 99.94% and a 99.93% CZ from a two-qubit test chip (arXiv:2508.16437), a median two-qubit figure that is not on the cited roadmap page, and the «under 4 µs» of the real-time QEC demonstrator IQM and Zurich Instruments announced on 16 Mar 2026, which is a separate 20-qubit system still to be built and whose figure is the stated latency of the link, not a measured loop. The four records and the three cells are removed from this machine; the test-chip paper stays cited where the technology is described. The station cells follow (attribution pairs A010, A114 and A115 of the review): the carrier, the gate and the lattice are sourced to the Amazon Braket launch post of 21 Jul 2025, which names Emerald and shows all three, and stay verified; control and readout, which no source naming this machine describes, become inferred (✅ → 🔎), as the Halocene row already had them; the alternate GPU-decoding cell says what the article says — a project launched on a separate 20-qubit processor — and is no longer marked verified.",
+   "sources": [
+    "https://arxiv.org/abs/2508.16437",
+    "https://quantumcomputingreport.com/iqm-and-zurich-instruments-develop-real-time-qec-via-nvidia-nvqlink/",
+    "https://iqm.tech/technology/roadmap/",
+    "https://aws.amazon.com/blogs/quantum-computing/amazon-braket-launches-new-54-qubit-superconducting-quantum-processor-from-iqm/"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "iqm-halocene-150"
+   },
+   "fields": {
+    "stations": [
+     "decoder / dec_gpu — usage: «planned GPU decoding over NVIDIA NVQLink; the real-time QEC demonstrator that IQM and Zurich Instruments set out to build (Mar 2026) uses a separate 20-qubit processor, and its under-4 µs is the stated end-to-end latency of the link, not a measured loop»; locator «'have launched a joint project to build a real-time Quantum Error Correction (QEC) demonstrator'; 'The system utilizes IQM's 20-qubit superconducting quantum processor'»; verification ✅ → 🔎"
+    ]
+   },
+   "note": "Review R3, finding Q05: the planned machine's alternate GPU-decoding cell carried the same sentence about the same demonstrator («<4 µs end-to-end») and is corrected in the same way; the article names a 20-qubit processor, not Halocene, so the cell is no longer marked verified.",
+   "sources": [
+    "https://quantumcomputingreport.com/iqm-and-zurich-instruments-develop-real-time-qec-via-nvidia-nvqlink/"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "xanadu-aurora"
+   },
+   "fields": {
+    "records": [
+     "changed: t_decode — num: «1e-6» → «6.4e-8»; scope: «best (real-time decoding at the 1 MHz clock)» → «best (the decoder's share of the 976 ns signal chain; belief propagation, distance-2 repetition code)»; note: «the only in-loop decoder in photonics» → «the only in-loop decoder in photonics; an allowance inside the signal chain, not a separately timed latency»",
+     "changed: t_ff — num: «1e-6» → «9.76e-7»; scope: «typical (one clock cycle)» → «typical (homodyne pulse to updated local-oscillator phase, decoder included)»; note: «» → «240 ns conversion + 672 ns serial links (worst case) + 64 ns for the decoder; inside one period of the 1 MHz clock»"
+    ]
+   },
+   "note": "Review R3, finding Q05: Aurora's «1 µs» was the clock period, entered twice. The paper gives the signal chain: 240 ns conversion, 672 ns serial links in the worst case and 64 ns for the decoder, 976 ns from the homodyne pulse to the updated local-oscillator phase. t_ff takes the 976 ns; t_decode takes the decoder's 64 ns share, marked as an allowance inside the chain and not a separately timed latency.",
+   "sources": [
+    "https://www.nature.com/articles/s41586-024-08406-9"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "text",
+    "id": "report/report_{EN,RU,HE}.md; briefs dec_gpu, dec_nn (EN, RU, HE); data/facts.json NVQLINK-2025"
+   },
+   "fields": {
+    "§5 real-time decoding": "«… Riverlane, IBM Relay-BP; the demonstrator IQM and Zurich Instruments announced in March 2026 is to run on a link stated at <4 µs end-to-end, with no measurement published [X9]»",
+    "fact chip NVQLINK-2025": "«… IQM and Zurich Instruments launched a project to build a real-time QEC demonstrator on NVQLink (announced 2026-03-16)»"
+   },
+   "old": {
+    "§5 real-time decoding": "«… Riverlane, IBM Relay-BP, IQM–Zurich Instruments <4 µs end-to-end [X9]»",
+    "fact chip NVQLINK-2025": "«… IQM–Zurich Instruments real-time QEC demonstrator with NVQLink 2026-03»"
+   },
+   "note": "Review R3, finding Q05: an announced project stood in the list of working decoders.",
+   "sources": [
+    "https://quantumcomputingreport.com/iqm-and-zurich-instruments-develop-real-time-qec-via-nvidia-nvqlink/"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "map",
+    "id": "code_fusion"
+   },
+   "fields": {
+    "description (EN, RU, HE)": "«Resource states + fusions; loss threshold 2.7%/photon ({2,2}-encoded 6-ring of 24 photons, boosted fusion), 17.4% only for a {7,4}-encoded 6-ring of 168 photons with adaptive fusion; no demonstration.»",
+    "attributes": "«loss threshold, boosted fusion» 2.7% per photon ({2,2}-encoded 6-ring, 24 photons); 0.79% without encoding (2023-02, Nat. Commun. 14, 912) and «loss threshold, adaptive fusion» 7.5% per photon ({2,2}-encoded 6-ring, 24 photons); 17.4% ({7,4}-encoded 6-ring, 168 photons) (2025-06, arXiv:2506.11975)",
+    "note (EN, RU)": "the framework and the 2.7% are Bartolucci et al. (2023); the 17.4% is PsiQuantum's comparison of schemes (2025); the 2.7% and Sparrow's 0.38–0.82% are thresholds of different resource states, and the 2026 analysis reproduces the 2.7%",
+    "record rate · theory (a null)": "its text and note name the {2,2}-Shor-encoded 6-ring of 24 photons and the 168-photon variant with adaptive fusion",
+    "fact chip FBQC-THRESHOLD-CONFLICT-2026": "rewritten: the thresholds differ by the encoding of the resource state, not between sources",
+    "briefs code_fusion, photon, src_resource, ro_spd, cx_switch, enc_timebin (EN, RU, HE)": "each figure with its resource state and its own work: [179] for the 2.7%, [1022] for the 7.5% and the 17.4%; the code_fusion one-line and verdict name the two states"
+   },
+   "old": {
+    "description (EN, RU, HE)": "«… loss threshold 2.7%/photon (boosted 6-ring), 17.4% only for a {7,4}-encoded resource state of ~168 photons; no demonstration.»",
+    "attributes": "«loss threshold» 2.7% per photon (boosted 6-ring); 17.4% ({7,4}-encoded resource state) (2025-06, arXiv:2506.11975)",
+    "note (EN, RU)": "«The 2.7% (boosted 6-ring) and Sparrow's 0.38–0.82% … assume different boosting, bias models and decoders and remain unreconciled.»"
+   },
+   "note": "Review R3, finding Q06 (confirmed at both papers): two works of the same first author were cited as one. The 2.7% is the 2023 paper's threshold for a 6-ring whose qubits are each {2,2}-Shor-encoded (24 photons, boosted fusion; 0.79% without encoding); the 2025 preprint adds adaptive fusion (7.5% for the same state, 17.4% for a {7,4}-encoded 6-ring of 168 photons). The «conflict» with the 2026 analysis of the unencoded 6-ring was not one: that analysis reproduces the 2.7%. Works 179 and 1022 keep their numbers. The reviewer's general test of the alias rule on other pairs of works is not done here (open, Q14).",
+   "sources": [
+    "https://www.nature.com/articles/s41467-023-36493-1",
+    "https://arxiv.org/abs/2506.11975",
+    "https://arxiv.org/abs/2606.28490"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "text",
+    "id": "report/report_{EN,RU,HE}.md, report/paths/ph_fusion.{en,ru,he}.md"
+   },
+   "fields": {
+    "§2 photonics": "«fusion-based QC tolerates 2.7% per-photon loss with {2,2}-encoded 6-ring resource states of 24 photons, up to 17.4% with adaptive fusion on 168-photon resource states that no one has yet made [P10]»",
+    "fusion narrative": "«… under 2.7% end to end, the threshold with {2,2}-encoded 6-ring resource states of 24 photons»"
+   },
+   "old": {
+    "§2 photonics": "«… 2.7% per-photon loss with 6-ring resource states, up to 17% with 168-qubit resource states that no one has yet made»"
+   },
+   "note": "Review R3, finding Q06.",
+   "sources": [
+    "https://www.nature.com/articles/s41467-023-36493-1",
+    "https://arxiv.org/abs/2506.11975"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "nordquantique-gkp"
+   },
+   "fields": {
+    "best_logical": "autonomous sBs QEC: 8.5(2)e-3 logical error per 2.5 us round, 8.1(2)e-3 with the post-selected preparation and readout, no measurement or selection during the rounds; SPAM 7(7)e-4 at survival 0.24 x 0.39 - the best for any bosonic qubit; magic-state SPAM 8(5)e-3 at survival 0.16",
+    "records": [
+     "changed: idle_err_round — scope: «best-of-line (logical error per round, selection-free)» → «best-of-line (logical error per 2.5 us round of autonomous sBs; no measurement or selection during the rounds, preparation and readout post-selected)»; note: «» → «8.5(2)e-3 with the standard preparation and a single finite-energy measurement (Fig. 4b, Eq. 4)»",
+     "changed: accept — scope: «typical (cardinal states, 24-39%; 16% for magic states)» → «typical (survival of the post-selected state preparation, cardinal states; 39% for the repeated measurement, 9% for both; 16% in total for magic states)»"
+    ],
+    "stations": [
+     "decoder / dec_auton — usage: «no classical decoder: sBs stabilisation rounds closed by a dissipative reset of the auxiliary transmon (800 ns, reset error 0.013(4)), with no mid-circuit measurement, feedback or selection during the rounds; 8.5(2)e-3 logical error per 2.5 us round, 8.1(2)e-3 with the post-selected preparation and readout»; locator «Sec. II.B.2 (Autonomous implementation via auxiliary reset); Sec. II.F; Fig. 4(b), Eq. 4»"
+    ],
+    "code row gkp, best_instance": "square-lattice single-mode grid code, autonomous sBs QEC: 8.5(2)e-3 logical error per 2.5 us round, 8.1(2)e-3 with the post-selected preparation and readout, no measurement or selection during the rounds; SPAM 7(7)e-4 (survival 0.24/0.39); H-type magic SPAM 8(5)e-3 (survival 0.16)"
+   },
+   "old": {
+    "best_logical": "QEC logical error 8.1(2)e-3 per round, selection-free; SPAM 7(7)e-4 - the best for any bosonic qubit; magic-state SPAM 8(5)e-3 at survival 0.16"
+   },
+   "note": "Review R3, finding Q07 (partly confirmed), the single-mode paper re-read (arXiv:2607.06718). The autonomous sBs rounds carry no measurement and no selection, but the 8.1(2)e-3 per round is the figure with the post-selected preparation and readout; 8.5(2)e-3 is the figure with the standard preparation and a single measurement. «Selection-free» and «no post-selection» are replaced by what is and is not selected. «Analog closest-vector-problem decoding» is in no source of the row and is removed from the decoder cell.",
+   "sources": [
+    "https://arxiv.org/abs/2607.06718"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "nordquantique-tesseract"
+   },
+   "fields": {
+    "qubit_type": "two-mode grid (Tesseract) code: one logical qubit in two oscillator modes of one double-post cavity; Delta = 0.45, about two photons per mode",
+    "gate_mechanism": "two-mode echoed conditional displacements through one auxiliary transmon; autonomous two-mode sBs stabilisation with an unconditional reset of the auxiliary each round; an optional mid-circuit measurement before the reset gives confidence flags, used after the run to discard shots",
+    "readout": "auxiliary-transmon readout through an on-chip readout resonator; mid-circuit measurement fidelity about 95%",
+    "best_logical": "autonomous two-mode sBs: 2.1(1)e-2 logical error per 2.77 us round on all shots, 3.5(3)e-2 per 3.73 us round with the mid-circuit measurement added and its outcomes unused; with every flagged shot discarded, 12.6(2)% per round, no resolvable logical decay over 32 rounds among the about 1.3% of shots left; six logical states prepared at F_L = 0.86 (company technical paper of 27 May 2025; no break-even comparison)",
+    "refs": "nq-pq;nq-tech",
+    "records": [
+     "changed: d2_layers — scope: «best (consecutive QEC cycles with no measurable decay)» → «best (consecutive QEC rounds with no resolvable logical decay among the shots that pass every flag)»; url: «https://arxiv.org/html/2607.06718v1» → «https://www.nordquantique.com/wp-content/uploads/2026/02/Nord_Quantique_-_Tesseract_Technical_Paper.pdf»; note: «12.6% of runs discarded per round» → «12.6(2)% of shots discarded per round, about 1.3% left after 32 rounds; on all shots the logical error is 3.5(3)e-2 per 3.73 us round»",
+     "changed: accept — scope: «per round (12.6% discard, Tesseract)» → «typical (shots kept per QEC round when every flagged shot is discarded: 12.6(2)% rejected per round)»; date: «Oct 2025» → «May 2025»; url: «https://arxiv.org/html/2607.06718v1» → «https://www.nordquantique.com/wp-content/uploads/2026/02/Nord_Quantique_-_Tesseract_Technical_Paper.pdf»; note: «» → «about 1.3% of shots survive 32 rounds; the flags come from a mid-circuit measurement of the auxiliary transmon before each reset and are used after the run, with no feedback»",
+     "new: idle_err_round 2.1e-2 dimensionless — typical (logical error per 2.77 us round of autonomous two-mode sBs, all shots, no mid-circuit measurement); May 2025; https://www.nordquantique.com/wp-content/uploads/2026/02/Nord_Quantique_-_Tesseract_Technical_Paper.pdf; note: 3.5(3)e-2 per 3.73 us round with the mid-circuit measurement added and its outcomes unused"
+    ],
+    "stations": [
+     "carrier / cavity — usage: «two oscillator modes of one superconducting double-post 3D cavity, controlled by a single auxiliary transmon, hold one logical qubit (technical paper of 27 May 2025)»; evidence type technical-whitepaper (was architecture-paper-figure); source https://www.nordquantique.com/wp-content/uploads/2026/02/Nord_Quantique_-_Tesseract_Technical_Paper.pdf (was https://arxiv.org/html/2607.06718v1); locator «Sec. II.A; Fig. 1(b,c) (single-unit two-mode platform; photo of the prototype)»",
+     "encoding / enc_gkp — usage: «two-mode (Tesseract) grid code: six logical Pauli states prepared at F_L = 0.86, finite-energy parameter Δ = 0.45, about two photons per mode»; evidence type technical-whitepaper (was architecture-paper-figure); source https://www.nordquantique.com/wp-content/uploads/2026/02/Nord_Quantique_-_Tesseract_Technical_Paper.pdf (was https://arxiv.org/html/2607.06718v1); locator «Sec. III.A; Fig. 3 (joint characteristic function of the six logical states)»",
+     "gate / g_bos — usage: «two-mode echoed conditional displacements through the one auxiliary transmon, used for state preparation and for the two-mode sBs stabilisation; one logical qubit, no gate between logical qubits»; evidence type technical-whitepaper (was architecture-paper-figure); source https://www.nordquantique.com/wp-content/uploads/2026/02/Nord_Quantique_-_Tesseract_Technical_Paper.pdf (was https://arxiv.org/html/2607.06718v1); locator «Sec. II.B; Fig. 2(b); Fig. 4(a)»",
+     "connect / cx_nn — usage: «single two-mode unit holding one logical qubit: no qubit–qubit link built or measured (degree 0); the array of interconnected units is the proposal the paper cites»; evidence type inferred (was architecture-paper-figure); source https://www.nordquantique.com/wp-content/uploads/2026/02/Nord_Quantique_-_Tesseract_Technical_Paper.pdf (was https://arxiv.org/html/2607.06718v1); locator «Fig. 1(b,c) (the unit built); Fig. 1(a) (proposed architecture, its Ref. 6)»; verification ✅ → 🔎",
+     "control / ct_rt — usage: «room-temperature control assumed; the technical paper does not describe the control electronics»; evidence type inferred (was architecture-paper); source https://www.nordquantique.com/wp-content/uploads/2026/02/Nord_Quantique_-_Tesseract_Technical_Paper.pdf (was https://arxiv.org/html/2607.06718v1); locator «»",
+     "readout / ro_disp — usage: «readout resonator coupled to the auxiliary transmon, with an on-chip filter resonator; logical measurement across both modes; mid-circuit measurement of the auxiliary before each reset, fidelity about 95%»; evidence type technical-whitepaper (was architecture-paper-figure); source https://www.nordquantique.com/wp-content/uploads/2026/02/Nord_Quantique_-_Tesseract_Technical_Paper.pdf (was https://arxiv.org/html/2607.06718v1); locator «Sec. II.A; Fig. 1(b); Sec. III.C–D»",
+     "code / code_bosonic — locator «Sec. III.A–D; Figs 3–5»",
+     "decoder / dec_auton — usage: «no classical decoder: two-mode sBs correction with an unconditional reset of the auxiliary each round, 2.1(1)e-2 logical error per 2.77 us round; an optional mid-circuit measurement before the reset gives flags used afterwards to discard shots (12.6(2)% per round), never for feedback»; evidence type technical-whitepaper (was architecture-paper); source https://www.nordquantique.com/wp-content/uploads/2026/02/Nord_Quantique_-_Tesseract_Technical_Paper.pdf (was https://arxiv.org/html/2607.06718v1); locator «Sec. III.B–D; Fig. 4(a,b); Fig. 5»",
+     "interconnect / none — usage: «single cavity unit, no interconnect; interconnected units are the proposal the paper cites»; evidence type technical-whitepaper (was architecture-paper-figure); source https://www.nordquantique.com/wp-content/uploads/2026/02/Nord_Quantique_-_Tesseract_Technical_Paper.pdf (was https://arxiv.org/html/2607.06718v1); locator «Fig. 1(b,c) (single-unit prototype)»",
+     "fab / fab_3d — usage: «superconducting double-post 3D cavity hosting the two modes; no fabrication process published»; evidence type technical-whitepaper (was architecture-paper); source https://www.nordquantique.com/wp-content/uploads/2026/02/Nord_Quantique_-_Tesseract_Technical_Paper.pdf (was https://arxiv.org/html/2607.06718v1); locator «Sec. II.A; Fig. 1(b,c)»",
+     "fab / fab_sc — usage: «auxiliary transmon with on-chip readout and filter resonators (a lithographed chip, inferred); no fabrication process published»; evidence type inferred (was architecture-paper); source https://www.nordquantique.com/wp-content/uploads/2026/02/Nord_Quantique_-_Tesseract_Technical_Paper.pdf (was https://arxiv.org/html/2607.06718v1); locator «Fig. 1(b)»; verification ✅ → 🔎"
+    ],
+    "references": "the company technical paper joins the verified references (whitepaper, ✅); nq-spam, the single-mode paper, leaves the row's refs",
+    "code row multimodegkp, note": "Keep family id only as parent: the exact code is the tesseract (hypercubic) two-mode GKP code of Royer-Singh-Girvin (PRX Quantum 3, 010335), see tesseract_gkp row. The single-mode paper arXiv:2607.06718 does not report Tesseract: the machine's station evidence, records and references cite the technical paper of 27 May 2025 (no arXiv version found)."
+   },
+   "old": {
+    "qubit_type": "multimode GKP",
+    "gate_mechanism": "autonomous stabilisation; mid-circuit-measurement confidence score for real-time leakage suppression",
+    "readout": "auxiliary-transmon readout",
+    "best_logical": "32 consecutive QEC cycles with no measurable decay of the logical qubit, at 12.6% of runs discarded per round; detects bit flips, phase flips, control errors and leakage",
+    "refs": "nq-spam;nq-pq;nq-tech"
+   },
+   "note": "Review R3, finding Q07 (confirmed): every cell of the row cited arXiv:2607.06718, the single-mode experiment, which does not describe the two-mode device. The row is re-sourced to the company's technical paper of 27 May 2025, read in full and graded [C] (a company document, not peer-reviewed; new work B27, number 1078). From it: 2.1(1)e-2 logical error per 2.77 µs round in autonomous operation on all shots (a new idle_err_round record), 3.5(3)e-2 per 3.73 µs round with the mid-circuit measurement added and unused, and the «no decay over 32 rounds» of the press release only among the about 1.3% of shots in which no flag fired (12.6(2)% discarded per round); no break-even comparison. «Real-time leakage suppression» is removed: the flags are used after the run. Three station cells the paper does not support — control electronics, the connectivity of an array, the lithography of the auxiliary chip — are graded inferred, two of them from ✅ to 🔎. With the four Helios cells the register's verified cells go from 926 to 928. The reviewer's proposal to rename the technology and to add a test fixture of recovery paths is not adopted (see the review ledger).",
+   "sources": [
+    "https://www.nordquantique.com/wp-content/uploads/2026/02/Nord_Quantique_-_Tesseract_Technical_Paper.pdf",
+    "https://arxiv.org/abs/2607.06718"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "map",
+    "id": "dec_auton"
+   },
+   "fields": {
+    "brief (EN, RU, HE)": "a records row and two passages for the two-mode Tesseract experiment with its conditions [C][1078]; the sentence on an outer code says the autonomous layer hands it no syndrome",
+    "report §6": "«Nord Quantique tesseract result (company technical paper, not peer-reviewed; no decay only among the shots that pass every flag)»"
+   },
+   "old": {
+    "report §6": "«Nord Quantique tesseract result (press release only)»"
+   },
+   "note": "Review R3, finding Q07.",
+   "sources": [
+    "https://www.nordquantique.com/wp-content/uploads/2026/02/Nord_Quantique_-_Tesseract_Technical_Paper.pdf"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "google-willow"
+   },
+   "fields": {
+    "best_logical": "2024 (Nature 638, 920): Lambda 2.14(2) over d=3-5-7, d=7 on 101 qubits at 1.43(3)e-3 logical error per cycle, 2.4(3)x beyond break-even, neural decoder offline; d=5 decoded in real time on the 72-qubit chip at 0.35(1)% per cycle, Lambda 2.0(1). 2026 (Nature 655, 879): d=7 at 7.72(9)e-4 after RL fine-tuning, AlphaQubit 2 offline, no Lambda reported for that run. T-state fidelity 0.9999(1) with 8% of shots kept, by cultivation; on the 72-qubit chip, hexagonal surface code Lambda 2.15(2) at degree 3 (arXiv:2412.14360) and d=3 colour-code lattice-surgery teleportation 86.5-90.7% (arXiv:2412.14256)",
+    "decoder": "sparse-blossom MWPM streaming in real time at d=5 on the 72-qubit chip (corrections not fed back); neural network, AlphaQubit 2 and Tesseract most-likely-error decoding offline",
+    "realtime": "real-time throughput: the streaming decoder keeps pace with the 1.1 us cycle at d=5 on the 72-qubit chip, 63(17) us mean latency over up to 1e6 cycles; no feedback into the circuit",
+    "records": [
+     "changed: t_decode — scope: «best-in-loop 2024 (mean at d=5); under 1e-6 s per cycle at d=11 in 2026» → «typical (mean decoder latency at d=5 on the 72-qubit Willow chip: from the last syndrome round received to the correction returned, constant up to 1e6 cycles; nothing fed back)»; note: «» → «63(17) us; real-time logical error 0.35(1)% per cycle and Lambda 2.0(1), against 0.269(8)% and 2.18(9) when the same data are decoded offline by the neural network; AlphaQubit 2's under 1 us per cycle at d=11 (2025) is a throughput on simulated data»",
+     "changed: burst_rate — scope: «typical (~1 correlated event per hour, ~1 per 3e9 cycles)» → «typical (about one correlated error burst per hour, one per 3e9 cycles; repetition code to d=29 on the 72-qubit Willow chip)»; note: «» → «six bursts in 2e10 cycles; they decay with a time constant around 400 us and set an apparent logical floor near 1e-10 per cycle from d=15»",
+     "changed: accept — scope: «best (magic-state cultivation)» → «best (shots kept by the cultivation experiment that reaches T-state fidelity 0.9999(1): two extra cultivation rounds and three QEC cycles included)»; note: «» → «T-state error bound 1(1)e-4 after discarding shots with detected errors in logical state preparation and measurement, about 40 times below injection alone; d=3 colour code grafted into a d=5 code on 54 qubits of the 105-qubit processor»",
+     "changed: idle_err_round 7.72e-4 — scope: «best published superconducting logical error per cycle at d=7 (Jul 2026)» → «best (logical error per cycle at d=7, mean of the X and Z bases, after RL fine-tuning of the controls; decoded offline with AlphaQubit 2)»; note: «» → «no Lambda is reported for this run: the fine-tuning was done on the d=7 code only (SI Sec. V); with sparse-blossom matching and the SI1000 prior the same data give 1.42e-3»",
+     "new: idle_err_round 1.43e-3 dimensionless — typical (logical error per cycle at d=7 in the 2024 run: 101 qubits of the 105-qubit processor, runs of up to 250 cycles; neural-network decoder, offline); Dec 2024; https://arxiv.org/abs/2408.13687; note: Lambda 2.14(2) over d=3-5-7; 1.71(3)e-3 and Lambda 2.04(2) with ensembled matching on the same data; lifetime 2.4(3)x that of the best physical qubit",
+     "removed: magic_cost 1e-4 dimensionless — best (T-state error at 8% acceptance); Dec 2025; https://arxiv.org/abs/2512.13908; note: ~2 extra cultivation rounds + 3 QEC cycles",
+     "removed: spread 4e1 ratio — best (narrowing of the cycle-error distribution after Snake optimisation); Mar 2024; https://www.nature.com/articles/s41467-024-46623-y",
+     "new: magic_inject_err 4.4e-3 dimensionless — typical (error of the T state injected into the d=3 colour code, before cultivation; kickback tomography, shots with detection events discarded); Dec 2025; https://arxiv.org/abs/2512.13908; note: 4.4(2)e-3; cultivation lowers it about 40 times, to 1(1)e-4 with 8% of shots kept"
+    ],
+    "stations": [
+     "decoder / dec_mwpm — usage: «sparse-blossom matching decoder streaming in real time on an off-chip workstation, d=5 on the 72-qubit Willow chip: mean latency 63 ± 17 µs from the last round received to the correction returned, constant up to 10⁶ cycles of 1.1 µs; logical error 0.35(1)% per cycle, Λ = 2.0(1); the correction is not fed back (Dec 2024)»",
+     "decoder / dec_nn — usage: «AlphaQubit 2 applied offline to recorded data of the 105-qubit Willow (surface code d=3, 5, 7); its real-time models decode those recordings at 0.85–0.97 µs per cycle; the under-1 µs figures at surface d=11 and colour d=9 are on simulated data, and no run decodes a live processor»; locator «§3.4, §4; Fig. 3c, Fig. 4c; Fig. S15; Methods A.6»",
+     "decoder / dec_rl — usage: «RL fine-tuning of >1,000 control parameters from detection events during QEC, on two Willow processors: about 20% lower logical error on the d=5 surface and colour codes, 3.5× stability against injected drift with decoder steering; d=7 at 7.72(9)e-4 per cycle on the other processor, decoded offline with AlphaQubit 2 (Jul 2026)»; locator «Fig. 3; Fig. 4; SI §I.A, §V»",
+     "fab / ∅G-calib — usage: «gate frequency trajectories optimised with the Snake optimiser, the optimisation model built around the error-correction circuit, with forecasting of two-level-system defects; the Snake paper's own benchmark (physical error rates about 3.7× lower) was measured on the 72-qubit Sycamore»; source https://arxiv.org/abs/2408.13687 (was https://www.nature.com/articles/s41467-024-46623-y); locator «SI §II.A (Frequency Optimization); §III (drift)»"
+    ],
+    "code row xzzx, best_instance": "ZXXZ d=3/5/7 below threshold: Lambda 2.14(2), d=7 1.43(3)e-3 per cycle (101 qubits, 250 cycles, beyond break-even x2.4); 2026 d=7 7.72(9)e-4 after RL fine-tuning (AlphaQubit 2 offline; no Lambda reported for that run)",
+    "references": "the AlphaQubit 2 paper ✗ → ✅ (its text: «experimental data from the 105-qubit Willow chip»); the cultivation paper ? → ✅ (its text: «using a Willow processor»); the Snake paper's row, an adverse match, removed with the cell that cited it; the 2024 below-threshold paper ? → ✅ (its abstract page names neither Willow nor Google; Google's cultivation paper works «on a Willow processor [11]» and its reference [11] is that paper)"
+   },
+   "old": {
+    "best_logical": "Lambda 2.14(2); d=7 at 7.72(9)e-4 logical error per cycle (2026); T-state fidelity 0.9999(1) at 8% acceptance by cultivation; hexagonal surface code Lambda 2.15(2) at degree 3 and d=3 colour-code lattice-surgery teleportation 86.5-90.7% (neither is in the cited sources - not re-fetched)",
+    "decoder": "sparse-blossom MWPM in loop; AlphaQubit2 neural; Tesseract offline MLE",
+    "realtime": "in-loop (real-time, 63 us mean latency at d=5 for 1e6 cycles)"
+   },
+   "note": "Review R3, finding Q08 (confirmed), the four papers re-read on 16 Dec 2026. (1) The row joined the 2024 run's Λ = 2.14(2) to the 2026 run's 7.72(9)e-4 per cycle; the 2026 paper reports no Λ («RL fine-tuning was done only on the distance-7 code, which might artificially bias Λ towards a higher value»). The two runs now have a record each: 1.43(3)e-3 (2024, 101 qubits, neural decoder offline) and 7.72e-4 (2026, after RL fine-tuning, AlphaQubit 2 offline). (2) The real-time decoder of the 2024 paper ran at d = 5 on the 72-qubit chip with a 63(17) µs mean latency and no feedback into the circuit: «in loop» is replaced by a real-time throughput, as decoder_mode already said. (3) AlphaQubit 2 was applied offline to recorded Willow data; its sub-microsecond figures at d = 11 and d = 9 are on simulated data. (4) The Snake benchmark (about 3.7× lower error, a 40× narrower distribution) was measured on 68 qubits of the 72-qubit Sycamore: its record moves to that machine, and the calibration cell cites the 2024 paper's own account of frequency optimisation. (5) The record magic_cost held a T-state error, not a cost: it is removed and a new record magic_inject_err holds the injected state's 4.4(2)e-3; accept says what the 8% includes. (6) The burst floor of 1e-10 is that of a repetition code on the 72-qubit chip. No station is added; the cells keep their grades.",
+   "sources": [
+    "https://arxiv.org/abs/2408.13687",
+    "https://arxiv.org/abs/2511.08493",
+    "https://arxiv.org/abs/2512.07737",
+    "https://arxiv.org/abs/2512.13908",
+    "https://www.nature.com/articles/s41467-024-46623-y"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "google-sycamore-72"
+   },
+   "fields": {
+    "demonstrated_algorithms": "QEC benchmarking; Snake frequency optimisation benchmarked on 68 qubits of this processor (Nat. Commun. 15, 2442)",
+    "records": [
+     "new: spread 4e1 ratio — best (narrowing of the spread of the cycle-error benchmark distribution after Snake frequency optimisation of 68 qubits); Mar 2024; https://www.nature.com/articles/s41467-024-46623-y; note: median cycle error 7.2e-3 after optimisation against 16.7e-3 in a random configuration; physical error rates about 3.7x lower"
+    ]
+   },
+   "old": {
+    "demonstrated_algorithms": "QEC benchmarking; Snake-optimiser frequency work on a 68-q sibling"
+   },
+   "note": "Review R3, finding Q08 and attribution pair A025: the Snake optimiser's benchmark belongs to this processor (68 of its 72 qubits; median cycle error 7.2e-3 after optimisation against 16.7e-3 in a random configuration). The record spread moves here from google-willow. Listing this machine on the calibration gap ∅G-calib is left to the editor: no station is added.",
+   "sources": [
+    "https://www.nature.com/articles/s41467-024-46623-y"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "tsinghua-kunlun-32"
+   },
+   "fields": {
+    "best_logical": "bivariate bicycle [[18,4,4]] (4 logical) at 8.91(17)% logical error per logical qubit per cycle; [[18,6,3]] (6 logical) at 7.77(12)%; both leakage-rejected, decoded offline (May 2025). IonQ ran BB memories on one ion chain in 2026. A 36-qubit processor of the same groups reports 5.83(9)% for [[18,4,4]] with logical Clifford gates inside the block (arXiv:2612.22522, Dec 2026)",
+    "records": [
+     "changed: idle_err_round — scope: «the only on-hardware bivariate-bicycle measurement (logical error per cycle at d=4)» → «typical (logical error per logical qubit per cycle of the bivariate bicycle [[18,4,4]] memory, leakage-rejected)»; note: «» → «a 36-qubit processor of the same groups reports 5.83(9)% (arXiv:2612.22522, Dec 2026)»"
+    ]
+   },
+   "old": {
+    "best_logical": "the only on-hardware bivariate-bicycle result in existence: d=4 (4 logical) at 8.91(17)% logical error per cycle; qLDPC d=3 (6 logical) at 7.77(12)%"
+   },
+   "note": "Review R3, machine finding M28: «the only on-hardware bivariate-bicycle result in existence» was already outdated by IonQ's 2026 memories and is now outdated twice. The row says what Kunlun measured (per logical qubit per cycle, leakage-rejected, decoded offline) and names the 36-qubit processor of the same groups, which is not Kunlun and is not added as a machine.",
+   "sources": [
+    "https://arxiv.org/abs/2505.09684",
+    "https://arxiv.org/abs/2612.22522"
+   ]
+  },
+  {
+   "kind": "statement",
+   "subject": {
+    "type": "map",
+    "id": "code_qldpc"
+   },
+   "fields": {
+    "event": "first logical gates inside a bivariate bicycle block",
+    "date": "2026-12-14",
+    "figure": "Zhejiang University and Tsinghua University, a 36-transmon processor the paper does not name (108 couplers): [[18,4,4]] memory at 5.83(9)% per logical qubit per cycle; transversal Clifford gates add 1.17% per logical qubit per gate; two shift automorphisms and a fold-Hadamard cost 6.69% on average; logical Bell-state fidelity 68.6–77.0%; leakage post-selected, decoded offline, no break-even claimed, and the gate set does not generate the full Clifford group",
+    "where": "source [S49] in §9 and data/sources.json (work 1079); the technology's description (EN, RU, HE) and a new attribute; the code_qldpc brief (a records row, the gates paragraph, the actors row); report §2 and §5; the superconducting narrative's milestone test; the Kunlun machine row"
+   },
+   "note": "Review R3, machine finding M28 (confirmed at the preprint, v1 of 14 Dec 2026). The Atlas said no BB demonstration had reported a logical gate; that held until this preprint. The processor is not Kunlun (different coupler and check counts) and a new machine is the editor's tier: it is recorded as a statement on the technology and proposed as a machine in the review ledger. One figure of the review is corrected at the source: the retained fraction is 0.38% in the Z basis and 0.32% in the X basis, not 0.32% in each.",
+   "sources": [
+    "https://arxiv.org/abs/2612.22522"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "map",
+    "id": "code_surface"
+   },
+   "fields": {
+    "attributes": "«Λ (Willow, d=3→7)» 2.14 ± 0.02; d=7 at 1.43(3)×10⁻³/cycle on 101 qubits (2024-12) and a new «Willow d=7 after RL fine-tuning (neural decoder, offline)» 7.72(9)×10⁻⁴/cycle; no Λ reported for this run (2026-07)",
+    "brief (EN, RU, HE)": "the extrapolation to 10⁻⁶ is the 2024 paper's own (d = 27, 1,457 qubits); the 2026 point comes with no Λ, and d = 25 follows only if the 2024 slope held; the burst floor is that of a repetition code on a 72-qubit chip; a records row for the 2026 run; the «million cycles» is the d = 5 real-time run; open question (3) compares the two runs under one matching decoder (2.27×10⁻³ → 1.42×10⁻³)",
+    "fact chip WILLOW-QEC-2024-12": "«… 10⁶ cycles sustained at d=5 on a 72-qubit chip with a 63 µs mean real-time decoder latency and no feedback, repetition-code error floor ≈10⁻¹⁰ …»"
+   },
+   "old": {
+    "attributes": "«Λ (Willow, d=3→7)» 2.14 ± 0.02; d=7 record 7.72×10⁻⁴/cycle (Jul 2026)"
+   },
+   "note": "Review R3, finding Q08: the attribute paired the 2024 suppression factor with the 2026 error. In the brief, the sentence that RL steering alone moved d = 7 from 1.43×10⁻³ to 7.72×10⁻⁴ was wrong beyond the review: the neural decoder and the fine-tuning changed together; under one matching decoder the paper gives 2.27×10⁻³ → 1.42×10⁻³.",
+   "sources": [
+    "https://arxiv.org/abs/2408.13687",
+    "https://arxiv.org/abs/2511.08493"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "map",
+    "id": "dec_mwpm"
+   },
+   "fields": {
+    "description (EN, RU, HE)": "«… on the same Willow data, Λ=2.04 with ensembled matching vs 2.14 neural.»",
+    "brief (EN, RU, HE)": "the 63 ± 17 µs is a mean decoder latency at d = 5 on a 72-qubit chip, constant up to 10⁶ cycles, with the correction not fed back; the real-time logical error 0.35(1)% per cycle and Λ = 2.0(1) are given beside the offline figures"
+   },
+   "old": {
+    "description (EN, RU, HE)": "«… Λ=2.04 on Willow vs 2.14 neural.»"
+   },
+   "note": "Review R3, finding Q08: «the shipped real-time decoder» was read as a closed loop; the paper says the measurement «does not yet include feedback into the logical circuit».",
+   "sources": [
+    "https://arxiv.org/abs/2408.13687"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "map",
+    "id": "dec_nn"
+   },
+   "fields": {
+    "attribute": "«Willow d=7, decoded offline with AlphaQubit 2» — 7.72(9)×10⁻⁴/cycle",
+    "brief (EN, RU, HE)": "the NVIDIA–IQM line says a demonstrator project was announced, with no measurement published"
+   },
+   "old": {
+    "attribute": "«Willow d=7 with AlphaQubit 2» — 7.72×10⁻⁴/cycle"
+   },
+   "note": "Review R3, findings Q08 and Q05.",
+   "sources": [
+    "https://arxiv.org/abs/2511.08493",
+    "https://arxiv.org/abs/2512.07737"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "map",
+    "id": "dec_rl"
+   },
+   "fields": {
+    "attribute «RL-steered QEC»": "about 20% lower LER on the d=5 surface and colour codes, 3.5× stability of the surface code against injected drift; d=7 at 7.72(9)×10⁻⁴/cycle after fine-tuning (see dec_nn)",
+    "brief (EN, RU, HE)": "«… its paper reports no Λ for that run, and closing the gap takes d = 25 at the 2024 slope of 2.14 or d = 27 at Λ = 2.0»"
+   },
+   "old": {
+    "attribute «RL-steered QEC»": "20% LER cut, 3.5× stability vs drift; the same Willow d=7 run that yields 7.72(9)×10⁻⁴/cycle (see dec_nn)"
+   },
+   "note": "Review R3, finding Q08: the 20% and the 3.5× were measured on the d = 5 codes of another processor than the d = 7 run; the paper says its d = 7 experiment used one of two Willow processors and all the others the second.",
+   "sources": [
+    "https://arxiv.org/abs/2511.08493"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "map",
+    "id": "enc_bare"
+   },
+   "fields": {
+    "brief (EN, RU, HE)": "the outlook clause reads «(≈10⁻¹⁰ per cycle in a repetition code on a 72-qubit Willow chip, set by roughly hourly bursts [D][1])»"
+   },
+   "old": {
+    "brief (EN, RU, HE)": "«(≈10⁻¹⁰, hourly bursts on Willow [D][1])»"
+   },
+   "note": "Review R3, finding Q08 — the same over-generalisation in a brief the review does not name: the correlated-event floor was measured in repetition-code memories on a 72-qubit Willow chip, not on the 105-qubit surface-code processor.",
+   "sources": [
+    "https://arxiv.org/abs/2408.13687"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "text",
+    "id": "report/report_{EN,RU,HE}.md, report/paths/sc.{en,ru,he}.md"
+   },
+   "fields": {
+    "§2 superconducting": "the extrapolation to 10⁻⁶ is Google's own 2024 one (d = 27, 1,457 qubits) [S2]; the 2026 point comes with no Λ, so d = 25 holds only if the 2024 slope does; «Logical two-qubit gates between code patches exist only at d=3»; the BB sentence names Kunlun's 8.9%/cycle and the 36-qubit processor's 5.8%/cycle with logical Clifford gates inside the block [S32][S49]",
+    "§5 qLDPC": "«… and Zhejiang ([[18,4,4]]: memory on 32 qubits, not break-even; logical Clifford gates inside the block on 36 qubits, Dec 2026)»",
+    "§6 disagreements": "«… but no numeric Λ: the fine-tuning was done on the d=7 code only, which the authors say might bias Λ upward; the supplement lists LERs for d=3 and d=5 sub-grids of the same chip (best sub-grids 4.00×10⁻³ and 1.58×10⁻³ with the neural decoder) [S33]»",
+    "superconducting narrative": "«Willow ran d=7 at Λ = 2.14 [D][S2], then, with no Λ reported for that run, 7.72×10⁻⁴ per cycle (Jul 2026) [D][S11]»; the milestone test names the 36-qubit processor's 5.83% beside Kunlun's 8.91% baseline [P][S49]",
+    "§9": "new work [S49]"
+   },
+   "old": {
+    "§6 disagreements": "the sentence said the 2026 paper gives no surface-code LERs for d=3 and d=5; its supplement lists them (Table IV)"
+   },
+   "note": "Review R3, finding Q08 and machine finding M28. The §6 sentence was wrong beyond the review and is corrected from the supplement.",
+   "sources": [
+    "https://arxiv.org/abs/2408.13687",
+    "https://arxiv.org/abs/2511.08493",
+    "https://arxiv.org/abs/2612.22522"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "map",
+    "id": "ro_reset"
+   },
+   "fields": {
+    "requires": "a carrier that is one of two — transmon or cavity (a one-of group, as for ro_disp) — with the reason «in a cavity module the element reset is the auxiliary transmon, which carries the mode's entropy to a lossy resonator» (EN, RU)",
+    "brief (EN, RU, HE)": "one sentence in the dependencies paragraph saying so"
+   },
+   "old": {
+    "requires": "transmon alone (a hard edge): on the cat architecture, where ro_reset joined the readout layer on 14 Dec 2026, the build's edges check warned «cat: ro_reset (alternate, layer 6) needs transmon — not in the path»"
+   },
+   "note": "Review R3, finding Q10 (confirmed for this warning): the reviewer's validator and the Atlas's own edges check flagged cat / ro_reset / transmon. The reset on that architecture acts on the auxiliary transmon of the cavity module, so the requirement is modelled as a one-of group and the warning is gone; the edges check passes. This is a modelling decision and is reported to the editor (reverting it restores the warning, nothing else). The other parts of Q10 — ten numeric schedules, seven unavailable proxies — are the reviewer's own derived tables and call for no change.",
+   "sources": []
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "organisation",
+    "id": "nord-quantique"
+   },
+   "fields": {
+    "technologies (data/orgs/organisations.json)": "autonomous decoding (dec_auton) · 2 — added between code_bosonic and fab_sc, the place the importer's rule gives it (most machines first, then layer, then graph order)"
+   },
+   "old": {
+    "technologies (data/orgs/organisations.json)": "nine technologies; dec_auton, a station of both Nord Quantique machines, was missing"
+   },
+   "note": "Review R3, finding Q17 (confirmed): the organisation snapshot is written by orgs.py --import from the organisation register, which the cloud does not hold; its last import is of 28 Nov 2026 and the dec_auton stations are later. The importer's rule applied to the current machines changes exactly this one entry among the 91 organisations, and only that entry is written here (as the snapshot was extended by hand on 14 Dec 2026). The lists of briefs that name an organisation (mentions) lag in the same way for 22 organisations, 18 of them before this ledger, and are left for the next orgs.py --import on the side that holds the register.",
+   "sources": []
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "map",
+    "id": "ct_cryocmos"
+   },
+   "fields": {
+    "brief (EN, RU, HE), power paragraph": "«Two measured powers are attached to a working two-qubit gate: on an NV-centre register at 6 K, 45 mW for the electron-spin controller and 17 mW for the nuclear-spin controller during driving, 12 mW idle [P][968], and on transmons IBM's 23 mW per qubit [D][296]»"
+   },
+   "old": {
+    "brief (EN, RU, HE), power paragraph": "«The only power attached to a working two-qubit gate is IBM's 23 mW per qubit [D][296]»"
+   },
+   "note": "Review R3, machine finding M12 (confirmed at the preprint, QuTech and TU Delft, 19 Oct 2026): a cryo-CMOS controller and a diamond NV register operated together at 6 K, two-qubit gate fidelity 95(2)%, with the controller's power stated. The work was already in the brief's list as [968]; «the only» was false. No machine is added.",
+   "sources": [
+    "https://arxiv.org/abs/2610.26413"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "vtt-q50"
+   },
+   "fields": {
+    "roadmap": "150-qubit system (VTT with IQM): VTT's release of 3 Dec 2026 opens with «the completion of VTT's 150-qubit quantum computer» and further down calls it «due to be completed for VTT in December»; it «will be joined by another machine of the same size in 2027», the two giving «a combined computing capacity of 300 qubits» - two machines, not one 300-qubit processor (the earlier procurement release spoke of a 300-qubit system for materials modelling and quantum error correction)"
+   },
+   "old": {
+    "roadmap": "150-qubit system (VTT with IQM) to be delivered in 2026, followed by a 300-qubit system at a later stage; the 300-qubit one for materials modelling and quantum error correction"
+   },
+   "note": "Review R3, machine finding M1 (confirmed at VTT's release of 3 Dec 2026): the roadmap cell promised «a 300-qubit system at a later stage». VTT now describes two machines of 150 qubits, the first «due to be completed for VTT in December» and the second to join it in 2027, with «a combined computing capacity of 300 qubits». The cell quotes the release. The 150-qubit machine as a register row of its own is the editor's tier and is listed among the review's proposals.",
+   "sources": [
+    "https://www.vttresearch.com/en/news-and-ideas/vtt-and-iqms-quantum-journey-shows-europe-how-world-class-research-can-drive-growth"
+   ]
+  },
+  {
+   "kind": "statement",
+   "subject": {
+    "type": "register",
+    "id": "new-machines-proposed"
+   },
+   "fields": {
+    "event": "not added: machines the review proposes",
+    "figure": "VTT's 150-qubit machine (Espoo); ORNL Pathfinder (IQM Radiance 20); the TUM/WMI five-fluxonium processor; Quandela Ascella; IonQ Harmony (history); VTT Q5 Helmi and its 20-qubit successor; EeroQ's Maple Lake tape-out; the Shenzhen IQA/SUSTech devices; AaltoQ20; Yale's 2018 teleported-CNOT modules; the QuTech cryo-CMOS NV register; a solid-neon device; the spin-cat ion experiment; Starmon-5; Spin-2 and Spin-2+; AQT's OTTER at Innsbruck; Xanadu X8; the LANL D-Wave systems; the Sussex/UQ ion pair; the Delft two-node NV network; RIKEN/Osaka's 144-qubit 叡-Ⅱ; IQM Spark at Chungbuk; QAI's order of an IQM Radiance; the Zhejiang/Tsinghua 36-qubit processor"
+   },
+   "note": "A new machine is the editor's tier and is added only on his word. Each proposal is filed with its source and a recommendation in data/reviews/R3-2026-12-15.json (M1–M28); three of the 28 are already covered by existing rows (Pasqal's sites under pasqal-orion, Pawsey's unit under quantum-brilliance-quoll, Majorana 2).",
+   "sources": []
+  },
+  {
+   "kind": "doubt",
+   "subject": {
+    "type": "register",
+    "id": "records-candidates"
+   },
+   "fields": {
+    "field": "record keys used outside their definition"
+   },
+   "note": "Found while applying review R3, not corrected: d2_layers holds the depth of a run, not the two-qubit layers of a syndrome round, on ibm-nighthawk-r2, nordquantique-tesseract, ustc-zuchongzhi-3.2, atom-computing-phoenix and harvard-448; spread on harvard-448 holds a suppression factor (2.14); magic_cost on ionq-superion-256 holds a Toffoli count (4.0e7), not qubit-rounds; t_decode is labelled «per round» while several records are per call or per shot; burst_rate on google-sycamore-72 (1.7e-6) is a logical error floor. Each wants the same treatment the Willow records received here: the figure moved to the key that defines it, or to the text.",
+   "sources": []
+  },
+  {
+   "kind": "doubt",
+   "subject": {
+    "type": "register",
+    "id": "machines"
+   },
+   "fields": {
+    "field": "flags and derived classes that look stale"
+   },
+   "note": "Found while applying review R3, not corrected: the code-id-missing flag on quantinuum-helios, quantinuum-h2 and quantinuum-helix although their code rows exist; gate_evidence derived as vendor-figure for google-willow, quantinuum-h1 and quantinuum-h2 although each figure comes from a paper's benchmark on the device (the rule reads the URL's host; Helios is stated by hand in this ledger); the alternate dec_mwpm station of quantinuum-helios (🔎), which no source of the row supports.",
+   "sources": []
+  },
+  {
+   "kind": "doubt",
+   "subject": {
+    "type": "map",
+    "id": "bibliography"
+   },
+   "fields": {
+    "field": "follow-up: bibliographic metadata of ten works (review R3, finding Q14)"
+   },
+   "note": "Not applied: the review proposes journal fields for works 1031, 1032, 1052 and 1056 (Physical Review journals), author lists for 378, 389, 639, 712, 757 and 1060 and two journal aliases (304, 396). The publisher's pages refuse the cloud (HTTP 403) and the Scite subscription returned an error on 16 Dec 2026, so none could be confirmed at a primary source; the proposed values are in the review ledger for the local side, which can reach Crossref.",
+   "sources": []
+  },
+  {
+   "kind": "doubt",
+   "subject": {
+    "type": "text",
+    "id": "data/i18n/{he,ru}-terms.md"
+   },
+   "fields": {
+    "field": "terms introduced by this ledger that the terms lists do not hold"
+   },
+   "note": "shift automorphisms — «сдвиговые автоморфизмы» / «אוטומורפיזמי הזזה»; streaming decoder — «потоковый декодер» / «מפענח הפועל בהזרמה»; sub-grids — «подрешётки» / «תת-סריגים». Chosen by the session for the Willow and bivariate-bicycle passages; the lists are the editor's. Also seen: the Hebrew report writes «טרנסברסליים» where the briefs write «טרנסוורסליים», and the Hebrew cat narrative says «ברירת SPAM» where the house term is «בחירה בדיעבד».",
+   "sources": []
+  }
+ ]
+}

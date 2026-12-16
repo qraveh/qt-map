@@ -180,6 +180,31 @@ def changelog_missing():
 
 ERRATA = {
  '2026.09': [
+  ('2026-12-16', "external review R3 of 15 Dec 2026, a deep review of the live Atlas by ChatGPT, on the editor's word of 15 Dec 2026 (data/reviews/R3-2026-12-15.json; data/changes/2026-12-16.json)",
+   "A code that a builder designates for a machine is no longer counted as a code the machine has run: H4's result names 50 devices that have run a code, where 55 were shown, and five built devices whose builder names a code that has not been run on them; "
+   "the cohort series shows the share that has run a code, and the machine cards list codes run and codes planned apart. "
+   "Quantinuum Helios takes its 2026 results: colour-code memories at distances 3, 5 and 7 (5×10⁻⁶ per round at distance 7, with three failures in 29,000 shots, Λ = 12; preprint of October 2026) "
+   "and a universal gate set on Bring's code [[30,8,3]] with the branch decisions of its teleported gates decoded on a GPU during the run (preprint of December 2026). "
+   "Its decoding therefore counts as acting in the loop: H4's in-loop count and the «now» of forecast F3 move from 5 to 6, and the verdict stays «partly supported»; a new alternate station for Bring's code (code_qldpc) brings the register to 2,112 cells. "
+   "The report's headline on a logical error that falls as the code grows now reads «on one platform in a peer-reviewed publication and on a second in a preprint». "
+   "AWS Ocelot's phase-flip probability of 9.6(4)×10⁻² is stated per 3 µs characterisation cycle of two CX gates wherever it appears; it had also stood as an error per gate and per error-correction cycle. "
+   "A reaction time is shown for an architecture only when a closed loop was measured on it: two of the 17 architectures show one (superconducting 9.6 µs, continuous-variable photonic 976 ns) where nine did. "
+   "IQM Emerald loses four records that belonged to a two-qubit test chip and to an announced 20-qubit demonstrator, Xanadu Aurora's records give its 976 ns signal chain in place of the clock period, "
+   "and in §7.10 the machines that publish one of the seven numbers go from 35 to 34 and those with a clock term from 9 to 8; the machine records number 180, two fewer. "
+   "Google Willow's 2024 distance series (Λ = 2.14, 1.43×10⁻³ per cycle at distance 7) and its 2026 run (7.72×10⁻⁴ per cycle, no Λ reported) are two records; its real-time decoder is throughput at distance 5 with nothing fed back into the circuit; "
+   "the Snake optimiser's benchmark moves to Sycamore-72, the processor it was measured on. "
+   "The two thresholds of fusion-based computing are each tied to their paper and resource state: 2.7% loss per photon for {2,2}-encoded 6-ring states of 24 photons, 17.4% with adaptive fusion on 168-photon states. "
+   "Nord Quantique's Tesseract row is re-sourced from the single-mode paper, which does not describe that device, to the company's technical paper of May 2025. "
+   "Verified station cells go from 926 to 924: six cells whose source describes another device or does not state the fact are no longer marked verified "
+   "(IQM Emerald's control, readout and alternate GPU decoder, Halocene's alternate GPU decoder, Tesseract's coupling and alternate fabrication), three Helios cells are verified at the 2026 preprints, and the new one is verified. "
+   "AWS Ocelot's record page now lists its two papers, and Willow's its below-threshold paper, as verified references, each on the builder's own attribution; Helios's lists the two 2026 preprints. "
+   "Fast unconditional reset (ro_reset) requires one of two carriers, transmon or cavity, which ends a dependency warning on the cat architecture. "
+   "The first logical gates inside a bivariate bicycle block (a 36-qubit superconducting processor, preprint of 14 December 2026) are recorded on code_qldpc with source [S49]; the technology records number 268, one more, "
+   "and four works are new, numbered 1076–1079 ([I61], [I62], [B27], [S49]). "
+   "Twenty-one technology briefs and four architecture narratives follow these corrections in English, Russian and Hebrew; VTT Q50's roadmap quotes VTT's release of 3 December 2026 (two machines of 150 qubits, not one of 300); "
+   "Nord Quantique's organisation card lists autonomous error correction. "
+   "The machines the review proposes for the register are not added; they are filed with the review. "
+   "No hypothesis verdict or forecast range changes."),
   ('2026-12-14', "the editor's answers of 14 Dec 2026 to the open questions of the brief pass of 13 Dec 2026 (data/changes/2026-12-14.json)",
    "The rule that ranks a two-qubit figure only when its protocol is named now applies to IQM Emerald (Crystal 54) and Rigetti Cepheus-1-36Q as it did to Cepheus-1-108Q: "
    "both leave the ranked set, so the benchmarked devices number two fewer, Figure 8.1 two machines fewer, the superconducting count of H2 two fewer, "

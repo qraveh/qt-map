@@ -6,7 +6,7 @@ status: demonstrated
 since: 2001
 one_line: "A qubit carried by one optical quantum in path, time-bin or polarisation modes; entangling is probabilistic and the dominant error is loss."
 verdict: "Best component metrics of any platform, worst system result: no photonic logical qubit exists as of 2026-09-03 and loss sits 20–24× above threshold."
-updated: 2026-12-13
+updated: 2026-12-16
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -28,7 +28,7 @@ Attributes, from the graph record:
 
 Two indistinguishable photons meeting on a beamsplitter bunch, and detecting the right output pattern projects the remaining modes into an entangled state. Because the projection succeeds only sometimes, a fusion network must over-attempt and repair failures with redundancy in the resource state.
 
-The floor is a loss budget and every element spends against it. In Omega: fibre-to-chip 52 ± 12 mdB, splitter 0.5 ± 0.2 mdB, barium-titanate switch 100 mdB insertion, single-mode SiN 1.8 ± 0.2 dB/m (0.5 dB/m multimode) [D][169][G:PSIQ-OMEGA-METRICS-2025]. Theory tolerates 2.7% per-photon loss with 6-ring resource states, up to 17% with 168-qubit states nobody can build [S][179]. A photon crossing thirty switches has spent 3 dB — half of itself. Xanadu, on the continuous-variable side but with the same optics, quantifies the gap: 24.1× above threshold in 2026, targeting 1.0× in 2030 [C][178][G:XANADU-SPAC-2026-03].
+The floor is a loss budget and every element spends against it. In Omega: fibre-to-chip 52 ± 12 mdB, splitter 0.5 ± 0.2 mdB, barium-titanate switch 100 mdB insertion, single-mode SiN 1.8 ± 0.2 dB/m (0.5 dB/m multimode) [D][169][G:PSIQ-OMEGA-METRICS-2025]. Theory tolerates 2.7% per-photon loss with {2,2}-encoded 6-ring resource states of 24 photons [S][179], up to 17.4% with adaptive fusion on 168-photon states nobody can build [S][1022]. A photon crossing thirty switches has spent 3 dB — half of itself. Xanadu, on the continuous-variable side but with the same optics, quantifies the gap: 24.1× above threshold in 2026, targeting 1.0× in 2030 [C][178][G:XANADU-SPAC-2026-03].
 
 The standard fix for probabilistic sources costs the budget it protects: spontaneous four-wave mixing (SFWM) must run at ~1% heralding probability to suppress multi-photon events, so near-determinism needs multiplexing depth around ten — ten times the switches at 100 mdB each. Deterministic quantum-dot sources break that circle, which is why 71.2% system efficiency, first above the 2/3 loss-tolerance threshold, is the most consequential source number on record [D][170]. Secondary failure modes: distinguishability (mismatch degrades HOM visibility and appears as Pauli rather than erasure error), multi-photon contamination, dark counts, and feed-forward latency — the photon waits in delay while a classical decision is made, and delay is loss.
 
@@ -144,4 +144,5 @@ Open questions. (1) Can QD sources be integrated at foundry scale without breaki
 [887] S. Luo *et al.*, “100 million photons per second from a single organic molecule,” [arXiv:2609.29736](https://arxiv.org/abs/2609.29736), Sep. 2026. [P]
 [1018] A. Angrisani and H. Mhiri, “Polynomial-time classical simulation of boson and fermion sampling under thermal loss,” [arXiv:2611.08444](https://arxiv.org/abs/2611.08444), Nov. 2026. [S]
 [1019] Y. Lim, “Boson sampling is fragile to loss,” [arXiv:2611.01434](https://arxiv.org/abs/2611.01434), Nov. 2026. [S]
+[1022] S. Bartolucci *et al.*, “Comparison of schemes for highly loss tolerant photonic fusion based quantum computing,” [arXiv:2506.11975](https://arxiv.org/abs/2506.11975), Jun. 2025. [S]
 [1035] J. Mohan *et al.*, “Deterministic photon waveform adaptation for quantum connectivity,” [arXiv:2609.26889](https://arxiv.org/abs/2609.26889), Sep. 2026. [P]

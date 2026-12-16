@@ -210,11 +210,13 @@ def build():
         pass
     for lst in refs_by.values():
         lst.sort(key=lambda x: (KIND_ORDER.index(x['kind']) if x['kind'] in KIND_ORDER else 99, x['title'], x['url']))
-    codes_by = {}
+    codes_by, codes_run_by = {}, {}   # every code row of the machine; the rows whose `use` is `demonstrated` (machine-codes.md) — a designation is not a run (review R3-Q01, 16 Dec 2026)
     for r in rows('machine-codes.csv'):
         if r['machine_id'] not in ids:
             report['orphan_rows'].append(('code', r['machine_id'])); continue
         codes_by.setdefault(r['machine_id'], set()).add(r['code_id'])
+        if (r.get('use') or '').strip() == 'demonstrated':
+            codes_run_by.setdefault(r['machine_id'], set()).add(r['code_id'])
 
     out, by_node = [], {}
     for m in machines:
@@ -247,7 +249,7 @@ def build():
                     "physical_qubits_num": int_or_none(m['physical_qubits_num']), "access": m['access'],
                     "units": {"built": (m.get('units_built') or '').strip(), "in_service": (m.get('units_in_service') or '').strip(),
                               "evidence": (m.get('units_evidence') or '').strip()},   # the type's physical instances (data/register/units.md, 6 Nov 2026); empty for a type without a count
-                    "layers": layers, "records": recs, "codes": sorted(codes_by.get(mid, ())),
+                    "layers": layers, "records": recs, "codes": sorted(codes_by.get(mid, ())), "codes_run": sorted(codes_run_by.get(mid, ())),
                     "evidence_counts": {"verified": ver, "total": tot},
                     "refs": refs_by.get(mid, []),
                     "profile": profile(m)})

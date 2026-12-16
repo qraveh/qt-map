@@ -6,7 +6,7 @@ status: demonstrated
 since: 2007
 one_line: The {|0⟩,|1⟩} subspace of a weakly anharmonic Josephson oscillator used directly as the qubit, with no bosonic, erasure or bias structure on top.
 verdict: The default of every mainstream superconducting vendor as of 2026-09-04; its structural cost is leakage plus an unbiased error model, which caps measured Λ at 1.4–2.1 where erasure encodings simulate an order of magnitude higher.
-updated: 2026-09-04
+updated: 2026-12-16
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -59,7 +59,7 @@ The default Layer-2 encoding on the transmon lattice with tunable couplers (IBM,
 **Strategic reading.** Its edge is that it is free, so the fork is capital allocation: money spent switching to erasure is not spent scaling the bare fleet. If Λ stays near 2, erasure encodings win on physical qubits per logical; otherwise incumbents keep the field.
 
 ## Outlook & open questions
-Confirm by end-2027: ≥ 50× leakage suppression in a below-threshold code outside USTC, or leakage published as a line item in a vendor's logical error budget; otherwise demote it to a single-device claim. Best case 2029: leakage falls under the correlated-event floor (≈10⁻¹⁰, hourly bursts on Willow [D][1]); worst case, Λ stays near 2 and physical-per-logical above 10³. Does leakage or 2Q error dominate at 10⁴ qubits? Can removal keep up at 10⁶? Does erasure conversion ever cross over commercially?
+Confirm by end-2027: ≥ 50× leakage suppression in a below-threshold code outside USTC, or leakage published as a line item in a vendor's logical error budget; otherwise demote it to a single-device claim. Best case 2029: leakage falls under the correlated-event floor (≈10⁻¹⁰ per cycle in a repetition code on a 72-qubit Willow chip, set by roughly hourly bursts [D][1]); worst case, Λ stays near 2 and physical-per-logical above 10³. Does leakage or 2Q error dominate at 10⁴ qubits? Can removal keep up at 10⁶? Does erasure conversion ever cross over commercially?
 
 ## References
 [1] Google Quantum AI and Collaborators, “Quantum error correction below the surface code threshold,” *Nature*, vol. 638, no. 8052, pp. 920–926, Dec. 2024, doi: [10.1038/s41586-024-08449-y](https://doi.org/10.1038/s41586-024-08449-y). [D]

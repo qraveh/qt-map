@@ -6,7 +6,7 @@ status: demonstrated
 since: 2015
 one_line: Electro-optic and MEMS switches route photons between waveguides on a real-time heralding decision, the loss-dominated transport layer every photonic architecture shares.
 verdict: Best published in-line switch loss is 100 mdB (PsiQuantum BTO), ~14× the ~7 mdB fault-tolerance budget as of 4 Sep 2026; non-volatile devices fix static power, not loss.
-updated: 2026-09-30
+updated: 2026-12-16
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -17,7 +17,7 @@ An electro-optic or mechanical element inside a Mach–Zehnder interferometer se
 - d/g: flying photons routed in photonic-IC waveguides; every stage taxes the loss budget.
 
 ## Physics & limits
-Loss is multiplicative, so the architecture fixes a per-stage budget the device meets or the machine does not exist: against a total photon budget of order 0.5 dB across a fusion network's depth, the per-switch allowance is ≈7 mdB [D][173]. Fusion-based fault tolerance tolerates 2.7% per-photon loss with 6-ring resource states, 17% only with 168-qubit states nobody can build [D][179]. The families trade differently: thermo-optic shifters are low-loss but dissipate milliwatts each and switch in µs, unusable at 2 K across 10⁴ channels; barium titanate and thin-film lithium niobate switch in ns at low power but add material and transition loss. The second failure mode is finite extinction: amplitude leaked to the wrong port is an unheralded error, not a loss. Moving the floor needs higher electro-optic coefficients (barium titanate's effective r is ~30× lithium niobate's, so shifters shorten and lose less), lower-loss material transitions and non-volatility.
+Loss is multiplicative, so the architecture fixes a per-stage budget the device meets or the machine does not exist: against a total photon budget of order 0.5 dB across a fusion network's depth, the per-switch allowance is ≈7 mdB [D][173]. Fusion-based fault tolerance tolerates 2.7% per-photon loss with {2,2}-encoded 6-ring resource states of 24 photons [S][179], 17.4% only with adaptive fusion on 168-photon states nobody can build [S][1022]. The families trade differently: thermo-optic shifters are low-loss but dissipate milliwatts each and switch in µs, unusable at 2 K across 10⁴ channels; barium titanate and thin-film lithium niobate switch in ns at low power but add material and transition loss. The second failure mode is finite extinction: amplitude leaked to the wrong port is an unheralded error, not a loss. Moving the floor needs higher electro-optic coefficients (barium titanate's effective r is ~30× lithium niobate's, so shifters shorten and lose less), lower-loss material transitions and non-volatility.
 
 ## Engineering state of the art
 Best published in-line switch: PsiQuantum's barium titanate at 100 mdB insertion, with 52(12) mdB fibre-to-chip coupling at ~2 K [D][169][G:PSIQ-OMEGA-METRICS-2025]. Aurora is the only system-scale figure: 35 chips, 0.19 dB per MZI, ~14 dB total loss, no error-corrected computation [D][173]. The 2026 non-volatile barium-titanate array switches in 80 ns at 1.48 dB per cell with zero static power once set [D][516] — a static-power result, not a loss one. Dominant error: cumulative insertion loss, then coupling.
@@ -90,3 +90,4 @@ Confirm/demote in 12–24 months: a sub-50 mdB non-volatile switch; independent 
 [517] A. Roy *et al.*, “Zero-change foundry compatible silicon photonics MEMS optical switch,” [arXiv:2608.03146](https://arxiv.org/abs/2608.03146), Aug. 2026. [P]
 [518] optics.org, “Lithium niobate in vogue as thin-film developers raise cash,” Sep. 24, 2024. [Online]. Available: https://optics.org/news/lithium-niobate-in-vogue-as-thin-film-developers-raise-cash [P]
 [519] PsiQuantum, “PsiQuantum Raises $1 Billion to Build Million-Qubit Scale, Fault-Tolerant Quantum Computers,” Sep. 10, 2025. [Online]. Available: https://www.psiquantum.com/news-import/psiquantum-1b-fundraise [C]
+[1022] S. Bartolucci *et al.*, “Comparison of schemes for highly loss tolerant photonic fusion based quantum computing,” [arXiv:2506.11975](https://arxiv.org/abs/2506.11975), Jun. 2025. [S]

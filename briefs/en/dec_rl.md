@@ -6,7 +6,7 @@ status: demonstrated
 since: 2026
 one_line: Detection events from the running code double as the reward signal for a reinforcement-learning agent that retunes control parameters during QEC, replacing scheduled recalibration.
 verdict: One team, one chip, one paper; it improves the point error at fixed distance and is not shown to change Λ, which is what the 10⁻⁶ milestone actually needs.
-updated: 2026-12-13
+updated: 2026-12-16
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -54,7 +54,7 @@ Requires no decoder inside its control loop — the reward is the detection-even
 
 **IP & standards.** No dated patent family for RL-steered QEC calibration as of 4 Sep 2026; Google publishes the method and withholds the decoder — that is the moat.
 
-**Roadmaps & track record.** Google's next milestone, a long-lived logical qubit at 10⁻⁶ (no date): 7.72×10⁻⁴ at d=7 is three orders short, needing d≈25 at Λ≈2 [D][1]; Google is absent from QBI Stage B [G]. Q-CTRL shipped Boulder Opal on three platforms by 2024-10 — delivered, at nothing like Google's scale.
+**Roadmaps & track record.** Google's next milestone, a long-lived logical qubit at 10⁻⁶ (no date): 7.72×10⁻⁴ at d=7 is three orders short; its paper reports no Λ for that run, and closing the gap takes d = 25 at the 2024 slope of 2.14 or d = 27 at Λ = 2.0 [D][1], [2]; Google is absent from QBI Stage B [G]. Q-CTRL shipped Boulder Opal on three platforms by 2024-10 — delivered, at nothing like Google's scale.
 
 **Strategic reading.** Software margin on hardware someone else owns. If it diffuses, control vendors and Q-CTRL capture it and calibration headcount falls; if AlphaQubit 2 stays in-house, Google's advantage is the decoder, not the RL. Substitution threat: hardware that drifts less — fluxonium, cold-stage SFQ control — shrinks the problem.
 

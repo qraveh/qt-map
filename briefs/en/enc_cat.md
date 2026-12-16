@@ -6,7 +6,7 @@ status: demonstrated
 since: 2020
 one_line: A two-photon-dissipation-stabilised coherent-state qubit whose bit-flips fall exponentially with photon number while phase-flips rise linearly with it.
 verdict: The bias is real but small where measured — bias > 25 under a CX at n̄ = 2; the resource estimates imply a cavity lifetime near 50 ms, twice the best ever built.
-updated: 2026-09-30
+updated: 2026-12-16
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -20,13 +20,13 @@ A qubit spanned by two coherent states of a cavity mode, held there by engineere
 ## Engineering state of the art
 | Date | Figure | Who | Tag |
 |---|---|---|---|
-| 2025-02 | Per CX at n̄ = 2: phase-flip 9.6(4)×10⁻², bit-flip 3.5(4)×10⁻³ → bias > 25, idle > 30; repetition code 1.75(2)% (d=3, n̄=1) → 1.65(3)% (d=5, n̄=1.5) per 2.8 µs cycle | AWS/Caltech | [D][80] |
+| 2025-02 | Per 3 µs cycle of two CX gates at n̄ = 2: phase-flip 9.6(4)×10⁻², bit-flip 3.5(4)×10⁻³ → bias > 25, idle > 30; repetition code 1.75(2)% (d=3, n̄=1) → 1.65(3)% (d=5, n̄=1.5) per 2.8 µs cycle | AWS/Caltech | [D][80] |
 | 2025-09 | 12-cat chip: mean bit-flip 44 min, peak 252 min, preliminary | Alice & Bob | [C][77] |
 | 2025-02 | Squeezed-cat variant: 22 s bit-flip | Alice & Bob | [D][78] |
 
 Phase-flip dominates: ~10⁻¹ per cycle where a code has run, against the ~10⁻³ assumed; bit-flip suppression stopped being the problem two years ago.
 
-The 9.6×10⁻² is the phase-flip error of the CX gate at n̄ = 2, not a per-QEC-cycle figure; the noise bias is > 25 under the CX and > 30 idle, and the "27–33" in circulation are phase-flip times in µs, not bias values [D][80]. The 44-minute mean bit-flip time of the 12-cat chip (September 2025) is preliminary and vendor-published, with no peer-reviewed follow-up, and the vendor's roadmap page gives a 252-minute peak for the same period. The 53 ms cavity-lifetime requirement is derived from Γ_Z ≈ n̄/T1 under the estimates' own assumptions; neither source states it. Nord Quantique's QBI Stage B award [65] funds its GKP route, which does not use this encoding.
+The 9.6×10⁻² is the phase-flip probability per 3 µs characterisation cycle of one ancilla–cat pair at n̄ = 2 — a cycle holding two CX gates that last 504 ns together — and neither an error per CX nor the error of the 2.8 µs error-correction cycle; the effective storage lifetime under the gates, 63(2) µs, stays close to the idle 68(2) µs; the noise bias is > 25 under the CX and > 30 idle, and the "27–33" in circulation are phase-flip times in µs, not bias values [D][80]. The 44-minute mean bit-flip time of the 12-cat chip (September 2025) is preliminary and vendor-published, with no peer-reviewed follow-up, and the vendor's roadmap page gives a 252-minute peak for the same period. The 53 ms cavity-lifetime requirement is derived from Γ_Z ≈ n̄/T1 under the estimates' own assumptions; neither source states it. Nord Quantique's QBI Stage B award [65] funds its GKP route, which does not use this encoding.
 
 ## Manufacturing, materials & supply chain
 It has no fabrication step of its own, adding a continuous parametric pump and buffer mode to the host cavity. That pump is the I/O cost: a drive line, a pump line and a readout chain per cat — through a shared ancilla transmon on Ocelot, through the buffer at Alice & Bob [C][G:ALICEBOB-BOSON4-DOCS-2026]. Ocelot spends five buffers and four ancilla transmons on five cats [D][80]. At 10³ cats the wall is pump-line count and pump heating in one dilution unit; 10⁴–10⁶ needs multiplexed cryogenic drive, undemonstrated here. Supply chain and export exposure are the host cavity's.

@@ -12288,6 +12288,10 @@
    {
     "work": "report:N24#0",
     "grade": "R"
+   },
+   {
+    "work": "report:I62#0",
+    "grade": "P"
    }
   ],
   "code_bosonic": [
@@ -12392,6 +12396,10 @@
    {
     "work": "arxiv:2505.05175",
     "grade": "S"
+   },
+   {
+    "work": "report:I61#0",
+    "grade": "P"
    }
   ],
   "code_detect": [
@@ -12665,6 +12673,10 @@
    },
    {
     "work": "arxiv:2610.41524",
+    "grade": "S"
+   },
+   {
+    "work": "report:P10#1",
     "grade": "S"
    }
   ],
@@ -13048,6 +13060,14 @@
    {
     "work": "arxiv:2612.07454",
     "grade": "S"
+   },
+   {
+    "work": "report:I62#0",
+    "grade": "P"
+   },
+   {
+    "work": "report:S49#0",
+    "grade": "P"
    }
   ],
   "code_surface": [
@@ -14764,6 +14784,10 @@
    {
     "work": "report:P13#0",
     "grade": "P"
+   },
+   {
+    "work": "report:P10#1",
+    "grade": "S"
    }
   ],
   "dec_auton": [
@@ -14826,6 +14850,10 @@
    {
     "work": "report:B15#0",
     "grade": "R"
+   },
+   {
+    "work": "report:B27#0",
+    "grade": "C"
    }
   ],
   "dec_corr": [
@@ -15006,6 +15034,10 @@
    {
     "work": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-second-quarter-fiscal-2027",
     "grade": "G"
+   },
+   {
+    "work": "report:I62#0",
+    "grade": "P"
    }
   ],
   "dec_mwpm": [
@@ -15992,6 +16024,10 @@
    {
     "work": "arxiv:2609.26889",
     "grade": "P"
+   },
+   {
+    "work": "report:P10#1",
+    "grade": "S"
    }
   ],
   "enc_zeeman": [
@@ -18912,6 +18948,10 @@
    {
     "work": "arxiv:2611.08444",
     "grade": "S"
+   },
+   {
+    "work": "report:P10#1",
+    "grade": "S"
    }
   ],
   "qd_spin": [
@@ -19834,6 +19874,10 @@
    {
     "work": "arxiv:2611.40634",
     "grade": "P"
+   },
+   {
+    "work": "report:P10#1",
+    "grade": "S"
    }
   ],
   "transmon": [

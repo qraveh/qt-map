@@ -1,0 +1,524 @@
+{
+ "id": "R3",
+ "date": "2026-12-15",
+ "reviewer": "a deep review of the live Atlas by ChatGPT (package AR-20261215-F1 of 15 Dec 2026, its final checkpoint, received by mail): a decision brief, 18 issue records (Q01–Q18), 28 machine findings (M1–M28), recommendations for the 126 technology briefs, an attribution triage of 124 machine–source pairs behind 384 verified cells, and derived tables — a research review of the data and texts, not a line-by-line check of the references",
+ "edition_reviewed": "the live Atlas at 19c3893 (edition 2026.09 and its updates, data through 14 Dec 2026)",
+ "verdict_quoted": "«All dispositions are proposals for the integrator.»",
+ "editor_verdict": "«Всё стоящее внеси в атлас» (15 Dec 2026): every finding checked against the data and, where it names a figure, against the primary source on 16 Dec 2026; what held up is applied in data/changes/2026-12-16.json; the open work packages and the proposed machines wait for the editor",
+ "findings": [
+  {
+   "id": "R3-Q01",
+   "claim": "§8 and the machine cards count a code that a builder designates for a machine as a code the machine has run: of 140 devices 55 are linked to a code, 50 carry a demonstration and five carry plans only.",
+   "verdict": "confirmed (reproduced from the code table: 140 devices, 55 with a code row, 50 with a row of use `demonstrated`, 44 of them with `checked` = yes)",
+   "class": "A",
+   "disposition": "fixed — machines.json carries `codes_run` beside `codes`; H4's result names 50 devices that have run a code and 5 built devices whose builder designates one that has not been run on them; the cohort series shows the share that has run a code; the machine card lists codes run and codes planned apart (English, Russian, Hebrew). The split by `checked` (44) is not printed. H4's test and rule are frozen with the edition and its verdict does not change.",
+   "fix_commit": "r3-2026-12-15 (16 Dec 2026)",
+   "pages": [
+    "§0 takeaway (iii)",
+    "§8.4 H4",
+    "§8.5 F3 (basis)",
+    "machine cards",
+    "data/register/machine-codes.md"
+   ]
+  },
+  {
+   "id": "R3-Q02",
+   "claim": "A verified station cell shows that its source supports the technology, not that the source names the machine: 124 machine–source pairs behind 384 verified cells have no verified attribution in the references table, 29 of them (104 cells) with an adverse verdict; support and attribution should be shown apart, and no grade should change without a decision and a locator.",
+   "verdict": "confirmed in principle (the Atlas's own definition of a verified cell is «seen to show that technology in that machine») and in count (reproduced from the register at 19c3893: 262 pairs behind 926 verified cells; 124 pairs and 384 cells without a verified attribution — adverse 29/104, undecided 10/43, organisation only 35/131, unreachable 2/9, no row for the source 48/97)",
+   "class": "B",
+   "disposition": "partly fixed; the package stays open. Decided in this pass, each with its locator: Ocelot's Nature article and its preprint (✗ → ✅: neither uses the product name, and Amazon's announcement of 27 Feb 2025 links its results «on Ocelot» to the article; the machine's page had listed no verified reference); Willow's below-threshold paper (? → ✅ on Google's own citation of it as the Willow processor's reference); the AlphaQubit 2 and cultivation papers (✅ at the full text); the Snake-optimiser paper (its benchmark is Sycamore-72's: the row is removed and the cell re-sourced); IQM Emerald (carrier, gate and connectivity cells re-sourced to the Braket launch post; control, readout and the alternate GPU-decoder cell no longer marked verified, and Halocene's GPU-decoder cell likewise); Nord Quantique's Tesseract (re-sourced to the company's technical paper; nearest-neighbour coupling and the alternate fabrication cell no longer marked verified); Helios (three cells verified at the two 2026 preprints, which join its references). Verified cells 926 → 924 of 2,112. After this pass 112 pairs and 347 cells remain without a verified attribution (adverse 24/90, undecided 8/33, organisation only 31/119, unreachable 2/9, no row for the source 47/96 — five of those pairs are the same paper under another address). Not decided here, among others: Helios's beam-steering cell against the system paper, and the Sycamore-54 and Zuchongzhi 2.1 pairs. Showing support and attribution apart on the page is with Q11.",
+   "fix_commit": "r3-2026-12-15 (16 Dec 2026)",
+   "pages": [
+    "machine record pages (references, station cells)",
+    "§8.2 (verified cells)",
+    "data/register/machine-refs-verified.csv"
+   ]
+  },
+  {
+   "id": "R3-Q03",
+   "claim": "The Atlas's Helios comparison predates the machine's 2026 results: the colour-code distance series (three failures in 29,000 twenty-round shots at d = 7), the encoded Clifford benchmarks at d = 3 and 5, and the run on Bring's [[30,8,3]] code with GPU feedback each need their own record, with uncertainty and preprint status; the published edition stays frozen.",
+   "verdict": "confirmed (every figure re-read on 16 Dec 2026 at arXiv:2610.24077, arXiv:2612.02257, the system paper and its journal version)",
+   "class": "A",
+   "disposition": "fixed — the machine row, three code rows and four station cells; decoder_mode becomes feed-forward, so Helios is the sixth machine whose decoding acts in the loop (H4's count 5 → 6, ten are needed for «supported», the verdict stays «partly supported»; F3's «now» follows, its ranges do not move); a new alternate station on code_qldpc for Bring's code (2,111 → 2,112 cells); state preparation and measurement takes the journal's 3.3(5)e-4, closing the doubt left by R2-A.6; the report's headline sentence on a scaling memory, the ion narrative, the briefs code_color, code_qldpc, code_aft and dec_gpu and the map entries of ion, ro_fluor, g_ms and ct_ionlaser follow in three languages; the preprints are works 1076 [I61] and 1077 [I62]. No reaction-time record is filed: the preprint reports the processing time per decoder call, not the interval from a measurement to the operation it conditions. The code_color brief's verdict line is left as the editor wrote it although the distance series bears on it. Edition 2026.09 is untouched.",
+   "fix_commit": "r3-2026-12-15 (16 Dec 2026)",
+   "pages": [
+    "§0",
+    "§2",
+    "§8.4 H4",
+    "§8.5 F3",
+    "record: quantinuum-helios",
+    "briefs code_color, code_qldpc, code_aft, dec_gpu",
+    "cards ion, ro_fluor, g_ms, ct_ionlaser",
+    "narrative ion_qccd"
+   ]
+  },
+  {
+   "id": "R3-Q04",
+   "claim": "Ocelot's 9.6% phase-flip figure is a probability per 3 µs characterisation cycle that holds two CX gates; the Atlas showed it as an error per gate and elsewhere as an error per error-correction cycle, and it must not be halved into a per-gate number.",
+   "verdict": "confirmed at the paper (arXiv:2409.13025: one ancilla–cat pair at a mean photon number of 2, bit-flip 3.5(4)e-3 and phase-flip 9.6(4)e-2 per cycle; the two CX gates take 504 ns of the 3 µs)",
+   "class": "A",
+   "disposition": "fixed — one denominator everywhere: the register row (gate_mechanism, t_2q), the gate cell's summary, the map attribute of enc_cat, the briefs enc_cat, g_catcnot and code_bosonic, §2 of the report and the cat narrative, in three languages; the parallel two-qubit error record is removed; no per-CX number is derived.",
+   "fix_commit": "r3-2026-12-15 (16 Dec 2026)",
+   "pages": [
+    "§2",
+    "record: aws-ocelot",
+    "briefs enc_cat, g_catcnot, code_bosonic",
+    "narrative cat"
+   ]
+  },
+  {
+   "id": "R3-Q05",
+   "claim": "The reaction-time comparison lends one device's loop to others: nine architecture loops are inherited through a shared control technology; IQM Emerald carries figures of a two-qubit test chip and of an announced 20-qubit demonstrator; Aurora's clock period stands in for its signal chain; four loops sit below their own floors. Measured, modelled and partial-stage times need distinct labels.",
+   "verdict": "confirmed (reproduced in the generator: every reaction-time record was read as a closed loop and passed to each architecture that shares the technology; the Emerald figures traced to arXiv:2508.16437 and to a press report of a project on a 20-qubit processor)",
+   "class": "A",
+   "disposition": "fixed — a reaction-time record carries its span (loop, feed-forward or decode) and an architecture shows a loop only from a loop record measured on it: two of the 17 architectures show one (superconducting 9.6 µs, continuous-variable photonic 976 ns) where nine did; Emerald loses four records, three of its cells are re-sourced and three are no longer marked verified (Halocene's GPU-decoder cell likewise); Aurora's records give the 976 ns signal chain and its 64 ns decoder; §7.10's counts move (machines that publish one of the seven numbers 35 → 34, with a clock term 9 → 8); the announced demonstrator leaves the list of working decoders (briefs dec_gpu and dec_nn, a dated fact, §6); the one loop that stays shorter than its floor (Aurora, 976 ns against 2 µs) is explained in §7.4.",
+   "fix_commit": "r3-2026-12-15 (16 Dec 2026)",
+   "pages": [
+    "§6",
+    "§7.10",
+    "architecture cards (reaction time)",
+    "records: iqm-emerald-54, iqm-halocene-150, xanadu-aurora",
+    "briefs dec_gpu, dec_nn",
+    "card ct_ionlaser"
+   ]
+  },
+  {
+   "id": "R3-Q06",
+   "claim": "Two photonic fusion papers of the same first author are cited as one work, so a threshold is attached to the other paper's resource state; both must appear separately in each language with every work number kept.",
+   "verdict": "confirmed at both papers (works 179 and 1022)",
+   "class": "B",
+   "disposition": "fixed — each threshold stands with its paper and its resource state in the map attribute and the brief of code_fusion, in the five other briefs that quote the thresholds (cx_switch, enc_timebin, photon, ro_spd, src_resource), in the report and in the fusion narrative, in three languages; no work number changes. The test of the alias rule that merged them is left with Q14.",
+   "fix_commit": "r3-2026-12-15 (16 Dec 2026)",
+   "pages": [
+    "§2",
+    "briefs code_fusion, cx_switch, enc_timebin, photon, ro_spd, src_resource",
+    "narrative ph_fusion",
+    "§9 references"
+   ]
+  },
+  {
+   "id": "R3-Q07",
+   "claim": "For autonomous correction (dec_auton), active recovery, autonomous correction, stabilisation and readout should be told apart, with a test fixture; Nord Quantique's single-mode evidence must not stand for the two-mode Tesseract device.",
+   "verdict": "partly confirmed. Confirmed: every cell of the Tesseract row cited the single-mode paper (arXiv:2607.06718), which does not describe that device, and three phrases of the row had no source. Rejected: splitting or renaming the technology (the editor's decision of 14 Dec 2026 on dec_auton stands) and adding the reviewer's fixture (the Atlas has no executable model of a recovery path for it to test).",
+   "class": "B",
+   "disposition": "fixed for the confirmed part — the Tesseract row and its cells are re-sourced to the company's technical paper of 27 May 2025 (work 1078, [B27]); nearest-neighbour coupling and the alternate fabrication cell become inferences; the single-mode row says what its 8.1(2)e-3 per round includes (the post-selected preparation); the dec_auton brief follows in three languages.",
+   "fix_commit": "r3-2026-12-15 (16 Dec 2026)",
+   "pages": [
+    "records: nordquantique-tesseract, nordquantique-gkp",
+    "brief dec_auton"
+   ]
+  },
+  {
+   "id": "R3-Q08",
+   "claim": "Technology-level conflicts need resolving before any benchmark refresh: Willow's 2024 suppression factor is joined to the 2026 run's error, a decoder's latency is read as a closed loop, results of different processors are merged; each of the 126 technology nodes needs a decision.",
+   "verdict": "confirmed for the Willow conflicts (the four papers re-read on 16 Dec 2026); the per-node recommendations are filed as R3-T",
+   "class": "A",
+   "disposition": "fixed — two Willow records in place of one mixed line (the 2024 distance series with Λ = 2.14(2) and 0.143% per cycle at d = 7; the 2026 run at 7.72(9)e-4 per cycle, for which no Λ is reported); the real-time decoder as throughput at d = 5 with nothing fed back into the circuit; AlphaQubit 2 as an offline decoder; the Snake optimiser's benchmark moved to Sycamore-72; the cultivation records renamed for what they measure; briefs code_surface, dec_mwpm, dec_nn, dec_rl and enc_bare in three languages. Found beyond the review and fixed: the §6 sentence on the d = 3 and d = 5 values, Kunlun's «the only on-hardware bivariate-bicycle result», and the Sycamore sibling's qubit count.",
+   "fix_commit": "r3-2026-12-15 (16 Dec 2026)",
+   "pages": [
+    "§2",
+    "§6",
+    "records: google-willow, google-sycamore-72, tsinghua-kunlun-32",
+    "briefs code_surface, dec_mwpm, dec_nn, dec_rl, enc_bare",
+    "narrative sc"
+   ]
+  },
+  {
+   "id": "R3-Q09",
+   "claim": "37 register rows carry first-order actions (a backend, date, source or operating point to separate), both Nighthawk rows among them; 68 second-order and 89 third-order rows follow. Each first-order row needs a decision backed by a source.",
+   "verdict": "accepted as a work list; the five first-order rows checked at their sources in this pass (aws-ocelot, google-willow, iqm-emerald-54, quantinuum-helios, xanadu-aurora) were all confirmed",
+   "class": "B",
+   "disposition": "partly fixed (5 of 37, under Q03, Q04, Q05 and Q08) — open: the 32 other first-order rows, the two Nighthawk rows first; the second- and third-order rows are not adjudicated.",
+   "fix_commit": "r3-2026-12-15 (16 Dec 2026)",
+   "pages": [
+    "machine record pages"
+   ]
+  },
+  {
+   "id": "R3-Q10",
+   "claim": "The architecture dependency table has two cat-path memberships that fail their own requirement, and the edges check warns about the reset technology on the cat path; of the 17 routes ten have numeric schedules in the reviewer's model and seven lack inputs.",
+   "verdict": "confirmed for the two memberships (ro_reset on the cat path and, through its hard requirement of ro_reset, dec_auton; the Atlas's own edges check printed the ro_reset warning). The schedules are the reviewer's own model: not re-derived, and they call for no change.",
+   "class": "C",
+   "disposition": "fixed — ro_reset requires one of two carriers, transmon or cavity: on the cat architecture the reset acts on the auxiliary transmon of the cavity module, and the ro_reset brief says so in three languages. A modelling decision of the integrator, revertible, reported to the editor.",
+   "fix_commit": "r3-2026-12-15 (16 Dec 2026)",
+   "pages": [
+    "map (edges of ro_reset)",
+    "brief ro_reset"
+   ]
+  },
+  {
+   "id": "R3-Q11",
+   "claim": "The compact evidence badge on a card counts concrete stations only (808 of 1,557 checked in the reviewer's count) while the full table counts every layer assignment (926 of 2,111); 187 cards hide an assignment and 78 hide a check. Each badge should state its denominator, in every language, with regression fixtures for an empty slot, an undisclosed one and a gap.",
+   "verdict": "not adjudicated (the full-table count is reproduced; the compact counts are the reviewer's)",
+   "class": "C",
+   "disposition": "open — a presentation change in the card generator, for the editor: label the badge's set, or count every assignment.",
+   "fix_commit": null,
+   "pages": [
+    "machine cards",
+    "record pages"
+   ]
+  },
+  {
+   "id": "R3-Q12",
+   "claim": "Width and error should be aligned before a frontier is computed: of 40 frontier inputs three use the accessible width; H2's outcome changes with what is included; 40 of 128 H6 comparisons lack inputs.",
+   "verdict": "not adjudicated (the counts are the reviewer's; the wording and rule of each hypothesis are frozen with the edition)",
+   "class": "A",
+   "disposition": "open — the editor's call for the next edition: a width source and a gate protocol per frontier point, a sensitivity line for H2, the non-evaluable H6 pairs printed.",
+   "fix_commit": null,
+   "pages": [
+    "§8.3",
+    "§8.4 H2, H6",
+    "§8.5"
+   ]
+  },
+  {
+   "id": "R3-Q13",
+   "claim": "56 score cells compare platforms on evidence of different kinds; the current fit, a conditional forecast and feasibility should be separate fields, each cell with an acceptance condition.",
+   "verdict": "not adjudicated — the scores are the editor's judgement",
+   "class": "A",
+   "disposition": "open — the editor's tier.",
+   "fix_commit": null,
+   "pages": [
+    "§3",
+    "§4"
+   ]
+  },
+  {
+   "id": "R3-Q14",
+   "claim": "Bibliography: journal fields for four Physical Review works, author lists for six works and two journal aliases are proposed; the alias rule that merged the two fusion works needs collision tests; the bundled physics edits should be reviewed apart from the metadata.",
+   "verdict": "not checked — the publisher's pages refuse the cloud session and the citation service returned a subscription error on 16 Dec 2026",
+   "class": "C",
+   "disposition": "open — a doubt item of the change ledger names the proposed values (works 1031, 1032, 1052 and 1056; the author lists of 378, 389, 639, 712, 757 and 1060; aliases for 304 and 396) for the local side to verify.",
+   "fix_commit": null,
+   "pages": [
+    "§9 references"
+   ]
+  },
+  {
+   "id": "R3-Q15",
+   "claim": "Five reader tasks (navigation, glossary, links between languages, keyboard use, right-to-left layout) should be run in a real browser at phone and desktop widths in each language, with failures recorded.",
+   "verdict": "not run in this pass",
+   "class": "C",
+   "disposition": "open — the standing browser suites were run for this change; the five reader tasks are a separate reader test.",
+   "fix_commit": null,
+   "pages": [
+    "site"
+   ]
+  },
+  {
+   "id": "R3-Q16",
+   "claim": "113 HTML paths and 288 thumbnails could not be retrieved by the reviewer's tools; no HTTP failure was established.",
+   "verdict": "no defect established (the reviewer's own conclusion: limits of retrieval, not failures)",
+   "class": "C",
+   "disposition": "no change — the links check passes on the built site; the deployed site is the local side's to probe.",
+   "fix_commit": null,
+   "pages": [
+    "site"
+   ]
+  },
+  {
+   "id": "R3-Q17",
+   "claim": "Organisation roll-ups: Nord Quantique's card lacks autonomous correction although two of its machines carry it; 68 second-order and 89 third-order register rows remain to be reconciled in subgroups.",
+   "verdict": "confirmed for the roll-up (reproduced with the importer's rule: one stale station entry among 91 organisations)",
+   "class": "C",
+   "disposition": "fixed for the station entry — inserted by the importer's rule, as the snapshot was extended on 14 Dec 2026; the next orgs.py --import, on the side that holds the organisation register, recomputes the field from the machines and yields the same entry. The lists of briefs that name an organisation lag for 22 organisations (18 before this change) and are left to that import.",
+   "fix_commit": "r3-2026-12-15 (16 Dec 2026)",
+   "pages": [
+    "organisation card: Nord Quantique"
+   ]
+  },
+  {
+   "id": "R3-Q18",
+   "claim": "The publication checks should run on the next candidate and the release notes be verified against dated inputs; a trial propagation gave 168 advisories and no flag; equal local pages do not verify the deployed or the archived bytes.",
+   "verdict": "process advice, accepted",
+   "class": "C",
+   "disposition": "no change to the content — the standing checks for this change class were run and are listed in build/audit/vv/results_20261216/README.md; deployment and the archive follow on the editor's word.",
+   "fix_commit": null,
+   "pages": []
+  },
+  {
+   "id": "R3-T",
+   "claim": "Recommendations for each of the 126 technology briefs (the review's technology cards).",
+   "verdict": "applied where a recommendation is tied to a confirmed finding; the others are not adjudicated one by one",
+   "class": "B",
+   "disposition": "partly applied (21 briefs changed in three languages under Q03–Q08, Q10 and M12) — open: the remaining recommendations, for the weekly brief pass.",
+   "fix_commit": "r3-2026-12-15 (16 Dec 2026)",
+   "pages": [
+    "technology briefs"
+   ]
+  },
+  {
+   "id": "R3-M1",
+   "claim": "VTT's 150-qubit machine at Espoo (VTT with IQM), announced complete on 3 Dec 2026, with a second of the same size scheduled for 2027; keep VTT Q50 distinct. Source: https://www.vttresearch.com/en/news-and-ideas/vtt-and-iqms-quantum-journey-shows-europe-how-world-class-research-can-drive-growth",
+   "verdict": "confirmed at VTT's release (it also calls the machine «due to be completed for VTT in December»)",
+   "class": "coverage",
+   "disposition": "partly applied — the roadmap cell of vtt-q50 quotes the release: two machines of 150 qubits, not one 300-qubit processor. Recommended: a row of its own once commissioning is reported; a new machine is the editor's tier and is added only on his word.",
+   "fix_commit": "r3-2026-12-15 (16 Dec 2026)",
+   "pages": [
+    "record: vtt-q50"
+   ]
+  },
+  {
+   "id": "R3-M2",
+   "claim": "Oak Ridge National Laboratory's Pathfinder, an on-site 20-qubit IQM Radiance reported operational on 16 Jun 2026. Source: https://www.ornl.gov/news/ornl-deploys-new-iqm-quantum-computer/",
+   "verdict": "confirmed at ORNL's release",
+   "class": "coverage",
+   "disposition": "not added — recommended for a row (an on-site installation of the kind the register already holds, e.g. PIAST-Q and VLQ); a new machine is the editor's tier and is added only on his word.",
+   "fix_commit": null,
+   "pages": []
+  },
+  {
+   "id": "R3-M3",
+   "claim": "A five-fluxonium unit cell of the Walther-Meissner-Institut and TU Munich with a five-qubit GHZ state at 90.0(2)% (arXiv:2608.25503, 26 Aug 2026), distinct from the IQSC 22-qubit system.",
+   "verdict": "source not re-read in this pass (the paper is already work 910 in the g_rip brief)",
+   "class": "coverage",
+   "disposition": "not added — a laboratory chip without a name; recommended to stay a cited work unless the editor wants laboratory processors by institution.",
+   "fix_commit": null,
+   "pages": []
+  },
+  {
+   "id": "R3-M4",
+   "claim": "Quandela's Ascella, a named cloud processor (6 photons, 12 modes; arXiv:2306.00874; https://www.quandela.com/products-and-services/cloud/), which the register mentions only under Belenos and Lucy while ten of their cells cite its paper.",
+   "verdict": "source not re-read in this pass; confirmed in the register: ten verified cells of quandela-belenos cite the Ascella paper, whose own row in the references table calls it the predecessor's and is marked adverse",
+   "class": "coverage",
+   "disposition": "not added — recommended for a row: it would give those ten cells their true host (see Q02); a new machine is the editor's tier and is added only on his word.",
+   "fix_commit": null,
+   "pages": []
+  },
+  {
+   "id": "R3-M5",
+   "claim": "IonQ Harmony, the 11-qubit first generation (2020, retired 2024), as a historical row separate from Aria. Source: https://www.ionq.com/quantum-systems/harmony",
+   "verdict": "source not re-read in this pass",
+   "class": "coverage",
+   "disposition": "not added — a retired system: a row would enter the cohort counts of §8.4; the editor's call.",
+   "fix_commit": null,
+   "pages": []
+  },
+  {
+   "id": "R3-M6",
+   "claim": "VTT's five-qubit Helmi (2021), with the end-of-life notice of 8 May 2026, as a historical row. Source: https://fiqci.fi/publications/2026-05-08-Helmi-End-of-Life",
+   "verdict": "partly confirmed at the notice (8 May 2026: Helmi, the first Finnish quantum computer, at its end of life; the page gives no qubit count and no date on which access ends)",
+   "class": "coverage",
+   "disposition": "not added — a retired system; the editor's call (see M5).",
+   "fix_commit": null,
+   "pages": []
+  },
+  {
+   "id": "R3-M7",
+   "claim": "EeroQ's Maple Lake tape-out, announced 8 Dec 2026: a chip designed for more than 16,000 electrons, fabrication planned at Sandia; design capacity, not a working device. Sources: https://www.prnewswire.com/news-releases/eeroq-announces-2026-tapeout-of-largest-quantum-computing-architecture-302960880.html , https://www.eeroq.com/roadmap",
+   "verdict": "source not re-read in this pass",
+   "class": "coverage",
+   "disposition": "not added — no working device is claimed; recommended as a dated statement on the electrons-on-helium brief at the weekly pass.",
+   "fix_commit": null,
+   "pages": []
+  },
+  {
+   "id": "R3-M8",
+   "claim": "A 66-transmon design of the Shenzhen IQA and SUSTech team used in two studies (17 qubits at distance 3, arXiv:2605.04892; 21 qubits at distance 2, arXiv:2503.03867); the die's identity is unknown and it is not Zuchongzhi.",
+   "verdict": "source not re-read in this pass (one of the papers is already work 729)",
+   "class": "coverage",
+   "disposition": "not added — two experiments on an unnamed laboratory design; the editor's call.",
+   "fix_commit": null,
+   "pages": []
+  },
+  {
+   "id": "R3-M9",
+   "claim": "AaltoQ20, a 20-qubit IQM machine operational at Aalto University since 11 Mar 2026 (CSC backend). Sources: https://www.aalto.fi/en/news/aalto-university-unveils-aaltoq20-a-state-of-the-art-quantum-computer-for-educating-quantum-talent , https://docs.csc.fi/quantum-computing/devices/q20/",
+   "verdict": "confirmed at Aalto's release of 11 Mar 2026 (a 20-qubit machine open for research and teaching, reached through FiQCI and the LUMI supercomputer; the project was led by Aalto's own team, with IQM and Bluefors supplying components)",
+   "class": "coverage",
+   "disposition": "not added — recommended for a row (an on-site installation); a new machine is the editor's tier and is added only on his word.",
+   "fix_commit": null,
+   "pages": []
+  },
+  {
+   "id": "R3-M10",
+   "claim": "VTT's 20-qubit stage of October 2023, upgraded to the 50-qubit machine of March 2025: a predecessor of vtt-q50, not a second machine. Sources: https://www.vttresearch.com/en/news-and-ideas/finland-launches-20-qubit-quantum-computer-development-towards-more-powerful-quantum , https://www.vttresearch.com/en/news-and-ideas/vtt-and-iqm-launch-first-50-qubit-quantum-computer-developed-europe",
+   "verdict": "confirmed at VTT's release of 4 Mar 2025 (the 20-qubit computer completed in 2023 was upgraded to 50 qubits in the project's third phase)",
+   "class": "coverage",
+   "disposition": "not applied — recommended as a sentence in the status of vtt-q50, no new row.",
+   "fix_commit": null,
+   "pages": []
+  },
+  {
+   "id": "R3-M11",
+   "claim": "Yale's two-module teleported CNOT between cavity-encoded qubits (Nature 561, 2018; doi 10.1038/s41586-018-0470-y) as a research record.",
+   "verdict": "source not re-read in this pass",
+   "class": "coverage",
+   "disposition": "not added — a 2018 laboratory experiment; recommended to stay outside the machine register (a cited work where a brief needs it).",
+   "fix_commit": null,
+   "pages": []
+  },
+  {
+   "id": "R3-M12",
+   "claim": "A two-spin NV register at QuTech and TU Delft driven by a cryo-CMOS controller at 6 K, two-qubit fidelity 95(2)%, with the controller's power stated (arXiv:2610.26413, 19 Oct 2026).",
+   "verdict": "confirmed at the preprint",
+   "class": "coverage",
+   "disposition": "applied as text — the cryo-CMOS brief's power paragraph (the work was already cited as [968]; «the only» measured power was false), three languages; no machine row.",
+   "fix_commit": "r3-2026-12-15 (16 Dec 2026)",
+   "pages": [
+    "brief ct_cryocmos"
+   ]
+  },
+  {
+   "id": "R3-M13",
+   "claim": "A pair of electron-on-solid-neon charge qubits with two-qubit gates (arXiv:2503.23738), already cited in the e_neon brief as work 1071, proposed as a research record.",
+   "verdict": "source not re-read in this pass",
+   "class": "coverage",
+   "disposition": "not added — already a cited work; no row recommended.",
+   "fix_commit": null,
+   "pages": []
+  },
+  {
+   "id": "R3-M14",
+   "claim": "Two calcium ions each hosting a spin-cat encoded qubit (arXiv:2611.40935, 30 Nov 2026), already cited in the enc_spincat brief as work 1065.",
+   "verdict": "source not re-read in this pass",
+   "class": "coverage",
+   "disposition": "not added — already a cited work; no row recommended.",
+   "fix_commit": null,
+   "pages": []
+  },
+  {
+   "id": "R3-M15",
+   "claim": "Starmon-5, QuTech's five-transmon cloud backend of Quantum Inspire (2020; fact sheet revised 2024), as a historical row. Source: https://qutech.nl/wp-content/uploads/2024/03/Starmon5_FactSheet_240316.pdf",
+   "verdict": "source not re-read in this pass",
+   "class": "coverage",
+   "disposition": "not added — a historical cloud backend; the editor's call (see M5).",
+   "fix_commit": null,
+   "pages": []
+  },
+  {
+   "id": "R3-M16",
+   "claim": "Spin-2 and Spin-2+, QuTech's two-spin silicon backends of Quantum Inspire, as a historical family with its revisions. Source: https://www.quantum-inspire.com/backends/spin-2-plus/",
+   "verdict": "source not re-read in this pass",
+   "class": "coverage",
+   "disposition": "not added — the editor's call (see M5).",
+   "fix_commit": null,
+   "pages": []
+  },
+  {
+   "id": "R3-M17",
+   "claim": "OTTER, a 20-ion AQT machine put into operation at the University of Innsbruck on 30 Nov 2026, separate from the university's research devices and from AQT's other models. Sources: https://www.aqt.eu/austrias-universities-get-access-to-a-trapped-ion-quantum-computer/ , https://www.aqt.eu/aqt-brings-quantum-computing-to-university-of-innsbruck/",
+   "verdict": "confirmed at AQT's two releases of 30 Nov 2026 (OTTER operates with 20 qubits; put into operation at the University of Innsbruck on 30 Nov 2026; funded by the Austrian agency FFG; open to researchers and students of all Austrian universities)",
+   "class": "coverage",
+   "disposition": "not added — recommended for a row (an on-site installation); a new machine is the editor's tier and is added only on his word.",
+   "fix_commit": null,
+   "pages": []
+  },
+  {
+   "id": "R3-M18",
+   "claim": "Xanadu's X8, an eight-mode photonic chip offered by request, with its historical experiments; not Borealis or Aurora. Source: https://www.xanadu.ai/products/x-series",
+   "verdict": "source not re-read in this pass",
+   "class": "coverage",
+   "disposition": "not added — the editor's call (see M5).",
+   "fix_commit": null,
+   "pages": []
+  },
+  {
+   "id": "R3-M19",
+   "claim": "Los Alamos National Laboratory's D-Wave 2X (2015) and its upgrade to a 2000Q (reported 5 Mar 2019), as linked historical generations. Source: https://www.dwavequantum.com/company/newsroom/press-release/los-alamos-national-laboratory-upgrades-to-d-wave-2000q-quantum-computer/",
+   "verdict": "source not re-read in this pass",
+   "class": "coverage",
+   "disposition": "not added — the editor's call (see M5).",
+   "fix_commit": null,
+   "pages": []
+  },
+  {
+   "id": "R3-M20",
+   "claim": "Pasqal's Ruby (TGCC, France) and Jade (Jülich, Germany), inaugurated 13 Nov 2025: split the site events inside the existing product row and resolve the differing atom counts.",
+   "verdict": "already covered — both sites are named under pasqal-orion",
+   "class": "coverage",
+   "disposition": "no change — the split into site events is not applied.",
+   "fix_commit": null,
+   "pages": []
+  },
+  {
+   "id": "R3-M21",
+   "claim": "Quantum Brilliance's QDK 1.0 at the Pawsey centre (commissioned 31 May 2022), to be kept apart from the later QDK 2.0 at ORNL.",
+   "verdict": "already covered — named under quantum-brilliance-quoll",
+   "class": "coverage",
+   "disposition": "no change.",
+   "fix_commit": null,
+   "pages": []
+  },
+  {
+   "id": "R3-M22",
+   "claim": "Microsoft's Majorana 2: the named successor is already in the register; keep its contested status.",
+   "verdict": "already covered — microsoft-majorana-2 exists",
+   "class": "coverage",
+   "disposition": "no change.",
+   "fix_commit": null,
+   "pages": []
+  },
+  {
+   "id": "R3-M23",
+   "claim": "A two-ion gate with a magnetic-field gradient at Sussex and Universal Quantum (arXiv:2611.31534, 23 Nov 2026): a pair-level result that must not change the iQPU row's performance.",
+   "verdict": "source not re-read in this pass",
+   "class": "coverage",
+   "disposition": "not added — a pair-level laboratory result; no row recommended.",
+   "fix_commit": null,
+   "pages": []
+  },
+  {
+   "id": "R3-M24",
+   "claim": "Two NV-centre nodes linked by 2 m of fibre at TU Delft and QuTech (arXiv:2601.04848, 8 Jan 2026): a laboratory network, not the device of M12.",
+   "verdict": "source not re-read in this pass",
+   "class": "coverage",
+   "disposition": "not added — a laboratory network; no row recommended.",
+   "fix_commit": null,
+   "pages": []
+  },
+  {
+   "id": "R3-M25",
+   "claim": "叡-Ⅱ, the 144-qubit superconducting machine of RIKEN and Osaka University, in cloud service for joint researchers since 26 Mar 2026 beside the 64-qubit 叡. Source: https://www.riken.jp/pr/news/2026/20260326_1/",
+   "verdict": "confirmed at RIKEN's release",
+   "class": "coverage",
+   "disposition": "not added — recommended for a row (a new machine of an organisation the register follows); a new machine is the editor's tier and is added only on his word.",
+   "fix_commit": null,
+   "pages": []
+  },
+  {
+   "id": "R3-M26",
+   "claim": "An IQM Spark (five qubits) installed at Chungbuk National University, Korea (release of 13 May 2025), distinct from the Spark announced for Brazil. Source: https://iqm.tech/press-releases/iqms-first-quantum-computer-in-asia-pacific-goes-online-set-to-open-office-in-seoul/",
+   "verdict": "confirmed at IQM's release of 13 May 2025 (an IQM Spark, a five-qubit on-premises machine, installed at Chungbuk National University; the headline says it goes online)",
+   "class": "coverage",
+   "disposition": "not added — recommended for a row if the register is to hold every Spark installation (it holds the announced one at Eldorado); a new machine is the editor's tier and is added only on his word.",
+   "fix_commit": null,
+   "pages": []
+  },
+  {
+   "id": "R3-M27",
+   "claim": "QAI's order of a 54-qubit IQM Radiance for a private data centre in Seoul (25 Nov 2026): an order only, not to be joined to Emerald by its width. Source: https://iqm.tech/press-releases/iqm-quantum-computers-partners-with-qai-a-south-korean-quantum-ai-company-to-deploy-a-quantum-computer-in-their-private-ai-data-center-in-korea/",
+   "verdict": "source not re-read in this pass",
+   "class": "coverage",
+   "disposition": "not added — an order; no row recommended before delivery.",
+   "fix_commit": null,
+   "pages": []
+  },
+  {
+   "id": "R3-M28",
+   "claim": "A 36-transmon processor of Zhejiang University and Tsinghua University with logical gates inside a bivariate bicycle block (arXiv:2612.22522, 14 Dec 2026); not Kunlun.",
+   "verdict": "confirmed at the preprint (one of the review's figures corrected at the source: the retained fraction is 0.38% in the Z basis and 0.32% in the X basis)",
+   "class": "coverage",
+   "disposition": "applied as a dated statement on code_qldpc, source [S49] (work 1079), the brief, §2 and §5 of the report, the superconducting narrative and the Kunlun row, in three languages; the processor itself is not added — recommended for a row, since it holds the first logical gates inside such a block; a new machine is the editor's tier and is added only on his word.",
+   "fix_commit": "r3-2026-12-15 (16 Dec 2026)",
+   "pages": [
+    "§2",
+    "§5",
+    "brief code_qldpc",
+    "narrative sc",
+    "record: tsinghua-kunlun-32"
+   ]
+  }
+ ],
+ "what_checks_out": [
+  "the count behind Q01, reproduced exactly from the code table (140 devices, 55 linked to a code, 50 with a demonstration, 44 of them checked)",
+  "the count behind Q02, reproduced exactly from the register (124 machine–source pairs and 384 verified cells without a verified attribution, 29 pairs and 104 cells with an adverse verdict)",
+  "Ocelot's denominator: a 3 µs characterisation cycle of two CX gates",
+  "the two fusion works and which threshold belongs to which resource state",
+  "the Helios figures of 2026 (the colour-code distance series and the run on Bring's code), each as printed in its preprint",
+  "the inherited reaction loops, and that the IQM figures belong to a test chip and to an announced demonstrator",
+  "the cat-path dependency on the reset technology, which the Atlas's own edges check had been printing as a warning",
+  "the Nord Quantique roll-up: one stale station entry among 91 organisations"
+ ],
+ "integrator_note": "Class `coverage` marks a machine the review proposes for the register: not an error of the Atlas, and the editor's to decide. The package's derived tables (route schedules, score cells, design studies, sensitivity runs) are the reviewer's own models and were not re-derived; findings that rest on them alone (Q11–Q13) are filed as open with that note. Where a verdict says «source not re-read», the reviewer's source is named as given and was not opened in this pass. The package is private and stays out of the repository: each claim above is the integrator's short wording of the finding."
+}

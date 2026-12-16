@@ -6,7 +6,7 @@ status: demonstrated
 since: 2015
 one_line: Graph-matching decoder turning the syndrome history — detection events across rounds — into the likeliest error chain; the accuracy reference and the shipped real-time decoder for surface codes.
 verdict: Matching stays the surface-code default through 2026 — Google's own below-threshold run decodes with Sparse Blossom. Demote if a live-hardware, same-syndrome test shows a non-matching decoder beating it on accuracy and latency together by end-2027.
-updated: 2026-12-13
+updated: 2026-12-16
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -17,13 +17,13 @@ a = 0.5 — classical post-processing, no carrier; b, c, d, e do not apply [grap
 f = Pauli chain on a matching graph; g = none — software, no fabrication [graph].
 
 ## Physics & limits
-Throughput must exceed syndrome production or the backlog diverges and the machine stalls: Sparse Blossom clears ~10⁶ errors per core-second, under 1 µs per round at d=17 [D][726], inside Willow's 1.1 µs cycle [D][1]. Latency binds only where a logical measurement gates the next operation: 63 µs at d=5 is ~57 cycles of dead time [D][1]. The accuracy floor is structural: matching finds the most probable single chain only when every error flips at most two detectors, and it never sums over the chains of one class as a maximum-likelihood decoder does, so hyperedges (Y errors, correlated measurement errors, leakage, loss) must be projected onto a matchable graph. That projection is the whole gap to a decoder modelling them — Λ = 2.04 ± 0.02 for matching against 2.14 ± 0.02 for the neural decoder on Willow's syndromes [D][1], AlphaQubit ~25% better at simulated d=11 [D][657]. What moves the floor is the graph: fitted edge weights, soft readout, leakage edges.
+Throughput must exceed syndrome production or the backlog diverges and the machine stalls: Sparse Blossom clears ~10⁶ errors per core-second, under 1 µs per round at d=17 [D][726], inside Willow's 1.1 µs cycle [D][1]. Latency binds only where a logical measurement gates the next operation: 63 µs at d=5 would be ~57 cycles of dead time once corrections are fed back, which that experiment did not do [D][1]. The accuracy floor is structural: matching finds the most probable single chain only when every error flips at most two detectors, and it never sums over the chains of one class as a maximum-likelihood decoder does, so hyperedges (Y errors, correlated measurement errors, leakage, loss) must be projected onto a matchable graph. That projection is the whole gap to a decoder modelling them — Λ = 2.04 ± 0.02 for ensembled matching against 2.14 ± 0.02 for the neural decoder on the same Willow syndromes, both offline [D][1], AlphaQubit ~25% better at simulated d=11 [D][657]. What moves the floor is the graph: fitted edge weights, soft readout, leakage edges.
 
 ## Engineering state of the art
 | Year | Figure | Who | Tag+Key |
 |---|---|---|---|
 | 2023-03 | <1 µs/round at d=17, ~10⁶ errors/core-second, simulated | Google Quantum AI | [D][726] |
-| 2024-12 | 63 µs real-time latency at d=5 over 10⁶ cycles | Google Quantum AI | [D][1][G:WILLOW-QEC-2024-12] |
+| 2024-12 | 63 ± 17 µs mean decoder latency at d=5, constant up to 10⁶ cycles, on a 72-qubit Willow chip; real-time logical error 0.35(1)% per cycle, Λ = 2.0(1); correction not fed back | Google Quantum AI | [D][1][G:WILLOW-QEC-2024-12] |
 | 2025-03 | 0.8 µs FPGA latency at d=13, p=0.1%, 62 MHz | Yale University | [D][727][G:MICROBLOSSOM-2026] |
 
 Dominant term: the decoding graph — mis-calibrated weights, unrepresented leakage — not the matcher [D][1].
@@ -58,12 +58,12 @@ Quantum X Labs' claim that its transformer decoder outperforms MWPM carries no q
 
 **IP & standards.** No MWPM patent family — Edmonds (1965) via Dennis–Kitaev–Landahl–Preskill (2002) [D][650]; PyMatching and Micro Blossom are MIT-licensed [727], [728]. The IP is on hardware decoders: Riverlane GB 2641501 A (published 2025-12-10), Google US 12,518,194 (granted 2026-01-06) [G:SURFACE-CODE-PATENTS]. PatSnap counted 12 QEC patents in April 2026 (Google 6, IBM 4, Tencent 2), no decoder cluster [P][668]. De facto interfaces: Stim detector-error models, NVQLink.
 
-**Roadmaps & track record.** Higgott and Gidney (2023-03 · sub-µs decoding at scale · met, and inside Willow's loop) [D][726]. Yale (2025-03 · d=13 at 0.8 µs on FPGA · met; the repository's 367 ns is not) [D][727]. Riverlane (2026-03-12 · megaquop before 2030, teraquop from 2033 · no interim milestone due) [R][658]. Google's claims track delivery and are the only ones measured live; Riverlane's roadmap is unfalsifiable before 2029.
+**Roadmaps & track record.** Higgott and Gidney (2023-03 · sub-µs decoding at scale · met, and streaming in real time beside a Willow chip, without feedback) [D][726]. Yale (2025-03 · d=13 at 0.8 µs on FPGA · met; the repository's 367 ns is not) [D][727]. Riverlane (2026-03-12 · megaquop before 2030, teraquop from 2033 · no interim milestone due) [R][658]. Google's claims track delivery and are the only ones measured live; Riverlane's roadmap is unfalsifiable before 2029.
 
 **Strategic reading.** If matching holds, AMD and every surface-code builder win: the reference stays free and differentiation collapses to firmware. Riverlane's hardware decoder trades threshold (0.55% vs 0.7%) for latency and area [D][238], so its moat is "under the cycle time" — which Micro Blossom now offers for exact MWPM, MIT-licensed [D][727]. If matching loses it loses to belief propagation on qLDPC: decoder, code and connectivity change together.
 
 ## Outlook & open questions
-Confirm/demote in 12–24 months: a same-qubit, same-calibration comparison of matching against a challenger (all current ones are simulated, offline or self-refereed); an FPGA matcher closing a live loop at d≥7. Best case 2029: matching stays default past 10⁴ physical qubits, reaction time down from 63 µs to ~1 µs. Worst case: qLDPC memories carry the machines and belief propagation owns the socket. Open questions: does matching extend to loss-dominated atom syndromes; will anyone fund a decoder ASIC when 6% of an FPGA suffices; will QBI Stage C fix a decoder-agnostic benchmark.
+Confirm/demote in 12–24 months: a same-qubit, same-calibration comparison of matching against a challenger (all current ones are simulated, offline or self-refereed); an FPGA matcher closing a live loop at d≥7. Best case 2029: matching stays default past 10⁴ physical qubits, decoder latency down from 63 µs to ~1 µs. Worst case: qLDPC memories carry the machines and belief propagation owns the socket. Open questions: does matching extend to loss-dominated atom syndromes; will anyone fund a decoder ASIC when 6% of an FPGA suffices; will QBI Stage C fix a decoder-agnostic benchmark.
 
 ## References
 [1] Google Quantum AI and Collaborators, “Quantum error correction below the surface code threshold,” *Nature*, vol. 638, no. 8052, pp. 920–926, Dec. 2024, doi: [10.1038/s41586-024-08449-y](https://doi.org/10.1038/s41586-024-08449-y). [D]

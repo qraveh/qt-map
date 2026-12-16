@@ -6,7 +6,7 @@ status: demonstrated
 since: 2001
 one_line: "Cryogenic superconducting detectors that destroy a photon to register it; the shared readout organ of every photonic and photon-linked platform."
 verdict: "Efficiency is solved in the lab (99.73% on-chip) but not at wafer scale (93.4% median on Omega); channel count and cryogenics, not physics, decide whether photonic fault tolerance is buildable."
-updated: 2026-12-13
+updated: 2026-12-16
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -21,7 +21,7 @@ Attributes. Carrier affinity: fabricated — a lithographic thin film, not a nat
 
 A 1550 nm photon carries 0.80 eV against an NbN gap of a few meV, so absorption breaks of order 10³ Cooper pairs; the signal is enormous relative to the gap, which is why internal detection efficiency saturates near unity (99.99% at 5.5 µA bias [D][628]). Efficiency is therefore an optics problem, not a superconductivity problem: it factorises into fibre coupling × absorption × internal efficiency, and the art is removing the first term (waveguide integration) or engineering the second (dielectric mirrors [D][618]). The real floors are timing and rate: reset is kinetic inductance over load, about 10 ns, capping per-pixel rates in the tens of Mcps, while jitter has a Fano floor from hotspot statistics plus a geometric term along the wire — which is why 2.7 ± 0.2 ps FWHM at 400 nm degrades to 4.6 ± 0.2 ps at 1550 nm [D][629]. TES trades both away: number resolution for ~µs recovery at ~100 mK, a dilution refrigerator rather than a 2–4 K cold head.
 
-In the currency photonic fault tolerance uses, 1% inefficiency costs 0.044 dB. PsiQuantum's 93.4% median on-chip efficiency [D][169] costs **0.30 dB** against a fusion per-photon budget near 0.5 dB, and its 6.6% inefficiency alone is 2.4× the 2.7% loss threshold of 6-ring fusion schemes [S][179]. Nothing else here matters as much as that arithmetic.
+In the currency photonic fault tolerance uses, 1% inefficiency costs 0.044 dB. PsiQuantum's 93.4% median on-chip efficiency [D][169] costs **0.30 dB** against a fusion per-photon budget near 0.5 dB, and its 6.6% inefficiency alone is 2.4× the 2.7% loss threshold of the {2,2}-encoded 6-ring fusion scheme [S][179]. Nothing else here matters as much as that arithmetic.
 
 ## Engineering state of the art
 

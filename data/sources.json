@@ -5990,5 +5990,78 @@
    "hint": "Analyst's account of Quantinuum's plan: Sol in 2027 with 192 qubits in a 2D frame",
    "verified": true
   }
+ ],
+ "I61": [
+  {
+   "authors": [
+    "Ali Lavasani",
+    "Adam P. Reed",
+    "Joan M. Dreiling",
+    "Annie J. Park",
+    "Michael Mills",
+    "Matteo Puviani"
+   ],
+   "n_authors": 23,
+   "title": "Quantum error correction well below the color code threshold",
+   "date": "2026-10-16",
+   "arxiv": "2610.24077",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2610.24077",
+   "hint": "Quantinuum colour-code memory and logic on Helios, d = 3, 5, 7 (preprint, Oct 2026)",
+   "verified": true
+  }
+ ],
+ "I62": [
+  {
+   "authors": [
+    "Natalie C. Brown",
+    "Elijah Durso-Sabina",
+    "David T. Stephen",
+    "Esha Swaroop",
+    "Simon Burton",
+    "Cameron Foltz"
+   ],
+   "n_authors": 25,
+   "title": "Real-time decoding of quantum kirigami for fast computation with a high-rate code",
+   "date": "2026-12-01",
+   "arxiv": "2612.02257",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2612.02257",
+   "hint": "Quantinuum and NVIDIA, Bring's code on Helios with decoding during the run (preprint, Dec 2026)",
+   "verified": true
+  }
+ ],
+ "B27": [
+  {
+   "org": "Nord Quantique",
+   "title": "Suppressing Logical Errors with Multimode Quantum Error Correction",
+   "date": "2025-05-27",
+   "kind": "report",
+   "site": "nordquantique.com",
+   "publisher": "Nord Quantique",
+   "url": "https://www.nordquantique.com/wp-content/uploads/2026/02/Nord_Quantique_-_Tesseract_Technical_Paper.pdf",
+   "hint": "Nord Quantique, Tesseract technical paper: two-mode grid code with autonomous correction (May 2025)",
+   "verified": true
+  }
+ ],
+ "S49": [
+  {
+   "authors": [
+    "Gongyu Liu",
+    "Zhide Lu",
+    "Yiren Zou",
+    "Zitian Zhu",
+    "Zhengyi Cui",
+    "Yaozu Wu"
+   ],
+   "n_authors": 42,
+   "title": "Demonstration of low-overhead logical operations on a bivariate bicycle code",
+   "date": "2026-12-14",
+   "arxiv": "2612.22522",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2612.22522",
+   "hint": "Zhejiang and Tsinghua, logical gates on the [[18,4,4]] BB code, 36-qubit processor (preprint, Dec 2026)",
+   "verified": true
+  }
  ]
 }

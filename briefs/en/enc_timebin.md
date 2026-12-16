@@ -6,7 +6,7 @@ status: demonstrated
 since: 1999
 one_line: "Photonic dual-rail qubit in arrival-time bins or waveguide path; loss is the dominant error, and it is heralded — an erasure at a known location — rather than a silent error."
 verdict: "The two halves have diverged: path encoding won on chip (PsiQuantum Omega), time-bin survives in fibre, because an on-chip delay costs 0.27 dB per ns. No fusion logical qubit by 2028 leaves it a communication encoding."
-updated: 2026-12-13
+updated: 2026-12-16
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -27,11 +27,11 @@ Over distance the two halves need different servos. Path-encoded entanglement wa
 | 2025-02 | Single-mode SiN loss 1.8 ± 0.2 dB/m; on-chip SNSPD 93.4% | PsiQuantum | [D][169] |
 | 2026-06-26 | Unencoded 6-ring loss threshold 0.38–0.82% | Löbl et al. | [S][264] |
 
-No logical qubit exists in this encoding, and the threshold it must meet is disputed: 2.7% per photon for a boosted 6-ring and 17.4% for a {7,4}-encoded state [S][179] against 0.38–0.82% unencoded [S][264] — an order of magnitude apart, unreconciled [G:FBQC-THRESHOLD-CONFLICT-2026].
+No logical qubit exists in this encoding, and the threshold it must meet depends on the resource state that can be made: 0.38–0.82% per photon for an unencoded 6-ring [S][264], 2.7% for a {2,2}-encoded 6-ring of 24 photons [S][179] and 17.4% for a {7,4}-encoded one of 168 photons with adaptive fusion [S][1022] — an order of magnitude apart by the size of the state, with the sources in agreement [G:FBQC-THRESHOLD-CONFLICT-2026].
 
 Time-bin modes can be synthesised on demand from one stored excitation: a cold-atom memory read a single 175 ns Gaussian pulse out as two, five or ten equal pulses at a storage-and-retrieval efficiency of 91(1)–93(1)%, and stored and retrieved two successive pulses at 86(1)% [P][1035]. The shaping is in amplitude only — phase shifts between the bins are anticipated, not shown — and the data were taken with coherent pulses of about one photon on average, so this is mode synthesis and not yet the preparation of a time-bin qubit [P][1035].
 
-The main report's "waveguide loss 0.5 dB/m" is not the Omega single-mode silicon-nitride figure, 1.8 ± 0.2 dB/m [G:PSIQ-OMEGA-METRICS-2025]. Loss thresholds for 6-ring fusion differ by an order of magnitude between sources, unreconciled [G:FBQC-THRESHOLD-CONFLICT-2026]. No platform has demonstrated syndrome extraction with heralded loss. The 0.27 dB per nanosecond of on-chip delay is derived from published loss figures, not measured. Not published: whether Toshiba's 2025–26 deployments use time-bin encoding; its public pages do not say so [420].
+The main report's "waveguide loss 0.5 dB/m" is not the Omega single-mode silicon-nitride figure, 1.8 ± 0.2 dB/m [G:PSIQ-OMEGA-METRICS-2025]. Loss thresholds for 6-ring fusion span an order of magnitude with the encoding of the resource state, 0.38–0.82% unencoded against 2.7% at 24 photons, and the sources agree [G:FBQC-THRESHOLD-CONFLICT-2026]. No platform has demonstrated syndrome extraction with heralded loss. The 0.27 dB per nanosecond of on-chip delay is derived from published loss figures, not measured. Not published: whether Toshiba's 2025–26 deployments use time-bin encoding; its public pages do not say so [420].
 
 ## Manufacturing, materials & supply chain
 No fabrication step of its own: the encoding rides its host — PsiQuantum's 300 mm silicon nitride, Quandela's III-V quantum dots, QuiX's SiN meshes. Control is inherited: no per-qubit drive line, but every interferometer needs a phase shifter and every output a detector — thousands of cryogenic channels and their fan-out at 10³–10⁴ qubits. Chokepoints are the detector vendors (Single Quantum, ID Quantique, Photon Spot) and the III-V and SiN foundries [P][G:SNSPD-VENDORS-2026]; ECCN 4A906 applies [G:BIS-QUANTUM-2024].
@@ -63,7 +63,7 @@ The encoding under the fusion-based discrete-variable architecture (PsiQuantum, 
 **Strategic reading.** Whoever cuts system-level loss wins the fusion race — likely whoever controls detector efficiency and source multiplexing, not whoever designs the encoding, which is free where its host is not. QKD monetises the same physics, so a fusion failure strands PsiQuantum and Quandela but not QKD.
 
 ## Outlook & open questions
-Confirm by 2027: a hardware syndrome cycle consuming heralded loss as an erasure flag; absent that it stays theory. Best case 2029: a small fusion-based logical qubit; worst case, commercially real only in QKD. Open: does anyone reconcile the 0.38% and 2.7% thresholds; can detector efficiency reach herald-trust levels at scale.
+Confirm by 2027: a hardware syndrome cycle consuming heralded loss as an erasure flag; absent that it stays theory. Best case 2029: a small fusion-based logical qubit; worst case, commercially real only in QKD. Open: can the 24-photon encoded resource state that the 2.7% threshold assumes be made at rate; can detector efficiency reach herald-trust levels at scale.
 
 ## References
 [169] K. Alexander *et al.*, “A manufacturable platform for photonic quantum computing,” *Nature*, vol. 641, no. 8064, pp. 876–883, Feb. 2025, doi: [10.1038/s41586-025-08820-7](https://doi.org/10.1038/s41586-025-08820-7). [D]
@@ -75,5 +75,6 @@ Confirm by 2027: a hardware syndrome cycle consuming heralded loss as an erasure
 [418] J. Brendel, N. Gisin, W. Tittel, and H. Zbinden, “Pulsed Energy-Time Entangled Twin-Photon Source for Quantum Communication,” *Phys. Rev. Lett.*, vol. 82, no. 12, pp. 2594–2597, Mar. 1999, doi: [10.1103/PhysRevLett.82.2594](https://doi.org/10.1103/PhysRevLett.82.2594). [arXiv:quant-ph/9809034](https://arxiv.org/abs/quant-ph/9809034). [D]
 [419] F. Ewert and P. van Loock, “3/4-Efficient Bell Measurement with Passive Linear Optics and Unentangled Ancillae,” *Phys. Rev. Lett.*, vol. 113, no. 14, Art. no. 140403, Sep. 2014, doi: [10.1103/PhysRevLett.113.140403](https://doi.org/10.1103/PhysRevLett.113.140403). [arXiv:1403.4841](https://arxiv.org/abs/1403.4841). [S]
 [420] Toshiba Europe, “News Hub - The Latest Quantum Security News from Toshiba,” Toshiba Quantum Technology. [Online]. Available: https://www.toshiba.eu/quantum/news/ [C]
+[1022] S. Bartolucci *et al.*, “Comparison of schemes for highly loss tolerant photonic fusion based quantum computing,” [arXiv:2506.11975](https://arxiv.org/abs/2506.11975), Jun. 2025. [S]
 [1035] J. Mohan *et al.*, “Deterministic photon waveform adaptation for quantum connectivity,” [arXiv:2609.26889](https://arxiv.org/abs/2609.26889), Sep. 2026. [P]
 [1045] D. Roux *et al.*, “Chip-to-chip entanglement distribution over 80-km multicore fiber link,” [arXiv:2604.26791](https://arxiv.org/abs/2604.26791), Apr. 2026. [D]

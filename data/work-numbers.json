@@ -1,5 +1,5 @@
 {
- "next": 1076,
+ "next": 1080,
  "works": [
   {
    "n": 1,
@@ -9188,6 +9188,40 @@
     "t:electron charge coherence on a solid neon surface"
    ],
    "label": "LZCJ25"
+  },
+  {
+   "n": 1076,
+   "ids": [
+    "arxiv:2610.24077",
+    "u:arxiv:2610.24077",
+    "t:quantum error correction well below the color code threshold"
+   ],
+   "label": "LRD+26"
+  },
+  {
+   "n": 1077,
+   "ids": [
+    "arxiv:2612.02257",
+    "u:arxiv:2612.02257",
+    "t:real time decoding of quantum kirigami for fast computation "
+   ],
+   "label": "BDS+26"
+  },
+  {
+   "n": 1078,
+   "ids": [
+    "u:https://www.nordquantique.com/wp-content/uploads/2026/02/nord_quantique_-_tesseract_technical_paper.pdf",
+    "t:suppressing logical errors with multimode quantum error corr"
+   ]
+  },
+  {
+   "n": 1079,
+   "ids": [
+    "arxiv:2612.22522",
+    "u:arxiv:2612.22522",
+    "t:demonstration of low overhead logical operations on a bivari"
+   ],
+   "label": "LLZ+26"
   }
  ]
 }

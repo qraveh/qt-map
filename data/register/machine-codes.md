@@ -20,3 +20,5 @@ One row per machine and quantum error-correcting code: the codes that have been 
 | `note` | provenance, device mapping, caveats; further instances of the same code on the machine as `also <year>: …` |
 
 A concatenated code is one row when a code id names the composite (`cat_repetition` for cats under a repetition code); its layers get rows of their own only when a layer was also run alone. The photon's native dual-rail qubit is the carrier encoding of a photonic machine, not a code row.
+
+The build exports a machine's code ids twice in `data/machines.json`: `codes` — the ids of all its rows — and `codes_run` — the ids of the rows whose `use` is `demonstrated`. Section 8.4's hypothesis H4 counts a device as having run a code only by `codes_run`, and the machine card lists the codes that were run apart from the codes that are planned (16 Dec 2026).

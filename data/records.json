@@ -861,7 +861,7 @@
   "date": "2025-11",
   "url": "https://arxiv.org/html/2511.05465v1",
   "tag": "D",
-  "note": "QCCD gate zones run concurrently, but this is zone-averaged, not a fixed-lattice full-width layer."
+  "note": "Mean of randomized benchmarking on the 8 pairs of one batch, leakage included; the gate beams act in four of the eight operation zones at a time, so this is zone-averaged and no fixed-lattice full-width layer."
  },
  {
   "node": "g_ms",
@@ -1257,17 +1257,17 @@
   "date": "2025-11",
   "url": "https://arxiv.org/pdf/2511.05465",
   "tag": "D",
-  "note": "Honest null: Helios reports SPAM 4.8(6)e-4 as one number, not split into prep and measure."
+  "note": "Honest null: Helios reports SPAM 3.3(5)e-4 (Nature version) as one number, not split into prep and measure."
  },
  {
   "node": "ro_fluor",
   "key": "spam",
-  "num": 0.00048,
+  "num": 0.00033,
   "unit": "fraction",
-  "text": "Quantinuum Helios: 'average infidelities of ... 4.8(6) x 10-4 for state preparation and measurement'",
+  "text": "Quantinuum Helios: 'average infidelities of ... 3.3(5) x 10-4 for state preparation and measurement (SPAM)' (Nature version; the arXiv v1 of the paper gave 4.8(6) x 10-4)",
   "scope": "typical",
-  "date": "2025-11",
-  "url": "https://arxiv.org/pdf/2511.05465",
+  "date": "2026-06",
+  "url": "https://www.nature.com/articles/s41586-026-10676-4",
   "tag": "D",
   "note": "H2 data sheet: typical 1.5e-3 (1e-3 to 5e-3); H2 racetrack paper measured 1.6(1)e-3."
  },
@@ -1605,7 +1605,9 @@
   "date": "2024-08",
   "url": "https://arxiv.org/pdf/2408.13687v1",
   "tag": "D",
-  "note": "Decoder latency, final syndrome received to correction returned, without feedback into the qubits (Section V); 57x the QEC cycle. Kept under t_ff so the derived reaction time does not move; the loop label over-reads it (ledger 2026-11-07)."
+  "note": "Decoder latency, final syndrome received to correction returned, without feedback into the qubits (Section V); 57x the QEC cycle.",
+  "span": "decode",
+  "on": "sc"
  },
  {
   "node": "ct_rt",
@@ -1617,7 +1619,9 @@
   "date": "2024-10",
   "url": "https://arxiv.org/html/2410.05202v1",
   "tag": "D",
-  "note": "2x2 stability patch, 1.7 us QEC round; closest published end-to-end measurement-to-conditioned-op figure."
+  "note": "8-qubit stability experiment, 1.7 us QEC round; the 'time between the final data extraction round and the application of a logical conditional gate', here a conditional X on a physical qubit (Section VI).",
+  "span": "loop",
+  "on": "sc"
  },
  {
   "node": "ct_rt",
@@ -1708,12 +1712,14 @@
   "key": "t_ff",
   "num": 5e-06,
   "unit": "s",
-  "text": "87Rb cavity MCM: 'a 5 us wait time after each 40 us detection window is used to process measurement information'",
+  "text": "87Rb cavity MCM: 'A 5 us wait time after each 40 us detection window is used to process measurement information and program the ensuing microwave pulse duration'",
   "scope": "best",
   "date": "2026-06",
   "url": "https://arxiv.org/html/2606.24869",
   "tag": "D",
-  "note": "45 us measure-and-feedforward cycle; the 448-atom logical run applied feed-forward in software only."
+  "note": "45 us measurement-and-feedforward cycle with cavity readout on a five-atom array; raw outcomes set the next pulse, with no decoder. The 448-atom logical run applied feed-forward in software only.",
+  "span": "feedforward",
+  "on": "atom_rb"
  },
  {
   "node": "ct_laser",
@@ -1773,7 +1779,7 @@
   "date": "2025-11",
   "url": "https://arxiv.org/pdf/2511.05465",
   "tag": "D",
-  "note": "Honest null; timing is dominated by ~70 us 2Q gates and ~300 us post-transport cooling."
+  "note": "Honest null; timing is dominated by ~70 us 2Q gates and ~300 us post-transport cooling. The December 2026 run of Bring's code on Helios closed a loop with a decoder inside and reports the processing time per decoder call (1.17 ms median, arXiv:2612.02257), leaving the interval from measurement to the conditioned operation unreported."
  },
  {
   "node": "ct_ionmw",
@@ -1826,14 +1832,16 @@
  {
   "node": "ct_eo",
   "key": "t_ff",
-  "num": 1e-06,
+  "num": 9.76e-07,
   "unit": "s",
-  "text": "Xanadu Aurora: 'real-time single-clock-cycle feedforward' at a 1 MHz clock, so the detect-to-modulator loop closes within 1 us",
+  "text": "Xanadu Aurora: 'The full signal chain latency from an optical pulse arriving at the homodyne detectors to the actuation of an updated local oscillator phase is approximately 976 ns' - 240 ns conversion of the pulse, 672 ns serial links (worst case), 64 ns for the decoder",
   "scope": "typical",
   "date": "2025-01",
   "url": "https://www.nature.com/articles/s41586-024-08406-9",
   "tag": "D",
-  "note": "The electro-optic switching latency itself is not quoted; 1 us is the clock period it fits inside."
+  "note": "Inside one period of the 1 MHz clock ('real-time single-clock-cycle feedforward'); the decoder ran belief propagation on a foliated distance-2 repetition code. The clock starts when the light reaches the detectors, so the conversion of the measurement is inside the figure.",
+  "span": "loop",
+  "on": "ph_cv"
  },
  {
   "node": "ct_eo",
@@ -1926,10 +1934,22 @@
   "unit": "s",
   "text": "Quantinuum Helios + GH200 over NVQLink: BP+OSD 'ran with a 67 microsecond median decoding time'; link round trip 3.84 us mean",
   "scope": "typical",
-  "date": "2025-10",
+  "date": "2025-11",
   "url": "https://developer.nvidia.com/blog/nvidia-nvqlink-architecture-integrates-accelerated-computing-with-quantum-processors/",
   "tag": "C",
-  "note": "67 us is per decode call, not per round; NVQLink transport (3.84 us, max 3.96 us) is only 5% of the loop."
+  "note": "67 us is the decoding time per call on a three-round memory of Bring's code: no time per round and no measured feedback loop; the link's round trip (3.84 us mean, 3.96 us maximum over 1,000 samples) is a separate measurement."
+ },
+ {
+  "node": "dec_gpu",
+  "key": "t_decode",
+  "num": 0.00117,
+  "unit": "s",
+  "text": "Quantinuum Helios + NVIDIA Grace Hopper GPU, Bring's [[30,8,3]] code with correlated decoding of logical circuits: 'The median was 1.17 ms, the 95th and 99th percentiles were 6.99 ms and 11.54 ms, and the longest call took 34.17 ms' over 61,428 decoder invocations in 31,600 shots",
+  "scope": "typical",
+  "date": "2026-12",
+  "url": "https://arxiv.org/abs/2612.02257",
+  "tag": "P",
+  "note": "Processing time per call (detector formation, decoding, return of the correction); the paper compares it with a 40 ms depth-1 circuit time and leaves the time the circuit waits for a correction unreported."
  },
  {
   "node": "dec_corr",
@@ -2260,12 +2280,12 @@
   "key": "rate",
   "num": null,
   "unit": "1",
-  "text": "No k/n for the headline instance: the 2.7%-loss-threshold construction is a boosted 6-ring resource state, not an [[n,k,d]] block code",
+  "text": "No k/n for the headline instance: the 2.7%-loss-threshold construction is a fusion network of {2,2}-Shor-encoded 6-ring resource states (24 photons each, boosted fusion), not an [[n,k,d]] block code",
   "scope": "theory",
   "date": "2025-06",
   "url": "https://arxiv.org/abs/2506.11975",
   "tag": "S",
-  "note": "Honest null. The 17.4% threshold variant uses a {7,4}-encoded resource state of ~168 photons."
+  "note": "Honest null. The 17.4% threshold variant uses {7,4}-encoded 6-ring resource states of 168 photons and adaptive fusion (Table II of the source)."
  },
  {
   "node": "code_aft",

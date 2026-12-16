@@ -509,8 +509,11 @@ def machine_card_html(mid, lang, base=''):
     prof = ''.join('<div class="mc"><span class="empty">%s:</span> %s</div>' % (t(*PROF_T[i]), esc(pword(k, pf.get(k)))) for i, k in enumerate(PROF_KEYS)
                    if pf.get(k) and not (k == 'decoder_mode' and pf.get(k) == 'none') and not (k == 'gate_evidence' and pf.get(k) == 'none' and not pf.get('err_2q_median')))
     if EXTRAS:
-        for lab, tip, vals in ((('codes', 'коды', 'קודים'), ('error-correcting codes the codes register links to this machine', 'коды коррекции ошибок, которые реестр кодов связывает с этой машиной',
-                                                        'קודים לתיקון שגיאות שמרשם הקודים מקשר למכונה זו'), m.get('codes')),
+        _run = m.get('codes_run') or []
+        for lab, tip, vals in ((('codes run', 'коды, запущенные на машине', 'קודים שהורצו'), ('error-correcting codes run on a device of this machine (the code table: use = demonstrated)', 'коды коррекции ошибок, запущенные на устройстве этой машины (таблица кодов: use = demonstrated)',
+                                                        'קודים לתיקון שגיאות שהורצו על התקן של מכונה זו (טבלת הקודים: use = demonstrated)'), _run),
+                               (('codes planned', 'коды в планах', 'קודים מתוכננים'), ("codes the builder's architecture or roadmap designates for this machine; not run on it", 'коды, которые архитектура или дорожная карта создателя назначает этой машине; на ней не запускались',
+                                                        'קודים שהארכיטקטורה או מפת הדרכים של הבונה מייעדת למכונה זו; לא הורצו עליה'), [c for c in (m.get('codes') or []) if c not in _run]),
                                (('flags', 'флаги', 'דגלים'), ("the register's caveats on this machine's data", 'оговорки реестра к данным этой машины', 'ההסתייגויות של המרשם לגבי נתוני מכונה זו'), pf.get('flags'))):
             if vals: prof += '<div class="mc"><span class="empty" title="%s">%s:</span> %s</div>' % (ea(T(L, *tip)), t(*lab), esc(', '.join((regvocab.flag_words(v, L) if lab[0] == 'flags' else v) for v in vals)))
         u_ev = (m.get('units') or {}).get('evidence')
@@ -573,7 +576,7 @@ def architecture_card_html(pid, lang, base=''):
         '<dt>%s</dt><dd>%s</dd>' % (t('measured cycle', 'измеренный цикл', 'מחזור נמדד'), esc(p.get('cycle') or '—')) +
         '<dt>%s</dt><dd>%s%s %s %s</dd>' % (t('reaction time', 'время реакции', 'זמן תגובה'), ('<b>%s</b> %s · ' % (fS(RX['loop']), t('(published loop)', '(опубликованный контур)', '(לולאה שפורסמה)'))) if RX.get('loop') is not None else '',
                                            t('floor', 'нижняя граница', 'חסם תחתון'), fS(RX.get('floor')),
-                                           ('<span class="empty">· %s</span>' % t('no published measurement→operation loop', 'нет опубликованного контура измерение→операция', 'לא פורסמה לולאת מדידה→פעולה')) if RX.get('loop') is None else '') +
+                                           ('<span class="empty">· %s</span>' % t('no published loop time with a decoder on this architecture', 'нет опубликованного времени контура с декодером на этой архитектуре', 'לא פורסם זמן לולאה עם מפענח בארכיטקטורה זו')) if RX.get('loop') is None else '') +
         '<dt>%s</dt><dd>T1 %s · T2 %s%s · %s <b>%s</b></dd>' % (t('coherence', 'когерентность', 'קוהרנטיות'), fS(CO.get('t1')), fS(CO.get('t2')),
                                                              (' (%s)' % esc(CO['t2_scope'])) if CO.get('t2_scope') and CO['t2_scope'] != 'typical' else '',
                                                              t('ops per coherence', 'операций на когерентность', 'פעולות לזמן קוהרנטיות'), fE(CO.get('ops_per_coh'))) +

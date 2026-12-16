@@ -24,18 +24,19 @@ lines_per_qubit,5.2,lines/qubit,typical (277 DACs / 53 q),2019,google-sycamore-5
 t_reset,1.6e-7,s,typical,2022,google-sycamore-72,https://www.nature.com/articles/s41586-022-05434-1,
 idle_err_round,2.914e-2,dimensionless,typical (logical error per cycle at d=5),2022,google-sycamore-72,https://www.nature.com/articles/s41586-022-05434-1,
 burst_rate,1.7e-6,per round,typical (d=25 repetition floor; 1.6e-7 excluding one high-energy event),2022,google-sycamore-72,https://www.nature.com/articles/s41586-022-05434-1,
+spread,4e1,ratio,best (narrowing of the spread of the cycle-error benchmark distribution after Snake frequency optimisation of 68 qubits),Mar 2024,google-sycamore-72,https://www.nature.com/articles/s41467-024-46623-y,median cycle error 7.2e-3 after optimisation against 16.7e-3 in a random configuration; physical error rates about 3.7x lower
 t1,6.8e-5,s,typical (mean),Dec 2024,google-willow,https://arxiv.org/abs/2408.13687,
 t2,8.9e-5,s,typical (CPMG),Dec 2024,google-willow,https://arxiv.org/abs/2408.13687,
 t1q,2.5e-8,s,best,Dec 2024,google-willow,https://arxiv.org/abs/2408.13687,
 err_2q_parallel,1.5e-3,dimensionless,best (median; 1.2e-3 mean),Oct 2025,google-willow,https://blog.google/innovation-and-ai/technology/research/quantum-hardware-verifiable-advantage/,
 spam,8e-3,dimensionless,typical (readout error),Dec 2024,google-willow,https://arxiv.org/abs/2408.13687,
 degree,3.47,neighbours,typical (average; 4 interior),Dec 2024,google-willow,https://arxiv.org/abs/2408.13687,
-idle_err_round,7.72e-4,dimensionless,best published superconducting logical error per cycle at d=7 (Jul 2026),Jul 2026,google-willow,https://arxiv.org/abs/2511.08493,
-t_decode,6.3e-5,s,best-in-loop 2024 (mean at d=5); under 1e-6 s per cycle at d=11 in 2026,Dec 2024,google-willow,https://arxiv.org/abs/2408.13687,
-burst_rate,3.3e-10,per cycle,"typical (~1 correlated event per hour, ~1 per 3e9 cycles)",2024,google-willow,https://arxiv.org/abs/2408.13687,
-accept,8e-2,fraction,best (magic-state cultivation),Dec 2025,google-willow,https://arxiv.org/abs/2512.13908,
-magic_cost,1e-4,dimensionless,best (T-state error at 8% acceptance),Dec 2025,google-willow,https://arxiv.org/abs/2512.13908,~2 extra cultivation rounds + 3 QEC cycles
-spread,4e1,ratio,best (narrowing of the cycle-error distribution after Snake optimisation),Mar 2024,google-willow,https://www.nature.com/articles/s41467-024-46623-y,
+idle_err_round,7.72e-4,dimensionless,"best (logical error per cycle at d=7, mean of the X and Z bases, after RL fine-tuning of the controls; decoded offline with AlphaQubit 2)",Jul 2026,google-willow,https://arxiv.org/abs/2511.08493,no Lambda is reported for this run: the fine-tuning was done on the d=7 code only (SI Sec. V); with sparse-blossom matching and the SI1000 prior the same data give 1.42e-3
+idle_err_round,1.43e-3,dimensionless,"typical (logical error per cycle at d=7 in the 2024 run: 101 qubits of the 105-qubit processor, runs of up to 250 cycles; neural-network decoder, offline)",Dec 2024,google-willow,https://arxiv.org/abs/2408.13687,Lambda 2.14(2) over d=3-5-7; 1.71(3)e-3 and Lambda 2.04(2) with ensembled matching on the same data; lifetime 2.4(3)x that of the best physical qubit
+t_decode,6.3e-5,s,"typical (mean decoder latency at d=5 on the 72-qubit Willow chip: from the last syndrome round received to the correction returned, constant up to 1e6 cycles; nothing fed back)",Dec 2024,google-willow,https://arxiv.org/abs/2408.13687,"63(17) us; real-time logical error 0.35(1)% per cycle and Lambda 2.0(1), against 0.269(8)% and 2.18(9) when the same data are decoded offline by the neural network; AlphaQubit 2's under 1 us per cycle at d=11 (2025) is a throughput on simulated data"
+burst_rate,3.3e-10,per cycle,"typical (about one correlated error burst per hour, one per 3e9 cycles; repetition code to d=29 on the 72-qubit Willow chip)",2024,google-willow,https://arxiv.org/abs/2408.13687,six bursts in 2e10 cycles; they decay with a time constant around 400 us and set an apparent logical floor near 1e-10 per cycle from d=15
+accept,8e-2,fraction,best (shots kept by the cultivation experiment that reaches T-state fidelity 0.9999(1): two extra cultivation rounds and three QEC cycles included),Dec 2025,google-willow,https://arxiv.org/abs/2512.13908,"T-state error bound 1(1)e-4 after discarding shots with detected errors in logical state preparation and measurement, about 40 times below injection alone; d=3 colour code grafted into a d=5 code on 54 qubits of the 105-qubit processor"
+magic_inject_err,4.4e-3,dimensionless,"typical (error of the T state injected into the d=3 colour code, before cultivation; kickback tomography, shots with detection events discarded)",Dec 2025,google-willow,https://arxiv.org/abs/2512.13908,"4.4(2)e-3; cultivation lowers it about 40 times, to 1(1)e-4 with 8% of shots kept"
 crosstalk,5.5e-4,dimensionless,"typical (fitted component of the error budget, not a direct measurement)",Dec 2024,google-willow,https://arxiv.org/abs/2408.13687,
 t2q,4.2e-8,s,typical (CZ; 37 ns on the 72-qubit chip),Dec 2024,google-willow,https://arxiv.org/abs/2408.13687,"tunable-coupler CZ, the gate alone (SI Sec. I)"
 quops,216,count,best (physical qubits; width 6),Sep 2026,google-willow,https://arxiv.org/abs/2609.12146,"Table I; 105 transmon qubits, degree-4 connectivity"
@@ -53,7 +54,7 @@ idle_err_round,2.4e-2,dimensionless,typical (data-qubit idle error per cycle),Ju
 err_2q_parallel,4e-3,dimensionless,typical (99.6% median CZ),Jun 2026,zju-125q,https://arxiv.org/html/2606.06598,
 spam,2.5e-2,dimensionless,typical (two-state; 4.9e-2 three-state),Jun 2026,zju-125q,https://arxiv.org/html/2606.06598,
 accept,6e-4,fraction,worst published (0.06% retention on the balanced Deutsch-Jozsa instance),Jun 2026,zju-125q,https://arxiv.org/html/2606.06598,17.6% of runs survive leakage rejection
-idle_err_round,8.91e-2,dimensionless,the only on-hardware bivariate-bicycle measurement (logical error per cycle at d=4),May 2025,tsinghua-kunlun-32,https://arxiv.org/abs/2505.09684,
+idle_err_round,8.91e-2,dimensionless,"typical (logical error per logical qubit per cycle of the bivariate bicycle [[18,4,4]] memory, leakage-rejected)",May 2025,tsinghua-kunlun-32,https://arxiv.org/abs/2505.09684,"a 36-qubit processor of the same groups reports 5.83(9)% (arXiv:2612.22522, Dec 2026)"
 err_2q_parallel,4.4e-3,dimensionless,typical,Dec 2025,ctqg-tianyan-287,https://arxiv.org/abs/2512.10504,
 spam,1.3e-2,dimensionless,typical,Dec 2025,ctqg-tianyan-287,https://arxiv.org/abs/2512.10504,
 t1,1.5e-5,s,typical (the only published Origin coherence pair),2024,originq-wukong-72,https://www.nature.com/articles/s41534-025-01118-6,not re-fetched
@@ -69,10 +70,6 @@ t_ff,9.6e-6,s,best measured superconducting reaction time (9 rounds),Jun 2026,ri
 err_2q_parallel,9e-3,dimensionless,"typical (median 2Q at 108 q, 99.1%)",Apr 2026,rigetti-cepheus-1-108q,https://aws.amazon.com/blogs/quantum-computing/amazon-braket-launches-rigetti-cepheus-1-108q-superconducting-device/,
 spread,9.9e-1,ratio,"measured fidelity-versus-tiling degradation (99.8% at 9 q, 99.6% at 36 q, 99.1% at 108 q)",Apr 2026,rigetti-cepheus-1-108q,https://aws.amazon.com/blogs/quantum-computing/amazon-braket-launches-rigetti-cepheus-1-108q-superconducting-device/,the most useful public datum about chiplet scaling
 yield,9.74e-1,fraction,best (frequency-targeting success via ABAA),Aug 2024,rigetti-cepheus-1-108q,https://postquantum.com/quantum-computing-companies/rigetti/,
-err_2q_parallel,5e-3,dimensionless,"typical (median 2Q at 54 q, 99.5%)",Jul 2025,iqm-emerald-54,https://iqm.tech/technology/roadmap/,not on the cited roadmap page - not re-fetched
-err_2q_parallel,7e-4,dimensionless,best (99.93% CZ over 40 h on a 2-qubit test chip),Aug 2025,iqm-emerald-54,https://arxiv.org/abs/2508.16437,"test chip, not a system median"
-spam,6e-4,dimensionless,best published superconducting readout (>99.94% in 240 ns),Aug 2025,iqm-emerald-54,https://arxiv.org/abs/2508.16437,
-t_ff,4e-6,s,"best for a European superconducting vendor (end-to-end real-time QEC loop, 20 q)",Mar 2026,iqm-emerald-54,https://quantumcomputingreport.com/iqm-and-zurich-instruments-develop-real-time-qec-via-nvidia-nvqlink/,
 rate,3e1,circuit qubits per logical qubit,"best layouts (directional tile codes, theory)",Jun 2026,iqm-halocene-150,https://arxiv.org/abs/2606.19482,
 t1,1e-3,s,"best-of-line (error-detected logical lifetime, stable over 50 h)",Jun 2025,oqc-genesis-16,https://oqc.tech/resources/beyond-the-bit/dual-rail-dimon-research/,
 lines_per_qubit,4,lines/qubit,"2028 target specification, not a built device",Dec 2025,quantware-vio-40k,https://quantware.com/news/quantware-announces-scaling-breakthrough-with-vio-40k,"40,000 I/O for 10,000 qubits"
@@ -80,7 +77,6 @@ lines_per_qubit,1,lines/qubit,best (digital demultiplexing at mK; exact ratio no
 t1,1e-3,s,best-of-line (cat bit-flip time at photon number 2),Feb 2025,aws-ocelot,https://www.nature.com/articles/s41586-025-08642-7,
 t2,2.7e-5,s,"typical (phase-flip time, 27-33 us)",Feb 2025,aws-ocelot,https://www.nature.com/articles/s41586-025-08642-7,
 idle_err_round,1.75e-2,dimensionless,"typical (d=3; d=5 gives 1.65e-2, so Lambda ~1.06)",Feb 2025,aws-ocelot,https://www.nature.com/articles/s41586-025-08642-7,the only published two-distance bosonic-concatenated result
-err_2q_parallel,9.6e-2,dimensionless,"typical (CX phase-flip per cycle; bit-flip 3.5e-3, bias >25)",Feb 2025,aws-ocelot,https://www.nature.com/articles/s41586-025-08642-7,
 qnd,9.994e-1,fraction,best (residual logical error 6.0e-4 per erasure check),Apr 2026,aws-dualrail,https://arxiv.org/html/2604.16292v1,erasure check in 384 ns
 err_1q,7.2e-5,dimensionless,"best (median residual per X90 gate, 5 days of 1Q randomized benchmarking, post-selected on no detected erasure; the 2.6e-3 erasure per X90 counted apart)",Apr 2026,aws-dualrail,https://arxiv.org/html/2604.16292v1,"with continuous parallel erasure checks; 6.5e-5 without them, an overhead below 1e-5"
 t_erasure_check,4.96e-7,s,"best (whole check: the 496 ns integration window, a 384 ns probe pulse plus 112 ns of ring-down)",Apr 2026,aws-dualrail,https://arxiv.org/abs/2604.16292,no active depletion: the resonator rings down by itself
@@ -90,13 +86,14 @@ t_bitflip,3.6e3,s,"cat bit-flip time at photon number 11 (the protected axis of 
 t1,4.3e2,s,"best-2024 (Boson 4, transmon-free)",May 2024,aliceandbob-boson-4,https://alice-bob.com/newsroom/alice-bob-surpasses-bit-flip-stability-record,
 t1q,2.65e-8,s,typical (Z gate at 94.2% fidelity),Sep 2025,aliceandbob-helium-2,https://alice-bob.com/newsroom/alice-bob-surpasses-bit-flip-stability-record,
 spam,7e-4,dimensionless,best for any bosonic qubit (cardinal states),Jul 2026,nordquantique-gkp,https://arxiv.org/html/2607.06718v1,
-idle_err_round,8.1e-3,dimensionless,"best-of-line (logical error per round, selection-free)",Jul 2026,nordquantique-gkp,https://arxiv.org/html/2607.06718v1,
-accept,2.4e-1,fraction,"typical (cardinal states, 24-39%; 16% for magic states)",Jul 2026,nordquantique-gkp,https://arxiv.org/html/2607.06718v1,
+idle_err_round,8.1e-3,dimensionless,"best-of-line (logical error per 2.5 us round of autonomous sBs; no measurement or selection during the rounds, preparation and readout post-selected)",Jul 2026,nordquantique-gkp,https://arxiv.org/html/2607.06718v1,"8.5(2)e-3 with the standard preparation and a single finite-energy measurement (Fig. 4b, Eq. 4)"
+accept,2.4e-1,fraction,"typical (survival of the post-selected state preparation, cardinal states; 39% for the repeated measurement, 9% for both; 16% in total for magic states)",Jul 2026,nordquantique-gkp,https://arxiv.org/html/2607.06718v1,
 t1,3.6e-4,s,best-of-line (storage mode),Jul 2026,nordquantique-gkp,https://arxiv.org/html/2607.06718v1,
 t2,6.4e-4,s,best-of-line (storage mode),Jul 2026,nordquantique-gkp,https://arxiv.org/html/2607.06718v1,
 reset_err_mid,1.3e-2,dimensionless,"typical (auxiliary-transmon reset, 800 ns, closing every 2.5 us QEC round)",Jul 2026,nordquantique-gkp,https://arxiv.org/abs/2607.06718,"averaged over initial states g, e, f and storage photon numbers 0, 2 and 4"
-d2_layers,3.2e1,cycles,best (consecutive QEC cycles with no measurable decay),May 2025,nordquantique-tesseract,https://arxiv.org/html/2607.06718v1,12.6% of runs discarded per round
-accept,8.74e-1,fraction,"per round (12.6% discard, Tesseract)",Oct 2025,nordquantique-tesseract,https://arxiv.org/html/2607.06718v1,
+d2_layers,3.2e1,cycles,best (consecutive QEC rounds with no resolvable logical decay among the shots that pass every flag),May 2025,nordquantique-tesseract,https://www.nordquantique.com/wp-content/uploads/2026/02/Nord_Quantique_-_Tesseract_Technical_Paper.pdf,"12.6(2)% of shots discarded per round, about 1.3% left after 32 rounds; on all shots the logical error is 3.5(3)e-2 per 3.73 us round"
+accept,8.74e-1,fraction,typical (shots kept per QEC round when every flagged shot is discarded: 12.6(2)% rejected per round),May 2025,nordquantique-tesseract,https://www.nordquantique.com/wp-content/uploads/2026/02/Nord_Quantique_-_Tesseract_Technical_Paper.pdf,"about 1.3% of shots survive 32 rounds; the flags come from a mid-circuit measurement of the auxiliary transmon before each reset and are used after the run, with no feedback"
+idle_err_round,2.1e-2,dimensionless,"typical (logical error per 2.77 us round of autonomous two-mode sBs, all shots, no mid-circuit measurement)",May 2025,nordquantique-tesseract,https://www.nordquantique.com/wp-content/uploads/2026/02/Nord_Quantique_-_Tesseract_Technical_Paper.pdf,3.5(3)e-2 per 3.73 us round with the mid-circuit measurement added and its outcomes unused
 err_2q_parallel,2.9e-4,dimensionless,"best-of-line (post-selected CZ infidelity; erasure ~5e-3 per gate, bit-flip ~1e-6)",Aug 2026,qci-seeker-8,https://www.nature.com/articles/s41586-026-10822-y,
 t1,1e-3,s,best,2024,qci-seeker-8,https://www.nature.com/articles/s41586-026-10822-y,
 qnd,9.0e-1,fraction,best (erasure detection efficiency),2024,qci-seeker-8,https://www.nature.com/articles/s41586-026-10822-y,
@@ -111,12 +108,13 @@ lines_per_qubit,4.8,lines/qubit,typical,2025,quantinuum-h2,https://postquantum.c
 err_1q,2.9e-5,dimensionless,typical (after the 2024 upgrades; protocol not stated),Sep 2024,quantinuum-h2,https://arxiv.org/abs/2409.04628,two-qubit gate error 1.15(5)e-3 beside it
 quops,1320,count,best (physical qubits; width 12),Sep 2026,quantinuum-h2,https://arxiv.org/abs/2609.12146,"H2-1, Table I; discarding the shots in which leakage was detected gives 1,392 QUOPS at 231 QUOPS/s"
 quops_rate,353,QUOPS/s,best (physical qubits; at the score of 1320),Sep 2026,quantinuum-h2,https://arxiv.org/abs/2609.12146,"H2-1, Table I; leakage detection raises it to 360 QUOPS/s at the same score"
-spam,3.3e-4,dimensionless,best,Jun 2026,quantinuum-helios,https://www.nature.com/articles/s41586-026-10676-4,a secondary analysis gives 4.8e-4
+spam,3.3e-4,dimensionless,best,Jun 2026,quantinuum-helios,https://www.nature.com/articles/s41586-026-10676-4,the arXiv v1 of the paper gave 4.8(6)e-4
 lines_per_qubit,2.79,lines/qubit,typical (273 voltages / 98 qubits),Nov 2025,quantinuum-helios,https://postquantum.com/quantum-computing/quantinuum-helios-architecture/,"1,228 trap electrodes"
-t_move_layer,5.5e-2,s,typical (average time per circuit layer),Jun 2026,quantinuum-helios,https://www.nature.com/articles/s41586-026-10676-4,~5e4x a superconducting 1.1 us cycle; not re-fetched
+t_move_layer,5.5e-2,s,typical (average time per layer; depth-10 program on all 98 qubits),Jun 2026,quantinuum-helios,https://www.nature.com/articles/s41586-026-10676-4,"a layer of physical gates with its transport and cooling, not a QEC round; the Dec 2026 Bring's-code preprint (arXiv:2612.02257) takes 40 ms as the depth-1 circuit time"
 degree,97,neighbours,best (all-to-all by transport),Nov 2025,quantinuum-helios,https://www.nature.com/articles/s41586-026-10676-4,
-err_2q_parallel,7.9e-4,dimensionless,typical across all pairs with 8 zones active,Jun 2026,quantinuum-helios,https://www.nature.com/articles/s41586-026-10676-4,
-t_decode,6.7e-5,s,typical (BP-OSD median on a GH200 over NVQLink),2026,quantinuum-helios,https://www.nature.com/articles/s41586-026-10676-4,5.4x LER gain; not re-fetched
+err_2q_parallel,7.9e-4,dimensionless,"typical (2Q RB on the 8 pairs of one batch in the 8 operation zones, gated four at a time; leakage included)",Jun 2026,quantinuum-helios,https://www.nature.com/articles/s41586-026-10676-4,
+t_decode,6.7e-5,s,"typical (BP+OSD median decoding time on a GH200, three-round memory on Bring's code)",Nov 2025,quantinuum-helios,https://developer.nvidia.com/blog/nvidia-nvqlink-architecture-integrates-accelerated-computing-with-quantum-processors/,"logical error 5.4x below the undecoded value; the link's round trip, 3.84 us mean, is reported separately"
+t_decode,1.17e-3,s,"typical (median processing time per decoder call: detector formation, decoding and return of the correction)",Dec 2026,quantinuum-helios,https://arxiv.org/abs/2612.02257,"61,428 calls in 31,600 shots; 95th percentile 6.99 ms, 99th 11.54 ms, longest 34.17 ms; the time the circuit waits for a correction is left unreported"
 quops,1504,count,best (physical qubits; width 16),Sep 2026,quantinuum-helios,https://arxiv.org/abs/2609.12146,"Helios-1, Table I; discarding the shots in which leakage was detected gives 1,824 QUOPS at 247 QUOPS/s"
 quops_rate,303,QUOPS/s,best (physical qubits; at the score of 1504),Sep 2026,quantinuum-helios,https://arxiv.org/abs/2609.12146,"Helios-1, Table I; leakage detection raises it to 344 QUOPS/s at the same score"
 quops,40,count,"best (logical qubits of the [[7,1,3]] code; width 4)",Sep 2026,quantinuum-helios,https://arxiv.org/abs/2609.12146,"Helios-1, Table I: a fault-tolerant logical-qubit processor on up to eight [[7,1,3]]-encoded logical qubits"
@@ -163,8 +161,8 @@ t_erasure_check,2e-5,s,typical (399 nm imaging exposure only),Jun 2026,princeton
 spam,2.0e-4,dimensionless,"best (SPAM error, 99.98 +- 0.01%)",Feb 2025,psiquantum-omega,https://www.psiquantum.com/news-import/omega,
 crosstalk,1.0e-5,dimensionless,best (1 - interferometer fidelity 99.999%),Feb 2025,psiquantum-omega,https://www.psiquantum.com/news-import/omega,
 yield,9.34e-1,fraction,typical (median on-chip SNSPD efficiency),Feb 2025,psiquantum-omega,https://www.psiquantum.com/news-import/omega,supersedes the 98.9% figure sometimes quoted
-t_decode,1e-6,s,best (real-time decoding at the 1 MHz clock),Jan 2025,xanadu-aurora,https://www.nature.com/articles/s41586-024-08406-9,the only in-loop decoder in photonics
-t_ff,1e-6,s,typical (one clock cycle),Jan 2025,xanadu-aurora,https://www.nature.com/articles/s41586-024-08406-9,
+t_decode,6.4e-8,s,"best (the decoder's share of the 976 ns signal chain; belief propagation, distance-2 repetition code)",Jan 2025,xanadu-aurora,https://www.nature.com/articles/s41586-024-08406-9,"the only in-loop decoder in photonics; an allowance inside the signal chain, not a separately timed latency"
+t_ff,9.76e-7,s,"typical (homodyne pulse to updated local-oscillator phase, decoder included)",Jan 2025,xanadu-aurora,https://www.nature.com/articles/s41586-024-08406-9,240 ns conversion + 672 ns serial links (worst case) + 64 ns for the decoder; inside one period of the 1 MHz clock
 rate,1e6,Hz,typical (clock),Jan 2025,xanadu-aurora,https://www.nature.com/articles/s41586-024-08406-9,
 photon_loss_path,9.6e-1,fraction,typical (about 14 dB from squeezed-state synthesis to detection in the QPU),Jan 2025,xanadu-aurora,https://www.nature.com/articles/s41586-024-08406-9,whether measured end to end or summed from the loss budget is not said
 err_2q_parallel,6.2e-2,dimensionless,"typical (1 - 0.938, Ascella)",Jun 2023,quandela-belenos,https://arxiv.org/abs/2306.00874,

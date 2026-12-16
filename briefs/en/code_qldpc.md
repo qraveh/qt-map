@@ -6,7 +6,7 @@ status: emerging
 since: 2025
 one_line: Sparse high-rate stabiliser codes on a degree-6 torus that cut physical-per-logical overhead roughly tenfold against the surface code.
 verdict: Real overhead win, proven only at distance 3–5 on 32–40 physical qubits; without a delivered long-range-coupled module by end-2027 it stays a paper advantage.
-updated: 2026-12-13
+updated: 2026-12-16
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes.
@@ -25,7 +25,7 @@ Two structural penalties are real. Distance is not free: distance 12 in 288 qubi
 
 ## Engineering state of the art
 
-Best demonstrated as of 3 Sep 2026: IonQ's eight codes on one 40-ion chain (June 2026, revised 14 Sep 2026) — break-even within error bars in one code the paper does not identify, 3.95 ± 0.68 s against 3.84 ± 0.48 s physical; the best bivariate bicycle lifetime in its Table II is [[24,4,4]]'s 3.39 ± 0.47 s, and [[18,4,3]], 4 logical qubits in 18 data ions, reaches 2.48 ± 0.40 s [D][109]. Typical at scale: nothing — no BB code has run on more than 40 physical qubits (IonQ's [[30,4,5]], ancillas included), and none has hosted a logical two-qubit gate.
+Best demonstrated as of 3 Sep 2026: IonQ's eight codes on one 40-ion chain (June 2026, revised 14 Sep 2026) — break-even within error bars in one code the paper does not identify, 3.95 ± 0.68 s against 3.84 ± 0.48 s physical; the best bivariate bicycle lifetime in its Table II is [[24,4,4]]'s 3.39 ± 0.47 s, and [[18,4,3]], 4 logical qubits in 18 data ions, reaches 2.48 ± 0.40 s [D][109]. Typical at scale: nothing — no BB code has run on more than 40 physical qubits (IonQ's [[30,4,5]], ancillas included), and logical gates exist in one experiment only: Clifford gates acting on the whole [[18,4,4]] block of a 36-qubit transmon processor, with no gate between two blocks and none outside the Clifford group [P][1079].
 
 **Records timeline**
 
@@ -36,6 +36,8 @@ Best demonstrated as of 3 Sep 2026: IonQ's eight codes on one 40-ion chain (June
 | 2025-06 | Modular architecture: 288-qubit module + 90-qubit logical processing unit, 5,000 physical → 121 logical at p = 10⁻³ | IBM | [S][496] |
 | 2025-10 | Gross-code decoding on FPGA: 24 ns belief-propagation iteration, under 1 µs mean per cycle at p < 3×10⁻³ | IBM | [S][48] |
 | 2026-06 / 2026-09 | First qLDPC break-even, within error bars: 3.95 ± 0.68 s in one code vs 3.84 ± 0.48 s physical (3.3 ± 0.9 s in the June version, revised in the arXiv version of 14 Sep 2026; leakage post-selected), 9× better logical error than the transmon run | IonQ | [D][109] |
+| 2026-12 | Bring's [[30,8,3]] hyperbolic code, a constant-rate qLDPC family outside the BB codes, on Helios: universal gate set with decoding during the run; block error per layer of Clifford gates 0.719(45)% against 10.79(48)% undecoded; post-selected, no break-even claimed | Quantinuum, NVIDIA | [P][1077] |
+| 2026-12 | First logical gates reported inside a BB block: [[18,4,4]] on an unnamed 36-transmon processor from the groups that built Kunlun; memory 5.83 ± 0.09% per logical qubit per cycle; transversal Clifford gates add 1.17% per logical qubit per gate, shift automorphisms and a fold-Hadamard 6.69% on average; logical Bell-state fidelity between 68.6% and 77.0%; leakage post-selected, decoded offline | Zhejiang University, Tsinghua University | [P][1079] |
 
 Dominant error term: on the ion run, post-selected leakage and loss; on the transmon run, two-qubit error over a depth-7 round on couplers up to 6.5 mm [D][74], [109].
 
@@ -53,7 +55,7 @@ Architectures: primary code on three — trapped ions in a linear Paul trap with
 
 ## Evidence — how the numbers were measured
 
-Break-even here is a memory comparison: logical lifetime against the best physical qubit on the same device, over repeated syndrome rounds and a destructive final readout. IonQ's 3.95 ± 0.68 s versus 3.84 ± 0.48 s (the physical baseline, 3·T2*: 3.3 ± 0.9 s in the June version, revised in the arXiv version of 14 Sep 2026) overlaps within one standard deviation, and is stated with leakage post-selection [D][109] — defensible for a memory claim, but it removes exactly the error class a sparse code handles worst, and the acceptance rate is not in the abstract. The protocol also misses what a code is for: no BB demonstration anywhere reports a logical two-qubit gate, so the overhead advantage is verified only for storage. Value conflict: the main report lists a Harvard/QuEra [[16,6,4]] run beside IonQ's; that is a high-rate block code, not a bivariate bicycle code, and no primary source was found — treat IonQ and Zhejiang as the only BB hardware results. IBM's July-2026 "70 logical qubits, 468 T gates" is an error-*detecting* spacetime code and does not belong here [D][46].
+Break-even here is a memory comparison: logical lifetime against the best physical qubit on the same device, over repeated syndrome rounds and a destructive final readout. IonQ's 3.95 ± 0.68 s versus 3.84 ± 0.48 s (the physical baseline, 3·T2*: 3.3 ± 0.9 s in the June version, revised in the arXiv version of 14 Sep 2026) overlaps within one standard deviation, and is stated with leakage post-selection [D][109] — defensible for a memory claim, but it removes exactly the error class a sparse code handles worst, and the acceptance rate is not in the abstract. The protocol also misses what a code is for: until December 2026 no BB demonstration reported a logical gate, and the first one covers Clifford gates that act on a whole block: six transversal operations, two shift automorphisms and a fold-Hadamard on Zhejiang's 36-transmon processor. They can entangle logical qubits inside the block, do not generate the full Clifford group, cost 1.17% per logical qubit per transversal gate and are leakage-post-selected [P][1079]; so the overhead advantage is verified for storage and for a subset of in-block Clifford gates, not for universal computation. Logic inside a qLDPC block has also been run on a code outside the BB family: Bring's [[30,8,3]] hyperbolic code on Helios, with fold-transversal and teleported gates decoded during the run, at distance 3 and post-selected [P][1077]. Value conflict: the main report lists a Harvard/QuEra [[16,6,4]] run beside IonQ's; that is a high-rate block code, not a bivariate bicycle code, and no primary source was found — treat IonQ and the two Zhejiang processors as the only BB hardware results. IBM's July-2026 "70 logical qubits, 468 T gates" is an error-*detecting* spacetime code and does not belong here [D][46].
 
 IonQ's 3.95 ± 0.68 s break-even lifetime follows the introduction of its arXiv version of 14 Sep 2026; that version's Table II lists no code at 3.95 s, and its best lifetime there is BB[[24,4,4]] at 3.39 ± 0.47 s. Not published: the code, round count and per-round logical error behind the 3.95 s figure, and a dated qLDPC patent-family count. Photonic Inc.'s "up to 20× fewer physical qubits" is a company claim with no stated logical error rate. IBM's blog "10× fewer qubits" rounds the Nature comparison of 288 against ≈3,000 physical qubits, a ratio that depends on the assumed physical error rate.
 
@@ -65,7 +67,7 @@ IonQ's 3.95 ± 0.68 s break-even lifetime follows the introduction of its arXiv 
 |---|---|---|---|---|
 | IBM | developer | US | Invented the gross code; Loon connectivity chip, Kookaburra module, Relay-BP decoder | [D][248][S][48], [496] |
 | IonQ | developer | US | Only qLDPC break-even claim on hardware — within error bars, in one code the paper does not identify; its [[18,4,3]] (4 logical in 18 ions) stays below the physical lifetime | [D][109] |
-| Zhejiang University | research | CN | First BB code on hardware, 32-qubit Kunlun processor | [D][74] |
+| Zhejiang University | research | CN | First BB code on hardware (32-qubit Kunlun) and first logical gates reported inside a BB block (36-qubit processor, Dec 2026) | [D][74][P][1079] |
 | Photonic Inc. | developer | CA | SHYPS qLDPC family, "up to 20x fewer physical qubits" | [C][670][P][671] |
 | IQM | developer | FI | Resonator hubs; qLDPC demonstrators promised 2027-28 | [C][487] |
 | DARPA | funder | US | QBI Stage B funds IBM, IonQ, Photonic Inc. and eight others | [G][65][G:QBI-STAGEB-2025-11] |
@@ -117,3 +119,5 @@ Open questions: (1) what two-qubit fidelity does a millimetre-scale coupler cost
 [671] M. U. Rehman, “Photonic Publishes SHYPS QLDPC Code Results in Nature Communications,” The Quantum Insider, Aug. 26, 2026. [Online]. Available: https://thequantuminsider.com/2026/08/26/photonic-shyps-quantum-error-correction-nature-communications/ [P]
 [672] Justia Patents, “Patent search: ‘parity check’ quantum error correction code (results as of Sep. 3, 2026).” [Online]. Available: https://patents.justia.com/search?q=%22parity+check%22+quantum+error+correction+code Also https://patents.google.com/patent/US12346774B2/en. [P]
 [1048] D. Zink and L. Vignoli, “Hardware-Aware Scheduling and Resource Estimates with qLDPC Codes on Neutral-Atom Arrays,” [arXiv:2612.07454](https://arxiv.org/abs/2612.07454), Dec. 2026. [S]
+[1077] N. C. Brown *et al.*, “Real-time decoding of quantum kirigami for fast computation with a high-rate code,” [arXiv:2612.02257](https://arxiv.org/abs/2612.02257), Dec. 2026. [P]
+[1079] G. Liu *et al.*, “Demonstration of low-overhead logical operations on a bivariate bicycle code,” [arXiv:2612.22522](https://arxiv.org/abs/2612.22522), Dec. 2026. [P]
