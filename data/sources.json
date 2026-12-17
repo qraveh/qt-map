@@ -448,9 +448,26 @@
   },
   {
    "authors": [
-    "Caleb Jordan"
+    "Caleb Jordan",
+    "Jacob Bernhardt",
+    "Joseph Rahamim",
+    "Alex Kirichenko",
+    "Karthik Bharadwaj",
+    "Louis Fry-Bouriaux",
+    "Aaron Somoroff",
+    "Katie Porsch",
+    "Kan-Ting Tsai",
+    "Jason Walter",
+    "Adam Weis",
+    "Meng-Ju Yu",
+    "Mario Renzullo",
+    "Jerome Javelle",
+    "Chris Checkley",
+    "Oleg Mukhanov",
+    "Daniel Yohannes",
+    "Igor Vernik",
+    "Shu-Jen Han"
    ],
-   "etal": true,
    "title": "A quantum computer controlled by superconducting digital electronics at millikelvin temperature",
    "journal": "Nat. Electron.",
    "volume": "9",
@@ -462,7 +479,8 @@
    "kind": "journal",
    "url": "https://www.nature.com/articles/s41928-026-01576-6",
    "hint": "Jordan et al., Nat. Electron. 9, 287 (Mar 2026)",
-   "verified": true
+   "verified": true,
+   "n_authors": 19
   }
  ],
  "S21": [
@@ -6062,6 +6080,53 @@
    "url": "https://arxiv.org/abs/2612.22522",
    "hint": "Zhejiang and Tsinghua, logical gates on the [[18,4,4]] BB code, 36-qubit processor (preprint, Dec 2026)",
    "verified": true
+  }
+ ],
+ "P47": [
+  {
+   "authors": [
+    "Hugo Thomas",
+    "Ulysse Chabaud",
+    "Pierre-Emmanuel Emeriau"
+   ],
+   "n_authors": 3,
+   "org": "Quandela",
+   "title": "Learning photonic quantum states",
+   "journal": "PRX Quantum",
+   "volume": "7",
+   "issue": "4",
+   "article": "043038",
+   "date": "2026-11-24",
+   "doi": "10.1103/d6k4-4xrz",
+   "arxiv": "2510.07240",
+   "kind": "journal",
+   "url": "https://doi.org/10.1103/d6k4-4xrz",
+   "hint": "Quandela, classical shadows on Ascella and Belenos (PRX Quantum, Nov 2026)",
+   "verified": true
+  }
+ ],
+ "P48": [
+  {
+   "org": "Quandela",
+   "title": "Lucy - Quandela",
+   "kind": "web",
+   "site": "quandela.com",
+   "url": "https://www.quandela.com/qpus/lucy/",
+   "hint": "Quandela Lucy, processor page with its specification table",
+   "verified": true,
+   "note": "no publication date shown; read 16 Dec 2026"
+  }
+ ],
+ "P49": [
+  {
+   "org": "Quandela",
+   "title": "Quandela Cloud",
+   "kind": "web",
+   "site": "quandela.com",
+   "url": "https://www.quandela.com/products-and-services/cloud/",
+   "hint": "Quandela cloud, list of processors",
+   "verified": true,
+   "note": "no publication date shown; read 16 Dec 2026"
   }
  ]
 }

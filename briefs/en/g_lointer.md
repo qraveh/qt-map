@@ -103,4 +103,4 @@ Confirm if, by 2027-12-31, no classical sampler matches Jiuzhang 4.0 on its subs
 [889] B. Seron, H. Thomas, E. Araujo, A. Arkhipov, C. Oh, and L. Novo, “Efficient classical algorithm for estimating linear statistics of Boson Sampling,” [arXiv:2609.35447](https://arxiv.org/abs/2609.35447), Sep. 2026. [P]
 [1018] A. Angrisani and H. Mhiri, “Polynomial-time classical simulation of boson and fermion sampling under thermal loss,” [arXiv:2611.08444](https://arxiv.org/abs/2611.08444), Nov. 2026. [P]
 [1019] Y. Lim, “Boson sampling is fragile to loss,” [arXiv:2611.01434](https://arxiv.org/abs/2611.01434), Nov. 2026. [P]
-[1031] H. Thomas, U. Chabaud, and P.-E. Emeriau, “Learning photonic quantum states,” 2026, doi: [10.1103/d6k4-4xrz](https://doi.org/10.1103/d6k4-4xrz). [arXiv:2510.07240](https://arxiv.org/abs/2510.07240). [D]
+[1031] H. Thomas, U. Chabaud, and P.-E. Emeriau, “Learning photonic quantum states,” *PRX Quantum*, vol. 7, no. 4, Art. no. 043038, Nov. 2026, doi: [10.1103/d6k4-4xrz](https://doi.org/10.1103/d6k4-4xrz). [arXiv:2510.07240](https://arxiv.org/abs/2510.07240). [D]

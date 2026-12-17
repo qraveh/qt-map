@@ -264,16 +264,19 @@ class Site:
         # machines by family then name
         fams = {}
         for m in self.mach.values(): fams.setdefault(m['family'], []).append(m)
-        rows = []
+        # ✅ n/N after each machine: the set the count counts is said once under the title and on each count (review R3, finding Q11, 16 Dec 2026)
+        evc_tip = cards.ea(cards.T(lang, *cards.EVC_TIP))
+        evc_note = '<p class="empty">✅ n/N — %s: n %s N; %s</p>' % (cards.esc(cards.T(lang, *cards.EVC_LABEL)), cards.esc(cards.T(lang, *cards.EVC_OF)), cards.esc(cards.T(lang, *cards.EVC_TIP)))
+        rows = [evc_note]
         for f, ms in sorted(fams.items(), key=lambda kv: -len(kv[1])):
             def mrow(m):   # name — org; status, qubits; access · ✅ verified/total cells (27 Sep 2026: the index showed no access and no evidence grade)
                 ec = m.get('evidence_counts') or {}
                 st = regvocab.status_l(m['status'], lang)
                 acc = regvocab.access_l(m.get('access') or '', lang)
-                return '<li><a href="%s">%s</a> — %s; %s%s%s <span class="recid">✅ %s/%s</span></li>' % (
+                return '<li><a href="%s">%s</a> — %s; %s%s%s <span class="recid" title="%s">✅ %s/%s</span></li>' % (
                     self.href('machine', m['id'], lang), html.escape(m['name']), html.escape(m['org']), html.escape(st.lower()),
                     (', %s q' % m['physical_qubits_num']) if m.get('physical_qubits_num') else '', ('; %s' % html.escape(acc)) if acc and acc != 'n/a' else '',
-                    ec.get('verified', 0), ec.get('total', 0))
+                    evc_tip, ec.get('verified', 0), ec.get('total', 0))
             rows.append('<h3>%s · %d</h3><ul>%s</ul>' % (html.escape(f), len(ms), ''.join(mrow(m) for m in sorted(ms, key=lambda m: m['name']))))
         self.write('machine', 'index', lang, t['mach'], t['mach'] + ' — Quantum Technology Atlas', f'<h1 class="rectitle">{t["mach"]} · {len(self.mach)}</h1>' + ''.join(rows))
         rows = ''.join('<li><a href="%s">%s</a>%s</li>' % (self.href('architecture', p['id'], lang), html.escape(pick(lang, p)), (' — %s' % html.escape(t['chip'] % pick(lang, p.get('short') or {}))) if pick(lang, p.get('short') or {}) else '') for p in self.G['paths'])

@@ -5,7 +5,7 @@ layer: "7 Code"
 status: demonstrated
 since: 2024
 one_line: Triangular 2D stabiliser code whose whole Clifford group acts transversally, skipping lattice surgery, at roughly 1.9× the surface code's teraquop footprint (physical qubits per logical qubit for 10¹² reliable operations).
-verdict: The colour code's future is as the magic-state factory feeding surface-code memory, not as the memory. Demote the memory case if no platform reports a colour-code logical memory beating the surface code on total qubits for a fixed logical target by 2028.
+verdict: A working memory on trapped ions — distance 7 at Λ = 12(+3/−2) on Helios in October 2026, a preprint decoded offline — and the substrate of every logical magic-state milestone; on superconducting hardware, where Λ stands at 1.56, its likeliest place is still the magic-state factory beside a surface-code memory. Demote the memory case if no platform reports a colour-code logical memory beating the surface code on total qubits for a fixed logical target by 2028.
 updated: 2026-12-16
 ---
 

@@ -545,7 +545,6 @@ iqm-emerald-54,connect,cx_nn,primary,
 iqm-emerald-54,control,ct_rt,primary,
 iqm-emerald-54,readout,ro_disp,primary,
 iqm-emerald-54,code,code_detect,primary,repetition-code memory run on Emerald
-iqm-emerald-54,code,code_qldpc,alternate,
 iqm-emerald-54,decoder,none,primary,"no decoder, and no deployment-mode axis"
 iqm-emerald-54,decoder,dec_gpu,alternate,
 iqm-emerald-54,interconnect,none,primary,"monolithic, single module"
@@ -569,7 +568,6 @@ iqm-halocene-150,control,ct_rt,primary,
 iqm-halocene-150,readout,ro_disp,primary,
 iqm-halocene-150,code,code_surface,primary,surface code in the LUMI-IQ plan
 iqm-halocene-150,code,code_color,alternate,colour code in the LUMI-IQ plan
-iqm-halocene-150,code,code_qldpc,alternate,
 iqm-halocene-150,decoder,none,primary,"no decoder, and no deployment-mode axis"
 iqm-halocene-150,decoder,dec_gpu,alternate,
 iqm-halocene-150,interconnect,none,primary,"monolithic, single module"
@@ -909,7 +907,7 @@ ionq-ba133-qldpc-testbed,decoder,∅G-beam,primary,search decoder for qLDPC
 ionq-ba133-qldpc-testbed,interconnect,none,primary,"monolithic, single module"
 ionq-ba133-qldpc-testbed,fab,fab_trap,primary,
 ionq-oxford-quartet,carrier,ion,primary,
-ionq-oxford-quartet,encoding,enc_hf,primary,family default; the encoding is not published for QUARTET (the 2024 control paper used a 40Ca+ Zeeman qubit on a research trap)
+ionq-oxford-quartet,encoding,undisclosed,primary,"species and encoding not published for QUARTET; the 2024 Oxford Ionics control paper, which does not name QUARTET, used a 40Ca+ Zeeman qubit on a research trap"
 ionq-oxford-quartet,gate,g_elec,primary,
 ionq-oxford-quartet,connect,cx_bus,primary,
 ionq-oxford-quartet,connect,cx_qccd,alternate,
@@ -922,12 +920,12 @@ ionq-oxford-quartet,fab,fab_trap,primary,
 ionq-superion-256,carrier,ion,primary,
 ionq-superion-256,encoding,enc_hf,primary,
 ionq-superion-256,gate,g_elec,primary,
-ionq-superion-256,connect,cx_bus,primary,
+ionq-superion-256,connect,undisclosed,primary,connectivity not published for Superion 256 (the chain bus and the degree of 255 were this register's assumption)
 ionq-superion-256,control,ct_ionmw,primary,
 ionq-superion-256,readout,ro_fluor,primary,
 ionq-superion-256,code,undisclosed,primary,IonQ names no code for Superion 256
 ionq-superion-256,decoder,undisclosed,primary,a unified real-time decoder is planned; algorithm not named
-ionq-superion-256,interconnect,ic_ionphoton,primary,
+ionq-superion-256,interconnect,undisclosed,primary,no interconnect is named for Superion 256 in IonQ's releases of 8 and 21 Sep 2026; the photonic interconnects of the roadmap post of 13 Jun 2025 predate the Superion name
 ionq-superion-256,fab,fab_cmos,primary,
 ionq-superion-256,fab,fab_trap,alternate,
 aqt-ibex-q1,carrier,ion,primary,
@@ -1016,7 +1014,7 @@ umd-duke-ion,control,ct_ionaod,primary,free-space AOM/AOD laser addressing for i
 umd-duke-ion,readout,ro_fluor,primary,
 umd-duke-ion,code,∅G-subsystem,primary,subsystem codes have no fitting station
 umd-duke-ion,decoder,∅G-lut,primary,"logic table on the two Z stabilisers, applied in post-processing — no Atlas station (gap G-lut)"
-umd-duke-ion,interconnect,ic_ionphoton,primary,"a declared exception: the photonic link was shown on a separate Duke apparatus (two co-trapped Ba+ ions in one trap), not on this machine; no link between modules"
+umd-duke-ion,interconnect,none,primary,"one chain in one trap, no link between modules; the photonic link of the Duke group was shown on a separate apparatus (two co-trapped Ba+ ions in one trap), not on this machine"
 umd-duke-ion,fab,fab_trap,primary,
 tsinghua-512-ion,carrier,ion,primary,
 tsinghua-512-ion,encoding,enc_hf,primary,
@@ -1310,12 +1308,12 @@ xanadu-aurora,decoder,dec_relaybp,alternate,
 xanadu-aurora,interconnect,ic_fibre,primary,
 xanadu-aurora,fab,fab_pic,primary,
 quandela-belenos,carrier,photon,primary,
-quandela-belenos,encoding,enc_timebin,primary,"the encoding is not published for Belenos; the predecessor Ascella is path-encoded (dual-rail), its time bins demultiplexed into spatial modes"
+quandela-belenos,encoding,enc_timebin,primary,"time-bin / path photonic encoding, one photon in two modes: «12 photons / 24 modes» for Belenos on Quandela's cloud page; whether the modes are paths or time bins is not published for Belenos (the predecessor Ascella is path-encoded)"
 quandela-belenos,encoding,enc_dualrail,alternate,
 quandela-belenos,gate,g_fusion,primary,
 quandela-belenos,gate,src_resource,alternate,
 quandela-belenos,connect,cx_switch,primary,
-quandela-belenos,control,ct_eo,primary,"nearest technology: the chip of the Ascella prototype uses thermo-optic phase shifters, not electro-optic modulators; not published for Belenos"
+quandela-belenos,control,∅G-thermo,primary,"thermo-optic phase shifters program the mesh (arXiv:2510.07240, which names Belenos); the electro-optic technology of the map does not describe them"
 quandela-belenos,readout,ro_spd,primary,
 quandela-belenos,code,none,primary,no code (NISQ)
 quandela-belenos,decoder,none,primary,"no decoder, and no deployment-mode axis"
@@ -1329,7 +1327,7 @@ quandela-lucy,encoding,enc_timebin,primary,
 quandela-lucy,encoding,enc_dualrail,alternate,
 quandela-lucy,gate,g_fusion,primary,
 quandela-lucy,connect,cx_switch,primary,
-quandela-lucy,control,ct_eo,primary,
+quandela-lucy,control,undisclosed,primary,"control not published for Lucy; the chip of the Ascella prototype is driven by thermo-optic phase shifters (arXiv:2306.00874), which the electro-optic technology of the map does not describe"
 quandela-lucy,readout,ro_spd,primary,
 quandela-lucy,code,none,primary,no code (NISQ)
 quandela-lucy,decoder,none,primary,"no decoder, and no deployment-mode axis"
@@ -1390,7 +1388,7 @@ diraq-imec-8q,control,ct_base,primary,
 diraq-imec-8q,control,ct_cryocmos,alternate,
 diraq-imec-8q,readout,ro_s2c,primary,
 diraq-imec-8q,code,none,primary,nothing run on hardware
-diraq-imec-8q,code,code_qldpc,alternate,
+diraq-imec-8q,code,code_qldpc,alternate,"a roadmap reading from Diraq's own release of 1 Aug 2025, not tied to the 8-qubit array; nothing run"
 diraq-imec-8q,decoder,none,primary,"no decoder, and no deployment-mode axis"
 diraq-imec-8q,interconnect,none,primary,no fan-out component; room-temperature baseband control
 diraq-imec-8q,fab,fab_cmos,primary,
@@ -1500,7 +1498,7 @@ dwave-advantage2,code,∅G-qac,primary,quantum annealing correction has no fitti
 dwave-advantage2,decoder,none,primary,"no decoder, and no deployment-mode axis"
 dwave-advantage2,interconnect,none,primary,"monolithic, single module"
 dwave-advantage2,fab,fab_sc,primary,
-qilimanjaro,carrier,fluxq,primary,nearest technology: the vendor calls its analog chips fluxonium-based; the fluxonium station stands on the gate-model superconducting path
+qilimanjaro,carrier,fluxonium,primary,"the builder's word: «analog chips based on fluxoniums»; the fluxonium technology stands on the gate-model superconducting architecture, and this machine runs it as an analogue annealer"
 qilimanjaro,encoding,none,primary,no encoding layer (analog and sampling machines)
 qilimanjaro,gate,g_anneal,primary,
 qilimanjaro,connect,undisclosed,primary,connectivity not published (coherent annealer)
@@ -1946,7 +1944,7 @@ quandela-canopus-24,carrier,photon,primary,
 quandela-canopus-24,encoding,enc_timebin,primary,
 quandela-canopus-24,gate,g_fusion,primary,
 quandela-canopus-24,connect,cx_switch,primary,
-quandela-canopus-24,control,ct_eo,primary,
+quandela-canopus-24,control,undisclosed,primary,"control not published for Canopus (the predecessor Ascella is driven by thermo-optic phase shifters, which the electro-optic technology of the map does not describe)"
 quandela-canopus-24,readout,ro_spd,primary,
 quandela-canopus-24,code,none,primary,no code (NISQ)
 quandela-canopus-24,decoder,none,primary,"no decoder, and no deployment-mode axis"
@@ -1954,7 +1952,7 @@ quandela-canopus-24,interconnect,none,primary,"monolithic, single module"
 quandela-canopus-24,fab,∅G-twofab,primary,one machine needs two L10 nodes
 aqt-lynx,carrier,ion,primary,
 aqt-lynx,encoding,enc_zeeman,primary,
-aqt-lynx,gate,g_ms,primary,"nearest technology: a light-shift ZZ gate on the axial centre-of-mass mode, not a Mølmer–Sørensen gate (arXiv:2610.32518, App. A1)"
+aqt-lynx,gate,g_ms,primary,"the light-shift branch of this technology (Mølmer–Sørensen / light-shift laser gate): a light-shift ZZ gate on the axial centre-of-mass mode (arXiv:2610.32518, App. A1)"
 aqt-lynx,connect,cx_bus,primary,
 aqt-lynx,control,ct_ionaod,primary,
 aqt-lynx,readout,ro_fluor,primary,
@@ -2111,3 +2109,75 @@ ethz-surface41,code,code_surface,primary,
 ethz-surface41,decoder,dec_mwpm,primary,"offline, post-processing"
 ethz-surface41,interconnect,none,primary,"monolithic, single module"
 ethz-surface41,fab,fab_sc,primary,
+iqm-pathfinder-ornl,carrier,transmon,primary,
+iqm-pathfinder-ornl,encoding,enc_bare,primary,
+iqm-pathfinder-ornl,gate,g_tc,primary,
+iqm-pathfinder-ornl,connect,cx_nn,primary,
+iqm-pathfinder-ornl,control,ct_rt,primary,
+iqm-pathfinder-ornl,readout,ro_disp,primary,
+iqm-pathfinder-ornl,code,none,primary,no code (NISQ)
+iqm-pathfinder-ornl,decoder,none,primary,"no decoder, and no deployment-mode axis"
+iqm-pathfinder-ornl,interconnect,none,primary,"monolithic, single module"
+iqm-pathfinder-ornl,fab,fab_sc,primary,
+iqm-aaltoq20,carrier,transmon,primary,
+iqm-aaltoq20,encoding,enc_bare,primary,
+iqm-aaltoq20,gate,g_tc,primary,
+iqm-aaltoq20,connect,cx_nn,primary,
+iqm-aaltoq20,control,ct_rt,primary,
+iqm-aaltoq20,readout,ro_disp,primary,
+iqm-aaltoq20,code,none,primary,no code (NISQ)
+iqm-aaltoq20,decoder,none,primary,"no decoder, and no deployment-mode axis"
+iqm-aaltoq20,interconnect,none,primary,"monolithic, single module"
+iqm-aaltoq20,fab,fab_sc,primary,
+iqm-spark-cbnu,carrier,transmon,primary,
+iqm-spark-cbnu,encoding,enc_bare,primary,
+iqm-spark-cbnu,gate,g_tc,primary,
+iqm-spark-cbnu,connect,cx_nn,primary,
+iqm-spark-cbnu,control,ct_rt,primary,
+iqm-spark-cbnu,readout,ro_disp,primary,
+iqm-spark-cbnu,code,none,primary,no code (NISQ)
+iqm-spark-cbnu,decoder,none,primary,"no decoder, and no deployment-mode axis"
+iqm-spark-cbnu,interconnect,none,primary,"monolithic, single module"
+iqm-spark-cbnu,fab,fab_sc,primary,
+aqt-otter,carrier,ion,primary,
+aqt-otter,encoding,undisclosed,primary,
+aqt-otter,gate,g_ms,primary,
+aqt-otter,connect,cx_bus,primary,
+aqt-otter,control,ct_ionaod,primary,
+aqt-otter,readout,ro_fluor,primary,
+aqt-otter,code,none,primary,no code (NISQ)
+aqt-otter,decoder,none,primary,"no decoder, and no deployment-mode axis"
+aqt-otter,interconnect,none,primary,"monolithic, single module"
+aqt-otter,fab,fab_trap,primary,
+riken-144q,carrier,transmon,primary,
+riken-144q,encoding,enc_bare,primary,
+riken-144q,gate,undisclosed,primary,
+riken-144q,connect,cx_nn,primary,
+riken-144q,control,ct_rt,primary,
+riken-144q,readout,ro_disp,primary,
+riken-144q,code,none,primary,no code (NISQ)
+riken-144q,decoder,none,primary,"no decoder, and no deployment-mode axis"
+riken-144q,interconnect,none,primary,"monolithic, single module"
+riken-144q,fab,fab_sc,primary,
+zju-bb36,carrier,transmon,primary,
+zju-bb36,encoding,enc_bare,primary,
+zju-bb36,gate,g_tc,primary,
+zju-bb36,connect,cx_lr,primary,
+zju-bb36,control,ct_rt,primary,
+zju-bb36,readout,ro_disp,primary,
+zju-bb36,code,code_qldpc,primary,
+zju-bb36,decoder,none,primary,"no decoder, and no deployment-mode axis"
+zju-bb36,interconnect,none,primary,"monolithic, single module"
+zju-bb36,fab,fab_sc,primary,
+quandela-ascella,carrier,photon,primary,
+quandela-ascella,encoding,enc_timebin,primary,
+quandela-ascella,gate,g_fusion,primary,
+quandela-ascella,connect,cx_switch,primary,
+quandela-ascella,control,∅G-thermo,primary,
+quandela-ascella,readout,ro_spd,primary,
+quandela-ascella,code,none,primary,no code (NISQ)
+quandela-ascella,decoder,none,primary,"no decoder, and no deployment-mode axis"
+quandela-ascella,interconnect,none,primary,"monolithic, single module"
+quandela-ascella,fab,∅G-twofab,primary,
+quandela-ascella,fab,fab_pic,alternate,
+quandela-ascella,fab,fab_mbe,alternate,

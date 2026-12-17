@@ -1,5 +1,5 @@
 {
- "next": 1080,
+ "next": 1082,
  "works": [
   {
    "n": 1,
@@ -3131,7 +3131,8 @@
    "ids": [
     "arxiv:1904.10934",
     "u:arxiv:1904.10934",
-    "t:seconds scale coherence on an optical clock transition in a "
+    "t:seconds scale coherence on an optical clock transition in a ",
+    "doi:10.1126/science.aay0644"
    ],
    "label": "NYE+19"
   },
@@ -9222,6 +9223,20 @@
     "t:demonstration of low overhead logical operations on a bivari"
    ],
    "label": "LLZ+26"
+  },
+  {
+   "n": 1080,
+   "ids": [
+    "u:https://www.quandela.com/qpus/lucy",
+    "t:lucy quandela"
+   ]
+  },
+  {
+   "n": 1081,
+   "ids": [
+    "u:https://www.quandela.com/products-and-services/cloud",
+    "t:quandela cloud"
+   ]
   }
  ]
 }

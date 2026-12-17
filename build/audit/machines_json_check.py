@@ -74,6 +74,38 @@ eq('code links', sum(len(m['codes']) for m in M['machines']), len({(r['machine_i
 fam = collections.Counter(m['family'] for m in M['machines'])
 notes.append('families: %s' % dict(fam))
 
+# the count at the foot of a machine card counts the marks the card shows, in every language and in both renderings (the record page's
+# card and the map's card): every cell — a technology, an Atlas gap, the value none or undisclosed — carries its ✅ / 🔎 mark, and the
+# foot names its set (review R3, finding Q11, 16 Dec 2026). Fixtures: a machine with a verified gap, one with a verified undisclosed cell
+# and one with a verified none — the cells whose check the map's card counted without showing it
+import re as _re
+sys.path.insert(0, os.path.join(ROOT, 'build'))
+import cards as _cards
+from langs import LANGS as _LANGS
+_cards.load()
+def _fixture(kind):
+    for m in M['machines']:
+        for sts in m['layers'].values():
+            for s in sts:
+                if (s['node'].startswith('∅') if kind == 'gap' else s['node'] == kind) and s['evidence']['verified']: return m['id']
+_fix = {k: _fixture(k) for k in ('gap', 'undisclosed', 'none')}
+_bad = []
+for _extras in (True, False):
+    _cards.EXTRAS = _extras
+    for _L in _LANGS:
+        _of = _re.escape(_cards.T(_L, *_cards.EVC_OF)); _lab = _cards.T(_L, *_cards.EVC_LABEL)
+        for m in M['machines']:
+            h = _cards.machine_card_html(m['id'], _L, '')
+            tab = h[h.index('<table class="ptab mtab">'):h.index('</table>', h.index('<table class="ptab mtab">'))]
+            marks = _re.findall(r'<span class="vf" title="[^"]*">([^<]*)</span>', tab)
+            foot = _re.search(r'<div class="mfoot"><span title="[^"]+">%s: ✅ (\d+) %s (\d+)</span>' % (_re.escape(_lab), _of), h)
+            ec = m['evidence_counts']
+            if not foot or (int(foot.group(1)), int(foot.group(2))) != (ec['verified'], ec['total']) or len(marks) != ec['total'] or marks.count('✅') != ec['verified']:
+                _bad.append((m['id'], _L, 'record page' if _extras else 'map card', len(marks), marks.count('✅'), ec))
+_cards.EXTRAS = True
+eq('card foot = the marks the card shows (%d machines × %d languages × 2 renderings)' % (len(M['machines']), len(_LANGS)), _bad[:5], [])
+eq('card fixtures exist (gap, undisclosed, none): %s' % _fix, all(_fix.values()), True)
+
 for n in notes: print('ok   ' + n)
 for f in fails: print('FAIL ' + f)
 print('%s: %d failures' % ('PASS' if not fails else 'FAIL', len(fails)))

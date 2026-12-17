@@ -156,6 +156,7 @@
    "name": "Alpine Quantum Technologies",
    "aliases": [
     "Alpine Quantum Technologies",
+    "Alpine Quantum Technologies with the University of Innsbruck",
     "AQT"
    ],
    "tier": "quantum-vendor",
@@ -166,6 +167,7 @@
    "note": "",
    "machines": [
     "aqt-ibex-q1",
+    "aqt-otter",
     "aqt-lynx"
    ],
    "co_machines": [],
@@ -178,27 +180,27 @@
    "stations": [
     {
      "id": "ion",
-     "machines": 2
+     "machines": 3
     },
     {
      "id": "g_ms",
-     "machines": 2
+     "machines": 3
     },
     {
      "id": "cx_bus",
-     "machines": 2
+     "machines": 3
     },
     {
      "id": "ct_ionaod",
-     "machines": 2
+     "machines": 3
     },
     {
      "id": "ro_fluor",
-     "machines": 2
+     "machines": 3
     },
     {
      "id": "fab_trap",
-     "machines": 2
+     "machines": 3
     },
     {
      "id": "enc_opt",
@@ -213,7 +215,12 @@
      "machines": 1
     }
    ],
-   "hosts": [],
+   "hosts": [
+    {
+     "machine": "aqt-otter",
+     "host_org": "the University of Innsbruck"
+    }
+   ],
    "mentions": {
     "briefs": [
      "enc_opt",
@@ -1095,10 +1102,6 @@
     },
     {
      "id": "ro_fluor",
-     "machines": 1
-    },
-    {
-     "id": "ic_ionphoton",
      "machines": 1
     },
     {
@@ -2417,10 +2420,6 @@
      "machines": 7
     },
     {
-     "id": "enc_hf",
-     "machines": 7
-    },
-    {
      "id": "ro_fluor",
      "machines": 7
     },
@@ -2429,8 +2428,12 @@
      "machines": 7
     },
     {
-     "id": "cx_bus",
+     "id": "enc_hf",
      "machines": 6
+    },
+    {
+     "id": "cx_bus",
+     "machines": 5
     },
     {
      "id": "g_ms",
@@ -2513,7 +2516,10 @@
    "name": "IQM",
    "aliases": [
     "IQM Quantum Computers",
-    "IQM Quantum Computers with Instituto de Pesquisas Eldorado"
+    "IQM Quantum Computers with Aalto University",
+    "IQM Quantum Computers with Chungbuk National University",
+    "IQM Quantum Computers with Instituto de Pesquisas Eldorado",
+    "IQM Quantum Computers with Oak Ridge National Laboratory"
    ],
    "tier": "quantum-vendor",
    "segment": "computing-hardware",
@@ -2522,9 +2528,12 @@
    "url": "https://iqm.tech/",
    "note": "",
    "machines": [
+    "iqm-aaltoq20",
     "iqm-emerald-54",
     "iqm-garnet-20",
+    "iqm-spark-cbnu",
     "iqm-star-24",
+    "iqm-pathfinder-ornl",
     "iqm-star-6",
     "iqm-halocene-150",
     "iqm-spark-eldorado"
@@ -2539,35 +2548,31 @@
    "stations": [
     {
      "id": "transmon",
-     "machines": 6
+     "machines": 9
     },
     {
      "id": "enc_bare",
-     "machines": 6
+     "machines": 9
     },
     {
      "id": "g_tc",
-     "machines": 6
+     "machines": 9
     },
     {
      "id": "ct_rt",
-     "machines": 6
+     "machines": 9
     },
     {
      "id": "ro_disp",
-     "machines": 6
+     "machines": 9
     },
     {
      "id": "fab_sc",
-     "machines": 6
+     "machines": 9
     },
     {
      "id": "cx_nn",
-     "machines": 4
-    },
-    {
-     "id": "code_qldpc",
-     "machines": 2
+     "machines": 7
     },
     {
      "id": "code_detect",
@@ -2588,12 +2593,24 @@
    ],
    "hosts": [
     {
+     "machine": "iqm-aaltoq20",
+     "host_org": "Aalto University"
+    },
+    {
      "machine": "iqm-emerald-54",
      "host_org": "Leibniz Supercomputing Centre (LRZ) - Euro-Q-Exa, live 11 Feb 2026; vendor unit also at IQM Espoo, Finland"
     },
     {
+     "machine": "iqm-spark-cbnu",
+     "host_org": "Chungbuk National University"
+    },
+    {
      "machine": "iqm-star-24",
      "host_org": "IQM (vendor DC, IQM Resonance); LUMI-Q / VLQ unit hosted at IT4Innovations, Ostrava CZ - vendor unconfirmed"
+    },
+    {
+     "machine": "iqm-pathfinder-ornl",
+     "host_org": "Oak Ridge National Laboratory"
     },
     {
      "machine": "iqm-halocene-150",
@@ -4030,7 +4047,7 @@
    ],
    "stations": [
     {
-     "id": "fluxq",
+     "id": "fluxonium",
      "machines": 1
     },
     {
@@ -4197,6 +4214,7 @@
    "url": "https://www.quandela.com/",
    "note": "",
    "machines": [
+    "quandela-ascella",
     "quandela-belenos",
     "quandela-lucy",
     "quandela-canopus-24"
@@ -4211,26 +4229,30 @@
    "stations": [
     {
      "id": "photon",
-     "machines": 3
+     "machines": 4
     },
     {
      "id": "enc_timebin",
-     "machines": 3
+     "machines": 4
     },
     {
      "id": "g_fusion",
-     "machines": 3
+     "machines": 4
     },
     {
      "id": "cx_switch",
-     "machines": 3
-    },
-    {
-     "id": "ct_eo",
-     "machines": 3
+     "machines": 4
     },
     {
      "id": "ro_spd",
+     "machines": 4
+    },
+    {
+     "id": "fab_pic",
+     "machines": 3
+    },
+    {
+     "id": "fab_mbe",
      "machines": 3
     },
     {
@@ -4239,14 +4261,6 @@
     },
     {
      "id": "ic_fibre",
-     "machines": 2
-    },
-    {
-     "id": "fab_pic",
-     "machines": 2
-    },
-    {
-     "id": "fab_mbe",
      "machines": 2
     },
     {
@@ -5441,7 +5455,8 @@
    "aliases": [
     "RIKEN",
     "RIKEN (Furusawa) with NTT and Fixstars Amplify",
-    "RIKEN with AIST, NICT, Osaka University, Fujitsu, NTT"
+    "RIKEN with AIST, NICT, Osaka University, Fujitsu, NTT",
+    "RIKEN with Osaka University"
    ],
    "tier": "research",
    "segment": "research-org",
@@ -5450,6 +5465,7 @@
    "url": "",
    "note": "",
    "machines": [
+    "riken-144q",
     "riken-64q",
     "riken-optical-qc"
    ],
@@ -5468,14 +5484,30 @@
    "stations": [
     {
      "id": "transmon",
-     "machines": 1
-    },
-    {
-     "id": "squeezed",
-     "machines": 1
+     "machines": 2
     },
     {
      "id": "enc_bare",
+     "machines": 2
+    },
+    {
+     "id": "cx_nn",
+     "machines": 2
+    },
+    {
+     "id": "ct_rt",
+     "machines": 2
+    },
+    {
+     "id": "ro_disp",
+     "machines": 2
+    },
+    {
+     "id": "fab_sc",
+     "machines": 2
+    },
+    {
+     "id": "squeezed",
      "machines": 1
     },
     {
@@ -5487,14 +5519,6 @@
      "machines": 1
     },
     {
-     "id": "cx_nn",
-     "machines": 1
-    },
-    {
-     "id": "ct_rt",
-     "machines": 1
-    },
-    {
      "id": "ct_vio",
      "machines": 1
     },
@@ -5503,15 +5527,7 @@
      "machines": 1
     },
     {
-     "id": "ro_disp",
-     "machines": 1
-    },
-    {
      "id": "ro_homodyne",
-     "machines": 1
-    },
-    {
-     "id": "fab_sc",
      "machines": 1
     }
    ],
@@ -6129,7 +6145,9 @@
    "machines": [
     "tsinghua-512-ion"
    ],
-   "co_machines": [],
+   "co_machines": [
+    "zju-bb36"
+   ],
    "families": [
     "ION"
    ],
@@ -6807,7 +6825,8 @@
    "aliases": [
     "Tsinghua University IIIS (D.-L. Deng) with Zhejiang University (H. Wang, C. Song groups)",
     "Zhejiang",
-    "Zhejiang University + Graduate School of China Academy of Engineering Physics (Beijing)"
+    "Zhejiang University + Graduate School of China Academy of Engineering Physics (Beijing)",
+    "Zhejiang University with Tsinghua University, Shanghai Qi Zhi Institute and Hefei National Laboratory"
    ],
    "tier": "research",
    "segment": "research-org",
@@ -6817,7 +6836,8 @@
    "note": "",
    "machines": [
     "tsinghua-kunlun-32",
-    "zju-125q"
+    "zju-125q",
+    "zju-bb36"
    ],
    "co_machines": [],
    "families": [
@@ -6829,26 +6849,34 @@
    "stations": [
     {
      "id": "transmon",
-     "machines": 2
+     "machines": 3
     },
     {
      "id": "enc_bare",
-     "machines": 2
+     "machines": 3
     },
     {
      "id": "g_tc",
-     "machines": 2
+     "machines": 3
     },
     {
      "id": "ct_rt",
-     "machines": 2
+     "machines": 3
     },
     {
      "id": "ro_disp",
-     "machines": 2
+     "machines": 3
     },
     {
      "id": "fab_sc",
+     "machines": 3
+    },
+    {
+     "id": "cx_lr",
+     "machines": 2
+    },
+    {
+     "id": "code_qldpc",
      "machines": 2
     },
     {
@@ -6856,15 +6884,7 @@
      "machines": 1
     },
     {
-     "id": "cx_lr",
-     "machines": 1
-    },
-    {
      "id": "code_surface",
-     "machines": 1
-    },
-    {
-     "id": "code_qldpc",
      "machines": 1
     },
     {

@@ -1,10 +1,10 @@
 {
  "date": "2026-12-16",
- "source": "external review R3 of 15 Dec 2026 — a deep review of the live Atlas by ChatGPT, package AR-20261215-F1, filed finding by finding in data/reviews/R3-2026-12-15.json — applied on the editor's word of 15 Dec 2026 («Всё стоящее внеси в атлас»); every applied finding re-read at its primary source by the project thread on 16 Dec 2026",
+ "source": "external review R3 of 15 Dec 2026 — a deep review of the live Atlas by ChatGPT, package AR-20261215-F1, filed finding by finding in data/reviews/R3-2026-12-15.json — applied on the editor's word of 15 Dec 2026 («Всё стоящее внеси в атлас»); every applied finding re-read at its primary source by the project thread on 16 Dec 2026; the editor's answers of 16 Dec 2026 to the report's numbered decisions 2–8 applied by the same thread on 16–17 Dec 2026",
  "changelog": {
-  "en": "An outside review of the Atlas was checked against the sources, finding by finding, and what held up was applied. A machine's card now tells the codes that were run on it from the codes its builder only plans: counted that way, fifty built machines have run an error-correcting code and five only name one. Reaction time is shown only where a loop with a decoder inside was closed on that very architecture — on two architectures, not nine. Google's two Willow experiments are told apart: the 2024 run measured the error-suppression factor Λ = 2.14; the 2026 run reached 7.72×10⁻⁴ per cycle and reports no Λ. On AWS's Ocelot the 9.6% phase-flip belongs to a 3 µs cycle of two gates, not to one gate. Quantinuum's Helios gains its 2026 results: the first distance series on trapped ions, and a decoder whose output steers the run — the sixth machine to do so. The two loss thresholds of fusion-based photonics, 2.7% and 17.4%, are each tied to their own paper and resource state. Nord Quantique's two-mode result is told with its conditions. New in December 2026: the first logical gates inside a bivariate bicycle code, on a 36-qubit processor from Zhejiang University and Tsinghua University (preprint). A second pass of the same review went through the register of machines row by row. A two-qubit error is ranked only when it is a median or a mean over a built device, measured with a named method: eleven numbers that proved to be targets, design assumptions, press figures or figures of test chips left the ranking and stay in the text as what they are; two entered it from their papers (IQM Garnet and BAQIS's Shenglian), and the two revisions of IBM Nighthawk now carry the figures of IBM's own table of systems. The mark «verified» means that the cited source shows the technology in that very machine: seventy cells lost it, because their source describes a predecessor, a research device or an architecture proposal; four gained it; and for six machines a paper that names the machine in its full text, or that its builder ties to it, became a listed reference. The 250 s⁻¹ record of ion–photon entanglement is told as it was set: between two ions in one trap, not between two traps. No hypothesis of the Atlas changed its verdict.",
-  "ru": "Внешняя рецензия на Атлас проверена по первоисточникам, находка за находкой; подтвердившееся внесено. Карточка машины теперь различает коды, запущенные на ней, и коды, которые её создатель только планирует: при таком счёте код коррекции ошибок запускали на пятидесяти построенных машинах, а пять лишь называют его. Время реакции показано только там, где контур с декодером внутри замкнут на самой этой архитектуре, — у двух архитектур, а не у девяти. Два эксперимента Google на Willow разведены: в 2024 году измерен коэффициент подавления ошибок Λ = 2.14, в 2026-м достигнута ошибка 7.72×10⁻⁴ за цикл, а Λ не сообщается. У Ocelot (AWS) 9.6% переворотов фазы относятся к циклу длиной 3 µs из двух вентилей, а не к одному вентилю. Helios (Quantinuum) получил результаты 2026 года: первую для ионов в ловушках серию по расстоянию кода и декодер, чей результат управляет ходом вычисления, — это шестая такая машина. Два порога потерь фотонных схем на слияниях, 2.7% и 17.4%, привязаны каждый к своей статье и своему ресурсному состоянию. Двухмодовый результат Nord Quantique изложен вместе с его условиями. Новое в декабре 2026 года: первые логические вентили внутри bivariate bicycle-кода — на 36-кубитном процессоре Zhejiang University и Tsinghua University (препринт). Второй проход той же рецензии прошёл реестр машин строка за строкой. Двухкубитная ошибка входит в ранжирование, только если это медиана или среднее по построенному устройству, измеренные названным методом: одиннадцать чисел, оказавшихся целями, проектными допущениями, цифрами из пресс-релизов или с тестовых кристаллов, ушли из ранжирования и остались в тексте тем, что они есть; два вошли в него из статей (IQM Garnet и Shenglian, BAQIS), а обе ревизии IBM Nighthawk несут теперь цифры из таблицы систем самой IBM. Отметка «проверено» означает, что указанный источник показывает технологию именно в этой машине: семьдесят ячеек её потеряли, потому что их источник описывает предшественника, исследовательское устройство или проект архитектуры; четыре её получили; а у шести машин статья, которая называет машину в полном тексте или которую связывает с ней сам создатель, стала её ссылкой. Рекорд ион-фотонной запутанности 250 s⁻¹ изложен так, как он был поставлен: между двумя ионами в одной ловушке, а не между двумя ловушками. Ни один вердикт гипотез Атласа не изменился.",
-  "he": "סקירה חיצונית של האטלס נבדקה מול המקורות, ממצא אחר ממצא, ומה שאושר הוכנס. כרטיס המכונה מבחין כעת בין קודים שהורצו עליה לבין קודים שהבונה שלה רק מתכנן: בספירה כזו, קוד לתיקון שגיאות הורץ על חמישים מכונות בנויות, וחמש רק נוקבות בשמו. זמן התגובה מוצג רק במקום שבו לולאה שיש בה מפענח נסגרה על אותה ארכיטקטורה עצמה — בשתי ארכיטקטורות ולא בתשע. שני הניסויים של Google על Willow מופרדים: בריצת 2024 נמדד מקדם דיכוי השגיאות Λ = 2.14; ריצת 2026 הגיעה ל-7.72×10⁻⁴ למחזור ואינה מדווחת על Λ. ב-Ocelot של AWS, 9.6% היפוכי פאזה שייכים למחזור של 3 µs ובו שני שערים, ולא לשער אחד. Helios של Quantinuum קיבל את תוצאות 2026: סדרת המרחקים הראשונה ביונים לכודים, ומפענח שתוצאתו מכוונת את מהלך הריצה — המכונה השישית שעושה זאת. שני ספי האובדן של חישוב פוטוני מבוסס היתוך, 2.7% ו-17.4%, משויכים כל אחד למאמר שלו ולמצב המשאב שלו. התוצאה הדו-אופנית של Nord Quantique מוצגת יחד עם תנאיה. חדש בדצמבר 2026: השערים הלוגיים הראשונים בתוך קוד bivariate-bicycle, על מעבד בן 36 קיוביטים של Zhejiang University ו-Tsinghua University, בקדם-פרסום. מעבר שני של אותה סקירה עבר על מרשם המכונות שורה אחר שורה. שגיאה דו-קיוביטית נכנסת לדירוג רק כשהיא חציון או ממוצע על פני התקן בנוי, שנמדדו בשיטה ששמה נקוב: אחד-עשר מספרים שהתבררו כיעדים, כהנחות תכנון, כנתונים מהודעות לעיתונות או כנתונים של שבבי ניסוי יצאו מהדירוג ונשארו בטקסט כפי שהם; שניים נכנסו אליו מתוך מאמרים (IQM Garnet ו-Shenglian של BAQIS), ושתי הגרסאות של IBM Nighthawk נושאות כעת את הנתונים מטבלת המערכות של IBM עצמה. הסימון «מאומת» פירושו שהמקור המצוטט מראה את הטכנולוגיה באותה מכונה עצמה: שבעים תאים איבדו אותו, משום שהמקור שלהם מתאר דור קודם, התקן מחקרי או הצעת ארכיטקטורה; ארבעה קיבלו אותו; ובשש מכונות מאמר שנוקב בשם המכונה בטקסט המלא, או שהבונה שלה עצמו קושר אותו אליה, נעשה למקור שלה. שיא השזירה יון–פוטון של 250 s⁻¹ מוצג כפי שהושג: בין שני יונים במלכודת אחת, ולא בין שתי מלכודות. אף אחד מפסקי ההשערות של האטלס לא השתנה."
+  "en": "An outside review of the Atlas was checked against the sources, finding by finding, and what held up was applied. A machine's card now tells the codes that were run on it from the codes its builder only plans: counted that way, fifty built machines have run an error-correcting code and five only name one. Reaction time is shown only where a loop with a decoder inside was closed on that very architecture — on two architectures, not nine. Google's two Willow experiments are told apart: the 2024 run measured the error-suppression factor Λ = 2.14; the 2026 run reached 7.72×10⁻⁴ per cycle and reports no Λ. On AWS's Ocelot the 9.6% phase-flip belongs to a 3 µs cycle of two gates, not to one gate. Quantinuum's Helios gains its 2026 results: the first distance series on trapped ions, and a decoder whose output steers the run — the sixth machine to do so. The two loss thresholds of fusion-based photonics, 2.7% and 17.4%, are each tied to their own paper and resource state. Nord Quantique's two-mode result is told with its conditions. New in December 2026: the first logical gates inside a bivariate bicycle code, on a 36-qubit processor from Zhejiang University and Tsinghua University (preprint). A second pass of the same review went through the register of machines row by row. A two-qubit error is ranked only when it is a median or a mean over a built device, measured with a named method: eleven numbers that proved to be targets, design assumptions, press figures or figures of test chips left the ranking and stay in the text as what they are; two entered it from their papers (IQM Garnet and BAQIS's Shenglian), and the two revisions of IBM Nighthawk now carry the figures of IBM's own table of systems. The mark «verified» means that the cited source shows the technology in that very machine: seventy cells lost it, because their source describes a predecessor, a research device or an architecture proposal; four gained it; and for six machines a paper that names the machine in its full text, or that its builder ties to it, became a listed reference. The 250 s⁻¹ record of ion–photon entanglement is told as it was set: between two ions in one trap, not between two traps. No hypothesis of the Atlas changed its verdict. A third pass took the editor's answers to the questions the review had left open. Seven machines enter the register: Oak Ridge's Pathfinder, Aalto University's AaltoQ20, the IQM Spark of Chungbuk National University, AQT's OTTER at Innsbruck, RIKEN's 叡-Ⅱ, the 36-qubit processor of Zhejiang and Tsinghua universities, and Quandela's Ascella. The ranking rule for two-qubit errors now holds for every built device: the figures of Origin Wukong-180, Rigetti Ankaa-3, Hanyuan-1 and IonQ Aria proved to be press or product figures and leave the ranking. Wukong-180's 1.0×10⁻³ came from a trade-press summary, while its launch reports give a fidelity of 99%, so the best superconducting error is Willow's 1.5×10⁻³, and the extrapolation of forecast F2 for superconductors, drawn through that frontier, moves with it. Quantinuum H1 keeps its figure on its data sheet, BAQIS's Baihua and QuEra's Gemini on their papers (Gemini's CZ at 99.42% by randomized benchmarking). H2 is still «partly supported», and a new paragraph beneath it shows how much the verdict depends on single devices. A paper of Quandela describes the hardware of Belenos: its glass circuit is programmed by 676 thermo-optic phase shifters, a technology the map does not yet have, filed as a gap. Four doubts were settled at their sources: QUARTET has no published qubit count, the Dongling chip has 105 qubits, Qilimanjaro's analog chips are built on fluxonium qubits, and Canopus is listed for early 2027. A machine's card now counts its verified cells in words and marks the very cells it counts. No hypothesis of the Atlas changed its verdict.",
+  "ru": "Внешняя рецензия на Атлас проверена по первоисточникам, находка за находкой; подтвердившееся внесено. Карточка машины теперь различает коды, запущенные на ней, и коды, которые её создатель только планирует: при таком счёте код коррекции ошибок запускали на пятидесяти построенных машинах, а пять лишь называют его. Время реакции показано только там, где контур с декодером внутри замкнут на самой этой архитектуре, — у двух архитектур, а не у девяти. Два эксперимента Google на Willow разведены: в 2024 году измерен коэффициент подавления ошибок Λ = 2.14, в 2026-м достигнута ошибка 7.72×10⁻⁴ за цикл, а Λ не сообщается. У Ocelot (AWS) 9.6% переворотов фазы относятся к циклу длиной 3 µs из двух вентилей, а не к одному вентилю. Helios (Quantinuum) получил результаты 2026 года: первую для ионов в ловушках серию по расстоянию кода и декодер, чей результат управляет ходом вычисления, — это шестая такая машина. Два порога потерь фотонных схем на слияниях, 2.7% и 17.4%, привязаны каждый к своей статье и своему ресурсному состоянию. Двухмодовый результат Nord Quantique изложен вместе с его условиями. Новое в декабре 2026 года: первые логические вентили внутри bivariate bicycle-кода — на 36-кубитном процессоре Zhejiang University и Tsinghua University (препринт). Второй проход той же рецензии прошёл реестр машин строка за строкой. Двухкубитная ошибка входит в ранжирование, только если это медиана или среднее по построенному устройству, измеренные названным методом: одиннадцать чисел, оказавшихся целями, проектными допущениями, цифрами из пресс-релизов или с тестовых кристаллов, ушли из ранжирования и остались в тексте тем, что они есть; два вошли в него из статей (IQM Garnet и Shenglian, BAQIS), а обе ревизии IBM Nighthawk несут теперь цифры из таблицы систем самой IBM. Отметка «проверено» означает, что указанный источник показывает технологию именно в этой машине: семьдесят ячеек её потеряли, потому что их источник описывает предшественника, исследовательское устройство или проект архитектуры; четыре её получили; а у шести машин статья, которая называет машину в полном тексте или которую связывает с ней сам создатель, стала её ссылкой. Рекорд ион-фотонной запутанности 250 s⁻¹ изложен так, как он был поставлен: между двумя ионами в одной ловушке, а не между двумя ловушками. Ни один вердикт гипотез Атласа не изменился. Третий проход принял ответы редактора на вопросы, которые рецензия оставила открытыми. В реестр вошли семь машин: Pathfinder в Ок-Ридже, AaltoQ20 Университета Аалто, IQM Spark Национального университета Чхунбук, OTTER компании AQT в Инсбруке, 叡-Ⅱ института RIKEN, 36-кубитный процессор университетов Чжэцзян и Цинхуа и Ascella компании Quandela. Правило ранжирования двухкубитных ошибок действует теперь для каждого построенного устройства: цифры Origin Wukong-180, Rigetti Ankaa-3, Hanyuan-1 и IonQ Aria оказались цифрами из пресс-релизов или описаний продукта и ушли из ранжирования. 1.0×10⁻³ у Wukong-180 взято из пересказа в отраслевой прессе, а сообщения о запуске дают точность 99%, так что лучшая ошибка сверхпроводников теперь у Willow, 1.5×10⁻³, и экстраполяция прогноза F2 для сверхпроводников, проведённая через эту границу, сдвинулась вместе с ней. Quantinuum H1 сохраняет свою цифру по паспорту изделия, Baihua (BAQIS) и Gemini (QuEra) — по своим статьям (CZ у Gemini — 99.42% по рандомизированному бенчмаркингу). H2 по-прежнему подтверждена частично, а новый абзац под ней показывает, насколько вердикт зависит от отдельных устройств. Статья Quandela описывает аппаратуру Belenos: её стеклянная схема программируется 676 термооптическими фазовращателями, технологией, которой на карте пока нет; она внесена как пробел. Четыре сомнения решены по источникам: у QUARTET нет опубликованного числа кубитов, у кристалла Dongling 105 кубитов, аналоговые кристаллы Qilimanjaro построены на флаксониумах, а Canopus значится на начало 2027 года. Карточка машины теперь называет число проверенных ячеек словами и отмечает те самые ячейки, которые считает. Ни один вердикт гипотез Атласа не изменился.",
+  "he": "סקירה חיצונית של האטלס נבדקה מול המקורות, ממצא אחר ממצא, ומה שאושר הוכנס. כרטיס המכונה מבחין כעת בין קודים שהורצו עליה לבין קודים שהבונה שלה רק מתכנן: בספירה כזו, קוד לתיקון שגיאות הורץ על חמישים מכונות בנויות, וחמש רק נוקבות בשמו. זמן התגובה מוצג רק במקום שבו לולאה שיש בה מפענח נסגרה על אותה ארכיטקטורה עצמה — בשתי ארכיטקטורות ולא בתשע. שני הניסויים של Google על Willow מופרדים: בריצת 2024 נמדד מקדם דיכוי השגיאות Λ = 2.14; ריצת 2026 הגיעה ל-7.72×10⁻⁴ למחזור ואינה מדווחת על Λ. ב-Ocelot של AWS, 9.6% היפוכי פאזה שייכים למחזור של 3 µs ובו שני שערים, ולא לשער אחד. Helios של Quantinuum קיבל את תוצאות 2026: סדרת המרחקים הראשונה ביונים לכודים, ומפענח שתוצאתו מכוונת את מהלך הריצה — המכונה השישית שעושה זאת. שני ספי האובדן של חישוב פוטוני מבוסס היתוך, 2.7% ו-17.4%, משויכים כל אחד למאמר שלו ולמצב המשאב שלו. התוצאה הדו-אופנית של Nord Quantique מוצגת יחד עם תנאיה. חדש בדצמבר 2026: השערים הלוגיים הראשונים בתוך קוד bivariate-bicycle, על מעבד בן 36 קיוביטים של Zhejiang University ו-Tsinghua University, בקדם-פרסום. מעבר שני של אותה סקירה עבר על מרשם המכונות שורה אחר שורה. שגיאה דו-קיוביטית נכנסת לדירוג רק כשהיא חציון או ממוצע על פני התקן בנוי, שנמדדו בשיטה ששמה נקוב: אחד-עשר מספרים שהתבררו כיעדים, כהנחות תכנון, כנתונים מהודעות לעיתונות או כנתונים של שבבי ניסוי יצאו מהדירוג ונשארו בטקסט כפי שהם; שניים נכנסו אליו מתוך מאמרים (IQM Garnet ו-Shenglian של BAQIS), ושתי הגרסאות של IBM Nighthawk נושאות כעת את הנתונים מטבלת המערכות של IBM עצמה. הסימון «מאומת» פירושו שהמקור המצוטט מראה את הטכנולוגיה באותה מכונה עצמה: שבעים תאים איבדו אותו, משום שהמקור שלהם מתאר דור קודם, התקן מחקרי או הצעת ארכיטקטורה; ארבעה קיבלו אותו; ובשש מכונות מאמר שנוקב בשם המכונה בטקסט המלא, או שהבונה שלה עצמו קושר אותו אליה, נעשה למקור שלה. שיא השזירה יון–פוטון של 250 s⁻¹ מוצג כפי שהושג: בין שני יונים במלכודת אחת, ולא בין שתי מלכודות. אף אחד מפסקי ההשערות של האטלס לא השתנה. מעבר שלישי קיבל את תשובות העורך לשאלות שהסקירה השאירה פתוחות. שבע מכונות נכנסו למרשם: Pathfinder באוק רידג', AaltoQ20 של אוניברסיטת אאלטו, IQM Spark של האוניברסיטה הלאומית צ'ונגבוק, OTTER של AQT באינסברוק, 叡-Ⅱ של RIKEN, המעבד בן 36 הקיוביטים של אוניברסיטאות ג'ג'יאנג וצ'ינגחואה, ו-Ascella של Quandela. כלל הדירוג של שגיאות דו-קיוביטיות חל כעת על כל התקן בנוי: הנתונים של Origin Wukong-180, של Rigetti Ankaa-3, של Hanyuan-1 ושל IonQ Aria התבררו כנתונים מהודעות לעיתונות או ממפרטי מוצר ויצאו מהדירוג. ה-1.0×10⁻³ של Wukong-180 נלקח מסיכום בעיתונות המקצועית, ואילו דיווחי ההשקה נותנים נאמנות של 99%, ולכן השגיאה הטובה ביותר של מוליכי-העל היא כעת של Willow, ‏1.5×10⁻³, וההמשכה של תחזית F2 למוליכי-על, העוברת דרך החזית הזו, זזה יחד איתה. Quantinuum H1 שומר על הנתון שלו לפי גיליון הנתונים של המוצר, ו-Baihua של BAQIS ו-Gemini של QuEra לפי מאמריהם (ה-CZ של Gemini: ‏99.42% בבחינת ביצועים אקראית). H2 עדיין נתמכת חלקית, ופסקה חדשה מתחתיה מראה עד כמה הפסק תלוי בהתקנים בודדים. מאמר של Quandela מתאר את החומרה של Belenos: המעגל הזכוכיתי שלה מתוכנת על ידי 676 מסיטי פאזה תרמו-אופטיים, טכנולוגיה שעדיין אין במפה, והיא נרשמה כפער. ארבעה ספקות הוכרעו במקורותיהם: ל-QUARTET אין מספר קיוביטים שפורסם, לשבב Dongling יש 105 קיוביטים, השבבים האנלוגיים של Qilimanjaro בנויים על פלוקסוניומים, ו-Canopus רשום לתחילת 2027. כרטיס המכונה מונה כעת את התאים המאומתים במילים ומסמן בדיוק את התאים שהוא מונה. אף אחד מפסקי ההשערות של האטלס לא השתנה."
  },
  "items": [
   {
@@ -2747,6 +2747,1168 @@
     "field": "follow-up of review R3-Q02: the pairs not read"
    },
    "note": "Decided here: every pair whose references row said the source does not name the machine - 18 read under Q02 and three decided with the rows of Q09 (Graphene with the LDPC-cat paper, Halocene and Emerald with the tile-code paper). Not read: the 8 pairs with an undecided verdict (baqis-scq136, fujitsu-10000q, google-sycamore-54, microsoft-majorana-1 with arXiv:2502.12252, oqc-toshiko-32, quantinuum-h1, quantum-art-multicore, ustc-jiuzhang1), the 2 unreachable ones, the 30 org-only pairs behind 114 verified cells and the 46 pairs whose source has no references row. An org-only verdict was mostly given at the abstract page, and the full text may name the machine, as it did for six of the pairs read here: those cells keep the mark until their pair is read. Seen on the way: the decoder paper arXiv:2510.21600 names Kookaburra, whose row files it as org-only; iqm-star-6 cites the six-qubit star paper under an /html/ address that matches no references row; IBM's blog links the architecture paper arXiv:2506.03094 without tying it to one named machine, so the Starling row is left as it is.",
+   "sources": []
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "originq-wukong-180"
+   },
+   "fields": {
+    "readout": "dispersive; readout fidelity 99% per the launch reports of 9 May 2026 (the 99.90% the register carried is a trade-press summary's)",
+    "err_2q_median": "1e-2 (two-qubit gate fidelity 99%: «单比特逻辑门保真度99.9%，双比特逻辑门保真度99%，读取保真度99%», the launch report of CCTV News of 9 May 2026 as carried by 10jqka and UDN; no protocol, statistic or number of pairs named; a launch figure, not ranked); the 1e-3 the register carried came from a trade-press summary that gives 99.90% for the two-qubit gate and the readout alike, against the launch reports",
+    "err_2q_median_num": "",
+    "refs": "qudoor-tqi;wukong-qec;wukong180-cctv;wukong180-udn;wukong180-qcr",
+    "gate_evidence": "vendor-figure",
+    "stations": [
+     "gate / g_tc — usage: «tunable couplers, 251 coupling qubits beside the 180 computational ones; launch figures: single-qubit gate fidelity 99.9%, two-qubit 99% (CCTV News, 9 May 2026; no protocol or statistic named)»; source https://news.10jqka.com.cn/20260509/c676559605.shtml (was https://thequantuminsider.com/2026/05/15/10-plus-companies-leading-the-quantum-technologies-race-in-china/); locator ««单比特逻辑门保真度99.9%，双比特逻辑门保真度99%，读取保真度99%，另有251个耦合量子比特。»»",
+     "readout / ro_disp — usage: «dispersive (family-determined: the launch reports do not describe the readout); launch figure: readout fidelity 99% (CCTV News, 9 May 2026)»; source https://news.10jqka.com.cn/20260509/c676559605.shtml (was https://thequantuminsider.com/2026/05/15/10-plus-companies-leading-the-quantum-technologies-race-in-china/); locator ««读取保真度99%»»; verification ✅ → 🔎"
+    ],
+    "2q class": [
+     "err_2q_source: «https://thequantuminsider.com/2026/05/15/10-plus-companies-leading-the-quantum-technologies-race-in-china/» → «https://news.10jqka.com.cn/20260509/c676559605.shtml»",
+     "err_2q_quote: «(no two-qubit figure at the cited press page; only: its fourth-generation superconducting quantum computer built on a 180-qubit chip)» → «单比特逻辑门保真度99.9%，双比特逻辑门保真度99%，读取保真度99%»",
+     "note gains: «16 Dec 2026 (review R3, decision 7 of the report, which the editor left to the cloud thread with a lean to the rule): the source of the claim found, and it contradicts the register. The launch reports of 9 May 2026 (CCTV News as carried by 10jqka; UDN) give «单比特逻辑门保真度99.9%，双比特逻辑门保真度99%，读取保真度99%»: a two-qubit fidelity of 99% (1e-2) and a readout fidelity of 99%. Only Quantum Computing Report (14 May 2026) writes «with two-qubit gate and readout fidelities also specified at 99.90%», which repeats the single-qubit value. The text now carries 1e-2 with its source, the number cell is emptied (no protocol, statistic or pair count), and the readout cell reads 99%. A PSE-CZ test on 20 pairs of «Origin Wukong» (CGTN, 7 Aug 2026) does not name the 180-qubit generation and is not this row's.»"
+    ],
+    "references": [
+     "new reference (✅, press): https://news.10jqka.com.cn/20260509/c676559605.shtml — 10jqka — CCTV News flash: 本源悟空-180 launched (9 May 2026)",
+     "new reference (✅, press): https://quantumcomputingreport.com/origin-quantum-unveils-origin-wukong-180-fourth-generation-quantum-computer/ — Quantum Computing Report — Origin Quantum unveils Origin Wukong-180 (14 May 2026)",
+     "new reference (✅, press): https://udn.com/news/story/7333/9492361 — UDN — launch report of Origin Wukong-180 (9 May 2026)"
+    ]
+   },
+   "old": {
+    "readout": "dispersive, claimed 99.90%",
+    "err_2q_median": "1e-3 claimed (unverified)",
+    "err_2q_median_num": "0.001",
+    "refs": "qudoor-tqi;wukong-qec",
+    "gate_evidence": ""
+   },
+   "note": "Review R3, the editor's answers of 16 Dec 2026 to the report's numbered decisions (most left to the cloud thread). Decision 7 (the seven built devices that kept a ranked two-qubit figure of the surrogate class, item ranked-surrogate-figures above): the editor leaned to the ranking rule and left the call to the cloud thread; the rule is applied to all seven, each figure re-read at its source on 16 Dec 2026. The 1e-3 had no source in the row. The launch reports of 9 May 2026 (CCTV News, as carried by 10jqka and UDN) give a two-qubit gate fidelity of 99% and a readout fidelity of 99%, with no protocol, statistic or count: the figure is 1e-2, a vendor figure, and leaves the ranking; the 1e-3 and the 99.90% readout were a trade-press summary's. The superconducting frontier of the best two-qubit error moves from 1.0e-3 to Willow's 1.5e-3.",
+   "sources": [
+    "https://news.10jqka.com.cn/20260509/c676559605.shtml",
+    "https://quantumcomputingreport.com/origin-quantum-unveils-origin-wukong-180-fourth-generation-quantum-computer/",
+    "https://udn.com/news/story/7333/9492361"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "baqis-baihua-156"
+   },
+   "fields": {
+    "err_2q_median": "9.8e-3 median CZ error by interleaved randomized benchmarking over the 130 calibrated CZ gates of the Baihua platform (111 qubits in service on the 156-qubit chip): «Among the 130 fully calibrated CZ gates, the median (average) gate error rate is 9.8×10⁻³», median (average) fidelity 99.02% (98.65%); best pair 99.82% (the Baihua paper, Superconductivity 16, Dec 2025); the paper does not say whether the gates were benchmarked one at a time or together",
+    "flags": "source-not-confirmed",
+    "gate_evidence": "device-benchmark",
+    "stations": [
+     "gate / g_tc — usage: «tunable couplers; median CZ error 9.8×10⁻³ by interleaved randomized benchmarking over 130 calibrated CZ gates (median fidelity 99.02%, average 98.65%, best pair 99.82%)»"
+    ],
+    "2q class": [
+     "err_2q_protocol: «P-sur» → «P-avg»",
+     "err_2q_cond: «» → «C-none»",
+     "err_2q_n: «» → «130»",
+     "err_2q_source: «» → «https://www.sciencedirect.com/science/article/pii/S2772830725000572»",
+     "err_2q_quote: «» → «Among the 130 fully calibrated CZ gates, the median (average) gate error rate is 9.8×10−3 ... Interleaved randomized benchmarking (IRB) is employed»",
+     "confidence: «low» → «high»",
+     "note gains: «16 Dec 2026 (review R3, decision 7 of the report, which the editor left to the cloud thread with a lean to the rule): the paper opened (ScienceDirect page, read by two readers): «Interleaved randomized benchmarking (IRB) is employed to evaluate the fidelity of the calibrated CZ gates.»; «Among the 130 fully calibrated CZ gates, the median (average) gate error rate is 9.8×10−3», corresponding to a median (average) fidelity of 99.02% (98.65%); the highest CZ fidelity 99.82%. So the figure is no dashboard snapshot: protocol and statistic are both named (P-avg, median over 130 gates), and the ranked 0.0098 stands. Not stated in the page read: whether the gates were benchmarked one at a time or simultaneously (Fig. 1f shows one pair's interleaved RB), and any leakage or SPAM treatment; the scope is left empty. The statistic is over 130 CZ gates, not over 111 qubits.»"
+    ],
+    "references": [
+     "https://www.sciencedirect.com/science/article/pii/S2772830725000572 — the note says what was read"
+    ]
+   },
+   "old": {
+    "err_2q_median": "9.8e-3 median CZ (99.02%) over 111 available qubits of the 156-qubit chip; average 1.35e-2 (98.65%); best pair 99.82% (Dec 2025)",
+    "flags": "no-published-error-rates;source-not-confirmed",
+    "gate_evidence": ""
+   },
+   "note": "Review R3, the editor's answers of 16 Dec 2026 to the report's numbered decisions (most left to the cloud thread). Decision 7 (the seven built devices that kept a ranked two-qubit figure of the surrogate class, item ranked-surrogate-figures above): the editor leaned to the ranking rule and left the call to the cloud thread; the rule is applied to all seven, each figure re-read at its source on 16 Dec 2026. The paper names the method: interleaved randomized benchmarking over the 130 fully calibrated CZ gates of the platform, median 9.8e-3. The class becomes P-avg with high confidence, the figure stays ranked, the gate evidence is stated as a device benchmark and the flag no-published-error-rates goes.",
+   "sources": [
+    "https://www.sciencedirect.com/science/article/pii/S2772830725000572"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "rigetti-ankaa-3"
+   },
+   "fields": {
+    "gate_mechanism": "native iSWAP and fSim gates (the two gate families for which the launch release of 23 Dec 2024 reports medians; a native CZ is not named in the passages read)",
+    "err_2q_median": "5e-3 (99.5% median two-qubit gate fidelity, which the release ties to fSim gates: «demonstrating 99.5% median fidelity fSim gates»; the iSWAP median is 99.0% (1e-2): «a median 99.0% iSWAP gate fidelity»; Rigetti's launch release of 23 Dec 2024; no benchmarking protocol, number of pairs or calibration date is named; a release figure, not ranked)",
+    "err_2q_median_num": "",
+    "gate_evidence": "vendor-figure",
+    "stations": [
+     "gate / g_tc — usage: «tunable-coupler two-qubit gates, native iSWAP and fSim; median fidelity 99.0% (iSWAP) and 99.5% (fSim) per the launch release, protocol not named»; source https://www.rigetti.com/news/rigetti-computing-launches-84-qubit-ankaa-3-system-achieves-99-5-median-two-qubit-gate-fidelity-milestone (was https://postquantum.com/quantum-computing-companies/rigetti/); locator ««to achieve a median 99.0% iSWAP gate fidelity, as well as demonstrating 99.5% median fidelity fSim gates» (the gate families; the couplers are not quoted)»"
+    ],
+    "2q class": [
+     "err_2q_quote: «Ankaa-3 has achieved a 99.5% median two-qubit gate fidelity.» → «Ankaa-3 has achieved a 99.5% median two-qubit gate fidelity ... demonstrating 99.5% median fidelity fSim gates.»",
+     "note gains: «16 Dec 2026 (review R3, decision 7 of the report, which the editor left to the cloud thread with a lean to the rule): the release re-read by two readers (rigetti.com and a stored copy at nasdaq.com). The disagreement above was closed earlier (the text carries 99.5%). The release names the gate families - «to achieve a median 99.0% iSWAP gate fidelity, as well as demonstrating 99.5% median fidelity fSim gates» - so the headline 99.5% is the fSim median; it names no benchmarking protocol, no number of pairs and no calibration date, and Amazon Braket's Rigetti page no longer names Ankaa-3. The review asked for exactly these three (finding Q09): the gate family is now in the row, the other two are not published. A median without a named protocol is a surrogate: the number cell is emptied, as on both Cepheus rows.»"
+    ],
+    "references": [
+     "https://www.rigetti.com/news/rigetti-computing-launches-84-qubit-ankaa-3-system-achieves-99-5-median-two-qubit-gate-fidelity-milestone — the note says what was read"
+    ]
+   },
+   "old": {
+    "gate_mechanism": "native iSWAP / CZ",
+    "err_2q_median": "5e-3 (99.5% median 2Q gate fidelity, Rigetti Ankaa-3 launch release; gate type and protocol not named)",
+    "err_2q_median_num": "0.005",
+    "gate_evidence": ""
+   },
+   "note": "Review R3, the editor's answers of 16 Dec 2026 to the report's numbered decisions (most left to the cloud thread). Decision 7 (the seven built devices that kept a ranked two-qubit figure of the surrogate class, item ranked-surrogate-figures above): the editor leaned to the ranking rule and left the call to the cloud thread; the rule is applied to all seven, each figure re-read at its source on 16 Dec 2026. Rigetti's launch release of 23 Dec 2024 ties its 99.5% median to fSim gates and gives 99.0% for iSWAP gates, with no protocol named: a vendor figure, it leaves the ranking and stays in the text; the gate mechanism names the two gate families the release reports.",
+   "sources": [
+    "https://www.rigetti.com/news/rigetti-computing-launches-84-qubit-ankaa-3-system-achieves-99-5-median-two-qubit-gate-fidelity-milestone"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "quantinuum-h1"
+   },
+   "fields": {
+    "err_2q_median": "1e-3 typical two-qubit gate infidelity, maximum 3e-3 (Quantinuum's H1 product data sheet v8.0.1 of 9 Jun 2025, headed «Quantinuum H1-1 Specifications»: «The typical infidelities reported on this product data sheet are an average over all operational zones.»; measured by two-qubit randomized benchmarking run in parallel in the gate zones, per Quantinuum's Error Measurements page); a rounded data-sheet value averaged over the gate zones, not a median over pairs; the product page's «>99.9%» and the Azure emulator's ~3e-3 are not measurements",
+    "refs": "azure-quantinuum;jpmc-logical;qtm-tech;qtm-h1-sheet;qtm-errmeas",
+    "gate_evidence": "vendor-dashboard",
+    "stations": [
+     "gate / g_ms — usage: «laser Mølmer–Sørensen; native arbitrary-angle RZZ(θ), general SU(4); typical two-qubit gate infidelity 1×10⁻³, an average over the gate zones by two-qubit randomized benchmarking (H1-1 data sheet v8.0.1, Jun 2025); the Azure emulator's p1 = 4×10⁻⁵ and p2 = 3×10⁻³ are model parameters»"
+    ],
+    "2q class": [
+     "err_2q_protocol: «P-sur» → «P-avg»",
+     "err_2q_scope: «» → «S-sim»",
+     "err_2q_stat: «» → «zone»",
+     "err_2q_cond: «C-none;-leak;raw» → «C-none»",
+     "err_2q_source: «https://www.quantinuum.com/products-solutions/quantinuum-systems/system-model-h1» → «https://docs.quantinuum.com/systems/data_sheets/Quantinuum%20H1%20Product%20Data%20Sheet.pdf ; https://docs.quantinuum.com/systems/user_guide/hardware_user_guide/error_measurements.html»",
+     "err_2q_quote: «\">99.9%\" two-qubit gate fidelity (no protocol or statistic on the page)» → «2-qubit gate infidelity 1 × 10−3 3 × 10−3 ... The typical infidelities reported on this product data sheet are an average over all operational zones.»",
+     "note gains: «16 Dec 2026 (review R3, decision 7 of the report, which the editor left to the cloud thread with a lean to the rule): the row no longer rests on the product page's headline. The H1 product data sheet (v8.0.1, 9 Jun 2025, «Quantinuum H1-1 Specifications») gives the typical two-qubit gate infidelity 1e-3 (maximum 3e-3) as «an average over all operational zones»; Quantinuum's Error Measurements page, which explains the quantities of «the Product Data Sheets found on these pages», names the protocol: «The 2-qubit gate fidelity is measured with 2-qubit RB», «run with 2-qubit random Clifford gates on pairs of qubits in each active gate zone in parallel» - hence P-avg, S-sim, zone. Confidence medium, not high: the protocol stands on the companion page, not on the sheet, and the sheet's value is a rounded typical figure, not a dated measurement. Leakage and SPAM treatment are not stated on either page. The ranked 0.001 stands.»"
+    ],
+    "references": [
+     "new reference (✅, docs): https://docs.quantinuum.com/systems/data_sheets/Quantinuum%20H1%20Product%20Data%20Sheet.pdf — Quantinuum — System Model H1 product data sheet, v8.0.1 (9 Jun 2025)",
+     "new reference (✅, docs): https://docs.quantinuum.com/systems/user_guide/hardware_user_guide/error_measurements.html — Quantinuum — Error Measurements (hardware user guide)"
+    ]
+   },
+   "old": {
+    "err_2q_median": "<1e-3 vendor headline ('>99.9% two-qubit gate fidelity', H1 product page, Sep 2026; no device median published); Azure emulator parameter ~3e-3",
+    "refs": "azure-quantinuum;jpmc-logical;qtm-tech",
+    "gate_evidence": ""
+   },
+   "note": "Review R3, the editor's answers of 16 Dec 2026 to the report's numbered decisions (most left to the cloud thread). Decision 7 (the seven built devices that kept a ranked two-qubit figure of the surrogate class, item ranked-surrogate-figures above): the editor leaned to the ranking rule and left the call to the cloud thread; the rule is applied to all seven, each figure re-read at its source on 16 Dec 2026. The row stands on Quantinuum's H1 product data sheet (v8.0.1, 9 Jun 2025): typical two-qubit infidelity 1e-3, maximum 3e-3, an average over all operational zones, with the protocol named in the error-measurement page of the hardware user guide. The class becomes P-avg (scope S-sim, statistic «zone»), the figure stays ranked and the gate evidence is stated as a vendor dashboard; both documents become listed references.",
+   "sources": [
+    "https://docs.quantinuum.com/systems/data_sheets/Quantinuum%20H1%20Product%20Data%20Sheet.pdf",
+    "https://docs.quantinuum.com/systems/user_guide/hardware_user_guide/error_measurements.html"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "ionq-aria"
+   },
+   "fields": {
+    "err_2q_median": "6e-3 (IonQ's Aria page: 2-qubit gate error 0.6%, «collected using a concatenated Mølmer-Sørenson gate technique»; no statistic over pairs and no date; the same page says direct randomized benchmarking figures were in beta testing; a system retired in 2026, so a historical vendor figure; not ranked)",
+    "err_2q_median_num": "",
+    "2q class": [
+     "note gains: «16 Dec 2026 (review R3, decision 7 of the report, which the editor left to the cloud thread with a lean to the rule): the rule is applied to all seven devices, so the number cell is emptied: a concatenated-gate technique with no statistic over pairs is a surrogate. The page re-read by two readers: «2-Qubit gate error 0.6%», «This characterization of Aria 2Q gates was collected using a concatenated Mølmer-Sørenson gate technique», «Retired in 2026»; no median or mean over pairs and no randomized-benchmarking value for Aria in the page. With the other six rows decided the same day, H2's verdict does not move.»"
+    ]
+   },
+   "old": {
+    "err_2q_median": "6e-3 (IonQ's Aria page: 2-qubit gate error 0.6%, «collected using a concatenated Mølmer-Sørenson gate technique»; no statistic over pairs and no date; the same page says direct randomized benchmarking figures were in beta testing; a system retired in 2026, so a historical vendor figure)",
+    "err_2q_median_num": "0.006"
+   },
+   "note": "Review R3, the editor's answers of 16 Dec 2026 to the report's numbered decisions (most left to the cloud thread). Decision 7 (the seven built devices that kept a ranked two-qubit figure of the surrogate class, item ranked-surrogate-figures above): the editor leaned to the ranking rule and left the call to the cloud thread; the rule is applied to all seven, each figure re-read at its source on 16 Dec 2026. The 0.6% on IonQ's Aria page names no statistic over pairs and no date: the number cell is emptied and the figure stays in the text. Aria was retired in 2026.",
+   "sources": []
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "quera-gemini"
+   },
+   "fields": {
+    "err_2q_median": "5.8e-3 (99.42(1)% per CZ gate by randomized benchmarking: «We benchmark controlled-phase (CZ) two-qubit gates by driving pairs of blockaded atoms with alternating single-qubit and two-qubit gates», the return probability to |00> against the number of entangling gates; the magic-state-distillation paper, Methods, Dec 2024, run on a Gemini-class machine; the statistic over pairs, the number of pairs and the treatment of atom loss are not stated; one global pulse drives every pair of the entangling zone at once); the vendor page gives «Global 2-Qubit Gate Fidelity 99.5%» with 20 parallel pairs (read 16 Dec 2026; 99.2% until then), no protocol named: not ranked",
+    "err_2q_median_num": "0.0058",
+    "gate_evidence": "device-benchmark",
+    "records": [
+     "changed: err_2q_parallel — num: «8e-3» → «5e-3»; scope: «typical with 20 pairs active» → «typical with 20 pairs active (vendor page: «Global 2-Qubit Gate Fidelity 99.5%», «Parallel 2-Qubit Gate Pairs 20»; protocol not named)»; date: «2025» → «2026»; note: «» → «read 16 Dec 2026; the page read 99.2% (8e-3) in 2025; the figures carry no date»",
+     "removed: rate 1 shots/s — typical (repetition rate); 2025; https://www.quera.com/gemini",
+     "new: exec_rate 1 shots/s — typical (repetition rate); 2025; https://www.quera.com/gemini"
+    ],
+    "stations": [
+     "gate / g_ryd — usage: «Rydberg-blockade CZ: 99.42(1)% per gate by randomized benchmarking with alternating single- and two-qubit gates on pairs of blockaded atoms (Dec 2024); the vendor page gives a global two-qubit fidelity of 99.5% with 20 parallel pairs, protocol not named (read Dec 2026); 1 shot/s»; locator «Extended Data Fig. 1b (Rydberg-blockade entangling layers); Methods, Error model: «We benchmark controlled-phase (CZ) two-qubit gates by driving pairs of blockaded atoms with alternating single-qubit and two-qubit gates»»"
+    ],
+    "2q class": [
+     "err_2q_protocol: «P-sur» → «P-avg»",
+     "err_2q_cond: «C-none;-leak;raw» → «C-none»",
+     "err_2q_n: «20» → «»",
+     "err_2q_source: «https://www.quera.com/gemini» → «https://arxiv.org/abs/2412.15165»",
+     "err_2q_quote: «Delivers 99.9% fidelity on 1-qubit gates and 99.2% on 2-qubit gates ... Global 2-Qubit Gate Fidelity 99.2% ... Parallel 2-Qubit Gate Pairs 20» → «We use randomized benchmarking (RB) to calibrate and benchmark single- and two-qubit gates ... resulting in a fidelity of 99.42(1)% per entangling gate.»",
+     "note gains: «16 Dec 2026 (review R3, decision 7 of the report, which the editor left to the cloud thread with a lean to the rule): the disagreement above is settled in favour of the paper. arXiv:2412.15165, Methods (Error model): «We use randomized benchmarking (RB) to calibrate and benchmark single- and two-qubit gates.», «We benchmark controlled-phase (CZ) two-qubit gates by driving pairs of blockaded atoms with alternating single-qubit and two-qubit gates [55]. We measure the return probability to |00⟩ as a function of the number of entangling gates, resulting in a fidelity of 99.42(1)% per entangling gate.»; «All experiments described in this work were performed on QuEra's Gemini-class neutral atom quantum computer.» Ranked 0.0058 (was 0.008, the vendor page's 99.2%, a surrogate). Not stated in the passage: the number of pairs, the statistic over them, the treatment of atom loss and leakage (SPAM «a total of 1%»); the class follows the Harvard 448 row, the same benchmark on the same platform: P-avg, S-sim (one global pulse on all pairs), statistic not named, confidence medium. The vendor page now reads «Global 2-Qubit Gate Fidelity 99.5%», «Parallel 2-Qubit Gate Pairs 20», with no protocol and no date on the figures: kept in the text, not ranked.»"
+    ],
+    "references": [
+     "https://www.quera.com/gemini — the note says what was read"
+    ]
+   },
+   "old": {
+    "err_2q_median": "8e-3 (vendor spec: global 2Q gate fidelity 99.2%, up to 20 pairs in parallel; protocol not named); the magic-state-distillation paper measured 99.42(1)% per CZ (5.8e-3) by alternating-gate benchmarking",
+    "err_2q_median_num": "0.008",
+    "gate_evidence": ""
+   },
+   "note": "Review R3, the editor's answers of 16 Dec 2026 to the report's numbered decisions (most left to the cloud thread). Decision 7 (the seven built devices that kept a ranked two-qubit figure of the surrogate class, item ranked-surrogate-figures above): the editor leaned to the ranking rule and left the call to the cloud thread; the rule is applied to all seven, each figure re-read at its source on 16 Dec 2026. The magic-state-distillation paper, run on a Gemini-class machine, benchmarks the CZ at 99.42(1)% per gate by randomized benchmarking: the ranked figure becomes 5.8e-3, where the vendor page's 99.2% (8e-3, a surrogate) stood, the class becomes P-avg and the gate evidence is stated as a device benchmark. The vendor page now reads «Global 2-Qubit Gate Fidelity 99.5%» with 20 parallel pairs (read 16 Dec 2026, no date on the figures): kept in the text and in the record of parallel operation. The repetition rate moves from the key rate to exec_rate (item records-candidates-rate above).",
+   "sources": [
+    "https://www.quera.com/gemini",
+    "https://arxiv.org/abs/2412.15165"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "hanyuan-1"
+   },
+   "fields": {
+    "err_2q_median": "2e-2 (two-qubit gate fidelity 0.98, single-qubit 0.999, given as measured: «搭载100个量子比特，实测单比特门保真度0.999、两比特门保真度0.98», Hubei Daily, 31 Oct 2025; no protocol, statistic or number of pairs is named and no paper reports the figure; a press figure, not ranked)",
+    "err_2q_median_num": "",
+    "gate_evidence": "vendor-figure",
+    "stations": [
+     "gate / g_ryd — usage gains: «two-qubit gate fidelity 0.98 stated as measured in the press (Hubei Daily, 31 Oct 2025), no protocol or statistic named»"
+    ],
+    "2q class": [
+     "err_2q_source: «» → «https://news.hubeidaily.net/pc/c_4727100.html»",
+     "err_2q_quote: «» → «搭载100个量子比特，实测单比特门保真度0.999、两比特门保真度0.98»",
+     "note gains: «16 Dec 2026 (review R3, decision 7 of the report, which the editor left to the cloud thread with a lean to the rule): the Hubei Daily report read at its source by two readers: «搭载100个量子比特，实测单比特门保真度0.999、两比特门保真度0.98» (31 Oct 2025) - a figure stated as measured, with no protocol, statistic, pair count or conditioning; no paper naming Hanyuan-1 with a two-qubit benchmark was found (PostQuantum's audit of 19 Jul 2026: «They have not been published in a peer-reviewed journal.»). The review's remark on this row (finding Q09) is right: the number cell is emptied and the claim stays in the text with its provenance.»"
+    ],
+    "references": [
+     "https://news.hubeidaily.net/pc/c_4727100.html — the note says what was read"
+    ]
+   },
+   "old": {
+    "err_2q_median": "2e-2 (2Q 0.98; 1Q 0.999) - Chinese state-media figures, not peer-reviewed",
+    "err_2q_median_num": "0.02",
+    "gate_evidence": ""
+   },
+   "note": "Review R3, the editor's answers of 16 Dec 2026 to the report's numbered decisions (most left to the cloud thread). Decision 7 (the seven built devices that kept a ranked two-qubit figure of the surrogate class, item ranked-surrogate-figures above): the editor leaned to the ranking rule and left the call to the cloud thread; the rule is applied to all seven, each figure re-read at its source on 16 Dec 2026. The Hubei Daily report of 31 Oct 2025, read at its source, gives a measured two-qubit gate fidelity of 0.98 with no protocol, statistic or count: a vendor figure, it leaves the ranking and stays in the text.",
+   "sources": [
+    "https://news.hubeidaily.net/pc/c_4727100.html"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "baqis-dongling-130"
+   },
+   "fields": {
+    "physical_qubits": "105 (arXiv:2501.07085, Jan 2025, by authors of BAQIS: «a 105-qubit superconducting quantum chip named Dongling»; the 130 this register carried, and kept in the id, has no source: no other count for Dongling is in the pages of the paper read, and BAQIS's platform site names no chip)",
+    "physical_qubits_num": "105",
+    "stations": [
+     "carrier / transmon — usage: «a 105-qubit superconducting chip on BAQIS's Quafu cloud: the cited paper (Jan 2025) names Dongling as «a 105-qubit superconducting quantum chip» and gives its anharmonicity, without the word transmon; the 130 this register carried has no source»"
+    ]
+   },
+   "old": {
+    "physical_qubits": "130 (105 usable; arXiv:2501.07085, Jan 2025, by authors of BAQIS: «a 105-qubit superconducting quantum chip named Dongling»)",
+    "physical_qubits_num": "130"
+   },
+   "note": "Review R3, the editor's answers of 16 Dec 2026 to the report's numbered decisions (most left to the cloud thread). Decision 8 (the doubt items of the second pass): decided at the sources on 16 Dec 2026. Item on baqis-dongling-130 above: the only source that names the chip calls it «a 105-qubit superconducting quantum chip named Dongling»; the 130 had no source. The count follows the paper; the row's id keeps its old form, as ids never change.",
+   "sources": []
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "ionq-oxford-quartet"
+   },
+   "fields": {
+    "physical_qubits": "not published for QUARTET: Oxford Ionics' release of 13 Aug 2025 (HPCwire's copy and Quantum Computing Report's account) gives no qubit count, and the NQCC's trapped-ion page does not name the machine (read 16 Dec 2026); the 32 this register carried until 16 Dec 2026 came from a secondary source",
+    "physical_qubits_num": "",
+    "qubit_type": "trapped-ion qubit; species and encoding not published for QUARTET (the 2024 Oxford Ionics control paper, which does not name QUARTET, used a Zeeman qubit of 40Ca+ on a seven-zone research trap, arXiv:2407.07694)",
+    "connectivity": "not published for QUARTET; a single chain is this register's assumption (2-D connectivity promised via Q-Surge, no timeline)",
+    "degree": "",
+    "st_encoding": "undisclosed",
+    "refs": "oxionics;quartet;quartet-release",
+    "flags": "hero-pair-number",
+    "stations": [
+     "connect / cx_bus — usage: «connectivity not published for QUARTET; a single chain is this register's assumption; the cited paper's device is a seven-zone trap controlling up to 10 qubits; 2-D connectivity promised via Q-Surge, no timeline»",
+     "fab / fab_trap — usage: «the trap and its control are integrated on one chip: «Everything required to trap and control qubits is integrated onto a standard electronic chip» (Oxford Ionics' release of 13 Aug 2025)»; evidence type press-technical (was architecture-paper); source https://www.hpcwire.com/off-the-wire/oxford-ionics-delivers-quantum-computer-to-the-uks-nqcc/ (was https://arxiv.org/abs/2407.07694); locator ««QUARTET is a full-stack, trapped-ion quantum computer»; «Everything required to trap and control qubits is integrated onto a standard electronic chip»»; verification 🔎 → ✅"
+    ],
+    "references": [
+     "new reference (✅, press): https://www.hpcwire.com/off-the-wire/oxford-ionics-delivers-quantum-computer-to-the-uks-nqcc/ — HPCwire — Oxford Ionics delivers a quantum computer to the UK's NQCC (the company's release, 13 Aug 2025)"
+    ]
+   },
+   "old": {
+    "physical_qubits": "not published for QUARTET: no count in the installation reports of 13 Aug 2025 (Quantum Computing Report, The Quantum Insider) or on the NQCC's page (read 16 Dec 2026); the register's 32 is the Oxford Ionics processor generation of record, a count no primary source gives for this machine",
+    "physical_qubits_num": "32",
+    "qubit_type": "trapped-ion qubit; species and encoding not published for QUARTET (the register's «hyperfine» is the family default: the 2024 Oxford Ionics control paper, which does not name QUARTET, used a Zeeman qubit of 40Ca+ on a seven-zone research trap, arXiv:2407.07694)",
+    "connectivity": "single chain (2-D connectivity promised via Q-Surge, no timeline)",
+    "degree": "31",
+    "st_encoding": "enc_hf",
+    "refs": "oxionics;quartet",
+    "flags": "hero-pair-number;count-from-secondary-source"
+   },
+   "note": "Review R3, the editor's answers of 16 Dec 2026 to the report's numbered decisions (most left to the cloud thread). Decision 8 (the doubt items of the second pass): decided at the sources on 16 Dec 2026. Item on ionq-oxford-quartet above: nothing published for QUARTET gives a qubit count, so the 32 of a secondary source leaves the number cell and the degree with it; the encoding becomes undisclosed (the Zeeman qubit of 40Ca+ belongs to the 2024 control paper's research trap) and the connectivity says that the single chain is an assumption. Oxford Ionics' release of 13 Aug 2025 (HPCwire's copy) becomes a listed reference, and two evidence cells are re-sourced to it.",
+   "sources": [
+    "https://www.hpcwire.com/off-the-wire/oxford-ionics-delivers-quantum-computer-to-the-uks-nqcc/"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "ionq-superion-256"
+   },
+   "fields": {
+    "connectivity": "not published: IonQ's releases of 8 and 21 Sep 2026 do not describe the connectivity of Superion 256",
+    "degree": "",
+    "st_connect": "undisclosed",
+    "st_interconnect": "undisclosed"
+   },
+   "old": {
+    "connectivity": "chain bus, all-to-all claimed",
+    "degree": "255",
+    "st_connect": "cx_bus",
+    "st_interconnect": "ic_ionphoton"
+   },
+   "note": "Review R3, the editor's answers of 16 Dec 2026 to the report's numbered decisions (most left to the cloud thread). Decision 8 (the doubt items of the second pass): decided at the sources on 16 Dec 2026. Item on ionq-superion-256 above: IonQ's releases of 8 and 21 Sep 2026 describe neither a connectivity nor an interconnect for Superion 256, so both cells become undisclosed; the chain bus and the degree of 255 were this register's assumption and the photonic link a roadmap's.",
+   "sources": []
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "umd-duke-ion"
+   },
+   "fields": {
+    "st_interconnect": "none"
+   },
+   "old": {
+    "st_interconnect": "ic_ionphoton"
+   },
+   "note": "Review R3, the editor's answers of 16 Dec 2026 to the report's numbered decisions (most left to the cloud thread). Decision 8 (the doubt items of the second pass): decided at the sources on 16 Dec 2026. Item on umd-duke-ion above: the machine is one chain in one trap with no link between modules, and the photonic link of the Duke group was shown on a separate apparatus. The interconnect cell becomes none, where ic_ionphoton stood.",
+   "sources": []
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "aqt-ibex-q1"
+   },
+   "fields": {
+    "physical_qubits": "12 fully connected qubits of 40Ca+ («IBEX Q1 is based on a crystal of calcium-40 ions confined in a radio frequency trap within an ultra-high vacuum chamber.», AWS's launch blog of 18 Nov 2025)",
+    "refs": "aqt;aws-ibex",
+    "records": [
+     "removed: rate 5.6 circuits/s — typical (>20,000 circuits per hour); 2025; https://www.aqt.eu/products/ibex-q1/",
+     "new: exec_rate 5.6 circuits/s — typical (>20,000 circuits per hour); 2025; https://www.aqt.eu/products/ibex-q1/"
+    ],
+    "stations": [
+     "carrier / ion — usage: «trapped ⁴⁰Ca⁺ ions: «IBEX Q1 is based on a crystal of calcium-40 ions confined in a radio frequency trap within an ultra-high vacuum chamber.» (AWS's launch blog of 18 Nov 2025); 12 qubits; deployed via ARNICA, Scaleway and Amazon Braket»; evidence type press-technical (was architecture-paper-figure); source https://aws.amazon.com/blogs/quantum-computing/amazon-braket-launches-trapped-ion-quantum-computer-from-alpine-quantum-technologies (was https://arxiv.org/abs/2101.11390); locator ««IBEX Q1 is based on a crystal of calcium-40 ions confined in a radio frequency trap within an ultra-high vacuum chamber.»»; verification 🔎 → ✅",
+     "fab / fab_trap — usage: «ion-trap fabrication; the trap type is not published for IBEX Q1 - AQT says «Based on the versatile ion-trap platform», AWS's launch blog «a radio frequency trap»; the 2021 demonstrator paper, which does not name IBEX Q1 and which no AQT document links to it, uses a blade trap machined from gold-plated titanium - a machined 3D trap is within this technology»"
+    ],
+    "references": [
+     "new reference (✅, blog): https://aws.amazon.com/blogs/quantum-computing/amazon-braket-launches-trapped-ion-quantum-computer-from-alpine-quantum-technologies — AWS — Amazon Braket launches a trapped-ion quantum computer from Alpine Quantum Technologies (18 Nov 2025)"
+    ]
+   },
+   "old": {
+    "physical_qubits": "12 fully connected Ca-40",
+    "refs": "aqt"
+   },
+   "note": "Review R3, the editor's answers of 16 Dec 2026 to the report's numbered decisions (most left to the cloud thread). Decision 8 (the doubt items of the second pass): decided at the sources on 16 Dec 2026. Item on aqt-ibex-q1 above: AWS's launch blog of 18 Nov 2025 names IBEX Q1 and describes «a crystal of calcium-40 ions confined in a radio frequency trap»; it becomes a listed reference, and the carrier and fab cells are re-sourced to it (the fab cell regains the mark). The circuit rate moves from the key rate to exec_rate.",
+   "sources": [
+    "https://aws.amazon.com/blogs/quantum-computing/amazon-braket-launches-trapped-ion-quantum-computer-from-alpine-quantum-technologies",
+    "https://www.aqt.eu/products/ibex-q1/"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "qilimanjaro"
+   },
+   "fields": {
+    "control_placement": "not published",
+    "st_carrier": "fluxonium"
+   },
+   "old": {
+    "control_placement": "on-chip flux DAC (unverified)",
+    "st_carrier": "fluxq"
+   },
+   "note": "Review R3, the editor's answers of 16 Dec 2026 to the report's numbered decisions (most left to the cloud thread). Decision 8 (the doubt items of the second pass): decided at the sources on 16 Dec 2026. Item on qilimanjaro above: the vendor's own release calls its analog chips «based on fluxoniums», so the carrier becomes fluxonium, where the flux-qubit technology stood; the on-chip flux DAC had no source and the control placement reads «not published».",
+   "sources": []
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "diraq-imec-8q"
+   },
+   "fields": {
+    "best_logical": "none on hardware. Diraq's release of 1 Aug 2025 on its work with Iceberg Quantum: «Iceberg's qLDPC codes will continue to form a key component of our error-correction strategy»; the Pinnacle paper (generalized-bicycle qLDPC; 150,000 physical to 1,000 logical, about 150:1, and RSA-2048 in under 100,000 physical qubits) is Iceberg Quantum's and names neither Diraq nor this array",
+    "refs": "diraq-pq;pinnacle;diraq-iceberg",
+    "stations": [
+     "code / code_qldpc (alternate) — usage: «roadmap, not run and not tied to the 8-qubit array: Diraq names Iceberg Quantum's qLDPC codes «a key component of our error-correction strategy» and says its electron shuttling lets distant qubits interact (release of 1 Aug 2025); the Pinnacle paper, by authors at Iceberg Quantum, names neither Diraq nor imec»; evidence type press-technical (was architecture-paper-figure); source https://www.diraq.com/newsdesk/iceberg-quantum-boosts-diraqs-error-correction-expertise (was https://arxiv.org/abs/2602.11457); locator ««Iceberg's qLDPC codes will continue to form a key component of our error-correction strategy»; «Diraq's architecture makes qLDPC codes straightforward to implement because the electron-shuttling mechanism developed by the team enables distant qubits to interact.»»",
+     "code / code_qldpc, the technology's note — «» → «a roadmap reading from Diraq's own release of 1 Aug 2025, not tied to the 8-qubit array; nothing run»"
+    ],
+    "references": [
+     "new reference (org-only, press): https://www.diraq.com/newsdesk/iceberg-quantum-boosts-diraqs-error-correction-expertise — Diraq — Iceberg Quantum boosts Diraq's error-correction expertise (1 Aug 2025)"
+    ]
+   },
+   "old": {
+    "best_logical": "none on hardware. The Iceberg Pinnacle architecture (generalized bicycle qLDPC) claims 150,000 physical to 1,000 logical (~150:1) and RSA-2048 in <100,000 physical qubits",
+    "refs": "diraq-pq;pinnacle"
+   },
+   "note": "Review R3, the editor's answers of 16 Dec 2026 to the report's numbered decisions (most left to the cloud thread). Decision 8 (the doubt items of the second pass): decided at the sources on 16 Dec 2026. Item on diraq-imec-8q above: the alternate code cell is kept as a roadmap reading, re-based on Diraq's own release of 1 Aug 2025 on its work with Iceberg Quantum («Iceberg's qLDPC codes will continue to form a key component» of its plans), filed with the organisation; nothing has run on the 8-qubit array.",
+   "sources": [
+    "https://www.diraq.com/newsdesk/iceberg-quantum-boosts-diraqs-error-correction-expertise"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "iqm-halocene-150"
+   },
+   "fields": {
+    "best_logical": "target: up to 9 logical qubits at distance 3 (2029), with headroom for d=11 surface or d=9 colour on one logical qubit",
+    "refs": "iqm-roadmap;lumi;iqm-halocene-launch",
+    "records": [
+     "removed: rate 4e1 circuit qubits per logical qubit — best layouts (directional tile codes; circuit-level simulation at p = 1e-3 - theory, not a Halocene figure); Oct 2026; https://arxiv.org/abs/2606.19482; note: v2 of the paper (2 Oct 2026): about 100-fold lower logical error per logical qubit and round than rotated surface-code memories at about 40 circuit qubits per logical qubit; v1 (Jun 2026) gave about 30 and up to 1000-fold"
+    ],
+    "references": [
+     "https://arxiv.org/abs/2606.19482 — verdict: «org-only» → «✗»; the note says what was read"
+    ]
+   },
+   "old": {
+    "best_logical": "target: up to 9 logical qubits at distance 3 (2029), with headroom for d=11 surface or d=9 colour on one logical qubit; directional tile codes (theory with an IQM co-author, arXiv:2606.19482v2, Oct 2026; circuit-level simulation at p = 1e-3, not a Halocene measurement) need only nearest-neighbour iSWAP gates: at about 40 circuit qubits per logical qubit the best layouts lower the logical error per logical qubit and round about 100-fold against rotated surface-code memories (the first version, Jun 2026: about 30 and up to 1000-fold)",
+    "refs": "iqm-roadmap;iqm-tile;lumi;iqm-halocene-launch"
+   },
+   "note": "Review R3, the editor's answers of 16 Dec 2026 to the report's numbered decisions (most left to the cloud thread). Decision 8 (the doubt items of the second pass): decided at the sources on 16 Dec 2026. Item iqm-halocene-150 above: no IQM document read ties the tile-code paper (arXiv:2606.19482, theory with one IQM co-author) to Halocene, so the alternate code cell, the paper's reference and its record of about 40 circuit qubits per logical qubit leave the row, and best_logical keeps IQM's own target.",
+   "sources": [
+    "https://arxiv.org/abs/2606.19482"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "iqm-emerald-54"
+   },
+   "fields": {
+    "gate_evidence": "vendor-figure",
+    "references": [
+     "https://arxiv.org/abs/2606.19482 — verdict: «org-only» → «✗»; the note says what was read"
+    ]
+   },
+   "old": {
+    "gate_evidence": ""
+   },
+   "note": "Review R3, the editor's answers of 16 Dec 2026 to the report's numbered decisions (most left to the cloud thread). Decision 8 (the doubt items of the second pass): decided at the sources on 16 Dec 2026. Item iqm-halocene-150 above, the same cell of Emerald: the alternate code cell that rested on the tile-code paper leaves the row. Item machines_json above: a row that keeps a vendor figure in its text but not in the ranking read on its card as having no published figure; its gate evidence is now stated by hand. Emerald: a vendor figure.",
+   "sources": [
+    "https://arxiv.org/abs/2606.19482"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "aliceandbob-graphene"
+   },
+   "fields": {
+    "status": "PLANNED (the 2030 step of the roadmap of 4 Dec 2024; the roadmap of 18 Nov 2026 no longer names Graphene - its 2030 step is Carbon, 200 logical qubits from 3,600 physical cat qubits - and does not say that Carbon replaces or renames it)",
+    "physical_qubits": "not published for Graphene in the two releases read: the release of 4 Dec 2024 gives no count («100 high-fidelity logical qubits» by 2030, logical qubits of «99.9999% fidelity»); the 2,000 cat qubits of the brief enc_cat and of §2 come from the roadmap page of 2024, which was not re-read on 16 Dec 2026; the LDPC-cat paper's design point is 758 cat qubits for 100 logical qubits (arXiv:2401.09541); Carbon, the 2030 step of the roadmap of 18 Nov 2026, «will be built from just 3,600 physical cat qubits»",
+    "physical_qubits_num": ""
+   },
+   "old": {
+    "status": "PLANNED",
+    "physical_qubits": "2,000 cat qubits by the register's earlier reading of the 2024 roadmap (the release of 4 Dec 2024 itself gives no count: «100 high-fidelity logical qubits» by 2030, logical qubits of «99.9999% fidelity»); the LDPC-cat paper's design point is 758 cat qubits for 100 logical qubits (arXiv:2401.09541); a scenario, not a count of built qubits",
+    "physical_qubits_num": "2000"
+   },
+   "note": "Review R3, the editor's answers of 16 Dec 2026 to the report's numbered decisions (most left to the cloud thread). Decision 8 (the doubt items of the second pass): decided at the sources on 16 Dec 2026. Item on aliceandbob-graphene above: the row keeps its name and stays a planned machine (a rename or retirement is the editor's), and its status says that the roadmap of 18 Nov 2026 no longer names Graphene, whose 2030 step is now Carbon. Neither release read gives a count, so the 2,000 leaves the number cell; the 2,000 cat qubits of the brief enc_cat and of §2 rest on the roadmap page of 2024, which was not re-read (doubt item below).",
+   "sources": []
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "quandela-canopus-24"
+   },
+   "fields": {
+    "status": "ANNOUNCED (Quandela's cloud page, read 16 Dec 2026: «24 photons / 48 modes», «Coming early 2027»; the Canopus page of March 2026, which promised availability to Premium customers and partners in 2026, now serves the MosaiQ page without the name; OVHcloud was to offer Canopus from mid-2026)",
+    "status_date": "2027 (target)",
+    "physical_qubits": "24 photonic qubits («Canopus: 24 phys. qubits. QOPS=2328», Quandela's roadmap document of March 2026; «24 photons / 48 modes» on Quandela's cloud page, read 16 Dec 2026)",
+    "st_control": "undisclosed",
+    "refs": "quandela-mosaiq;tqi-photonic9;quandela-cloud;quandela-roadmap-2026",
+    "stations": [
+     "encoding / enc_timebin — usage: «one photon in two modes: «24 photons / 48 modes» for Canopus on Quandela's cloud page (read 16 Dec 2026); whether the two modes are paths or time bins is not published»; evidence type vendor-architecture-page (was inferred); source https://www.quandela.com/products-and-services/cloud/ (was https://www.quandela.com/canopus/); locator «processor list: «Canopus», «24 photons / 48 modes», «Coming early 2027»»"
+    ],
+    "references": [
+     "https://www.quandela.com/canopus/ — verdict: «✅» → «org-only»; the note says what was read",
+     "https://www.quandela.com/products-and-services/mosaiq/ — verdict: «✅» → «org-only»; the note says what was read",
+     "new reference (✅, product): https://www.quandela.com/products-and-services/cloud/ — Quandela — cloud (the list of processors)",
+     "new reference (✅, whitepaper): https://www.quandela.com/wp-content/uploads/2026/03/Quandela-Roadmap-190326-web.pdf — Quandela — roadmap document (March 2026)"
+    ]
+   },
+   "old": {
+    "status": "ANNOUNCED (Quandela: 'available to our Premium customers and partners through Quandela cloud platform in 2026'; OVHcloud to offer Canopus from mid-2026)",
+    "status_date": "2026 (target)",
+    "physical_qubits": "24 ('MosaiQ 24')",
+    "st_control": "ct_eo",
+    "refs": "quandela-mosaiq;tqi-photonic9"
+   },
+   "note": "Review R3, the editor's answers of 16 Dec 2026 to the report's numbered decisions (most left to the cloud thread). Decision 8 (the doubt items of the second pass): decided at the sources on 16 Dec 2026. Item on quandela-belenos above, the Quandela rows: Quandela's cloud page, read 16 Dec 2026, lists Canopus as «24 photons / 48 modes», «Coming early 2027», so the status date becomes 2027 (target); the Canopus page of March 2026 now serves the MosaiQ page without the name, so it and the MosaiQ page become organisation-only references, and the cloud page and the roadmap document of March 2026 («Canopus: 24 phys. qubits») become listed ones. Control is not published for Canopus: undisclosed, where ct_eo stood.",
+   "sources": [
+    "https://www.quandela.com/products-and-services/cloud/",
+    "https://www.quandela.com/wp-content/uploads/2026/03/Quandela-Roadmap-190326-web.pdf",
+    "https://www.quandela.com/canopus/",
+    "https://www.quandela.com/products-and-services/mosaiq/"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "quandela-lucy"
+   },
+   "fields": {
+    "physical_qubits": "12 photonic qubits, 24 modes (the specification table of Quandela's page for Lucy: «MOSAIQ-12», «#modes 24»; the MosaiQ page: «Lucy, Quandela's 12-qubit photonic quantum computer, was delivered to EuroHPC and GENCI at CEA TGCC in 2025.»)",
+    "control": "not published for Lucy; the chips of the two Quandela machines with a paper are driven by thermo-optic phase shifters: Ascella (arXiv:2306.00874) and Belenos (arXiv:2510.07240)",
+    "control_placement": "room temperature (thermo-optic phase shifters on the Ascella prototype; not published for Lucy)",
+    "err_2q_median": "1.0e-2 («2-qubit gate fidelity (99.0 ± 0.8)%» in the specification table of Quandela's page for Lucy, read 16 Dec 2026; the gate, the protocol and the conditioning are not named, and a linear-optical two-qubit gate is heralded or post-selected; not ranked); the same table: «1-qubit gate fidelity (99.6 ± 0.1)%»",
+    "readout_error": "1e-2 («Read-out fidelity 99 %», the specification table of Quandela's page for Lucy)",
+    "st_control": "undisclosed",
+    "refs": "quandela-mosaiq;tqi-photonic9;quandela-lucy",
+    "flags": "",
+    "gate_evidence": "vendor-dashboard",
+    "stations": [
+     "encoding / enc_timebin — usage: «one photon in two modes: 12 data qubits and «#modes 24» in the specification table of Quandela's page for Lucy (read 16 Dec 2026); whether the two modes are paths or time bins is not published for Lucy; the Ascella prototype is path-encoded (arXiv:2306.00874), which this technology covers»; source https://www.quandela.com/qpus/lucy/ (was https://www.quandela.com/products-and-services/mosaiq/); locator «specification table: «Product Line / QPU: MOSAIQ-12», «#modes: 24»; 12 «Data Qubits»»",
+     "encoding / enc_dualrail (alternate) — usage: «Ascella prototype (the paper names Ascella, not Lucy): «The quantum information is encoded in the path degree of freedom» (dual-rail); not published for Lucy»; evidence type architecture-paper (was vendor-architecture-page); source https://arxiv.org/abs/2306.00874 (was https://www.quandela.com/products-and-services/mosaiq/); locator «Methods: Architecture (path-degree-of-freedom encoding)»",
+     "gate / g_fusion — usage: «linear-optical two-qubit gates, heralded or post-selected in the Ascella prototype (the scheme is not published for Lucy), not FBQC fusion; Quandela's page for Lucy gives «2-qubit gate fidelity (99.0 ± 0.8)%» and «1-qubit gate fidelity (99.6 ± 0.1)%» with no protocol; launched on Joliot-Curie HPC 14 Apr 2026»; source https://www.quandela.com/qpus/lucy/ (was https://www.quandela.com/products-and-services/mosaiq/); locator «specification table: «2-qubit gate fidelity», «1-qubit gate fidelity»»"
+    ],
+    "2q class": [
+     "err_2q_source: «» → «https://www.quandela.com/qpus/lucy/»",
+     "err_2q_quote: «» → «2-qubit gate fidelity (99.0 ± 0.8)%»",
+     "note gains: «16 Dec 2026: Quandela's page for Lucy gives «2-qubit gate fidelity (99.0 ± 0.8)%» in its specification table, with no gate, protocol, statistic or conditioning named: a surrogate, kept in the text and not ranked. The earlier note stands for the 0.062 the register once carried: it was the Ascella prototype's post-selected CNOT error (93.8%), not a Lucy value.»"
+    ],
+    "references": [
+     "https://www.quandela.com/products-and-services/mosaiq/ — verdict: «org-only» → «✅»; the note says what was read",
+     "new reference (✅, product): https://www.quandela.com/qpus/lucy/ — Quandela — Lucy (the page of the processor)"
+    ]
+   },
+   "old": {
+    "physical_qubits": "12",
+    "control": "electro-optic control",
+    "control_placement": "room-temp electro-optic",
+    "err_2q_median": "not published for Lucy (as for Belenos); the 0.062 was the Ascella prototype's post-selected CNOT error",
+    "readout_error": "",
+    "st_control": "ct_eo",
+    "refs": "quandela-mosaiq;tqi-photonic9",
+    "flags": "no-published-error-rates;source-not-confirmed",
+    "gate_evidence": ""
+   },
+   "note": "Review R3, the editor's answers of 16 Dec 2026 to the report's numbered decisions (most left to the cloud thread). Decision 8 (the doubt items of the second pass): decided at the sources on 16 Dec 2026. Item on quandela-belenos above, the Quandela rows: Quandela's page for Lucy, read 16 Dec 2026, gives «2-qubit gate fidelity (99.0 ± 0.8)%» and «Read-out fidelity 99 %» in its specification table, with no gate, protocol or statistic: both figures enter the text and the readout cell, not the ranking, and the gate evidence is stated as a vendor dashboard; the flags no-published-error-rates and source-not-confirmed go. Control is not published for Lucy: undisclosed, where ct_eo stood.",
+   "sources": [
+    "https://www.quandela.com/qpus/lucy/",
+    "https://www.quandela.com/products-and-services/mosaiq/",
+    "https://arxiv.org/abs/2306.00874"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "quandela-belenos"
+   },
+   "fields": {
+    "physical_qubits": "12 photonic qubits («with its 12 photonic qubits», Quandela's release of 22 May 2025; «12 photons / 24 modes» on Quandela's cloud page, read 16 Dec 2026); the encoding is not published for Belenos - the predecessor Ascella encodes each qubit in the path of a photon (arXiv:2306.00874); the count is bounded by source brightness divided by demux loss, not by chip area; the paper that names Belenos calls it «a twenty-four-mode cloud accessible photonic quantum processing unit» and runs three and four photons on up to 19 of its modes (arXiv:2510.07240)",
+    "qubit_type": "single photon from a semiconductor quantum dot: «multi-photon states produced by a time-demultiplexed semiconductor quantum dot based on demand single-photon source» (arXiv:2510.07240, which names Belenos); the micropillar cavity is described for the Ascella prototype",
+    "connectivity": "a 24-mode universal interferometer: «an array of fully-programmable Mach–Zehnder interferometers implementing Clements et. al universal design», with 552 directional couplers (arXiv:2510.07240)",
+    "control": "676 reconfigurable thermo-optic phase shifters «driven by custom low-noise current electronics» on a 24-mode silica glass interferometer; the circuit is calibrated by machine learning and recalibrates itself from periodically acquired samples (arXiv:2510.07240, Appendix A)",
+    "control_placement": "thermo-optic phase shifters on the chip of the processor, driven by current electronics (arXiv:2510.07240); the operating temperature is not stated",
+    "readout": "16 polarization-resolved photon-number-resolving detectors of 28 interleaved pixels each (up to two photons per mode) and 8 SNSPDs; single-photon detection probability 90–92%, two-photon about 78% (arXiv:2510.07240)",
+    "st_control": "∅G-thermo",
+    "demonstrated_algorithms": "VQE for the H2 ground state, 3-photon quantum-neural-network classifier, 6-photon boson sampling, heralded 3-photon entanglement (all on Ascella); on Belenos: the ground-state energy of a superfluid Bose–Hubbard model with 3 and 4 photons and the learning of a four-photon boson-sampling state, both by classical shadows (arXiv:2510.07240)",
+    "refs": "ascella;quandela-mosaiq;tqi-photonic9;quandela-belenos-release;quandela-cloud;quandela-roadmap-2026;quandela-shadows",
+    "flags": "no-published-error-rates",
+    "stations": [
+     "carrier / photon — usage: «single photons from a semiconductor quantum dot: «multi-photon states produced by a time-demultiplexed semiconductor quantum dot based on demand single-photon source»; a resonantly driven Pockels-cell demultiplexer turns the time bins into spatial modes, overall transmission above 85% (arXiv:2510.07240, which names Belenos: «Belenos is a twenty-four-mode cloud accessible photonic quantum processing unit»); the InGaAs micropillar source is described for the Ascella prototype»; evidence type paper (was architecture-paper-figure); source https://arxiv.org/abs/2510.07240 (was https://arxiv.org/abs/2306.00874); locator «Appendix A, Applications B.1 and B.2, «g. Hardware»; §III Experiments»; verification 🔎 → ✅",
+     "encoding / enc_timebin — usage: «one photon in two modes: «12 photons / 24 modes» for Belenos on Quandela's cloud page (read 16 Dec 2026) and «12 photonic qubits» in the launch release; whether the two modes are paths or time bins is not published for Belenos; the Ascella prototype is path-encoded (arXiv:2306.00874), which this technology covers»; evidence type vendor-architecture-page (was architecture-paper); source https://www.quandela.com/products-and-services/cloud/ (was https://arxiv.org/abs/2306.00874); locator «processor list: «Belenos», «12 photons / 24 modes», «Available»»",
+     "connect / cx_switch — usage: «a 24-mode universal interferometer: «a twelve- or twenty-four-mode photonic circuit made of an array of fully-programmable Mach–Zehnder interferometers implementing Clements et. al universal design», with 552 directional couplers; the runs reported use up to 19 modes (arXiv:2510.07240, which names Belenos)»; evidence type paper (was architecture-paper-figure); source https://arxiv.org/abs/2510.07240 (was https://arxiv.org/abs/2306.00874); locator «Appendix A, Applications B.1 and B.2, «g. Hardware»; §III Experiments»; verification 🔎 → ✅",
+     "readout / ro_spd — usage: ««16 polarization-resolved photon-number-resolving (P-PNR) detectors, each based on 28 interleaved pixels» and «8 superconducting nanowire single-photon detectors (SNSPD)»; single-photon detection probability 90–92%, two-photon about 78% (arXiv:2510.07240, which names Belenos)»; evidence type paper (was architecture-paper); source https://arxiv.org/abs/2510.07240 (was https://arxiv.org/abs/2306.00874); locator «Appendix A, Applications B.1 and B.2, «g. Hardware»; §III Experiments»; verification 🔎 → ✅",
+     "fab / ∅G-twofab — usage: «needs two L10 nodes: the interferometer is «a 24-mode silica glass interferometer», laser-written by the title of the conference paper it cites («A 24-mode laser-written universal photonic processor in a glass-based platform», SPIE 2025), and the photons come from a semiconductor quantum-dot source; the Atlas allows one (arXiv:2510.07240, which names Belenos)»; evidence type paper (was architecture-paper); source https://arxiv.org/abs/2510.07240 (was https://arxiv.org/abs/2306.00874); locator «Appendix A, «g. Hardware», with its reference [88]; §III Experiments»; verification 🔎 → ✅",
+     "fab / fab_pic (alternate) — usage: «the nearest technology, not a description: the paper that names Belenos calls its 24-mode silica glass interferometer «The photonic integrated circuit used for light manipulation», and that circuit is laser-written in glass (the title of its reference [88]), not made on a foundry line; the Si3N4 chip is the Ascella prototype's (arXiv:2306.00874)»; evidence type paper (was architecture-paper); source https://arxiv.org/abs/2510.07240 (was https://arxiv.org/abs/2306.00874); locator «Appendix A, «g. Hardware», with its reference [88]»",
+     "fab / fab_mbe (alternate) — usage: «a semiconductor quantum-dot single-photon source (arXiv:2510.07240, which names Belenos); the material and the growth are published only for the Ascella prototype: an InGaAs quantum dot in a monolithic micropillar, a III-V heterostructure (arXiv:2306.00874)»",
+     "encoding / enc_timebin, the technology's note — «the encoding is not published for Belenos; the predecessor Ascella is path-encoded (dual-rail), its time bins demultiplexed into spatial modes» → «time-bin / path photonic encoding, one photon in two modes: «12 photons / 24 modes» for Belenos on Quandela's cloud page; whether the modes are paths or time bins is not published for Belenos (the predecessor Ascella is path-encoded)»"
+    ],
+    "references": [
+     "new reference (✅, paper): https://arxiv.org/abs/2510.07240 — arXiv:2510.07240 — Learning photonic quantum states (Thomas, Chabaud and Emeriau; PRX Quantum 7, 043038, Nov 2026)",
+     "new reference (✅, product): https://www.quandela.com/products-and-services/cloud/ — Quandela — cloud (the list of processors)",
+     "new reference (✅, whitepaper): https://www.quandela.com/wp-content/uploads/2026/03/Quandela-Roadmap-190326-web.pdf — Quandela — roadmap document (March 2026)"
+    ]
+   },
+   "old": {
+    "physical_qubits": "12 photonic qubits («with its 12 photonic qubits», Quandela's release of 22 May 2025; «12 photons / 24 modes» on Quandela's cloud page, read 16 Dec 2026); the encoding is not published for Belenos - the predecessor Ascella encodes each qubit in the path of a photon (arXiv:2306.00874); the count is bounded by source brightness divided by demux loss, not by chip area",
+    "qubit_type": "single photon from a semiconductor quantum dot in a micropillar cavity",
+    "connectivity": "reconfigurable interferometer mesh",
+    "control": "not published for Belenos; the chip of the Ascella prototype is driven by voltage-controlled thermo-optic phase shifters (arXiv:2306.00874)",
+    "control_placement": "room temperature (thermo-optic phase shifters on the Ascella prototype; not published for Belenos)",
+    "readout": "SNSPD",
+    "st_control": "ct_eo",
+    "demonstrated_algorithms": "VQE for the H2 ground state, 3-photon quantum-neural-network classifier, 6-photon boson sampling, heralded 3-photon entanglement (all on Ascella)",
+    "refs": "ascella;quandela-mosaiq;tqi-photonic9;quandela-belenos-release",
+    "flags": "no-published-error-rates;source-not-confirmed"
+   },
+   "note": "Review R3, the editor's answers of 16 Dec 2026 to the report's numbered decisions (most left to the cloud thread). Decision 8 (the doubt items of the second pass): decided at the sources on 16 Dec 2026. Item on quandela-belenos above, and a find of this pass: the brief fab_pic already cited a paper of Quandela that names Belenos and describes its hardware - H. Thomas, U. Chabaud and P.-E. Emeriau, «Learning photonic quantum states», PRX Quantum 7, 043038 (24 Nov 2026), arXiv:2510.07240, work 1031 - read by retrieval on 16 Dec 2026, pages 1, 4–6, 9–10 and 12–14. Its Appendix A: a 24-mode silica-glass interferometer with 552 directional couplers and 676 thermo-optic phase shifters driven by current electronics, a Pockels-cell demultiplexer, 16 polarization-resolved photon-number-resolving detectors and 8 SNSPDs, single-photon detection probability 90–92%. The row is re-sourced to it: the carrier, connectivity, control, readout and fab-gap cells carry the mark, the control station becomes the gap ∅G-thermo (thermo-optic phase shifters, which ct_eo does not describe; it stood on ct_eo), the flag source-not-confirmed goes, and the pages read give no gate error. The encoding stays on enc_timebin: one photon in two modes, as the cloud page's «12 photons / 24 modes» reads.",
+   "sources": [
+    "https://arxiv.org/abs/2510.07240",
+    "https://www.quandela.com/products-and-services/cloud/",
+    "https://www.quandela.com/wp-content/uploads/2026/03/Quandela-Roadmap-190326-web.pdf"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "aqt-lynx"
+   },
+   "fields": {
+    "stations": [
+     "gate / g_ms, the technology's note — «nearest technology: a light-shift ZZ gate on the axial centre-of-mass mode, not a Mølmer–Sørensen gate (arXiv:2610.32518, App. A1)» → «the light-shift branch of this technology (Mølmer–Sørensen / light-shift laser gate): a light-shift ZZ gate on the axial centre-of-mass mode (arXiv:2610.32518, App. A1)»"
+    ]
+   },
+   "note": "Review R3, the editor's answers of 16 Dec 2026 to the report's numbered decisions (most left to the cloud thread). Decision 8 (the doubt items of the second pass): decided at the sources on 16 Dec 2026. Item on aqt-lynx above: g_ms is the laser-driven motional-bus gate, Mølmer–Sørensen or light-shift, so LYNX's light-shift ZZ gate is a branch of the technology and not a gap; the note says so.",
+   "sources": []
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "ionq-ba133-qldpc-testbed"
+   },
+   "fields": {
+    "err_2q_median": "no summary figure: direct randomized benchmarking of the Mølmer–Sørensen gate on every pair of the 40-ion chain, one pair at a time, is published as a distribution (arXiv:2606.06455, Appendix D, Fig. 6) with no median or mean stated in the pages read; not ranked"
+   },
+   "old": {
+    "err_2q_median": "not published for this run"
+   },
+   "note": "Review R3, third pass: the testbed's paper (arXiv:2606.06455 v2, Appendix D, read by retrieval on 17 Dec 2026) publishes direct randomized benchmarking of the Mølmer–Sørensen gate on every pair of the 40-ion chain, one pair at a time, as a distribution (Fig. 6), with no median or mean in the pages read; «not published» gives way to that sentence and nothing is ranked.",
+   "sources": []
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "universal-quantum-iqpu"
+   },
+   "fields": {
+    "records": [
+     "removed: rate 2.424e3 transfers/s — best (a single ion moved between two adjacent test modules; no gate across modules); Nov 2022; https://arxiv.org/abs/2203.14062; note: infidelity from ion loss below 7e-8 per transfer (15e6 consecutive transfers); published in Nature Communications, Feb 2023",
+     "new: link_rate 2.424e3 transfers/s — best (a single ion moved between two adjacent test modules; no gate across modules); Nov 2022; https://arxiv.org/abs/2203.14062; note: infidelity from ion loss below 7e-8 per transfer (15e6 consecutive transfers); published in Nature Communications, Feb 2023"
+    ]
+   },
+   "note": "Review R3, the editor's answers of 16 Dec 2026 to the report's numbered decisions (most left to the cloud thread). Decision 8 (the doubt items of the second pass): decided at the sources on 16 Dec 2026. Item records-candidates-rate above: the key rate held six quantities and is split into three keys of one meaning each; this row's record takes link_rate.",
+   "sources": [
+    "https://arxiv.org/abs/2203.14062"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "xanadu-aurora"
+   },
+   "fields": {
+    "records": [
+     "removed: rate 1e6 Hz — typical (clock); Jan 2025; https://www.nature.com/articles/s41586-024-08406-9",
+     "new: clock_rate 1e6 Hz — typical (clock); Jan 2025; https://www.nature.com/articles/s41586-024-08406-9"
+    ]
+   },
+   "note": "Review R3, the editor's answers of 16 Dec 2026 to the report's numbered decisions (most left to the cloud thread). Decision 8 (the doubt items of the second pass): decided at the sources on 16 Dec 2026. Item records-candidates-rate above: the key rate held six quantities and is split into three keys of one meaning each; this row's record takes clock_rate.",
+   "sources": [
+    "https://www.nature.com/articles/s41586-024-08406-9"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "ustc-jiuzhang4"
+   },
+   "fields": {
+    "records": [
+     "removed: rate 3.9e4 Hz — best (1 / 25.6 us sampling rate); May 2026; https://www.nature.com/articles/s41586-026-10523-6",
+     "new: exec_rate 3.9e4 samples/s — best (1 / 25.6 us sampling rate); May 2026; https://www.nature.com/articles/s41586-026-10523-6"
+    ]
+   },
+   "note": "Review R3, the editor's answers of 16 Dec 2026 to the report's numbered decisions (most left to the cloud thread). Decision 8 (the doubt items of the second pass): decided at the sources on 16 Dec 2026. Item records-candidates-rate above: the key rate held six quantities and is split into three keys of one meaning each; this row's record takes exec_rate.",
+   "sources": [
+    "https://www.nature.com/articles/s41586-026-10523-6"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "rigetti-cepheus-1-36q"
+   },
+   "fields": {
+    "gate_evidence": "vendor-dashboard"
+   },
+   "old": {
+    "gate_evidence": ""
+   },
+   "note": "Review R3, the editor's answers of 16 Dec 2026 to the report's numbered decisions (most left to the cloud thread). Decision 8 (the doubt items of the second pass): decided at the sources on 16 Dec 2026. Item machines_json above: a row that keeps a vendor figure in its text but not in the ranking read on its card as having no published figure; its gate evidence is now stated by hand. This row: a vendor dashboard.",
+   "sources": []
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "rigetti-cepheus-1-108q"
+   },
+   "fields": {
+    "gate_evidence": "vendor-figure"
+   },
+   "old": {
+    "gate_evidence": ""
+   },
+   "note": "Review R3, the editor's answers of 16 Dec 2026 to the report's numbered decisions (most left to the cloud thread). Decision 8 (the doubt items of the second pass): decided at the sources on 16 Dec 2026. Item machines_json above: a row that keeps a vendor figure in its text but not in the ranking read on its card as having no published figure; its gate evidence is now stated by hand. This row: a vendor figure.",
+   "sources": []
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "rigetti-novera-9"
+   },
+   "fields": {
+    "gate_evidence": "vendor-dashboard"
+   },
+   "old": {
+    "gate_evidence": ""
+   },
+   "note": "Review R3, the editor's answers of 16 Dec 2026 to the report's numbered decisions (most left to the cloud thread). Decision 8 (the doubt items of the second pass): decided at the sources on 16 Dec 2026. Item machines_json above: a row that keeps a vendor figure in its text but not in the ranking read on its card as having no published figure; its gate evidence is now stated by hand. This row: a vendor dashboard.",
+   "sources": []
+  },
+  {
+   "kind": "add",
+   "subject": {
+    "type": "machine",
+    "id": "iqm-pathfinder-ornl"
+   },
+   "fields": {
+    "status": "DEPLOYED (launched on 16 Jun 2026 in ORNL's Quantum Computer Deployment Lab)",
+    "status_date": "16 Jun 2026",
+    "physical_qubits_num": "20",
+    "stations": [
+     "carrier / transmon (primary)",
+     "encoding / enc_bare (primary)",
+     "gate / g_tc (primary)",
+     "connect / cx_nn (primary)",
+     "control / ct_rt (primary)",
+     "readout / ro_disp (primary)",
+     "code / none (primary)",
+     "decoder / none (primary)",
+     "interconnect / none (primary)",
+     "fab / fab_sc (primary)"
+    ]
+   },
+   "note": "Review R3, the editor's answers of 16 Dec 2026 to the report's numbered decisions (most left to the cloud thread). Decision 2: the editor agreed to add M2, M9, M17, M25 and M26 and left M4 and M28 to the cloud thread, which adds them too; the six historical rows the review proposed are not added. Review finding M2: Pathfinder, the on-site IQM Radiance of 20 qubits that Oak Ridge National Laboratory launched in its Quantum Computer Deployment Lab on 16 Jun 2026 (ORNL's release and IQM's). No figure is published for the unit; the product line's median CZ fidelity of 99.51% stays in the text, not the ranking. Cells per layer with their evidence rows and verified references; the organisation is in the snapshot of data/orgs.",
+   "sources": [
+    "https://www.ornl.gov/news/ornl-deploys-new-iqm-quantum-computer/",
+    "https://iqm.tech/press-releases/iqm-deploys-its-first-u-s-quantum-computer-at-oak-ridge-national-laboratory/",
+    "https://iqm.tech/products/iqm-radiance/"
+   ]
+  },
+  {
+   "kind": "add",
+   "subject": {
+    "type": "machine",
+    "id": "iqm-aaltoq20"
+   },
+   "fields": {
+    "status": "DEPLOYED (unveiled on 11 Mar 2026; a device of the Finnish quantum-computing infrastructure FiQCI by CSC's documentation of 5 Nov 2026)",
+    "status_date": "11 Mar 2026",
+    "physical_qubits_num": "20",
+    "stations": [
+     "carrier / transmon (primary)",
+     "encoding / enc_bare (primary)",
+     "gate / g_tc (primary)",
+     "connect / cx_nn (primary)",
+     "control / ct_rt (primary)",
+     "readout / ro_disp (primary)",
+     "code / none (primary)",
+     "decoder / none (primary)",
+     "interconnect / none (primary)",
+     "fab / fab_sc (primary)"
+    ]
+   },
+   "note": "Review R3, the editor's answers of 16 Dec 2026 to the report's numbered decisions (most left to the cloud thread). Decision 2: the editor agreed to add M2, M9, M17, M25 and M26 and left M4 and M28 to the cloud thread, which adds them too; the six historical rows the review proposed are not added. Review finding M9: AaltoQ20, the 20-qubit machine of Aalto University unveiled on 11 Mar 2026, open for research and teaching and listed by CSC as a device of the Finnish infrastructure FiQCI (documentation of 5 Nov 2026); no fidelity is published. Cells per layer with their evidence rows and verified references; the organisation is in the snapshot of data/orgs.",
+   "sources": [
+    "https://www.aalto.fi/en/news/aalto-university-unveils-aaltoq20-a-state-of-the-art-quantum-computer-for-educating-quantum-talent",
+    "https://docs.csc.fi/quantum-computing/devices/q20/"
+   ]
+  },
+  {
+   "kind": "add",
+   "subject": {
+    "type": "machine",
+    "id": "iqm-spark-cbnu"
+   },
+   "fields": {
+    "status": "DEPLOYED (online by 13 May 2025; the purchase was announced on 2 Dec 2024)",
+    "status_date": "13 May 2025",
+    "physical_qubits_num": "5",
+    "stations": [
+     "carrier / transmon (primary)",
+     "encoding / enc_bare (primary)",
+     "gate / g_tc (primary)",
+     "connect / cx_nn (primary)",
+     "control / ct_rt (primary)",
+     "readout / ro_disp (primary)",
+     "code / none (primary)",
+     "decoder / none (primary)",
+     "interconnect / none (primary)",
+     "fab / fab_sc (primary)"
+    ]
+   },
+   "note": "Review R3, the editor's answers of 16 Dec 2026 to the report's numbered decisions (most left to the cloud thread). Decision 2: the editor agreed to add M2, M9, M17, M25 and M26 and left M4 and M28 to the cloud thread, which adds them too; the six historical rows the review proposed are not added. Review finding M26: The five-qubit IQM Spark of Chungbuk National University, online by 13 May 2025 (IQM's release; the purchase was announced on 2 Dec 2024), distinct from the Spark announced for Brazil. Its 1e-2 is the product specification of IQM Spark, not a measurement of this unit: in the text, not ranked. Cells per layer with their evidence rows and verified references; the organisation is in the snapshot of data/orgs.",
+   "sources": [
+    "https://iqm.tech/press-releases/iqms-first-quantum-computer-in-asia-pacific-goes-online-set-to-open-office-in-seoul/",
+    "https://www.businesswire.com/news/home/20241202186804/en/South-Korean-Chungbuk-National-University-to-Install-First-Quantum-Computer-IQM-Spark",
+    "https://iqm.tech/products/iqm-spark/"
+   ]
+  },
+  {
+   "kind": "add",
+   "subject": {
+    "type": "machine",
+    "id": "aqt-otter"
+   },
+   "fields": {
+    "status": "DEPLOYED (put into operation at the University of Innsbruck on 30 Nov 2026)",
+    "status_date": "30 Nov 2026",
+    "physical_qubits_num": "20",
+    "stations": [
+     "carrier / ion (primary)",
+     "encoding / undisclosed (primary)",
+     "gate / g_ms (primary)",
+     "connect / cx_bus (primary)",
+     "control / ct_ionaod (primary)",
+     "readout / ro_fluor (primary)",
+     "code / none (primary)",
+     "decoder / none (primary)",
+     "interconnect / none (primary)",
+     "fab / fab_trap (primary)"
+    ]
+   },
+   "note": "Review R3, the editor's answers of 16 Dec 2026 to the report's numbered decisions (most left to the cloud thread). Decision 2: the editor agreed to add M2, M9, M17, M25 and M26 and left M4 and M28 to the cloud thread, which adds them too; the six historical rows the review proposed are not added. Review finding M17: OTTER, the 20-qubit trapped-ion machine that AQT put into operation at the University of Innsbruck on 30 Nov 2026 (AQT's release and the university's); no fidelity is published. Cells per layer with their evidence rows and verified references; the organisation is in the snapshot of data/orgs.",
+   "sources": [
+    "https://www.aqt.eu/austrias-universities-get-access-to-a-trapped-ion-quantum-computer/",
+    "https://idw-online.de/en/news881851"
+   ]
+  },
+  {
+   "kind": "add",
+   "subject": {
+    "type": "machine",
+    "id": "riken-144q"
+   },
+   "fields": {
+    "status": "DEPLOYED (cloud service from 26 Mar 2026, beside the 64-qubit 叡)",
+    "status_date": "26 Mar 2026",
+    "physical_qubits_num": "144",
+    "stations": [
+     "carrier / transmon (primary)",
+     "encoding / enc_bare (primary)",
+     "gate / undisclosed (primary)",
+     "connect / cx_nn (primary)",
+     "control / ct_rt (primary)",
+     "readout / ro_disp (primary)",
+     "code / none (primary)",
+     "decoder / none (primary)",
+     "interconnect / none (primary)",
+     "fab / fab_sc (primary)"
+    ]
+   },
+   "note": "Review R3, the editor's answers of 16 Dec 2026 to the report's numbered decisions (most left to the cloud thread). Decision 2: the editor agreed to add M2, M9, M17, M25 and M26 and left M4 and M28 to the cloud thread, which adds them too; the six historical rows the review proposed are not added. Review finding M25: 叡-Ⅱ, the 144-qubit superconducting machine of RIKEN and Osaka University, in cloud service for joint researchers since 26 Mar 2026 beside the 64-qubit 叡 (RIKEN's release); no error figure is published. Cells per layer with their evidence rows and verified references; the organisation is in the snapshot of data/orgs.",
+   "sources": [
+    "https://www.riken.jp/pr/news/2026/20260326_1/"
+   ]
+  },
+  {
+   "kind": "add",
+   "subject": {
+    "type": "machine",
+    "id": "zju-bb36"
+   },
+   "fields": {
+    "status": "DEMONSTRATED",
+    "status_date": "14 Dec 2026 (arXiv)",
+    "physical_qubits_num": "36",
+    "err_2q_median_num": "0.0105",
+    "stations": [
+     "carrier / transmon (primary)",
+     "encoding / enc_bare (primary)",
+     "gate / g_tc (primary)",
+     "connect / cx_lr (primary)",
+     "control / ct_rt (primary)",
+     "readout / ro_disp (primary)",
+     "code / code_qldpc (primary)",
+     "decoder / none (primary)",
+     "interconnect / none (primary)",
+     "fab / fab_sc (primary)"
+    ]
+   },
+   "note": "Review R3, the editor's answers of 16 Dec 2026 to the report's numbered decisions (most left to the cloud thread). Decision 2: the editor agreed to add M2, M9, M17, M25 and M26 and left M4 and M28 to the cloud thread, which adds them too; the six historical rows the review proposed are not added. Review finding M28: The 36-qubit processor of Zhejiang University and Tsinghua University with long-range couplers, on which logical Clifford gates ran inside a bivariate bicycle block (arXiv:2612.22522, 14 Dec 2026; source S49, work 1079): its mean CZ Pauli error with all gates in parallel, 1.05e-2 by simultaneous cross-entropy benchmarking over 102 couplers, is ranked. Cells per layer with their evidence rows and verified references; the organisation is in the snapshot of data/orgs.",
+   "sources": [
+    "https://arxiv.org/abs/2612.22522"
+   ]
+  },
+  {
+   "kind": "add",
+   "subject": {
+    "type": "machine",
+    "id": "quandela-ascella"
+   },
+   "fields": {
+    "status": "DEPLOYED (cloud-accessible by the paper of 2 Jun 2023; on the processor list of Quandela's cloud page, read 16 Dec 2026)",
+    "status_date": "2 Jun 2023 (arXiv)",
+    "physical_qubits_num": "6",
+    "stations": [
+     "carrier / photon (primary)",
+     "encoding / enc_timebin (primary)",
+     "gate / g_fusion (primary)",
+     "connect / cx_switch (primary)",
+     "control / ∅G-thermo (primary)",
+     "readout / ro_spd (primary)",
+     "code / none (primary)",
+     "decoder / none (primary)",
+     "interconnect / none (primary)",
+     "fab / ∅G-twofab (primary)",
+     "fab / fab_pic (alternate)",
+     "fab / fab_mbe (alternate)"
+    ]
+   },
+   "note": "Review R3, the editor's answers of 16 Dec 2026 to the report's numbered decisions (most left to the cloud thread). Decision 2: the editor agreed to add M2, M9, M17, M25 and M26 and left M4 and M28 to the cloud thread, which adds them too; the six historical rows the review proposed are not added. Review finding M4: Ascella, Quandela's six-photon, 12-mode processor of 2023 (arXiv:2306.00874), on the processor list of Quandela's cloud page (read 16 Dec 2026). The results that the register once gave to Belenos have their host: the post-selected CNOT of 93.8 ± 0.6% (6.2e-2, in the text, not ranked: post-selected) and the chip programmed by 126 thermo-optic phase shifters (control on the gap ∅G-thermo). Cells per layer with their evidence rows and verified references; the organisation is in the snapshot of data/orgs.",
+   "sources": [
+    "https://arxiv.org/abs/2306.00874",
+    "https://arxiv.org/abs/2510.07240",
+    "https://www.quandela.com/products-and-services/cloud/"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "register",
+    "id": "records-candidates"
+   },
+   "fields": {
+    "record keys": "rate is retired; exec_rate (circuits, shots or samples per second), clock_rate (a clock frequency) and link_rate (transfers or entanglements per second between modules) each hold one quantity, with their definitions in data/graph_data.py (RECKEYS, RECDEF) and their Hebrew labels in data/i18n/graph_he.json"
+   },
+   "old": {
+    "record keys": "rate: one key for a circuit rate, an ion-transfer rate, a shot rate, a clock rate, a sampling rate and a code rate"
+   },
+   "note": "Review R3, the editor's answers of 16 Dec 2026 to the report's numbered decisions (most left to the cloud thread). Decision 8 (the doubt items of the second pass): decided at the sources on 16 Dec 2026. Item records-candidates-rate above: five records are re-keyed (aqt-ibex-q1 and quera-gemini to exec_rate, ustc-jiuzhang4 to exec_rate, xanadu-aurora to clock_rate, universal-quantum-iqpu to link_rate) and the code rate of iqm-halocene-150 leaves with its paper.",
+   "sources": []
+  },
+  {
+   "kind": "add",
+   "subject": {
+    "type": "gap",
+    "id": "G-thermo"
+   },
+   "fields": {
+    "layer": "L5 control",
+    "kind": "technology",
+    "machines": "quandela-ascella; quandela-belenos",
+    "description": "thermo-optic phase-shifter control of a photonic mesh: the photonic architectures assign ct_eo (electro-optic drive and feed-forward electronics), while Ascella's chip is programmed through 126 thermo-optic phase shifters and Belenos's 24-mode glass circuit through 676",
+    "proposal": "a new station ct_thermo on the fusion and sampling photonic architectures, or ct_eo widened to mesh programming with the phase-shifter type as an attribute"
+   },
+   "note": "Review R3, the editor's answers of 16 Dec 2026 to the report's numbered decisions (most left to the cloud thread). Decision 8 (the doubt items of the second pass): decided at the sources on 16 Dec 2026. Items on quandela-belenos and quandela-ascella: a technology the map lacks is filed as a gap, not forced onto ct_eo; a new station is the editor's.",
+   "sources": [
+    "https://arxiv.org/abs/2306.00874",
+    "https://arxiv.org/abs/2510.07240"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "gap",
+    "id": "G-twofab"
+   },
+   "fields": {
+    "description": "one machine needs two L10 nodes — A quantum-dot single-photon source is an MBE III-V product and its interferometer mesh is a SiN PIC (Ascella) or a laser-written silica glass circuit (Belenos). The schema allows one primary per layer.",
+    "machines": "quandela-belenos;quandela-lucy;quandela-ascella;quandela-canopus-24"
+   },
+   "old": {
+    "description": "one machine needs two L10 nodes — A quantum-dot single-photon source is an MBE III-V product and its interferometer mesh is a SiN PIC. The schema allows one primary per layer.",
+    "machines": "quandela-belenos;quandela-lucy"
+   },
+   "note": "Review R3, the editor's answers of 16 Dec 2026 to the report's numbered decisions (most left to the cloud thread). Decision 8 (the doubt items of the second pass): decided at the sources on 16 Dec 2026. The gap now names the two mesh technologies of the two Quandela papers (Ascella's SiN chip, arXiv:2306.00874; Belenos's glass circuit, arXiv:2510.07240) and carries Ascella and Canopus, whose source and mesh are made by the same two processes.",
+   "sources": [
+    "https://arxiv.org/abs/2306.00874",
+    "https://arxiv.org/abs/2510.07240"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "register",
+    "id": "organisations"
+   },
+   "fields": {
+    "data/orgs/organisations.json": "no organisation is added: the seven new rows are filed under organisations the snapshot holds. IQM gains three machines with their hosts (Aalto University, Chungbuk National University, Oak Ridge National Laboratory) and three aliases of the form «IQM Quantum Computers with …»; Alpine Quantum Technologies gains OTTER, hosted by the University of Innsbruck; RIKEN Center for Quantum Computing gains 叡-Ⅱ and the alias «RIKEN with Osaka University»; Zhejiang University gains the 36-qubit processor and an alias naming its partners, and Tsinghua University holds it as a co-machine; Quandela gains Ascella. The station tallies of the cards follow the cells: IonQ, Duke University (no link technology), Qilimanjaro (fluxonium, where the flux qubit stood), IQM (no qLDPC code) and Quandela (no electro-optic control)"
+   },
+   "note": "Review R3, the editor's answers of 16 Dec 2026 to the report's numbered decisions (most left to the cloud thread). Decision 2: the editor agreed to add M2, M9, M17, M25 and M26 and left M4 and M28 to the cloud thread, which adds them too; the six historical rows the review proposed are not added. The snapshot is re-derived from the register by build/orgs.py; the organisation register on the laptop needs the same aliases at acceptance (doubt item below).",
+   "sources": []
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "generator",
+    "id": "cards"
+   },
+   "fields": {
+    "machine card and record page": "the foot names its set in words («verified cells: ✅ 14 of 17» in English, Russian and Hebrew) and every cell shows its own mark, gaps and the values none and undisclosed included; the page embed carries [id, verified] for gap cells and [value, verified] for none and undisclosed cells",
+    "checks": "machines_json_check compares the foot with the marks the card shows on every machine, in three languages and two renderings; c2_smoke checks the badge in the browser"
+   },
+   "note": "Review R3, the editor's answers of 16 Dec 2026 to the report's numbered decisions (most left to the cloud thread). Decision 4, finding Q11: the compact badge counted only concrete stations while the full table counted every assignment; the card now counts and marks the same set (build/map_js.py, build/build_html.py, build/cards.py, build/pages.py, build/machines_chapter.py).",
+   "sources": []
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "generator",
+    "id": "machines_chapter"
+   },
+   "fields": {
+    "§8, H2": "a generated paragraph «Sensitivity» beneath H2 says how the verdict moves when one device is left out (7 of 27 single omissions change it) and over what span of the spread, in English, Russian and Hebrew; the hypothesis's wording and rule are untouched"
+   },
+   "note": "Review R3, the editor's answers of 16 Dec 2026 to the report's numbered decisions (most left to the cloud thread). Decision 4, finding Q12: the editor left the call to the cloud thread; the ranking rule is applied (decision 7) and the dependence of the verdict on single devices is printed beside it. Finding Q13 (separate fields for the current fit, a conditional forecast and feasibility in the score tables) is deferred to the next edition.",
+   "sources": []
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "text",
+    "id": "report/report_{EN,RU,HE}.md §3, Axis A"
+   },
+   "fields": {
+    "rationale, neutral atoms and photonics": "the cells say what the evidence now is: the 448-atom processor and Gemini's 99.42% by randomized benchmarking for neutral atoms; for photonics, Lucy's vendor figure with no gate or protocol named and Ascella's post-selected CNOT"
+   },
+   "note": "Review R3, the editor's answers of 16 Dec 2026 to the report's numbered decisions (most left to the cloud thread). Decision 8 (the doubt items of the second pass): decided at the sources on 16 Dec 2026. Item report §3, Axis A above: the scores of neutral atoms (4) and of photonics (2) stand; the rationale beside them is extended in three languages.",
+   "sources": []
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "text",
+    "id": "briefs/{en,ru,he}/code_color.md"
+   },
+   "fields": {
+    "verdict line": "the position names the trapped-ion working memory and the distance series to d = 7 on Helios; the testable condition is kept as it was"
+   },
+   "note": "Review R3, the editor's answers of 16 Dec 2026 to the report's numbered decisions (most left to the cloud thread). Decision 3: the editor leaned to a rewrite and left the call to the cloud thread; the verdict line is rewritten in three languages, since Helios's distance series bears on it.",
+   "sources": []
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "map",
+    "id": "bibliography"
+   },
+   "fields": {
+    "works": "nine works: the published versions of 1031 (PRX Quantum 7, 043038, 24 Nov 2026), 1032 (Phys. Rev. Research 8, 043063, 16 Oct 2026), 1052 (Phys. Rev. Applied 26, 044084, 28 Oct 2026) and 1056 (Phys. Rev. A 114, L040401, 9 Oct 2026); the full author lists of 304 (19 authors, in the report's source S20 too), 396 (9), 639 (4) and 757 (12), where the first author stood alone; and for 378 the published version's DOI 10.1126/science.aay0644 (also an alias of the work in data/work-numbers.json), issue 6461, pages 93–97 and date (4 Oct 2019); the preprint aliases of 304 and 396 are kept. Two new numbers, 1080 and 1081, for the report's sources P48 and P49; the reference lists of seven briefs rebuilt in three languages"
+   },
+   "note": "Review R3, the editor's answers of 16 Dec 2026 to the report's numbered decisions (most left to the cloud thread). Decision 5 («проверяй»): the doubt item on the bibliography above is applied where a record confirmed the value, checked on 16 Dec 2026 at Crossref (OpenAlex for 1052, the arXiv listing for 757); the author list of 396 is its arXiv version's. The review's own count found 389 and 1060 complete (5 of 5 and 15 of 15 names) and 712's single author right: nothing to change there. Not written in this pass: the issue and page fields it gives for 304 (9, 287–294), 396 (22, 1446–1452) and 712 (18(11–12), 949–964).",
+   "sources": []
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "text",
+    "id": "report/paths/{sc,ion_elec,ion_chain,atom_ae,atom_rb,ph_fusion}.{en,ru,he}.md; report §2 and §9"
+   },
+   "fields": {
+    "superconducting": "the best two-qubit error is Willow's 1.5×10⁻³ by cross-entropy benchmarking [D][X7], where Origin Wukong-180's 1.0×10⁻³ [C] stood",
+    "trapped ions, electronic control": "QUARTET has no published qubit count, JION is the largest at 30 ions; Superion 256 leaves four layers undisclosed, NFQC-1k four, Superion 10K three",
+    "trapped ions, linear chain": "the table's best error is LYNX's 2.7×10⁻³ [P][I59], ahead of Forte's vendor 4.0×10⁻³; Maryland/Duke carries two exceptions and holds no link; the motional bus is borrowed by JION, QSea I and QUARTET",
+    "alkaline-earth atoms": "Superion 256 is no longer listed as borrowing an encoding",
+    "alkali atoms and §2": "Gemini: 99.5% for the global CZ on the vendor's page [C][N4]; 99.42(1)% per CZ gate by randomized benchmarking in the distillation paper [D][N12]",
+    "photonic fusion": "neither Belenos nor Lucy has a ranked two-qubit error; Lucy's (99.0 ± 0.8)% [C][P48], Belenos's hardware paper [D][P47], Ascella's post-selected CNOT [D][P24]; Canopus listed for early 2027 [C][P49]; every Quandela machine carries ∅G-twofab, Ascella and Belenos ∅G-thermo",
+    "§9": "three new sources: [P47] the Belenos paper (work 1031), [P48] Quandela's page for Lucy, [P49] Quandela's cloud page"
+   },
+   "old": {
+    "superconducting": "«The best 2Q error, 1.0×10⁻³ on Origin Wukong-180 (4th gen), is a company figure [C]»",
+    "trapped ions, electronic control": "«QUARTET … is the largest at 32 qubits»; «Superion 256 alone fills all ten layers, from plans»",
+    "trapped ions, linear chain": "«Table 8-3's best error is therefore the vendor's 4.0×10⁻³ on Aria and Forte»; «Maryland/Duke carries three … a link cell merging a separate experiment»",
+    "alkali atoms and §2": "«99.2% global CZ»"
+   },
+   "note": "Review R3, third pass: every hand-written sentence that names a machine this pass changed was listed (propagate --all over a scratch subject ledger of the 35 rows: 585 mentions) and the stale ones rewritten in English, Russian and Hebrew with the same citation marks; propagate's flags on the largest device and the best error are cleared at the text, not silenced.",
+   "sources": [
+    "https://arxiv.org/abs/2506.10191",
+    "https://arxiv.org/abs/2610.32518",
+    "https://www.quera.com/gemini",
+    "https://arxiv.org/abs/2412.15165",
+    "https://www.quandela.com/qpus/lucy/",
+    "https://www.quandela.com/products-and-services/cloud/",
+    "https://doi.org/10.1103/d6k4-4xrz"
+   ]
+  },
+  {
+   "kind": "doubt",
+   "subject": {
+    "type": "machine",
+    "id": "aliceandbob-graphene"
+   },
+   "fields": {
+    "field": "the 2,000 cat qubits of the brief enc_cat and of §2 [B14]"
+   },
+   "note": "Not changed: the two releases read (4 Dec 2024, 18 Nov 2026) give no count for Graphene; the brief enc_cat and §2 cite the roadmap page of 2024 for 2,000 cat qubits, and that page was not re-read in this pass. Re-read it, or reword the brief and §2.",
+   "sources": []
+  },
+  {
+   "kind": "doubt",
+   "subject": {
+    "type": "machine",
+    "id": "lbnl-aqt"
+   },
+   "fields": {
+    "field": "gate_evidence, stated by hand, and the cohort date of the row"
+   },
+   "note": "Not changed in this pass: like the Rigetti and IQM rows above, the testbed keeps a figure in its text and none in the ranking; its class waits for the row's status date, which the second thread is re-reading with the second-order rows. Stating a class by hand can add a frontier point or a benchmarked device: run the conclusions guard after it.",
+   "sources": []
+  },
+  {
+   "kind": "doubt",
+   "subject": {
+    "type": "map",
+    "id": "G-thermo"
+   },
+   "fields": {
+    "field": "a new station for thermo-optic mesh control (L5), now carried by two machines"
+   },
+   "note": "Filed as a gap: Ascella and Belenos program their meshes with thermo-optic phase shifters, which ct_eo does not describe. A new station ct_thermo, or ct_eo widened to mesh programming, is the editor's.",
+   "sources": []
+  },
+  {
+   "kind": "doubt",
+   "subject": {
+    "type": "register",
+    "id": "organisations (laptop)"
+   },
+   "fields": {
+    "field": "the relations of the seven new rows in the organisation register on the laptop"
+   },
+   "note": "The repository's snapshot was re-derived from the register here; the laptop's organisation register must receive the same relations at acceptance, or the next import will drop them.",
+   "sources": []
+  },
+  {
+   "kind": "doubt",
+   "subject": {
+    "type": "text",
+    "id": "report §2 and briefs"
+   },
+   "fields": {
+    "field": "«12-qubit Belenos/Lucy delivered to CEA»"
+   },
+   "note": "Not changed: §2 and some briefs tell Lucy's delivery to CEA as if it were Belenos's too. Lucy was delivered to CEA (Oct 2025); Belenos is on Quandela's cloud. Out of this pass's scope; reword in three languages.",
    "sources": []
   }
  ]

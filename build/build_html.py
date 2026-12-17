@@ -62,8 +62,9 @@ def _oslug(m):
 def mach_slim():
     """Per machine: id, name, org, family, path, status, status_date, q, u [units built, units in service] (the register's count of the
     type's physical instances, data/register/units.md; empty strings for a type without a count), layers {L:[[node,role,summary,ev_type,ev_url,ev_locator,verified],…]}
-    (gap cells — node ids starting with ∅, not graph nodes — are left out of `layers`, listed by id in `gaps` {L:[id,…]}; the register's
-    cell values `none` / `undisclosed` (schema of 26 Sep 2026) likewise in `na` {L:[value,…]}; both counted in `ev`),
+    (gap cells — node ids starting with ∅, not graph nodes — are left out of `layers`, listed in `gaps` {L:[[id,verified],…]}; the register's
+    cell values `none` / `undisclosed` (schema of 26 Sep 2026) likewise in `na` {L:[[value,verified],…]}; both are counted in `ev`, so each
+    carries its check and the card shows every mark its count counts — review R3, finding Q11, 16 Dec 2026),
     ev [verified,total], prof (the register's variant attributes: qubit type, gate mechanism, connectivity, control, control placement,
     readout); plus by_node restricted to graph nodes. Field order fixed, so the same input gives identical bytes."""
     if not os.path.exists(MACH_PATH): return {'machines':[],'by_node':{},'families':MACH_FAMILIES,'urls':MACH_URLS}
@@ -74,9 +75,9 @@ def mach_slim():
         for L in [str(i) for i in range(1,11)]:
             cells=[]
             for c in m.get('layers',{}).get(L,[]):
-                if str(c['node']).startswith('∅'): gaps.setdefault(L,[]).append(c['node']); continue
-                if c.get('state') in ('none','undisclosed') or str(c['node']) in ('none','undisclosed'): na.setdefault(L,[]).append(str(c['node'])); continue
                 e=c.get('evidence') or {}
+                if str(c['node']).startswith('∅'): gaps.setdefault(L,[]).append([c['node'],bool(e.get('verified'))]); continue
+                if c.get('state') in ('none','undisclosed') or str(c['node']) in ('none','undisclosed'): na.setdefault(L,[]).append([str(c['node']),bool(e.get('verified'))]); continue
                 cells.append([c['node'],c.get('role',''),c.get('summary',''),e.get('type',''),e.get('url',''),e.get('locator',''),bool(e.get('verified'))])
             if cells: layers[L]=cells
         ec=m.get('evidence_counts') or {}

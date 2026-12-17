@@ -484,9 +484,9 @@
    "country": "France",
    "family": "SC",
    "map_path": "cat",
-   "status": "PLANNED",
+   "status": "PLANNED (the 2030 step of the roadmap of 4 Dec 2024; the roadmap of 18 Nov 2026 no longer names Graphene - its 2030 step is Carbon, 200 logical qubits from 3,600 physical cat qubits - and does not say that Carbon replaces or renames it)",
    "status_date": "2030",
-   "physical_qubits_num": 2000,
+   "physical_qubits_num": null,
    "access": "n/a",
    "units": {
     "built": "",
@@ -2188,7 +2188,7 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "tunable coupler (register); no 1Q/2Q fidelity data published",
+      "summary": "tunable couplers; median CZ error 9.8×10⁻³ by interleaved randomized benchmarking over 130 calibrated CZ gates (median fidelity 99.02%, average 98.65%, best pair 99.82%)",
       "evidence": {
        "type": "architecture-paper-figure",
        "url": "https://www.sciencedirect.com/science/article/pii/S2772830725000572",
@@ -2325,7 +2325,7 @@
     "control": "room-temperature RF",
     "control_placement": "room-temp",
     "readout": "dispersive",
-    "err_2q_median": "9.8e-3 median CZ (99.02%) over 111 available qubits of the 156-qubit chip; average 1.35e-2 (98.65%); best pair 99.82% (Dec 2025)",
+    "err_2q_median": "9.8e-3 median CZ error by interleaved randomized benchmarking over the 130 calibrated CZ gates of the Baihua platform (111 qubits in service on the 156-qubit chip): «Among the 130 fully calibrated CZ gates, the median (average) gate error rate is 9.8×10⁻³», median (average) fidelity 99.02% (98.65%); best pair 99.82% (the Baihua paper, Superconductivity 16, Dec 2025); the paper does not say whether the gates were benchmarked one at a time or together",
     "err_2q_best": "",
     "readout_error": "",
     "t1": "",
@@ -2337,15 +2337,14 @@
     "realtime": "none",
     "roadmap": "not published",
     "role": "",
-    "gate_evidence": "figure",
+    "gate_evidence": "device-benchmark",
     "decoder_mode": "none",
     "err_2q_median_num": 0.0098,
     "flags": [
-     "no-published-error-rates",
      "source-not-confirmed"
     ],
     "qubits_accessible": null,
-    "gate_evidence_derived": true,
+    "gate_evidence_derived": false,
     "decoder_mode_derived": true,
     "benchmarked": true
    }
@@ -2360,7 +2359,7 @@
    "map_path": "sc",
    "status": "DEPLOYED",
    "status_date": "2024-",
-   "physical_qubits_num": 130,
+   "physical_qubits_num": 105,
    "access": "free open-access cloud",
    "units": {
     "built": "1",
@@ -2374,7 +2373,7 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "130 transmons by the register (105 usable, 2026 inventory) on BAQIS Quafu free cloud, deployed since 2023; the cited paper (Jan 2025) names Dongling as a 105-qubit superconducting chip and gives its anharmonicity, without the word transmon",
+      "summary": "a 105-qubit superconducting chip on BAQIS's Quafu cloud: the cited paper (Jan 2025) names Dongling as «a 105-qubit superconducting quantum chip» and gives its anharmonicity, without the word transmon; the 130 this register carried has no source",
       "evidence": {
        "type": "architecture-paper-figure",
        "url": "https://arxiv.org/abs/2501.07085",
@@ -11854,6 +11853,226 @@
    }
   },
   {
+   "id": "iqm-aaltoq20",
+   "name": "AaltoQ20",
+   "org": "IQM Quantum Computers with Aalto University",
+   "org_id": "unmatched",
+   "country": "Finland",
+   "family": "SC",
+   "map_path": "sc",
+   "status": "DEPLOYED (unveiled on 11 Mar 2026; a device of the Finnish quantum-computing infrastructure FiQCI by CSC's documentation of 5 Nov 2026)",
+   "status_date": "11 Mar 2026",
+   "physical_qubits_num": 20,
+   "access": "researchers through FiQCI and the LUMI supercomputer; students of Aalto's Quantum Technology major",
+   "units": {
+    "built": "1",
+    "in_service": "1",
+    "evidence": "the register's row: one machine — Aalto University"
+   },
+   "layers": {
+    "1": [
+     {
+      "node": "transmon",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "superconducting qubits: «Aalto Q20 is a superconducting IQM quantum computer operated by Aalto University.» (CSC's device page); a transmon by IQM's product line, not named for the machine",
+      "evidence": {
+       "type": "owner page",
+       "url": "https://docs.csc.fi/quantum-computing/devices/q20/",
+       "locator": "introduction",
+       "verified": false
+      }
+     }
+    ],
+    "2": [
+     {
+      "node": "enc_bare",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "bare two-level subspace (family-determined)",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://docs.csc.fi/quantum-computing/devices/q20/",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "3": [
+     {
+      "node": "g_tc",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "native CZ («Two-qubit Controlled-Z (CZ) and one-qubit Phased RX (PRX)») through couplers between neighbours («Two broken coupler between qubits 16 and 17, and between qubits 9 and 14.»); that the couplers are tunable is inferred from IQM's product line",
+      "evidence": {
+       "type": "owner page",
+       "url": "https://docs.csc.fi/quantum-computing/devices/q20/",
+       "locator": "specification table (native gates; known hardware issues)",
+       "verified": false
+      }
+     }
+    ],
+    "4": [
+     {
+      "node": "cx_nn",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "square lattice of nearest neighbours: «Q20's qubits are connected to their nearest neighbours in a square lattice.»; two of the couplers are broken",
+      "evidence": {
+       "type": "owner page",
+       "url": "https://docs.csc.fi/quantum-computing/devices/q20/",
+       "locator": "topology section",
+       "verified": true
+      }
+     }
+    ],
+    "5": [
+     {
+      "node": "ct_rt",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "room-temperature control electronics assumed (family-determined; not stated)",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://docs.csc.fi/quantum-computing/devices/q20/",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "6": [
+     {
+      "node": "ro_disp",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "dispersive readout assumed (family-determined; not stated)",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://docs.csc.fi/quantum-computing/devices/q20/",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "7": [
+     {
+      "node": "none",
+      "role": "primary",
+      "gap": false,
+      "state": "none",
+      "summary": "no QEC code; a machine for education and research",
+      "evidence": {
+       "type": "owner page",
+       "url": "https://www.aalto.fi/en/news/aalto-university-unveils-aaltoq20-a-state-of-the-art-quantum-computer-for-educating-quantum-talent",
+       "locator": "«The purpose of Q20 is to educate future talent in the field, carry out pioneering research»",
+       "verified": false
+      }
+     }
+    ],
+    "8": [
+     {
+      "node": "none",
+      "role": "primary",
+      "gap": false,
+      "state": "none",
+      "summary": "no decoder; no QEC",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://www.aalto.fi/en/news/aalto-university-unveils-aaltoq20-a-state-of-the-art-quantum-computer-for-educating-quantum-talent",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "9": [
+     {
+      "node": "none",
+      "role": "primary",
+      "gap": false,
+      "state": "none",
+      "summary": "one 20-qubit processor; no inter-module link",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://docs.csc.fi/quantum-computing/devices/q20/",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "10": [
+     {
+      "node": "fab_sc",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "superconducting-qubit fabrication; who made the processor is not stated in the pages read",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://docs.csc.fi/quantum-computing/devices/q20/",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ]
+   },
+   "records": [],
+   "codes": [],
+   "codes_run": [],
+   "evidence_counts": {
+    "verified": 1,
+    "total": 10
+   },
+   "refs": [
+    {
+     "url": "https://docs.csc.fi/quantum-computing/devices/q20/",
+     "title": "Aalto Q20",
+     "kind": "docs"
+    },
+    {
+     "url": "https://www.aalto.fi/en/news/aalto-university-unveils-aaltoq20-a-state-of-the-art-quantum-computer-for-educating-quantum-talent",
+     "title": "Aalto University unveils AaltoQ20, a state-of-the-art quantum computer for educating quantum talent",
+     "kind": "press"
+    }
+   ],
+   "profile": {
+    "qubit_type": "superconducting, built by IQM and operated by Aalto University (CSC); the qubit type is not named",
+    "gate_mechanism": "native CZ and PRX (CSC's device page)",
+    "connectivity": "square lattice of nearest neighbours; two couplers are broken (16-17 and 9-14)",
+    "degree": "4",
+    "control": "",
+    "control_placement": "",
+    "readout": "",
+    "err_2q_median": "not published (CSC's device page gives no fidelity figure)",
+    "err_2q_best": "",
+    "readout_error": "",
+    "t1": "",
+    "t2": "",
+    "t_2q": "",
+    "t_meas": "",
+    "best_logical": "none",
+    "decoder": "none",
+    "realtime": "none",
+    "roadmap": "education of quantum engineers and research; part of FiQCI",
+    "role": "",
+    "gate_evidence": "none",
+    "decoder_mode": "none",
+    "err_2q_median_num": null,
+    "flags": [
+     "no-published-error-rates"
+    ],
+    "qubits_accessible": null,
+    "gate_evidence_derived": true,
+    "decoder_mode_derived": true,
+    "benchmarked": false
+   }
+  },
+  {
    "id": "iqm-emerald-54",
    "name": "IQM Emerald (IQM Crystal 54)",
    "org": "IQM Quantum Computers",
@@ -11974,19 +12193,6 @@
        "locator": "tutorial output",
        "verified": true
       }
-     },
-     {
-      "node": "code_qldpc",
-      "role": "alternate",
-      "gap": false,
-      "state": "station",
-      "summary": "not run: directional tile qLDPC codes with NN iSWAP gates on a planar grid, ≈40 circuit qubits per logical qubit in the best layouts (v2, Oct 2026; v1: ≈30), exemplar [[323,14,15]] (theory); the cited paper does not name Emerald",
-      "evidence": {
-       "type": "architecture-paper",
-       "url": "https://arxiv.org/abs/2606.19482",
-       "locator": "",
-       "verified": false
-      }
      }
     ],
     "8": [
@@ -12059,7 +12265,7 @@
    ],
    "evidence_counts": {
     "verified": 4,
-    "total": 12
+    "total": 11
    },
    "refs": [
     {
@@ -12088,16 +12294,16 @@
     "realtime": "none on this machine; a separate 20-qubit demonstrator is being built",
     "roadmap": "fault tolerance by 2030, scaling to 1 M physical qubits",
     "role": "",
-    "gate_evidence": "none",
+    "gate_evidence": "vendor-figure",
     "decoder_mode": "none",
     "err_2q_median_num": null,
     "flags": [
      "test-chip-vs-system"
     ],
     "qubits_accessible": null,
-    "gate_evidence_derived": true,
+    "gate_evidence_derived": false,
     "decoder_mode_derived": true,
-    "benchmarked": false
+    "benchmarked": true
    }
   },
   {
@@ -12464,19 +12670,6 @@
        "locator": "article text",
        "verified": false
       }
-     },
-     {
-      "node": "code_qldpc",
-      "role": "alternate",
-      "gap": false,
-      "state": "station",
-      "summary": "directional tile qLDPC codes with only NN iSWAP gates on a planar grid; ≈40 circuit qubits per logical qubit in the best layouts (v2, Oct 2026; v1: ≈30), e.g. [[323,14,15]]; numerics only; the cited paper does not name Halocene",
-      "evidence": {
-       "type": "architecture-paper-figure",
-       "url": "https://arxiv.org/abs/2606.19482",
-       "locator": "Fig. 1 (planar directional tile codes); Fig. 2 (vs surface); §II, §IV",
-       "verified": false
-      }
      }
     ],
     "8": [
@@ -12538,17 +12731,7 @@
      }
     ]
    },
-   "records": [
-    {
-     "key": "rate",
-     "num": 40.0,
-     "unit": "circuit qubits per logical qubit",
-     "text": "v2 of the paper (2 Oct 2026): about 100-fold lower logical error per logical qubit and round than rotated surface-code memories at about 40 circuit qubits per logical qubit; v1 (Jun 2026) gave about 30 and up to 1000-fold",
-     "scope": "best layouts (directional tile codes; circuit-level simulation at p = 1e-3 - theory, not a Halocene figure)",
-     "date": "Oct 2026",
-     "url": "https://arxiv.org/abs/2606.19482"
-    }
-   ],
+   "records": [],
    "codes": [
     "rotated_surface",
     "triangular_color"
@@ -12556,7 +12739,7 @@
    "codes_run": [],
    "evidence_counts": {
     "verified": 3,
-    "total": 14
+    "total": 13
    },
    "refs": [
     {
@@ -12590,7 +12773,7 @@
     "t2": "",
     "t_2q": "",
     "t_meas": "",
-    "best_logical": "target: up to 9 logical qubits at distance 3 (2029), with headroom for d=11 surface or d=9 colour on one logical qubit; directional tile codes (theory with an IQM co-author, arXiv:2606.19482v2, Oct 2026; circuit-level simulation at p = 1e-3, not a Halocene measurement) need only nearest-neighbour iSWAP gates: at about 40 circuit qubits per logical qubit the best layouts lower the logical error per logical qubit and round about 100-fold against rotated surface-code memories (the first version, Jun 2026: about 30 and up to 1000-fold)",
+    "best_logical": "target: up to 9 logical qubits at distance 3 (2029), with headroom for d=11 surface or d=9 colour on one logical qubit",
     "decoder": "GPU decoding over NVQLink (planned)",
     "realtime": "planned real-time from 2028",
     "roadmap": "150-qubit system commercially available by end of 2026 (launch release, 13 Nov 2025); LUMI-IQ: 2027 H4 150 q; 2028 real-time correction; 2029 H5 lattice surgery and T-gate teleportation, up to 9 logical qubits (restated 10 Sep 2026); Halocene upgrade programme (SC26, IQM release 17 Nov 2026): an in-place path «from the 150-qubit system of today to the over 1,000-qubit system of the future», the new system installed while the current one runs — no dates given",
@@ -12603,6 +12786,456 @@
     ],
     "qubits_accessible": null,
     "gate_evidence_derived": true,
+    "decoder_mode_derived": true,
+    "benchmarked": false
+   }
+  },
+  {
+   "id": "iqm-pathfinder-ornl",
+   "name": "Pathfinder (IQM Radiance at ORNL)",
+   "org": "IQM Quantum Computers with Oak Ridge National Laboratory",
+   "org_id": "unmatched",
+   "country": "USA",
+   "family": "SC",
+   "map_path": "sc",
+   "status": "DEPLOYED (launched on 16 Jun 2026 in ORNL's Quantum Computer Deployment Lab)",
+   "status_date": "16 Jun 2026",
+   "physical_qubits_num": 20,
+   "access": "on-prem: ORNL owns and operates it; researchers of ORNL's Quantum Science Center with the Oak Ridge Leadership Computing Facility",
+   "units": {
+    "built": "1",
+    "in_service": "1",
+    "evidence": "the register's row: one machine — ORNL, Oak Ridge (a Bluefors cryosystem)"
+   },
+   "layers": {
+    "1": [
+     {
+      "node": "transmon",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "superconducting qubits: «IQM's Radiance system is based on superconducting technology» (ORNL, 8 Jul 2026); a transmon by IQM's product line, not named for Pathfinder",
+      "evidence": {
+       "type": "owner page",
+       "url": "https://www.ornl.gov/news/ornl-deploys-new-iqm-quantum-computer/",
+       "locator": "body",
+       "verified": false
+      }
+     }
+    ],
+    "2": [
+     {
+      "node": "enc_bare",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "bare two-level subspace (family-determined)",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://www.ornl.gov/news/ornl-deploys-new-iqm-quantum-computer/",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "3": [
+     {
+      "node": "g_tc",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "CZ is the native two-qubit gate of the Radiance line («Calibrated to support arbitrary X and Y rotations as the native single-qubit gate and CZ as the native two-qubit gate»); tunable couplers are stated only for the 150-qubit version, so the coupler of this 20-qubit unit is inferred",
+      "evidence": {
+       "type": "vendor-architecture-page",
+       "url": "https://iqm.tech/products/iqm-radiance/",
+       "locator": "product description (native gates)",
+       "verified": false
+      }
+     }
+    ],
+    "4": [
+     {
+      "node": "cx_nn",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "square lattice: «Square lattice with the highest connectivity available at this scale» (IQM's page of the Radiance line; IQM's release calls Pathfinder «a 20-qubit IQM Radiance system»)",
+      "evidence": {
+       "type": "vendor-architecture-page",
+       "url": "https://iqm.tech/products/iqm-radiance/",
+       "locator": "product description (topology)",
+       "verified": true
+      }
+     }
+    ],
+    "5": [
+     {
+      "node": "ct_rt",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "room-temperature control electronics assumed (family-determined; not stated)",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://iqm.tech/products/iqm-radiance/",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "6": [
+     {
+      "node": "ro_disp",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "dispersive readout assumed (family-determined; not stated)",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://iqm.tech/products/iqm-radiance/",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "7": [
+     {
+      "node": "none",
+      "role": "primary",
+      "gap": false,
+      "state": "none",
+      "summary": "no QEC code; the laboratory names quantum-HPC integration as the use",
+      "evidence": {
+       "type": "owner page",
+       "url": "https://www.ornl.gov/news/ornl-deploys-new-iqm-quantum-computer/",
+       "locator": "«Researchers will use the system to advance quantum-HPC integration.»",
+       "verified": false
+      }
+     }
+    ],
+    "8": [
+     {
+      "node": "none",
+      "role": "primary",
+      "gap": false,
+      "state": "none",
+      "summary": "no decoder; no QEC",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://www.ornl.gov/news/ornl-deploys-new-iqm-quantum-computer/",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "9": [
+     {
+      "node": "none",
+      "role": "primary",
+      "gap": false,
+      "state": "none",
+      "summary": "one 20-qubit system on the premises; no inter-module link",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://www.ornl.gov/news/ornl-deploys-new-iqm-quantum-computer/",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "10": [
+     {
+      "node": "fab_sc",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "processor made by IQM: «processors made in its own fabrication facility» (IQM's release of 16 Jun 2026, said of the company, not of this unit)",
+      "evidence": {
+       "type": "press-technical",
+       "url": "https://iqm.tech/press-releases/iqm-deploys-its-first-u-s-quantum-computer-at-oak-ridge-national-laboratory/",
+       "locator": "About IQM",
+       "verified": false
+      }
+     }
+    ]
+   },
+   "records": [],
+   "codes": [],
+   "codes_run": [],
+   "evidence_counts": {
+    "verified": 1,
+    "total": 10
+   },
+   "refs": [
+    {
+     "url": "https://iqm.tech/products/iqm-radiance/",
+     "title": "IQM Radiance",
+     "kind": "product"
+    },
+    {
+     "url": "https://iqm.tech/press-releases/iqm-deploys-its-first-u-s-quantum-computer-at-oak-ridge-national-laboratory/",
+     "title": "IQM deploys its first U.S. quantum computer at Oak Ridge National Laboratory",
+     "kind": "press"
+    },
+    {
+     "url": "https://www.ornl.gov/news/ornl-deploys-new-iqm-quantum-computer/",
+     "title": "ORNL deploys new IQM quantum computer",
+     "kind": "press"
+    }
+   ],
+   "profile": {
+    "qubit_type": "superconducting («IQM's Radiance system is based on superconducting technology», ORNL); the qubit type is not named for Pathfinder",
+    "gate_mechanism": "CZ, the native two-qubit gate of the Radiance line (IQM's product page); the coupler is not described for the 20-qubit system",
+    "connectivity": "square lattice (IQM's page of the Radiance line); not described for Pathfinder itself",
+    "degree": "4",
+    "control": "",
+    "control_placement": "",
+    "readout": "",
+    "err_2q_median": "not published for Pathfinder; IQM's product page gives a median CZ fidelity of 99.51% across 30 qubit pairs for the 20-qubit systems of the line, undated and with no protocol named - not a measurement of this unit",
+    "err_2q_best": "",
+    "readout_error": "",
+    "t1": "",
+    "t2": "",
+    "t_2q": "",
+    "t_meas": "",
+    "best_logical": "none",
+    "decoder": "none",
+    "realtime": "none",
+    "roadmap": "quantum-HPC integration beside the Frontier supercomputer; used together with the diamond machine Quoll",
+    "role": "",
+    "gate_evidence": "none",
+    "decoder_mode": "none",
+    "err_2q_median_num": null,
+    "flags": [
+     "no-published-error-rates"
+    ],
+    "qubits_accessible": null,
+    "gate_evidence_derived": true,
+    "decoder_mode_derived": true,
+    "benchmarked": false
+   }
+  },
+  {
+   "id": "iqm-spark-cbnu",
+   "name": "IQM Spark at Chungbuk National University",
+   "org": "IQM Quantum Computers with Chungbuk National University",
+   "org_id": "unmatched",
+   "country": "South Korea",
+   "family": "SC",
+   "map_path": "sc",
+   "status": "DEPLOYED (online by 13 May 2025; the purchase was announced on 2 Dec 2024)",
+   "status_date": "13 May 2025",
+   "physical_qubits_num": 5,
+   "access": "on-prem (Chungbuk National University, Cheongju); research and education",
+   "units": {
+    "built": "1",
+    "in_service": "1",
+    "evidence": "the register's row: one machine — Chungbuk National University, Cheongju"
+   },
+   "layers": {
+    "1": [
+     {
+      "node": "transmon",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "IQM Spark: 5 transmon qubits - the product page offers students «the physical behavior of the transmon qubit» and «its multi-level nature»; IQM's release calls the unit «IQM Spark, a 5-qubit superconducting on-premises quantum computer»",
+      "evidence": {
+       "type": "vendor-architecture-page",
+       "url": "https://iqm.tech/products/iqm-spark/",
+       "locator": "education section (transmon qubit, multi-level nature)",
+       "verified": true
+      }
+     }
+    ],
+    "2": [
+     {
+      "node": "enc_bare",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "bare transmon two-level subspace (family-determined)",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://iqm.tech/products/iqm-spark/",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "3": [
+     {
+      "node": "g_tc",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "CZ two-qubit gate with tunable couplers; product specification: median CZ fidelity ≥ 99.0% typical, ≥ 98.0% minimum (not a measurement of this unit)",
+      "evidence": {
+       "type": "vendor-architecture-page",
+       "url": "https://iqm.tech/products/iqm-spark/",
+       "locator": "specifications (CZ fidelity); features (tunable couplers)",
+       "verified": true
+      }
+     }
+    ],
+    "4": [
+     {
+      "node": "cx_nn",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "static on-chip coupling: «5 qubits, 4 couplers»",
+      "evidence": {
+       "type": "vendor-architecture-page",
+       "url": "https://iqm.tech/products/iqm-spark/",
+       "locator": "specifications (5 qubits, 4 couplers)",
+       "verified": true
+      }
+     }
+    ],
+    "5": [
+     {
+      "node": "ct_rt",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "room-temperature control electronics assumed (family-determined; not stated)",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://iqm.tech/products/iqm-spark/",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "6": [
+     {
+      "node": "ro_disp",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "dispersive readout assumed (family-determined); product specification: median readout fidelity ≥ 97% typical, ≥ 95% minimum",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://iqm.tech/products/iqm-spark/",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "7": [
+     {
+      "node": "none",
+      "role": "primary",
+      "gap": false,
+      "state": "none",
+      "summary": "no QEC code; a system for research and education",
+      "evidence": {
+       "type": "press-technical",
+       "url": "https://www.businesswire.com/news/home/20241202186804/en/South-Korean-Chungbuk-National-University-to-Install-First-Quantum-Computer-IQM-Spark",
+       "locator": "«The university will use the system to drive quantum research and education programming.»",
+       "verified": false
+      }
+     }
+    ],
+    "8": [
+     {
+      "node": "none",
+      "role": "primary",
+      "gap": false,
+      "state": "none",
+      "summary": "no decoder; no QEC",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://www.businesswire.com/news/home/20241202186804/en/South-Korean-Chungbuk-National-University-to-Install-First-Quantum-Computer-IQM-Spark",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "9": [
+     {
+      "node": "none",
+      "role": "primary",
+      "gap": false,
+      "state": "none",
+      "summary": "one 5-qubit processor on the premises; no inter-module link",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://iqm.tech/press-releases/iqms-first-quantum-computer-in-asia-pacific-goes-online-set-to-open-office-in-seoul/",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "10": [
+     {
+      "node": "fab_sc",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "processor made in IQM-owned production facilities and clean room",
+      "evidence": {
+       "type": "vendor-architecture-page",
+       "url": "https://iqm.tech/products/iqm-spark/",
+       "locator": "features («Efficient IQM-owned production facilities and clean room»)",
+       "verified": true
+      }
+     }
+    ]
+   },
+   "records": [],
+   "codes": [],
+   "codes_run": [],
+   "evidence_counts": {
+    "verified": 4,
+    "total": 10
+   },
+   "refs": [
+    {
+     "url": "https://iqm.tech/products/iqm-spark/",
+     "title": "IQM Spark",
+     "kind": "product"
+    },
+    {
+     "url": "https://iqm.tech/press-releases/iqms-first-quantum-computer-in-asia-pacific-goes-online-set-to-open-office-in-seoul/",
+     "title": "IQM's first quantum computer in Asia-Pacific goes online, set to open office in Seoul",
+     "kind": "press"
+    },
+    {
+     "url": "https://www.businesswire.com/news/home/20241202186804/en/South-Korean-Chungbuk-National-University-to-Install-First-Quantum-Computer-IQM-Spark",
+     "title": "South Korean Chungbuk National University to Install First Quantum Computer IQM Spark",
+     "kind": "press"
+    }
+   ],
+   "profile": {
+    "qubit_type": "transmon",
+    "gate_mechanism": "CZ through tunable couplers",
+    "connectivity": "5 qubits, 4 couplers",
+    "degree": "",
+    "control": "",
+    "control_placement": "",
+    "readout": "",
+    "err_2q_median": "1e-2 typical CZ error by the product specification of IQM Spark (median CZ fidelity ≥ 99.0% typical, ≥ 98.0% minimum); not a measurement of this unit, and none is published",
+    "err_2q_best": "",
+    "readout_error": "3e-2 typical by the product specification (median readout fidelity ≥ 97% typical, ≥ 95% minimum); not a measurement of this unit",
+    "t1": "",
+    "t2": "",
+    "t_2q": "",
+    "t_meas": "",
+    "best_logical": "none",
+    "decoder": "none",
+    "realtime": "none",
+    "roadmap": "research and education; IQM's first system in Asia-Pacific",
+    "role": "",
+    "gate_evidence": "vendor-statement",
+    "decoder_mode": "none",
+    "err_2q_median_num": null,
+    "flags": [
+     "no-published-error-rates"
+    ],
+    "qubits_accessible": null,
+    "gate_evidence_derived": false,
     "decoder_mode_derived": true,
     "benchmarked": false
    }
@@ -16386,11 +17019,11 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "tunable couplers, 251:180 coupler ratio to cut parallel-gate crosstalk; claimed 1Q 99.90% / 2Q 99.90% (press release, May 2026)",
+      "summary": "tunable couplers, 251 coupling qubits beside the 180 computational ones; launch figures: single-qubit gate fidelity 99.9%, two-qubit 99% (CCTV News, 9 May 2026; no protocol or statistic named)",
       "evidence": {
        "type": "press-technical",
-       "url": "https://thequantuminsider.com/2026/05/15/10-plus-companies-leading-the-quantum-technologies-race-in-china/",
-       "locator": "",
+       "url": "https://news.10jqka.com.cn/20260509/c676559605.shtml",
+       "locator": "«单比特逻辑门保真度99.9%，双比特逻辑门保真度99%，读取保真度99%，另有251个耦合量子比特。»",
        "verified": true
       }
      }
@@ -16431,12 +17064,12 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "dispersive; claimed readout fidelity 99.90% (press release, May 2026)",
+      "summary": "dispersive (family-determined: the launch reports do not describe the readout); launch figure: readout fidelity 99% (CCTV News, 9 May 2026)",
       "evidence": {
        "type": "press-technical",
-       "url": "https://thequantuminsider.com/2026/05/15/10-plus-companies-leading-the-quantum-technologies-race-in-china/",
-       "locator": "",
-       "verified": true
+       "url": "https://news.10jqka.com.cn/20260509/c676559605.shtml",
+       "locator": "«读取保真度99%»",
+       "verified": false
       }
      }
     ],
@@ -16505,13 +17138,28 @@
    "codes": [],
    "codes_run": [],
    "evidence_counts": {
-    "verified": 4,
+    "verified": 3,
     "total": 10
    },
    "refs": [
     {
+     "url": "https://quantumcomputingreport.com/origin-quantum-unveils-origin-wukong-180-fourth-generation-quantum-computer/",
+     "title": "Origin Quantum Unveils Origin Wukong-180 Fourth-Generation Quantum Computer",
+     "kind": "press"
+    },
+    {
      "url": "https://thequantuminsider.com/2026/05/15/10-plus-companies-leading-the-quantum-technologies-race-in-china/",
      "title": "Top Chinese Quantum Computing Companies in 2026",
+     "kind": "press"
+    },
+    {
+     "url": "https://news.10jqka.com.cn/20260509/c676559605.shtml",
+     "title": "本源悟空-180",
+     "kind": "press"
+    },
+    {
+     "url": "https://udn.com/news/story/7333/9492361",
+     "title": "本源悟空-180",
      "kind": "press"
     }
    ],
@@ -16522,8 +17170,8 @@
     "degree": "4",
     "control": "room-temperature RF; four in-house subsystems (chip, control, cryo, OS)",
     "control_placement": "room-temp",
-    "readout": "dispersive, claimed 99.90%",
-    "err_2q_median": "1e-3 claimed (unverified)",
+    "readout": "dispersive; readout fidelity 99% per the launch reports of 9 May 2026 (the 99.90% the register carried is a trade-press summary's)",
+    "err_2q_median": "1e-2 (two-qubit gate fidelity 99%: «单比特逻辑门保真度99.9%，双比特逻辑门保真度99%，读取保真度99%», the launch report of CCTV News of 9 May 2026 as carried by 10jqka and UDN; no protocol, statistic or number of pairs named; a launch figure, not ranked); the 1e-3 the register carried came from a trade-press summary that gives 99.90% for the two-qubit gate and the readout alike, against the launch reports",
     "err_2q_best": "",
     "readout_error": "",
     "t1": "4.0e-5",
@@ -16537,13 +17185,13 @@
     "role": "",
     "gate_evidence": "vendor-figure",
     "decoder_mode": "none",
-    "err_2q_median_num": 0.001,
+    "err_2q_median_num": null,
     "flags": [
      "unverifiable",
      "vendor-claim"
     ],
     "qubits_accessible": null,
-    "gate_evidence_derived": true,
+    "gate_evidence_derived": false,
     "decoder_mode_derived": true,
     "benchmarked": true
    }
@@ -19137,11 +19785,11 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "tunable-coupler 2Q gate, native iSWAP / CZ; ~99% median 2Q (end-2024)",
+      "summary": "tunable-coupler two-qubit gates, native iSWAP and fSim; median fidelity 99.0% (iSWAP) and 99.5% (fSim) per the launch release, protocol not named",
       "evidence": {
        "type": "press-technical",
-       "url": "https://postquantum.com/quantum-computing-companies/rigetti/",
-       "locator": "",
+       "url": "https://www.rigetti.com/news/rigetti-computing-launches-84-qubit-ankaa-3-system-achieves-99-5-median-two-qubit-gate-fidelity-milestone",
+       "locator": "«to achieve a median 99.0% iSWAP gate fidelity, as well as demonstrating 99.5% median fidelity fSim gates» (the gate families; the couplers are not quoted)",
        "verified": false
       }
      }
@@ -19278,13 +19926,13 @@
    ],
    "profile": {
     "qubit_type": "tunable transmon + tunable couplers",
-    "gate_mechanism": "native iSWAP / CZ",
+    "gate_mechanism": "native iSWAP and fSim gates (the two gate families for which the launch release of 23 Dec 2024 reports medians; a native CZ is not named in the passages read)",
     "connectivity": "square lattice, degree <=4",
     "degree": "4",
     "control": "room-temperature RF",
     "control_placement": "room-temp",
     "readout": "dispersive",
-    "err_2q_median": "5e-3 (99.5% median 2Q gate fidelity, Rigetti Ankaa-3 launch release; gate type and protocol not named)",
+    "err_2q_median": "5e-3 (99.5% median two-qubit gate fidelity, which the release ties to fSim gates: «demonstrating 99.5% median fidelity fSim gates»; the iSWAP median is 99.0% (1e-2): «a median 99.0% iSWAP gate fidelity»; Rigetti's launch release of 23 Dec 2024; no benchmarking protocol, number of pairs or calibration date is named; a release figure, not ranked)",
     "err_2q_best": "",
     "readout_error": "",
     "t1": "",
@@ -19296,12 +19944,12 @@
     "realtime": "none",
     "roadmap": "superseded by Cepheus",
     "role": "",
-    "gate_evidence": "figure",
+    "gate_evidence": "vendor-figure",
     "decoder_mode": "none",
-    "err_2q_median_num": 0.005,
+    "err_2q_median_num": null,
     "flags": [],
     "qubits_accessible": null,
-    "gate_evidence_derived": true,
+    "gate_evidence_derived": false,
     "decoder_mode_derived": true,
     "benchmarked": true
    }
@@ -19555,16 +20203,16 @@
     "realtime": "none",
     "roadmap": "~1,000 qubits at ~99.9% 2Q in ~3 years (~2029); the 100+ qubits at 99.5% by end-2025 promise was missed",
     "role": "",
-    "gate_evidence": "none",
+    "gate_evidence": "vendor-figure",
     "decoder_mode": "none",
     "err_2q_median_num": null,
     "flags": [
      "roadmap-missed"
     ],
     "qubits_accessible": null,
-    "gate_evidence_derived": true,
+    "gate_evidence_derived": false,
     "decoder_mode_derived": true,
-    "benchmarked": false
+    "benchmarked": true
    }
   },
   {
@@ -19793,14 +20441,14 @@
     "realtime": "none",
     "roadmap": "108Q",
     "role": "",
-    "gate_evidence": "none",
+    "gate_evidence": "vendor-dashboard",
     "decoder_mode": "none",
     "err_2q_median_num": null,
     "flags": [],
     "qubits_accessible": null,
-    "gate_evidence_derived": true,
+    "gate_evidence_derived": false,
     "decoder_mode_derived": true,
-    "benchmarked": false
+    "benchmarked": true
    }
   },
   {
@@ -20011,11 +20659,226 @@
     "realtime": "none",
     "roadmap": "9-qubit chiplet of the Cepheus-1-108Q (twelve 9-qubit chiplets)",
     "role": "",
-    "gate_evidence": "none",
+    "gate_evidence": "vendor-dashboard",
     "decoder_mode": "none",
     "err_2q_median_num": null,
     "flags": [
      "vendor-claim"
+    ],
+    "qubits_accessible": null,
+    "gate_evidence_derived": false,
+    "decoder_mode_derived": true,
+    "benchmarked": true
+   }
+  },
+  {
+   "id": "riken-144q",
+   "name": "RIKEN 144-qubit superconducting processor (叡-Ⅱ)",
+   "org": "RIKEN with Osaka University",
+   "org_id": "RIKEN",
+   "country": "Japan",
+   "family": "SC",
+   "map_path": "sc",
+   "status": "DEPLOYED (cloud service from 26 Mar 2026, beside the 64-qubit 叡)",
+   "status_date": "26 Mar 2026",
+   "physical_qubits_num": 144,
+   "access": "cloud service for users at institutions that develop quantum computers jointly with RIKEN",
+   "units": {
+    "built": "1",
+    "in_service": "1",
+    "evidence": "the register's row: one machine — RIKEN (cloud service)"
+   },
+   "layers": {
+    "1": [
+     {
+      "node": "transmon",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "superconducting qubits on a 144-qubit chip; the qubit type is not named in the release - a transmon by the lineage of the 64-qubit 叡",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://www.riken.jp/pr/news/2026/20260326_1/",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "2": [
+     {
+      "node": "enc_bare",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "bare two-level subspace (family-determined)",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://www.riken.jp/pr/news/2026/20260326_1/",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "3": [
+     {
+      "node": "undisclosed",
+      "role": "primary",
+      "gap": false,
+      "state": "undisclosed",
+      "summary": "the gate mechanism and the coupler type are not published",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://www.riken.jp/pr/news/2026/20260326_1/",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "4": [
+     {
+      "node": "cx_nn",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "144 qubits in a two-dimensional arrangement of 12 rows by 12 columns («縦12列、横12列の2次元配置により144量子ビットチップを実現しました»); the coupling map is not stated",
+      "evidence": {
+       "type": "owner page",
+       "url": "https://www.riken.jp/pr/news/2026/20260326_1/",
+       "locator": "body, the paragraph citing Fig. 2",
+       "verified": false
+      }
+     }
+    ],
+    "5": [
+     {
+      "node": "ct_rt",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "microwave control equipment, improved over the 64-qubit machine's, and more efficient wiring keep the whole system, refrigerator included, about as compact as 叡 («配線の効率化やマイクロ波制御装置の改良により»); where the electronics sit is not stated",
+      "evidence": {
+       "type": "owner page",
+       "url": "https://www.riken.jp/pr/news/2026/20260326_1/",
+       "locator": "body, the paragraph citing Fig. 3",
+       "verified": false
+      }
+     }
+    ],
+    "6": [
+     {
+      "node": "ro_disp",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "dispersive readout assumed (family-determined; not stated)",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://www.riken.jp/pr/news/2026/20260326_1/",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "7": [
+     {
+      "node": "none",
+      "role": "primary",
+      "gap": false,
+      "state": "none",
+      "summary": "no QEC code named; a cloud machine for joint research",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://www.riken.jp/pr/news/2026/20260326_1/",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "8": [
+     {
+      "node": "none",
+      "role": "primary",
+      "gap": false,
+      "state": "none",
+      "summary": "no decoder; no QEC",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://www.riken.jp/pr/news/2026/20260326_1/",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "9": [
+     {
+      "node": "none",
+      "role": "primary",
+      "gap": false,
+      "state": "none",
+      "summary": "one 144-qubit chip of 28 mm by 28 mm; no inter-module link",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://www.riken.jp/pr/news/2026/20260326_1/",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "10": [
+     {
+      "node": "fab_sc",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "superconducting-qubit fabrication; who made the chip is not stated",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://www.riken.jp/pr/news/2026/20260326_1/",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ]
+   },
+   "records": [],
+   "codes": [],
+   "codes_run": [],
+   "evidence_counts": {
+    "verified": 0,
+    "total": 10
+   },
+   "refs": [
+    {
+     "url": "https://www.riken.jp/pr/news/2026/20260326_1/",
+     "title": "RIKEN — the 144-qubit 叡-Ⅱ joins the cloud service (26 Mar 2026)",
+     "kind": "press"
+    }
+   ],
+   "profile": {
+    "qubit_type": "superconducting; the qubit type is not named in the release (the 64-qubit 叡 uses transmons)",
+    "gate_mechanism": "not published",
+    "connectivity": "two-dimensional array of 12 rows by 12 columns; the coupling map is not stated",
+    "degree": "",
+    "control": "microwave control equipment improved over the 64-qubit machine's, with more efficient wiring (RIKEN's release)",
+    "control_placement": "",
+    "readout": "",
+    "err_2q_median": "none published (the release says only that longer qubit lifetimes lower the error probability of operations)",
+    "err_2q_best": "",
+    "readout_error": "",
+    "t1": "",
+    "t2": "",
+    "t_2q": "",
+    "t_meas": "",
+    "best_logical": "none",
+    "decoder": "none",
+    "realtime": "none",
+    "roadmap": "the second machine of RIKEN's cloud service; hardware and software by RIKEN and Osaka University",
+    "role": "",
+    "gate_evidence": "none",
+    "decoder_mode": "none",
+    "err_2q_median_num": null,
+    "flags": [
+     "no-published-error-rates"
     ],
     "qubits_accessible": null,
     "gate_evidence_derived": true,
@@ -23692,6 +24555,223 @@
    }
   },
   {
+   "id": "zju-bb36",
+   "name": "Zhejiang–Tsinghua 36-qubit long-range-coupled processor",
+   "org": "Zhejiang University with Tsinghua University, Shanghai Qi Zhi Institute and Hefei National Laboratory",
+   "org_id": "Zhejiang University",
+   "country": "China",
+   "family": "SC",
+   "map_path": "sc",
+   "status": "DEMONSTRATED",
+   "status_date": "14 Dec 2026 (arXiv)",
+   "physical_qubits_num": 36,
+   "access": "lab-only",
+   "units": {
+    "built": "1",
+    "in_service": "",
+    "evidence": "the register's row: one machine — Zhejiang University"
+   },
+   "layers": {
+    "1": [
+     {
+      "node": "transmon",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "36 frequency-tunable transmons, 18 data and 18 check qubits, on a flip-chip processor of 144 transmon elements: «The processor comprises 36 frequency-tunable transmon qubits interconnected by 108 tunable transmon-based couplers»",
+      "evidence": {
+       "type": "architecture-paper",
+       "url": "https://arxiv.org/abs/2612.22522",
+       "locator": "p. 1 (introduction); p. 3 (Experimental framework)",
+       "verified": true
+      }
+     }
+    ],
+    "2": [
+     {
+      "node": "enc_bare",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "bare transmon two-level subspace; three-state readout",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://arxiv.org/abs/2612.22522",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "3": [
+     {
+      "node": "g_tc",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "CZ through tunable transmon-based couplers, 80 ns per CZ layer; average CZ fidelity 99.16% by simultaneous cross-entropy benchmarking (Pauli error 1.05% in parallel, 0.67% one gate at a time, 102 couplers)",
+      "evidence": {
+       "type": "architecture-paper",
+       "url": "https://arxiv.org/abs/2612.22522",
+       "locator": "p. 3; Supplement Fig. S3",
+       "verified": true
+      }
+     }
+    ],
+    "4": [
+     {
+      "node": "cx_lr",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "108 tunable couplers of 1.2-6.5 mm, «providing both nearest-neighbor and long-range interactions»: the toric connectivity of the code on a planar chip through indium-bump flip-chip crossovers; one coupler does not work",
+      "evidence": {
+       "type": "architecture-paper",
+       "url": "https://arxiv.org/abs/2612.22522",
+       "locator": "p. 1; Supplement Sec. 2.1 (Device information)",
+       "verified": true
+      }
+     }
+    ],
+    "5": [
+     {
+      "node": "ct_rt",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "a dedicated control line per qubit; the electronics are not described in the pages read (room-temperature electronics assumed)",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://arxiv.org/abs/2612.22522",
+       "locator": "Supplement Sec. 2.1",
+       "verified": false
+      }
+     }
+    ],
+    "6": [
+     {
+      "node": "ro_disp",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "a readout resonator per qubit: «Each qubit has a readout resonator and a dedicated control line, with the 36 resonators distributed over six readout lines.»; three-state readout, no fast reset",
+      "evidence": {
+       "type": "architecture-paper",
+       "url": "https://arxiv.org/abs/2612.22522",
+       "locator": "Supplement Sec. 2.1",
+       "verified": true
+      }
+     }
+    ],
+    "7": [
+     {
+      "node": "code_qldpc",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "bivariate bicycle [[18,4,4]] code: memory error 5.83% per logical qubit per cycle; six transversal logical Clifford operations, shift automorphisms and the fold-Hadamard gate; logical GHZ and Bell states",
+      "evidence": {
+       "type": "architecture-paper",
+       "url": "https://arxiv.org/abs/2612.22522",
+       "locator": "abstract; Fig. 2c,d",
+       "verified": true
+      }
+     }
+    ],
+    "8": [
+     {
+      "node": "none",
+      "role": "primary",
+      "gap": false,
+      "state": "none",
+      "summary": "no real-time decoder is reported; the decoder is not named in the pages read, and the logical error rates are computed after the runs",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://arxiv.org/abs/2612.22522",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "9": [
+     {
+      "node": "none",
+      "role": "primary",
+      "gap": false,
+      "state": "none",
+      "summary": "one flip-chip processor; no inter-module link",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://arxiv.org/abs/2612.22522",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "10": [
+     {
+      "node": "fab_sc",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "«The device was fabricated at the Micro-Nano Fabrication Center of Zhejiang University.»; flip-chip with indium bumps",
+      "evidence": {
+       "type": "architecture-paper",
+       "url": "https://arxiv.org/abs/2612.22522",
+       "locator": "Acknowledgments; Supplement Sec. 2.1",
+       "verified": true
+      }
+     }
+    ]
+   },
+   "records": [],
+   "codes": [
+    "qcga"
+   ],
+   "codes_run": [
+    "qcga"
+   ],
+   "evidence_counts": {
+    "verified": 6,
+    "total": 10
+   },
+   "refs": [
+    {
+     "url": "https://arxiv.org/abs/2612.22522",
+     "title": "Demonstration of low-overhead logical operations on a bivariate bicycle code",
+     "kind": "paper"
+    }
+   ],
+   "profile": {
+    "qubit_type": "frequency-tunable transmon",
+    "gate_mechanism": "CZ through tunable transmon-based couplers (80 ns per CZ layer)",
+    "connectivity": "nearest-neighbour and long-range couplers of 1.2-6.5 mm (the toric connectivity of the code on a planar chip through flip-chip crossovers); one coupler does not work",
+    "degree": "6",
+    "control": "",
+    "control_placement": "",
+    "readout": "dispersive: a readout resonator per qubit, 36 resonators on six readout lines; three-state readout, no fast reset",
+    "err_2q_median": "1.05e-2 mean CZ Pauli error with all gates in parallel, by simultaneous cross-entropy benchmarking over 102 couplers (0.67e-2 with each CZ run alone); the average CZ fidelity is 99.16% (arXiv:2612.22522, p. 3 and Supplement Fig. S3)",
+    "err_2q_best": "",
+    "readout_error": "",
+    "t1": "about 52 us on average (pure dephasing time by CPMG about 62 us)",
+    "t2": "",
+    "t_2q": "80 ns (CZ layer)",
+    "t_meas": "",
+    "best_logical": "bivariate bicycle [[18,4,4]] (4 logical qubits): memory error 5.83% per logical qubit per cycle (Z 5.73%, X 5.93%); six transversal logical Clifford operations add 1.17% per logical qubit per gate by logical randomized benchmarking; shift automorphisms and the fold-Hadamard gate at an average 6.69% per logical qubit per gate; logical GHZ and Bell states (arXiv:2612.22522, Dec 2026)",
+    "decoder": "offline (the decoder is not named in the pages read)",
+    "realtime": "offline",
+    "roadmap": "none published",
+    "role": "",
+    "gate_evidence": "device-benchmark",
+    "decoder_mode": "offline",
+    "err_2q_median_num": 0.0105,
+    "flags": [],
+    "qubits_accessible": null,
+    "gate_evidence_derived": false,
+    "decoder_mode_derived": true,
+    "benchmarked": true
+   }
+  },
+  {
    "id": "aqt-ibex-q1",
    "name": "IBEX Q1 (Marmot / PINE)",
    "org": "Alpine Quantum Technologies",
@@ -23715,12 +24795,12 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "trapped-ion register, 12 qubits; species ⁴⁰Ca⁺ from a secondary source; deployed via ARNICA and Scaleway, systems in Munich; the cited paper (2021) describes a 19-inch rack demonstrator with ⁴⁰Ca⁺ optical qubits and does not name IBEX Q1",
+      "summary": "trapped ⁴⁰Ca⁺ ions: «IBEX Q1 is based on a crystal of calcium-40 ions confined in a radio frequency trap within an ultra-high vacuum chamber.» (AWS's launch blog of 18 Nov 2025); 12 qubits; deployed via ARNICA, Scaleway and Amazon Braket",
       "evidence": {
-       "type": "architecture-paper-figure",
-       "url": "https://arxiv.org/abs/2101.11390",
-       "locator": "Fig. 1 (40Ca+ levels and transitions); Fig. 11a (fluorescence image of 11-ion string); Fig. 19 (24- and 50-ion chains); §II The qubit system",
-       "verified": false
+       "type": "press-technical",
+       "url": "https://aws.amazon.com/blogs/quantum-computing/amazon-braket-launches-trapped-ion-quantum-computer-from-alpine-quantum-technologies",
+       "locator": "«IBEX Q1 is based on a crystal of calcium-40 ions confined in a radio frequency trap within an ultra-high vacuum chamber.»",
+       "verified": true
       }
      }
     ],
@@ -23850,7 +24930,7 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "surface-electrode ion-trap microfabrication; family-determined, no machine-specific fab source; the cited paper (2021) describes a 19-inch rack demonstrator whose trap is a blade trap machined from gold-plated titanium, and does not name IBEX Q1",
+      "summary": "ion-trap fabrication; the trap type is not published for IBEX Q1 - AQT says «Based on the versatile ion-trap platform», AWS's launch blog «a radio frequency trap»; the 2021 demonstrator paper, which does not name IBEX Q1 and which no AQT document links to it, uses a blade trap machined from gold-plated titanium - a machined 3D trap is within this technology",
       "evidence": {
        "type": "architecture-paper",
        "url": "https://arxiv.org/abs/2101.11390",
@@ -23884,7 +24964,7 @@
      "url": "https://www.aqt.eu/products/ibex-q1/"
     },
     {
-     "key": "rate",
+     "key": "exec_rate",
      "num": 5.6,
      "unit": "circuits/s",
      "text": "",
@@ -23896,7 +24976,7 @@
    "codes": [],
    "codes_run": [],
    "evidence_counts": {
-    "verified": 0,
+    "verified": 1,
     "total": 11
    },
    "refs": [
@@ -23904,6 +24984,11 @@
      "url": "https://www.aqt.eu/products/ibex-q1/",
      "title": "19-inch rack-mounted quantum computer",
      "kind": "product"
+    },
+    {
+     "url": "https://aws.amazon.com/blogs/quantum-computing/amazon-braket-launches-trapped-ion-quantum-computer-from-alpine-quantum-technologies",
+     "title": "AWS — Amazon Braket launches a trapped-ion quantum computer from Alpine Quantum Technologies (18 Nov 2025)",
+     "kind": "blog"
     }
    ],
    "profile": {
@@ -24159,6 +25244,226 @@
     "gate_evidence_derived": false,
     "decoder_mode_derived": true,
     "benchmarked": true
+   }
+  },
+  {
+   "id": "aqt-otter",
+   "name": "OTTER",
+   "org": "Alpine Quantum Technologies with the University of Innsbruck",
+   "org_id": "unmatched",
+   "country": "Austria",
+   "family": "ION",
+   "map_path": "ion_chain",
+   "status": "DEPLOYED (put into operation at the University of Innsbruck on 30 Nov 2026)",
+   "status_date": "30 Nov 2026",
+   "physical_qubits_num": 20,
+   "access": "researchers and students of all Austrian universities, for teaching and research; part of the Austria-wide supercomputer MUSICA and connected to the University of Innsbruck's LEO5 system",
+   "units": {
+    "built": "1",
+    "in_service": "1",
+    "evidence": "the register's row: one machine — University of Innsbruck"
+   },
+   "layers": {
+    "1": [
+     {
+      "node": "ion",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "trapped ions: «The qubits are individual electrically charged atoms (ions) that are held in an electromagnetic trap» (AQT, 30 Nov 2026); the species is not named",
+      "evidence": {
+       "type": "press-technical",
+       "url": "https://www.aqt.eu/austrias-universities-get-access-to-a-trapped-ion-quantum-computer/",
+       "locator": "body",
+       "verified": true
+      }
+     }
+    ],
+    "2": [
+     {
+      "node": "undisclosed",
+      "role": "primary",
+      "gap": false,
+      "state": "undisclosed",
+      "summary": "the qubit levels are not published for OTTER: AQT's IBEX Q1 line uses the optical qubit of Ca-40 and its LYNX line the Zeeman ground-state qubit, and the release names neither line",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://www.aqt.eu/austrias-universities-get-access-to-a-trapped-ion-quantum-computer/",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "3": [
+     {
+      "node": "g_ms",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "not published for OTTER; inferred from AQT's two product lines (IBEX Q1, LYNX), which both drive laser gates on one ion chain",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://www.aqt.eu/austrias-universities-get-access-to-a-trapped-ion-quantum-computer/",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "4": [
+     {
+      "node": "cx_bus",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "not published for OTTER; inferred from AQT's two product lines (IBEX Q1, LYNX), which both couple every pair of one chain through its shared motion",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://www.aqt.eu/austrias-universities-get-access-to-a-trapped-ion-quantum-computer/",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "5": [
+     {
+      "node": "ct_ionaod",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "not published for OTTER; inferred from AQT's two product lines (IBEX Q1, LYNX), which both address single ions with steered laser beams",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://www.aqt.eu/austrias-universities-get-access-to-a-trapped-ion-quantum-computer/",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "6": [
+     {
+      "node": "ro_fluor",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "not published for OTTER; inferred from AQT's two product lines (IBEX Q1, LYNX), which both read out by fluorescence",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://www.aqt.eu/austrias-universities-get-access-to-a-trapped-ion-quantum-computer/",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "7": [
+     {
+      "node": "none",
+      "role": "primary",
+      "gap": false,
+      "state": "none",
+      "summary": "no QEC code; a system for teaching and research",
+      "evidence": {
+       "type": "press-technical",
+       "url": "https://www.aqt.eu/austrias-universities-get-access-to-a-trapped-ion-quantum-computer/",
+       "locator": "«can use the system, developed by the University´s spin-off AQT, for teaching and research.»",
+       "verified": false
+      }
+     }
+    ],
+    "8": [
+     {
+      "node": "none",
+      "role": "primary",
+      "gap": false,
+      "state": "none",
+      "summary": "no decoder; no QEC",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://www.aqt.eu/austrias-universities-get-access-to-a-trapped-ion-quantum-computer/",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "9": [
+     {
+      "node": "none",
+      "role": "primary",
+      "gap": false,
+      "state": "none",
+      "summary": "no quantum link; the machine is connected to the University of Innsbruck's LEO5 high-performance computer as a classical resource",
+      "evidence": {
+       "type": "press-technical",
+       "url": "https://idw-online.de/en/news881851",
+       "locator": "«Der Quantencomputer ist an das Hochleistungsrechner-System LEO5 der Universität Innsbruck angebunden»",
+       "verified": false
+      }
+     }
+    ],
+    "10": [
+     {
+      "node": "fab_trap",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "ion-trap fabrication; the trap is not described for OTTER",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://www.aqt.eu/austrias-universities-get-access-to-a-trapped-ion-quantum-computer/",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ]
+   },
+   "records": [],
+   "codes": [],
+   "codes_run": [],
+   "evidence_counts": {
+    "verified": 1,
+    "total": 10
+   },
+   "refs": [
+    {
+     "url": "https://www.aqt.eu/austrias-universities-get-access-to-a-trapped-ion-quantum-computer/",
+     "title": "AQT delivers trapped-ion quantum computer OTTER to University of Innsbruck, Austria",
+     "kind": "press"
+    },
+    {
+     "url": "https://idw-online.de/en/news881851",
+     "title": "Quantencomputer für Österreichs Universitäten",
+     "kind": "press"
+    }
+   ],
+   "profile": {
+    "qubit_type": "trapped ions; the species and the qubit levels are not published for OTTER",
+    "gate_mechanism": "not published for OTTER (AQT's product lines drive laser gates on one ion chain)",
+    "connectivity": "not published for OTTER",
+    "degree": "",
+    "control": "",
+    "control_placement": "",
+    "readout": "",
+    "err_2q_median": "not published",
+    "err_2q_best": "",
+    "readout_error": "",
+    "t1": "",
+    "t2": "",
+    "t_2q": "",
+    "t_meas": "",
+    "best_logical": "none",
+    "decoder": "none",
+    "realtime": "none",
+    "roadmap": "procured in the project Quantum Accelerated Computing Infrastructure (QACI)",
+    "role": "",
+    "gate_evidence": "none",
+    "decoder_mode": "none",
+    "err_2q_median_num": null,
+    "flags": [
+     "no-published-error-rates"
+    ],
+    "qubits_accessible": null,
+    "gate_evidence_derived": true,
+    "decoder_mode_derived": true,
+    "benchmarked": false
    }
   },
   {
@@ -24798,7 +26103,7 @@
     "control": "room-temperature electronics + free-space AOM/AOD optical addressing",
     "control_placement": "room-temp + free-space optics",
     "readout": "fluorescence (family-determined: the Aria page describes no detector; the multi-channel PMT is documented only for the 11-qubit predecessor of 2019)",
-    "err_2q_median": "6e-3 (IonQ's Aria page: 2-qubit gate error 0.6%, «collected using a concatenated Mølmer-Sørenson gate technique»; no statistic over pairs and no date; the same page says direct randomized benchmarking figures were in beta testing; a system retired in 2026, so a historical vendor figure)",
+    "err_2q_median": "6e-3 (IonQ's Aria page: 2-qubit gate error 0.6%, «collected using a concatenated Mølmer-Sørenson gate technique»; no statistic over pairs and no date; the same page says direct randomized benchmarking figures were in beta testing; a system retired in 2026, so a historical vendor figure; not ranked)",
     "err_2q_best": "",
     "readout_error": "",
     "t1": "",
@@ -24812,7 +26117,7 @@
     "role": "",
     "gate_evidence": "vendor-dashboard",
     "decoder_mode": "none",
-    "err_2q_median_num": 0.006,
+    "err_2q_median_num": null,
     "flags": [
      "vendor-claim"
     ],
@@ -25051,7 +26356,7 @@
     "control": "room-temperature electronics + free-space laser addressing",
     "control_placement": "room-temp + free-space optics",
     "readout": "fluorescence",
-    "err_2q_median": "not published for this run",
+    "err_2q_median": "no summary figure: direct randomized benchmarking of the Mølmer–Sørensen gate on every pair of the 40-ion chain, one pair at a time, is published as a distribution (arXiv:2606.06455, Appendix D, Fig. 6) with no median or mean stated in the pages read; not ranked",
     "err_2q_best": "",
     "readout_error": "",
     "t1": "not measurable (taken as infinite, 1/T1 = 0; arXiv:2606.06455 v2, App. I)",
@@ -25360,7 +26665,7 @@
    "map_path": "ion_elec",
    "status": "DEPLOYED",
    "status_date": "13 Aug 2025 (NQCC Harwell)",
-   "physical_qubits_num": 32,
+   "physical_qubits_num": null,
    "access": "on-prem at a national testbed",
    "units": {
     "built": "1",
@@ -25385,15 +26690,15 @@
     ],
     "2": [
      {
-      "node": "enc_hf",
+      "node": "undisclosed",
       "role": "primary",
       "gap": false,
-      "state": "station",
-      "summary": "encoding not published for QUARTET; the 2024 control paper, which does not name QUARTET, used a Zeeman qubit of ⁴⁰Ca⁺ on a research trap, so «hyperfine» is the family default",
+      "state": "undisclosed",
+      "summary": "ion species and qubit encoding not published for QUARTET: the company's release of 13 Aug 2025 names neither; the 2024 Oxford Ionics control paper, which does not name QUARTET, used a Zeeman qubit of ⁴⁰Ca⁺ on a research trap (arXiv:2407.07694)",
       "evidence": {
-       "type": "architecture-paper",
-       "url": "https://arxiv.org/abs/2407.07694",
-       "locator": "§III Experiments (qubit in 4S1/2 Zeeman sublevels of 40Ca+, 240 MHz at 8.5 mT)",
+       "type": "inferred",
+       "url": "https://www.hpcwire.com/off-the-wire/oxford-ionics-delivers-quantum-computer-to-the-uks-nqcc/",
+       "locator": "the release names no ion species and no qubit encoding",
        "verified": false
       }
      }
@@ -25419,7 +26724,7 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "single chain assumed (degree 31 for a 32-qubit generation; neither figure is published for QUARTET); the cited paper's device is a seven-zone trap controlling up to 10 qubits; 2-D connectivity promised via Q-Surge, no timeline",
+      "summary": "connectivity not published for QUARTET; a single chain is this register's assumption; the cited paper's device is a seven-zone trap controlling up to 10 qubits; 2-D connectivity promised via Q-Surge, no timeline",
       "evidence": {
        "type": "architecture-paper",
        "url": "https://arxiv.org/abs/2407.07694",
@@ -25522,12 +26827,12 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "trap chips from standard semiconductor fabs (Atlas fab_trap attrs); moving to SkyWater in-house",
+      "summary": "the trap and its control are integrated on one chip: «Everything required to trap and control qubits is integrated onto a standard electronic chip» (Oxford Ionics' release of 13 Aug 2025)",
       "evidence": {
-       "type": "architecture-paper",
-       "url": "https://arxiv.org/abs/2407.07694",
-       "locator": "§II Architecture ('standard microfabrication and packaging processes', 'established foundry processes')",
-       "verified": false
+       "type": "press-technical",
+       "url": "https://www.hpcwire.com/off-the-wire/oxford-ionics-delivers-quantum-computer-to-the-uks-nqcc/",
+       "locator": "«QUARTET is a full-stack, trapped-ion quantum computer»; «Everything required to trap and control qubits is integrated onto a standard electronic chip»",
+       "verified": true
       }
      }
     ]
@@ -25536,10 +26841,15 @@
    "codes": [],
    "codes_run": [],
    "evidence_counts": {
-    "verified": 1,
+    "verified": 2,
     "total": 11
    },
    "refs": [
+    {
+     "url": "https://www.hpcwire.com/off-the-wire/oxford-ionics-delivers-quantum-computer-to-the-uks-nqcc/",
+     "title": "HPCwire — Oxford Ionics delivers a quantum computer to the UK's NQCC (the company's release, 13 Aug 2025)",
+     "kind": "press"
+    },
     {
      "url": "https://quantumcomputingreport.com/oxford-ionics-installs-full-stack-trapped-ion-quantum-computer-at-uks-national-quantum-computing-centre/",
      "title": "Oxford Ionics Installs Full-Stack Trapped-Ion Quantum Computer at UK's National Quantum Computing Centre",
@@ -25547,10 +26857,10 @@
     }
    ],
    "profile": {
-    "qubit_type": "trapped-ion qubit; species and encoding not published for QUARTET (the register's «hyperfine» is the family default: the 2024 Oxford Ionics control paper, which does not name QUARTET, used a Zeeman qubit of 40Ca+ on a seven-zone research trap, arXiv:2407.07694)",
+    "qubit_type": "trapped-ion qubit; species and encoding not published for QUARTET (the 2024 Oxford Ionics control paper, which does not name QUARTET, used a Zeeman qubit of 40Ca+ on a seven-zone research trap, arXiv:2407.07694)",
     "gate_mechanism": "Electronic Qubit Control: chip-integrated electronics generate the gate fields, no gate lasers",
-    "connectivity": "single chain (2-D connectivity promised via Q-Surge, no timeline)",
-    "degree": "31",
+    "connectivity": "not published for QUARTET; a single chain is this register's assumption (2-D connectivity promised via Q-Surge, no timeline)",
+    "degree": "",
     "control": "chip-integrated microwave control; the 1.5e-7 1Q gate error without magnetic shielding is not on the cited page",
     "control_placement": "on-chip microwave",
     "readout": "fluorescence",
@@ -25570,7 +26880,6 @@
     "decoder_mode": "none",
     "err_2q_median_num": null,
     "flags": [
-     "count-from-secondary-source",
      "hero-pair-number"
     ],
     "qubits_accessible": null,
@@ -25875,15 +27184,15 @@
     ],
     "4": [
      {
-      "node": "cx_bus",
+      "node": "undisclosed",
       "role": "primary",
       "gap": false,
-      "state": "station",
-      "summary": "chain bus, all-to-all claimed; 256 qubits (degree 255); the launch release does not describe the connectivity (read 16 Dec 2026)",
+      "state": "undisclosed",
+      "summary": "connectivity not published: the launch release of 8 Sep 2026 has none of the words connectivity, all-to-all or fully connected, and gives «its first fully integrated 256-qubit quantum processing units (QPUs)»; the chain bus and the degree of 255 were this register's assumption",
       "evidence": {
-       "type": "press-technical",
+       "type": "inferred",
        "url": "https://www.ionq.com/news/ionq-launches-superion-product-line-industry-leading-upgradeable-platform-designed-to-scale-manufacturable-fault-tolerant-quantum-computing",
-       "locator": "",
+       "locator": "«IonQ has fabricated its first fully integrated 256-qubit quantum processing units (QPUs) at its subsidiary SkyWater.»",
        "verified": false
       }
      }
@@ -25950,15 +27259,15 @@
     ],
     "9": [
      {
-      "node": "ic_ionphoton",
+      "node": "undisclosed",
       "role": "primary",
       "gap": false,
-      "state": "station",
-      "summary": "IonQ's roadmap post of 13 Jun 2025, before the Superion name: Lightsynq's memory-based photonic interconnects, «increasing the ion-ion entanglement rate by up to 50x compared to solutions with no memory»; the Superion 256 launch release names no interconnect (read 16 Dec 2026); no absolute rate published",
+      "state": "undisclosed",
+      "summary": "no interconnect is named for Superion 256: the launch release of 8 Sep 2026 has neither «photonic» nor «interconnect», and gives one fully integrated 256-qubit QPU; IonQ's roadmap post of 13 Jun 2025, before the Superion name, describes Lightsynq's memory-based photonic interconnects («increasing the ion-ion entanglement rate by up to 50x compared to solutions with no memory») with no absolute rate",
       "evidence": {
-       "type": "press-technical",
-       "url": "https://www.ionq.com/blog/ionqs-accelerated-roadmap-turning-quantum-ambition-into-reality",
-       "locator": "«Lightsynq's quantum memory-based photonic interconnects enable asynchronous entanglement»",
+       "type": "inferred",
+       "url": "https://www.ionq.com/news/ionq-launches-superion-product-line-industry-leading-upgradeable-platform-designed-to-scale-manufacturable-fault-tolerant-quantum-computing",
+       "locator": "«IonQ has fabricated its first fully integrated 256-qubit quantum processing units (QPUs) at its subsidiary SkyWater.»",
        "verified": false
       }
      }
@@ -26014,8 +27323,8 @@
    "profile": {
     "qubit_type": "hyperfine qubit",
     "gate_mechanism": "Electronic Qubit Control, chip-integrated electronics rather than lasers",
-    "connectivity": "chain bus, all-to-all claimed",
-    "degree": "255",
+    "connectivity": "not published: IonQ's releases of 8 and 21 Sep 2026 do not describe the connectivity of Superion 256",
+    "degree": "",
     "control": "chip-integrated microwave; standard server-rack footprint, less power than a rack of GPUs",
     "control_placement": "on-chip microwave",
     "readout": "fluorescence",
@@ -27058,7 +28367,7 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "laser Mølmer–Sørensen; native arbitrary-angle RZZ(θ), general SU(4); Azure emulator parameters p1 = 4×10⁻⁵, p2 = 3×10⁻³",
+      "summary": "laser Mølmer–Sørensen; native arbitrary-angle RZZ(θ), general SU(4); typical two-qubit gate infidelity 1×10⁻³, an average over the gate zones by two-qubit randomized benchmarking (H1-1 data sheet v8.0.1, Jun 2025); the Azure emulator's p1 = 4×10⁻⁵ and p2 = 3×10⁻³ are model parameters",
       "evidence": {
        "type": "architecture-paper",
        "url": "https://arxiv.org/abs/2107.07505",
@@ -27275,6 +28584,16 @@
    },
    "refs": [
     {
+     "url": "https://docs.quantinuum.com/systems/user_guide/hardware_user_guide/error_measurements.html",
+     "title": "Error Measurements",
+     "kind": "docs"
+    },
+    {
+     "url": "https://docs.quantinuum.com/systems/data_sheets/Quantinuum%20H1%20Product%20Data%20Sheet.pdf",
+     "title": "Quantinuum System Model H1 Product Data Sheet",
+     "kind": "docs"
+    },
+    {
      "url": "https://www.quantinuum.com/blog/technical-perspective-by-the-end-of-the-decade-we-will-deliver-universal-fault-tolerant-quantum-computing",
      "title": "Technical perspective: By the end of the decade, we will deliver universal, fully fault-tolerant quantum computing",
      "kind": "blog"
@@ -27293,7 +28612,7 @@
     "control": "room-temperature electronics + free-space laser beams focused into gate zones, propagating parallel to the trap surface; ~10 control signals per qubit",
     "control_placement": "room-temp + optics",
     "readout": "fluorescence, destructive per ion; mid-circuit measurement and reset",
-    "err_2q_median": "<1e-3 vendor headline ('>99.9% two-qubit gate fidelity', H1 product page, Sep 2026; no device median published); Azure emulator parameter ~3e-3",
+    "err_2q_median": "1e-3 typical two-qubit gate infidelity, maximum 3e-3 (Quantinuum's H1 product data sheet v8.0.1 of 9 Jun 2025, headed «Quantinuum H1-1 Specifications»: «The typical infidelities reported on this product data sheet are an average over all operational zones.»; measured by two-qubit randomized benchmarking run in parallel in the gate zones, per Quantinuum's Error Measurements page); a rounded data-sheet value averaged over the gate zones, not a median over pairs; the product page's «>99.9%» and the Azure emulator's ~3e-3 are not measurements",
     "err_2q_best": "",
     "readout_error": "3e-3 (emulator)",
     "t1": "",
@@ -27305,7 +28624,7 @@
     "realtime": "in-loop (the longest-running in-loop decoder on any platform)",
     "roadmap": "superseded by Helios",
     "role": "",
-    "gate_evidence": "vendor-figure",
+    "gate_evidence": "vendor-dashboard",
     "decoder_mode": "feed-forward",
     "err_2q_median_num": 0.001,
     "flags": [
@@ -27314,7 +28633,7 @@
      "status-unresolved"
     ],
     "qubits_accessible": null,
-    "gate_evidence_derived": true,
+    "gate_evidence_derived": false,
     "decoder_mode_derived": false,
     "benchmarked": true
    }
@@ -31066,13 +32385,13 @@
     ],
     "9": [
      {
-      "node": "ic_ionphoton",
+      "node": "none",
       "role": "primary",
       "gap": false,
-      "state": "station",
-      "summary": "a separate Duke apparatus, not this machine: two co-trapped ¹³⁸Ba⁺ ions in one four-rod trap entangled through photons at 250 s⁻¹ with a ¹⁷¹Yb⁺ ion for sympathetic cooling (O'Reilly et al., 2024); the fidelity bound F ≥ 93.7(1.3) % was measured at 79 s⁻¹, without it; no link between modules; the 9.7 s⁻¹ and the teleported CZ of 86 % are Oxford's [I15]",
+      "state": "none",
+      "summary": "no interconnect: one chain in one trap; the photonic-link result of the Duke group (two co-trapped ¹³⁸Ba⁺ ions in one four-rod trap entangled through photons at 250 s⁻¹, O'Reilly et al., 2024) was obtained on a separate apparatus, not on this machine, and joins no modules",
       "evidence": {
-       "type": "architecture-paper",
+       "type": "inferred",
        "url": "https://arxiv.org/abs/2404.16167",
        "locator": "abstract: «We entangle two co-trapped atomic barium ion qubits by collecting single visible photons from each ion»",
        "verified": false
@@ -31366,7 +32685,7 @@
    },
    "records": [
     {
-     "key": "rate",
+     "key": "link_rate",
      "num": 2424.0,
      "unit": "transfers/s",
      "text": "infidelity from ion loss below 7e-8 per transfer (15e6 consecutive transfers); published in Nature Communications, Feb 2023",
@@ -32271,7 +33590,7 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "Rydberg-blockade CZ",
+      "summary": "Rydberg-blockade CZ; two-qubit gate fidelity 0.98 stated as measured in the press (Hubei Daily, 31 Oct 2025), no protocol or statistic named",
       "evidence": {
        "type": "press-technical",
        "url": "https://postquantum.com/industry-news/china-neutral-atom-sprint-benchmarks/",
@@ -32413,7 +33732,7 @@
     "control": "SLM/AOD laser control",
     "control_placement": "optics (room temperature)",
     "readout": "fluorescence imaging",
-    "err_2q_median": "2e-2 (2Q 0.98; 1Q 0.999) - Chinese state-media figures, not peer-reviewed",
+    "err_2q_median": "2e-2 (two-qubit gate fidelity 0.98, single-qubit 0.999, given as measured: «搭载100个量子比特，实测单比特门保真度0.999、两比特门保真度0.98», Hubei Daily, 31 Oct 2025; no protocol, statistic or number of pairs is named and no paper reports the figure; a press figure, not ranked)",
     "err_2q_best": "",
     "readout_error": "",
     "t1": "",
@@ -32425,14 +33744,14 @@
     "realtime": "none",
     "roadmap": "rapid iteration without peer-reviewed verification",
     "role": "",
-    "gate_evidence": "figure",
+    "gate_evidence": "vendor-figure",
     "decoder_mode": "none",
-    "err_2q_median_num": 0.02,
+    "err_2q_median_num": null,
     "flags": [
      "unverified-claim"
     ],
     "qubits_accessible": null,
-    "gate_evidence_derived": true,
+    "gate_evidence_derived": false,
     "decoder_mode_derived": true,
     "benchmarked": true
    }
@@ -36742,11 +38061,11 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "Rydberg-blockade CZ; 2Q global 99.2% with 20 simultaneous pairs; 1Q global 99.9%, local 99.7%; 1 shot/s (2025)",
+      "summary": "Rydberg-blockade CZ: 99.42(1)% per gate by randomized benchmarking with alternating single- and two-qubit gates on pairs of blockaded atoms (Dec 2024); the vendor page gives a global two-qubit fidelity of 99.5% with 20 parallel pairs, protocol not named (read Dec 2026); 1 shot/s",
       "evidence": {
        "type": "architecture-paper-figure",
        "url": "https://arxiv.org/abs/2412.15165",
-       "locator": "Extended Data Fig. 1b (Rydberg-blockade entangling layers)",
+       "locator": "Extended Data Fig. 1b (Rydberg-blockade entangling layers); Methods, Error model: «We benchmark controlled-phase (CZ) two-qubit gates by driving pairs of blockaded atoms with alternating single-qubit and two-qubit gates»",
        "verified": true
       }
      }
@@ -36917,10 +38236,19 @@
     },
     {
      "key": "err_2q_parallel",
-     "num": 0.008,
+     "num": 0.005,
      "unit": "dimensionless",
+     "text": "read 16 Dec 2026; the page read 99.2% (8e-3) in 2025; the figures carry no date",
+     "scope": "typical with 20 pairs active (vendor page: «Global 2-Qubit Gate Fidelity 99.5%», «Parallel 2-Qubit Gate Pairs 20»; protocol not named)",
+     "date": "2026",
+     "url": "https://www.quera.com/gemini"
+    },
+    {
+     "key": "exec_rate",
+     "num": 1.0,
+     "unit": "shots/s",
      "text": "",
-     "scope": "typical with 20 pairs active",
+     "scope": "typical (repetition rate)",
      "date": "2025",
      "url": "https://www.quera.com/gemini"
     },
@@ -36932,15 +38260,6 @@
      "scope": "typical (physical magic state before encoding, 98.9 +/- 0.1%)",
      "date": "Dec 2024",
      "url": "https://arxiv.org/abs/2412.15165"
-    },
-    {
-     "key": "rate",
-     "num": 1.0,
-     "unit": "shots/s",
-     "text": "",
-     "scope": "typical (repetition rate)",
-     "date": "2025",
-     "url": "https://www.quera.com/gemini"
     },
     {
      "key": "spam",
@@ -36993,7 +38312,7 @@
     "control": "SLM tweezers + AOD moves + Rydberg lasers",
     "control_placement": "optics (room temperature)",
     "readout": "fluorescence imaging; SPAM/readout 99.7%",
-    "err_2q_median": "8e-3 (vendor spec: global 2Q gate fidelity 99.2%, up to 20 pairs in parallel; protocol not named); the magic-state-distillation paper measured 99.42(1)% per CZ (5.8e-3) by alternating-gate benchmarking",
+    "err_2q_median": "5.8e-3 (99.42(1)% per CZ gate by randomized benchmarking: «We benchmark controlled-phase (CZ) two-qubit gates by driving pairs of blockaded atoms with alternating single-qubit and two-qubit gates», the return probability to |00> against the number of entangling gates; the magic-state-distillation paper, Methods, Dec 2024, run on a Gemini-class machine; the statistic over pairs, the number of pairs and the treatment of atom loss are not stated; one global pulse drives every pair of the entangling zone at once); the vendor page gives «Global 2-Qubit Gate Fidelity 99.5%» with 20 parallel pairs (read 16 Dec 2026; 99.2% until then), no protocol named: not ranked",
     "err_2q_best": "",
     "readout_error": "3e-3",
     "t1": "",
@@ -37005,12 +38324,12 @@
     "realtime": "offline",
     "roadmap": "Libra 2028",
     "role": "",
-    "gate_evidence": "figure",
+    "gate_evidence": "device-benchmark",
     "decoder_mode": "offline",
-    "err_2q_median_num": 0.008,
+    "err_2q_median_num": 0.0058,
     "flags": [],
     "qubits_accessible": null,
-    "gate_evidence_derived": true,
+    "gate_evidence_derived": false,
     "decoder_mode_derived": true,
     "benchmarked": true
    }
@@ -39311,6 +40630,255 @@
    }
   },
   {
+   "id": "quandela-ascella",
+   "name": "Ascella",
+   "org": "Quandela",
+   "org_id": "Quandela",
+   "country": "France",
+   "family": "PHOTON",
+   "map_path": "ph_fusion",
+   "status": "DEPLOYED (cloud-accessible by the paper of 2 Jun 2023; on the processor list of Quandela's cloud page, read 16 Dec 2026)",
+   "status_date": "2 Jun 2023 (arXiv)",
+   "physical_qubits_num": 6,
+   "access": "cloud (Quandela Cloud, through the Perceval framework)",
+   "units": {
+    "built": "1",
+    "in_service": "1",
+    "evidence": "the register's row: one machine — Quandela, Massy (cloud)"
+   },
+   "layers": {
+    "1": [
+     {
+      "node": "photon",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "single photons from an InGaAs quantum dot in a microcavity, excited at 80 MHz and demultiplexed: «up to 6 single photons to simultaneously interfere on a 12-mode reconfigurable universal interferometer»",
+      "evidence": {
+       "type": "architecture-paper",
+       "url": "https://arxiv.org/abs/2306.00874",
+       "locator": "p. 3 (Architecture)",
+       "verified": true
+      }
+     }
+    ],
+    "2": [
+     {
+      "node": "enc_timebin",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "one photon in two paths: «The quantum information is encoded in the path degree of freedom and arbitrarily manipulated in a 12-mode integrated universal interferometer.»",
+      "evidence": {
+       "type": "architecture-paper",
+       "url": "https://arxiv.org/abs/2306.00874",
+       "locator": "p. 3 (introduction)",
+       "verified": true
+      }
+     }
+    ],
+    "3": [
+     {
+      "node": "g_fusion",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "post-selected linear-optical two-qubit gates in the reconfigurable mesh (a CNOT of average gate fidelity 93.8 ± 0.6%), linear optics of the circuit model, not FBQC fusion",
+      "evidence": {
+       "type": "architecture-paper",
+       "url": "https://arxiv.org/abs/2306.00874",
+       "locator": "abstract; Table I",
+       "verified": false
+      }
+     }
+    ],
+    "4": [
+     {
+      "node": "cx_switch",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "a programmable optical demultiplexer feeding a 12-mode reconfigurable universal interferometer (126 phase shifters, 132 directional couplers)",
+      "evidence": {
+       "type": "architecture-paper",
+       "url": "https://arxiv.org/abs/2306.00874",
+       "locator": "p. 3 (Architecture)",
+       "verified": true
+      }
+     }
+    ],
+    "5": [
+     {
+      "node": "∅G-thermo",
+      "role": "primary",
+      "gap": true,
+      "state": "gap",
+      "summary": "the chip is programmed through thermo-optic phase shifters: «The 12-mode photonic integrated circuit (Si3N4 platform) is composed of 126 voltage-controlled thermo-optic phase shifters and 132 directional couplers»; the Atlas has no technology for it (ct_eo is the electro-optic drive with feed-forward)",
+      "evidence": {
+       "type": "architecture-paper",
+       "url": "https://arxiv.org/abs/2306.00874",
+       "locator": "p. 3 (Architecture)",
+       "verified": true
+      }
+     }
+    ],
+    "6": [
+     {
+      "node": "ro_spd",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "«the 12 outputs of the circuit are connected to high-efficiency superconducting nanowire single-photon detectors (SNSPD)», with a time-to-digital converter",
+      "evidence": {
+       "type": "architecture-paper",
+       "url": "https://arxiv.org/abs/2306.00874",
+       "locator": "p. 3 (Architecture)",
+       "verified": true
+      }
+     }
+    ],
+    "7": [
+     {
+      "node": "none",
+      "role": "primary",
+      "gap": false,
+      "state": "none",
+      "summary": "no QEC code",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://arxiv.org/abs/2306.00874",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "8": [
+     {
+      "node": "none",
+      "role": "primary",
+      "gap": false,
+      "state": "none",
+      "summary": "no decoder; no QEC",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://arxiv.org/abs/2306.00874",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "9": [
+     {
+      "node": "none",
+      "role": "primary",
+      "gap": false,
+      "state": "none",
+      "summary": "one source, one chip; no inter-module link",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://arxiv.org/abs/2306.00874",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "10": [
+     {
+      "node": "∅G-twofab",
+      "role": "primary",
+      "gap": true,
+      "state": "gap",
+      "summary": "needs two L10 nodes: a Si3N4 interferometer chip (fab_pic) and an InGaAs quantum-dot source (fab_mbe); the Atlas allows one",
+      "evidence": {
+       "type": "architecture-paper",
+       "url": "https://arxiv.org/abs/2306.00874",
+       "locator": "p. 3 (Architecture)",
+       "verified": false
+      }
+     },
+     {
+      "node": "fab_mbe",
+      "role": "alternate",
+      "gap": false,
+      "state": "station",
+      "summary": "an InGaAs quantum dot in a microcavity (a III-V heterostructure) as the single-photon source",
+      "evidence": {
+       "type": "architecture-paper",
+       "url": "https://arxiv.org/abs/2306.00874",
+       "locator": "p. 3 (Architecture)",
+       "verified": true
+      }
+     },
+     {
+      "node": "fab_pic",
+      "role": "alternate",
+      "gap": false,
+      "state": "station",
+      "summary": "a 12-mode photonic integrated circuit on the Si3N4 platform; the foundry is not stated",
+      "evidence": {
+       "type": "architecture-paper",
+       "url": "https://arxiv.org/abs/2306.00874",
+       "locator": "p. 3 (Architecture)",
+       "verified": true
+      }
+     }
+    ]
+   },
+   "records": [],
+   "codes": [],
+   "codes_run": [],
+   "evidence_counts": {
+    "verified": 7,
+    "total": 12
+   },
+   "refs": [
+    {
+     "url": "https://arxiv.org/abs/2306.00874",
+     "title": "A versatile single-photon-based quantum computing platform",
+     "kind": "paper"
+    },
+    {
+     "url": "https://arxiv.org/abs/2510.07240",
+     "title": "Learning photonic quantum states",
+     "kind": "paper"
+    },
+    {
+     "url": "https://www.quandela.com/products-and-services/cloud/",
+     "title": "Quandela Cloud",
+     "kind": "product"
+    }
+   ],
+   "profile": {
+    "qubit_type": "single photon from an InGaAs quantum dot in a microcavity (excited at 80 MHz, source at 5 K)",
+    "gate_mechanism": "post-selected linear-optical two-qubit gates in a reconfigurable universal interferometer",
+    "connectivity": "12-mode reconfigurable universal interferometer (126 thermo-optic phase shifters, 132 directional couplers)",
+    "degree": "",
+    "control": "126 voltage-controlled thermo-optic phase shifters on the Si3N4 chip",
+    "control_placement": "room temperature (thermo-optic phase shifters on the chip)",
+    "readout": "SNSPD on the 12 outputs, with a time-to-digital converter",
+    "err_2q_median": "6.2e-2 (post-selected CNOT: average gate fidelity 93.8 ± 0.6%, estimated by a symmetry-based method, a lower bound that includes state preparation and measurement; the mean of 114 measurements over 46 days; a post-selected gate, not ranked)",
+    "err_2q_best": "",
+    "readout_error": "",
+    "t1": "",
+    "t2": "",
+    "t_2q": "",
+    "t_meas": "",
+    "best_logical": "none",
+    "decoder": "none",
+    "realtime": "none",
+    "roadmap": "the 6-qubit generation before Belenos",
+    "role": "",
+    "gate_evidence": "device-benchmark",
+    "decoder_mode": "none",
+    "err_2q_median_num": null,
+    "flags": [],
+    "qubits_accessible": null,
+    "gate_evidence_derived": false,
+    "decoder_mode_derived": true,
+    "benchmarked": true
+   }
+  },
+  {
    "id": "quandela-belenos",
    "name": "Belenos",
    "org": "Quandela",
@@ -39334,12 +40902,12 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "Ascella prototype (the paper names Ascella, not Belenos): single photons from an InGaAs quantum-dot micropillar source, demultiplexed into many modes; qubit count bounded by source brightness ÷ demux loss; for the MosaiQ product line Quandela's page gives a «Bright fiber-pigtailed quantum-dot-based source»",
+      "summary": "single photons from a semiconductor quantum dot: «multi-photon states produced by a time-demultiplexed semiconductor quantum dot based on demand single-photon source»; a resonantly driven Pockels-cell demultiplexer turns the time bins into spatial modes, overall transmission above 85% (arXiv:2510.07240, which names Belenos: «Belenos is a twenty-four-mode cloud accessible photonic quantum processing unit»); the InGaAs micropillar source is described for the Ascella prototype",
       "evidence": {
-       "type": "architecture-paper-figure",
-       "url": "https://arxiv.org/abs/2306.00874",
-       "locator": "Fig. 1 (QD single-photon source at 5 K, active demux, 12-mode chip); SI §S-I + Fig. S1",
-       "verified": false
+       "type": "paper",
+       "url": "https://arxiv.org/abs/2510.07240",
+       "locator": "Appendix A, Applications B.1 and B.2, «g. Hardware»; §III Experiments",
+       "verified": true
       }
      }
     ],
@@ -39349,11 +40917,11 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "encoding not published for Belenos («12 photons / 24 modes» on Quandela's cloud page); in the Ascella prototype the train of photons is demultiplexed into spatial modes and the qubits are path-encoded, so time-bin is not the cited paper's encoding",
+      "summary": "one photon in two modes: «12 photons / 24 modes» for Belenos on Quandela's cloud page (read 16 Dec 2026) and «12 photonic qubits» in the launch release; whether the two modes are paths or time bins is not published for Belenos; the Ascella prototype is path-encoded (arXiv:2306.00874), which this technology covers",
       "evidence": {
-       "type": "architecture-paper",
-       "url": "https://arxiv.org/abs/2306.00874",
-       "locator": "Methods: Architecture (path-degree-of-freedom encoding)",
+       "type": "vendor-architecture-page",
+       "url": "https://www.quandela.com/products-and-services/cloud/",
+       "locator": "processor list: «Belenos», «12 photons / 24 modes», «Available»",
        "verified": false
       }
      },
@@ -39405,27 +40973,27 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "Ascella prototype (the paper names Ascella, not Belenos): a 12-mode universal interferometer fed by the demultiplexed QD source; for Belenos only «12 photons / 24 modes» (Quandela's cloud page), and a «programmable SiN circuit» for the MosaiQ line",
+      "summary": "a 24-mode universal interferometer: «a twelve- or twenty-four-mode photonic circuit made of an array of fully-programmable Mach–Zehnder interferometers implementing Clements et. al universal design», with 552 directional couplers; the runs reported use up to 19 modes (arXiv:2510.07240, which names Belenos)",
       "evidence": {
-       "type": "architecture-paper-figure",
-       "url": "https://arxiv.org/abs/2306.00874",
-       "locator": "Fig. 1 (architecture); Methods: Architecture (12-mode universal interferometer)",
-       "verified": false
+       "type": "paper",
+       "url": "https://arxiv.org/abs/2510.07240",
+       "locator": "Appendix A, Applications B.1 and B.2, «g. Hardware»; §III Experiments",
+       "verified": true
       }
      }
     ],
     "5": [
      {
-      "node": "ct_eo",
+      "node": "∅G-thermo",
       "role": "primary",
-      "gap": false,
-      "state": "station",
-      "summary": "Ascella prototype (the paper names Ascella, not Belenos): 126 voltage-controlled thermo-optic phase shifters on the Si3N4 chip - thermo-optic, not electro-optic; control not published for Belenos; no clock rate or source brightness public",
+      "gap": true,
+      "state": "gap",
+      "summary": "the circuit is programmed through thermo-optic phase shifters: «a 24-mode silica glass interferometer with 552 beam splitters integrated as directional couplers and 676 reconfigurable thermo-optic phase shifters driven by custom low-noise current electronics»; «The circuit is calibrated using machine learning», with automatic recalibration from periodically acquired samples; the Atlas has no technology for it (ct_eo is electro-optic switching with feed-forward) (arXiv:2510.07240, which names Belenos)",
       "evidence": {
-       "type": "architecture-paper-figure",
-       "url": "https://arxiv.org/abs/2306.00874",
-       "locator": "§II Chip control; SI §S-IV + Fig. S8 (phase-shifter voltage model)",
-       "verified": false
+       "type": "paper",
+       "url": "https://arxiv.org/abs/2510.07240",
+       "locator": "Appendix A, Applications B.1 and B.2, «g. Hardware»; §III Experiments",
+       "verified": true
       }
      }
     ],
@@ -39435,12 +41003,12 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "Ascella prototype (the paper names Ascella, not Belenos): the 12 outputs of the circuit go to superconducting nanowire single-photon detectors (SNSPD); detectors not named for Belenos",
+      "summary": "«16 polarization-resolved photon-number-resolving (P-PNR) detectors, each based on 28 interleaved pixels» and «8 superconducting nanowire single-photon detectors (SNSPD)»; single-photon detection probability 90–92%, two-photon about 78% (arXiv:2510.07240, which names Belenos)",
       "evidence": {
-       "type": "architecture-paper",
-       "url": "https://arxiv.org/abs/2306.00874",
-       "locator": "Methods: Architecture (12 SNSPD outputs + time-to-digital converter)",
-       "verified": false
+       "type": "paper",
+       "url": "https://arxiv.org/abs/2510.07240",
+       "locator": "Appendix A, Applications B.1 and B.2, «g. Hardware»; §III Experiments",
+       "verified": true
       }
      }
     ],
@@ -39508,12 +41076,12 @@
       "role": "primary",
       "gap": true,
       "state": "gap",
-      "summary": "needs two L10 nodes: a Si3N4 interferometer chip (fab_pic) plus an InGaAs quantum-dot source (fab_mbe); the Atlas allows one; read from the paper of the Ascella prototype, which does not name Belenos",
+      "summary": "needs two L10 nodes: the interferometer is «a 24-mode silica glass interferometer», laser-written by the title of the conference paper it cites («A 24-mode laser-written universal photonic processor in a glass-based platform», SPIE 2025), and the photons come from a semiconductor quantum-dot source; the Atlas allows one (arXiv:2510.07240, which names Belenos)",
       "evidence": {
-       "type": "architecture-paper",
-       "url": "https://arxiv.org/abs/2306.00874",
-       "locator": "Methods: Architecture (Si3N4 PIC); SI §S-I (InGaAs QD micropillar source)",
-       "verified": false
+       "type": "paper",
+       "url": "https://arxiv.org/abs/2510.07240",
+       "locator": "Appendix A, «g. Hardware», with its reference [88]; §III Experiments",
+       "verified": true
       }
      },
      {
@@ -39521,7 +41089,7 @@
       "role": "alternate",
       "gap": false,
       "state": "station",
-      "summary": "Ascella prototype (the paper names Ascella, not Belenos): an InGaAs quantum dot in a monolithic micropillar (III-V heterostructure); not described for Belenos",
+      "summary": "a semiconductor quantum-dot single-photon source (arXiv:2510.07240, which names Belenos); the material and the growth are published only for the Ascella prototype: an InGaAs quantum dot in a monolithic micropillar, a III-V heterostructure (arXiv:2306.00874)",
       "evidence": {
        "type": "architecture-paper",
        "url": "https://arxiv.org/abs/2306.00874",
@@ -39534,11 +41102,11 @@
       "role": "alternate",
       "gap": false,
       "state": "station",
-      "summary": "Ascella prototype (the paper names Ascella, not Belenos): a 12-mode Si3N4 photonic integrated circuit; foundry not stated; not described for Belenos",
+      "summary": "the nearest technology, not a description: the paper that names Belenos calls its 24-mode silica glass interferometer «The photonic integrated circuit used for light manipulation», and that circuit is laser-written in glass (the title of its reference [88]), not made on a foundry line; the Si3N4 chip is the Ascella prototype's (arXiv:2306.00874)",
       "evidence": {
-       "type": "architecture-paper",
-       "url": "https://arxiv.org/abs/2306.00874",
-       "locator": "Methods: Architecture (12-mode Si3N4 photonic integrated circuit)",
+       "type": "paper",
+       "url": "https://arxiv.org/abs/2510.07240",
+       "locator": "Appendix A, «g. Hardware», with its reference [88]",
        "verified": false
       }
      }
@@ -39548,10 +41116,25 @@
    "codes": [],
    "codes_run": [],
    "evidence_counts": {
-    "verified": 0,
+    "verified": 5,
     "total": 15
    },
    "refs": [
+    {
+     "url": "https://arxiv.org/abs/2510.07240",
+     "title": "Learning photonic quantum states",
+     "kind": "paper"
+    },
+    {
+     "url": "https://www.quandela.com/wp-content/uploads/2026/03/Quandela-Roadmap-190326-web.pdf",
+     "title": "Quandela — roadmap document (March 2026)",
+     "kind": "whitepaper"
+    },
+    {
+     "url": "https://www.quandela.com/products-and-services/cloud/",
+     "title": "Quandela — cloud (the list of processors)",
+     "kind": "product"
+    },
     {
      "url": "https://thequantuminsider.com/2026/07/24/9-quantum-computing-companies-working-with-photonic-technology",
      "title": "Photonic Quantum Technology Companies in 2026",
@@ -39564,13 +41147,13 @@
     }
    ],
    "profile": {
-    "qubit_type": "single photon from a semiconductor quantum dot in a micropillar cavity",
+    "qubit_type": "single photon from a semiconductor quantum dot: «multi-photon states produced by a time-demultiplexed semiconductor quantum dot based on demand single-photon source» (arXiv:2510.07240, which names Belenos); the micropillar cavity is described for the Ascella prototype",
     "gate_mechanism": "post-selected/heralded linear-optical two-qubit gates in a reconfigurable interferometer mesh",
-    "connectivity": "reconfigurable interferometer mesh",
+    "connectivity": "a 24-mode universal interferometer: «an array of fully-programmable Mach–Zehnder interferometers implementing Clements et. al universal design», with 552 directional couplers (arXiv:2510.07240)",
     "degree": "",
-    "control": "not published for Belenos; the chip of the Ascella prototype is driven by voltage-controlled thermo-optic phase shifters (arXiv:2306.00874)",
-    "control_placement": "room temperature (thermo-optic phase shifters on the Ascella prototype; not published for Belenos)",
-    "readout": "SNSPD",
+    "control": "676 reconfigurable thermo-optic phase shifters «driven by custom low-noise current electronics» on a 24-mode silica glass interferometer; the circuit is calibrated by machine learning and recalibrates itself from periodically acquired samples (arXiv:2510.07240, Appendix A)",
+    "control_placement": "thermo-optic phase shifters on the chip of the processor, driven by current electronics (arXiv:2510.07240); the operating temperature is not stated",
+    "readout": "16 polarization-resolved photon-number-resolving detectors of 28 interleaved pixels each (up to two photons per mode) and 8 SNSPDs; single-photon detection probability 90–92%, two-photon about 78% (arXiv:2510.07240)",
     "err_2q_median": "not published for Belenos; the 6.2e-2 is the Ascella prototype's post-selected CNOT (average gate fidelity 93.8 +- 0.6%, symmetry-based estimation, SPAM included)",
     "err_2q_best": "",
     "readout_error": "",
@@ -39587,8 +41170,7 @@
     "decoder_mode": "none",
     "err_2q_median_num": null,
     "flags": [
-     "no-published-error-rates",
-     "source-not-confirmed"
+     "no-published-error-rates"
     ],
     "qubits_accessible": null,
     "gate_evidence_derived": true,
@@ -39604,8 +41186,8 @@
    "country": "France",
    "family": "PHOTON",
    "map_path": "ph_fusion",
-   "status": "ANNOUNCED (Quandela: 'available to our Premium customers and partners through Quandela cloud platform in 2026'; OVHcloud to offer Canopus from mid-2026)",
-   "status_date": "2026 (target)",
+   "status": "ANNOUNCED (Quandela's cloud page, read 16 Dec 2026: «24 photons / 48 modes», «Coming early 2027»; the Canopus page of March 2026, which promised availability to Premium customers and partners in 2026, now serves the MosaiQ page without the name; OVHcloud was to offer Canopus from mid-2026)",
+   "status_date": "2027 (target)",
    "physical_qubits_num": 24,
    "access": "planned: Quandela cloud (Premium customers and partners) and OVHcloud",
    "units": {
@@ -39635,11 +41217,11 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "path/time-bin photonic qubits (MosaiQ lineage, as Belenos); not stated for Canopus",
+      "summary": "one photon in two modes: «24 photons / 48 modes» for Canopus on Quandela's cloud page (read 16 Dec 2026); whether the two modes are paths or time bins is not published",
       "evidence": {
-       "type": "inferred",
-       "url": "https://www.quandela.com/canopus/",
-       "locator": "",
+       "type": "vendor-architecture-page",
+       "url": "https://www.quandela.com/products-and-services/cloud/",
+       "locator": "processor list: «Canopus», «24 photons / 48 modes», «Coming early 2027»",
        "verified": false
       }
      }
@@ -39676,15 +41258,15 @@
     ],
     "5": [
      {
-      "node": "ct_eo",
+      "node": "undisclosed",
       "role": "primary",
       "gap": false,
-      "state": "station",
-      "summary": "electro-optic control (MosaiQ lineage); not stated",
+      "state": "undisclosed",
+      "summary": "control not published for Canopus: Quandela's pages give a «programmable SiN circuit» for the MosaiQ line and no phase-shifter type",
       "evidence": {
        "type": "inferred",
-       "url": "https://www.quandela.com/canopus/",
-       "locator": "",
+       "url": "https://www.quandela.com/products-and-services/mosaiq/",
+       "locator": "feature list: «All-to-all qubit connectivity; programmable SiN circuit»",
        "verified": false
       }
      }
@@ -39774,13 +41356,13 @@
    },
    "refs": [
     {
-     "url": "https://www.quandela.com/canopus/",
-     "title": "Canopus - Quandela",
-     "kind": "product"
+     "url": "https://www.quandela.com/wp-content/uploads/2026/03/Quandela-Roadmap-190326-web.pdf",
+     "title": "Quandela — roadmap document (March 2026)",
+     "kind": "whitepaper"
     },
     {
-     "url": "https://www.quandela.com/products-and-services/mosaiq/",
-     "title": "Quandela MosaiQ - The Photonic Quantum Computer",
+     "url": "https://www.quandela.com/products-and-services/cloud/",
+     "title": "Quandela — cloud (the list of processors)",
      "kind": "product"
     },
     {
@@ -39861,11 +41443,11 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "path/time-bin-encoded single-photon qubits from one demultiplexed QD source; 12 qubits (delivered CEA TGCC Oct 2025)",
+      "summary": "one photon in two modes: 12 data qubits and «#modes 24» in the specification table of Quandela's page for Lucy (read 16 Dec 2026); whether the two modes are paths or time bins is not published for Lucy; the Ascella prototype is path-encoded (arXiv:2306.00874), which this technology covers",
       "evidence": {
        "type": "vendor-architecture-page",
-       "url": "https://www.quandela.com/products-and-services/mosaiq/",
-       "locator": "",
+       "url": "https://www.quandela.com/qpus/lucy/",
+       "locator": "specification table: «Product Line / QPU: MOSAIQ-12», «#modes: 24»; 12 «Data Qubits»",
        "verified": false
       }
      },
@@ -39874,11 +41456,11 @@
       "role": "alternate",
       "gap": false,
       "state": "station",
-      "summary": "dual-rail path encoding (Quandela also uses polarisation encodings)",
+      "summary": "Ascella prototype (the paper names Ascella, not Lucy): «The quantum information is encoded in the path degree of freedom» (dual-rail); not published for Lucy",
       "evidence": {
-       "type": "vendor-architecture-page",
-       "url": "https://www.quandela.com/products-and-services/mosaiq/",
-       "locator": "",
+       "type": "architecture-paper",
+       "url": "https://arxiv.org/abs/2306.00874",
+       "locator": "Methods: Architecture (path-degree-of-freedom encoding)",
        "verified": false
       }
      }
@@ -39889,11 +41471,11 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "post-selected/heralded linear-optical 2Q gates, not FBQC fusion; launched on Joliot-Curie HPC 14 Apr 2026; published fidelities exist only for Ascella",
+      "summary": "linear-optical two-qubit gates, heralded or post-selected in the Ascella prototype (the scheme is not published for Lucy), not FBQC fusion; Quandela's page for Lucy gives «2-qubit gate fidelity (99.0 ± 0.8)%» and «1-qubit gate fidelity (99.6 ± 0.1)%» with no protocol; launched on Joliot-Curie HPC 14 Apr 2026",
       "evidence": {
        "type": "vendor-architecture-page",
-       "url": "https://www.quandela.com/products-and-services/mosaiq/",
-       "locator": "",
+       "url": "https://www.quandela.com/qpus/lucy/",
+       "locator": "specification table: «2-qubit gate fidelity», «1-qubit gate fidelity»",
        "verified": false
       }
      }
@@ -39915,15 +41497,15 @@
     ],
     "5": [
      {
-      "node": "ct_eo",
+      "node": "undisclosed",
       "role": "primary",
       "gap": false,
-      "state": "station",
-      "summary": "electro-optic control, room temperature; on-prem HPC-integrated at CEA TGCC (Joliot-Curie)",
+      "state": "undisclosed",
+      "summary": "control not published for Lucy: its page gives «Photonic chip design: Universal» and the MosaiQ page a «programmable SiN circuit», neither a phase-shifter type; the Si3N4 chip of the Ascella prototype has 126 voltage-controlled thermo-optic phase shifters (arXiv:2306.00874); on-prem at CEA TGCC (Joliot-Curie)",
       "evidence": {
-       "type": "vendor-architecture-page",
-       "url": "https://www.quandela.com/products-and-services/mosaiq/",
-       "locator": "",
+       "type": "inferred",
+       "url": "https://www.quandela.com/qpus/lucy/",
+       "locator": "specification table: «Photonic chip design: Universal»",
        "verified": false
       }
      }
@@ -40052,6 +41634,16 @@
    },
    "refs": [
     {
+     "url": "https://www.quandela.com/qpus/lucy/",
+     "title": "Lucy - Quandela",
+     "kind": "product"
+    },
+    {
+     "url": "https://www.quandela.com/products-and-services/mosaiq/",
+     "title": "Quandela MosaiQ - The Photonic Quantum Computer",
+     "kind": "product"
+    },
+    {
      "url": "https://thequantuminsider.com/2026/07/24/9-quantum-computing-companies-working-with-photonic-technology",
      "title": "Photonic Quantum Technology Companies in 2026",
      "kind": "press"
@@ -40062,12 +41654,12 @@
     "gate_mechanism": "post-selected/heralded linear-optical two-qubit gates",
     "connectivity": "reconfigurable interferometer mesh",
     "degree": "",
-    "control": "electro-optic control",
-    "control_placement": "room-temp electro-optic",
+    "control": "not published for Lucy; the chips of the two Quandela machines with a paper are driven by thermo-optic phase shifters: Ascella (arXiv:2306.00874) and Belenos (arXiv:2510.07240)",
+    "control_placement": "room temperature (thermo-optic phase shifters on the Ascella prototype; not published for Lucy)",
     "readout": "SNSPD",
-    "err_2q_median": "not published for Lucy (as for Belenos); the 0.062 was the Ascella prototype's post-selected CNOT error",
+    "err_2q_median": "1.0e-2 («2-qubit gate fidelity (99.0 ± 0.8)%» in the specification table of Quandela's page for Lucy, read 16 Dec 2026; the gate, the protocol and the conditioning are not named, and a linear-optical two-qubit gate is heralded or post-selected; not ranked); the same table: «1-qubit gate fidelity (99.6 ± 0.1)%»",
     "err_2q_best": "",
-    "readout_error": "",
+    "readout_error": "1e-2 («Read-out fidelity 99 %», the specification table of Quandela's page for Lucy)",
     "t1": "",
     "t2": "",
     "t_2q": "",
@@ -40077,17 +41669,14 @@
     "realtime": "none",
     "roadmap": "Canopus 24 q",
     "role": "",
-    "gate_evidence": "none",
+    "gate_evidence": "vendor-dashboard",
     "decoder_mode": "none",
     "err_2q_median_num": null,
-    "flags": [
-     "no-published-error-rates",
-     "source-not-confirmed"
-    ],
+    "flags": [],
     "qubits_accessible": null,
-    "gate_evidence_derived": true,
+    "gate_evidence_derived": false,
     "decoder_mode_derived": true,
-    "benchmarked": false
+    "benchmarked": true
    }
   },
   {
@@ -41373,9 +42962,9 @@
    },
    "records": [
     {
-     "key": "rate",
+     "key": "exec_rate",
      "num": 39000.0,
-     "unit": "Hz",
+     "unit": "samples/s",
      "text": "",
      "scope": "best (1 / 25.6 us sampling rate)",
      "date": "May 2026",
@@ -41638,20 +43227,20 @@
    },
    "records": [
     {
+     "key": "clock_rate",
+     "num": 1000000.0,
+     "unit": "Hz",
+     "text": "",
+     "scope": "typical (clock)",
+     "date": "Jan 2025",
+     "url": "https://www.nature.com/articles/s41586-024-08406-9"
+    },
+    {
      "key": "photon_loss_path",
      "num": 0.96,
      "unit": "fraction",
      "text": "whether measured end to end or summed from the loss budget is not said",
      "scope": "typical (about 14 dB from squeezed-state synthesis to detection in the QPU)",
-     "date": "Jan 2025",
-     "url": "https://www.nature.com/articles/s41586-024-08406-9"
-    },
-    {
-     "key": "rate",
-     "num": 1000000.0,
-     "unit": "Hz",
-     "text": "",
-     "scope": "typical (clock)",
      "date": "Jan 2025",
      "url": "https://www.nature.com/articles/s41586-024-08406-9"
     },
@@ -42333,11 +43922,11 @@
       "role": "alternate",
       "gap": false,
       "state": "station",
-      "summary": "roadmap: Pinnacle generalized-bicycle qLDPC compilation (not run); the cited paper, by authors at Iceberg Quantum, describes no device and names neither Diraq nor imec",
+      "summary": "roadmap, not run and not tied to the 8-qubit array: Diraq names Iceberg Quantum's qLDPC codes «a key component of our error-correction strategy» and says its electron shuttling lets distant qubits interact (release of 1 Aug 2025); the Pinnacle paper, by authors at Iceberg Quantum, names neither Diraq nor imec",
       "evidence": {
-       "type": "architecture-paper-figure",
-       "url": "https://arxiv.org/abs/2602.11457",
-       "locator": "Fig. 1 (Pinnacle examples for RSA-2048); §V.A + Table I (GB codes); Fig. 6 (logical error sims)",
+       "type": "press-technical",
+       "url": "https://www.diraq.com/newsdesk/iceberg-quantum-boosts-diraqs-error-correction-expertise",
+       "locator": "«Iceberg's qLDPC codes will continue to form a key component of our error-correction strategy»; «Diraq's architecture makes qLDPC codes straightforward to implement because the electron-shuttling mechanism developed by the team enables distant qubits to interact.»",
        "verified": false
       }
      }
@@ -42450,7 +44039,7 @@
     "t2": "1.31e-3 (Hahn echo); 4.1e-5 (Ramsey T2*)",
     "t_2q": "2.4e-6",
     "t_meas": "",
-    "best_logical": "none on hardware. The Iceberg Pinnacle architecture (generalized bicycle qLDPC) claims 150,000 physical to 1,000 logical (~150:1) and RSA-2048 in <100,000 physical qubits",
+    "best_logical": "none on hardware. Diraq's release of 1 Aug 2025 on its work with Iceberg Quantum: «Iceberg's qLDPC codes will continue to form a key component of our error-correction strategy»; the Pinnacle paper (generalized-bicycle qLDPC; 150,000 physical to 1,000 logical, about 150:1, and RSA-2048 in under 100,000 physical qubits) is Iceberg Quantum's and names neither Diraq nor this array",
     "decoder": "not specified",
     "realtime": "none",
     "roadmap": "millions of qubits by 2031, tens of millions by 2033",
@@ -46755,15 +48344,15 @@
    "layers": {
     "1": [
      {
-      "node": "fluxq",
+      "node": "fluxonium",
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "analog chips «based on fluxoniums», 10 analog qubits, inaugurated at BSC on 28 May 2026 (vendor release, no paper); the company's 2021 paper described few, highly coherent flux qubits for a coherent annealer",
+      "summary": "analog chips «based on fluxoniums», 10 analog qubits, inaugurated at BSC on 28 May 2026 (vendor release, no paper); the release's photo caption: «analog fluxonium quantum computer»; neither «flux qubit» nor «persistent-current» occurs in it; the company's 2021 paper described few, highly coherent flux qubits for a coherent annealer",
       "evidence": {
        "type": "press",
        "url": "https://qilimanjaro.tech/qilimanjaros-new-analog-quantum-system-inaugurated-at-the-barcelona-supercomputing-center/",
-       "locator": "«beginning with a 10 analog qubit system»; «analog chips based on fluxoniums»",
+       "locator": "«beginning with a 10 analog qubit system»; «analog chips based on fluxoniums»; caption: «Inside Qilimanjaro Quantum Tech's analog fluxonium quantum computer, inaugurated at the Barcelona Supercomputing Center»",
        "verified": true
       }
      }
@@ -46929,7 +48518,7 @@
     "connectivity": "not published",
     "degree": "",
     "control": "analog control; not published (the co-development of QPUs with QuantWare that the register carried is not in the release of 28 May 2026 and has no source in the row)",
-    "control_placement": "on-chip flux DAC (unverified)",
+    "control_placement": "not published",
     "readout": "not published (the register's «flux readout» has no source in the row)",
     "err_2q_median": "not published",
     "err_2q_best": "",
@@ -47138,13 +48727,12 @@
     "ionq-ba133-qldpc-testbed",
     "ionq-superion-10k",
     "photonic-inc",
-    "tsinghua-kunlun-32"
+    "tsinghua-kunlun-32",
+    "zju-bb36"
    ],
    "alternate": [
     "diraq-imec-8q",
     "ibm-loon",
-    "iqm-emerald-54",
-    "iqm-halocene-150",
     "quantinuum-helios"
    ]
   },
@@ -47215,9 +48803,6 @@
     "orca-pt2",
     "orca-pt3",
     "psiquantum-omega",
-    "quandela-belenos",
-    "quandela-canopus-24",
-    "quandela-lucy",
     "quix-carina",
     "riken-optical-qc",
     "ustc-jiuzhang1",
@@ -47243,6 +48828,7 @@
    "primary": [
     "aqt-ibex-q1",
     "aqt-lynx",
+    "aqt-otter",
     "ionq-aria",
     "ionq-ba133-qldpc-testbed",
     "ionq-forte",
@@ -47372,9 +48958,12 @@
     "ibm-starling",
     "ibm-system-two-cscs",
     "iqcc-facility",
+    "iqm-aaltoq20",
     "iqm-emerald-54",
     "iqm-garnet-20",
     "iqm-halocene-150",
+    "iqm-pathfinder-ornl",
+    "iqm-spark-cbnu",
     "iqm-spark-eldorado",
     "iqm-star-24",
     "iqm-star-6",
@@ -47401,6 +48990,7 @@
     "rigetti-cepheus-1-108q",
     "rigetti-cepheus-1-36q",
     "rigetti-novera-9",
+    "riken-144q",
     "spinq-ursa-major",
     "sustc-biased-erasure",
     "sustech-dualrail-8",
@@ -47411,7 +49001,8 @@
     "ustc-zuchongzhi-3.2",
     "vtt-q50",
     "zhuangzi-2.0",
-    "zju-125q"
+    "zju-125q",
+    "zju-bb36"
    ],
    "alternate": [
     "fujitsu-1000q",
@@ -47479,13 +49070,13 @@
    "primary": [
     "aqt-ibex-q1",
     "aqt-lynx",
+    "aqt-otter",
     "eleqtron-jion",
     "eleqtron-qsea-i-10",
     "ionq-aria",
     "ionq-ba133-qldpc-testbed",
     "ionq-forte",
     "ionq-oxford-quartet",
-    "ionq-superion-256",
     "ionq-tempo",
     "oxford-ion-network",
     "psnc-piast-q",
@@ -47508,7 +49099,8 @@
     "ibm-kookaburra",
     "ibm-loon",
     "ibm-starling",
-    "tsinghua-kunlun-32"
+    "tsinghua-kunlun-32",
+    "zju-bb36"
    ],
    "alternate": []
   },
@@ -47563,9 +49155,12 @@
     "ibm-system-two-cscs",
     "intel-tunnel-falls",
     "iqcc-facility",
+    "iqm-aaltoq20",
     "iqm-emerald-54",
     "iqm-garnet-20",
     "iqm-halocene-150",
+    "iqm-pathfinder-ornl",
+    "iqm-spark-cbnu",
     "iqm-spark-eldorado",
     "iqsc-fluxonium-22",
     "kriss-20q",
@@ -47597,6 +49192,7 @@
     "rigetti-cepheus-1-108q",
     "rigetti-cepheus-1-36q",
     "rigetti-novera-9",
+    "riken-144q",
     "riken-64q",
     "riken-fujitsu-256q",
     "riken-fujitsu-64q",
@@ -47655,6 +49251,7 @@
     "orca-pt2",
     "orca-pt3",
     "psiquantum-omega",
+    "quandela-ascella",
     "quandela-belenos",
     "quandela-canopus-24",
     "quandela-lucy",
@@ -47819,9 +49416,12 @@
     "ibm-starling",
     "ibm-system-two-cscs",
     "iqcc-facility",
+    "iqm-aaltoq20",
     "iqm-emerald-54",
     "iqm-garnet-20",
     "iqm-halocene-150",
+    "iqm-pathfinder-ornl",
+    "iqm-spark-cbnu",
     "iqm-spark-eldorado",
     "iqm-star-24",
     "iqm-star-6",
@@ -47847,6 +49447,7 @@
     "rigetti-cepheus-1-108q",
     "rigetti-cepheus-1-36q",
     "rigetti-novera-9",
+    "riken-144q",
     "riken-64q",
     "riken-fujitsu-256q",
     "riken-fujitsu-64q",
@@ -47859,7 +49460,8 @@
     "ustc-zuchongzhi-3.2",
     "vtt-q50",
     "zhuangzi-2.0",
-    "zju-125q"
+    "zju-125q",
+    "zju-bb36"
    ],
    "alternate": []
   },
@@ -47932,7 +49534,6 @@
     "ionq-aria",
     "ionq-ba133-qldpc-testbed",
     "ionq-forte",
-    "ionq-oxford-quartet",
     "ionq-superion-10k",
     "ionq-superion-256",
     "ionq-tempo",
@@ -48015,6 +49616,7 @@
   },
   "enc_timebin": {
    "primary": [
+    "quandela-ascella",
     "quandela-belenos",
     "quandela-canopus-24",
     "quandela-lucy"
@@ -48095,6 +49697,7 @@
     "microsoft-majorana-2"
    ],
    "alternate": [
+    "quandela-ascella",
     "quandela-belenos",
     "quandela-lucy"
    ]
@@ -48148,6 +49751,7 @@
    ],
    "alternate": [
     "fujitsu-snv-prototype",
+    "quandela-ascella",
     "quandela-belenos",
     "quandela-lucy"
    ]
@@ -48204,9 +49808,12 @@
     "ibm-starling",
     "ibm-system-two-cscs",
     "iqcc-facility",
+    "iqm-aaltoq20",
     "iqm-emerald-54",
     "iqm-garnet-20",
     "iqm-halocene-150",
+    "iqm-pathfinder-ornl",
+    "iqm-spark-cbnu",
     "iqm-spark-eldorado",
     "iqm-star-24",
     "iqm-star-6",
@@ -48237,6 +49844,7 @@
     "rigetti-cepheus-1-108q",
     "rigetti-cepheus-1-36q",
     "rigetti-novera-9",
+    "riken-144q",
     "riken-64q",
     "riken-fujitsu-256q",
     "riken-fujitsu-64q",
@@ -48250,7 +49858,8 @@
     "ustc-zuchongzhi-3.2",
     "vtt-q50",
     "zhuangzi-2.0",
-    "zju-125q"
+    "zju-125q",
+    "zju-bb36"
    ],
    "alternate": [
     "dwave-dualrail-17",
@@ -48269,6 +49878,7 @@
    "primary": [
     "aqt-ibex-q1",
     "aqt-lynx",
+    "aqt-otter",
     "eleqtron-jion",
     "eleqtron-qsea-i-10",
     "ionq-aria",
@@ -48304,7 +49914,8 @@
   },
   "fluxonium": {
    "primary": [
-    "iqsc-fluxonium-22"
+    "iqsc-fluxonium-22",
+    "qilimanjaro"
    ],
    "alternate": []
   },
@@ -48312,8 +49923,7 @@
    "primary": [
     "dwave-advantage",
     "dwave-advantage2",
-    "dwave-advantage3-20000",
-    "qilimanjaro"
+    "dwave-advantage3-20000"
    ],
    "alternate": []
   },
@@ -48404,6 +50014,7 @@
    "primary": [
     "etri-8photon",
     "psiquantum-omega",
+    "quandela-ascella",
     "quandela-belenos",
     "quandela-canopus-24",
     "quandela-lucy",
@@ -48435,6 +50046,7 @@
    "primary": [
     "aqt-ibex-q1",
     "aqt-lynx",
+    "aqt-otter",
     "ionq-aria",
     "ionq-ba133-qldpc-testbed",
     "ionq-forte",
@@ -48538,9 +50150,12 @@
     "ibm-starling",
     "ibm-system-two-cscs",
     "iqcc-facility",
+    "iqm-aaltoq20",
     "iqm-emerald-54",
     "iqm-garnet-20",
     "iqm-halocene-150",
+    "iqm-pathfinder-ornl",
+    "iqm-spark-cbnu",
     "iqm-spark-eldorado",
     "iqm-star-24",
     "iqm-star-6",
@@ -48571,7 +50186,8 @@
     "ustc-zuchongzhi-3.2",
     "vtt-q50",
     "zhuangzi-2.0",
-    "zju-125q"
+    "zju-125q",
+    "zju-bb36"
    ],
    "alternate": [
     "ctqg-tianyan-504",
@@ -48601,10 +50217,8 @@
   },
   "ic_ionphoton": {
    "primary": [
-    "ionq-superion-256",
     "oxford-ion-network",
-    "quantinuum-apollo",
-    "umd-duke-ion"
+    "quantinuum-apollo"
    ],
    "alternate": []
   },
@@ -48654,6 +50268,7 @@
    "primary": [
     "aqt-ibex-q1",
     "aqt-lynx",
+    "aqt-otter",
     "eleqtron-jion",
     "eleqtron-qsea-i-10",
     "ionq-aria",
@@ -48698,6 +50313,7 @@
     "etri-8photon",
     "orca-pt1",
     "psiquantum-omega",
+    "quandela-ascella",
     "quandela-belenos",
     "quandela-canopus-24",
     "quandela-lucy",
@@ -48763,9 +50379,12 @@
     "ibm-starling",
     "ibm-system-two-cscs",
     "iqcc-facility",
+    "iqm-aaltoq20",
     "iqm-emerald-54",
     "iqm-garnet-20",
     "iqm-halocene-150",
+    "iqm-pathfinder-ornl",
+    "iqm-spark-cbnu",
     "iqm-spark-eldorado",
     "iqm-star-24",
     "iqm-star-6",
@@ -48793,6 +50412,7 @@
     "rigetti-cepheus-1-108q",
     "rigetti-cepheus-1-36q",
     "rigetti-novera-9",
+    "riken-144q",
     "riken-64q",
     "riken-fujitsu-256q",
     "riken-fujitsu-64q",
@@ -48804,7 +50424,8 @@
     "ustc-zuchongzhi-3.0",
     "vtt-q50",
     "zhuangzi-2.0",
-    "zju-125q"
+    "zju-125q",
+    "zju-bb36"
    ],
    "alternate": [
     "dwave-advantage",
@@ -48845,6 +50466,7 @@
    "primary": [
     "aqt-ibex-q1",
     "aqt-lynx",
+    "aqt-otter",
     "eleqtron-jion",
     "eleqtron-qsea-i-10",
     "fujitsu-snv-prototype",
@@ -48973,6 +50595,7 @@
     "orca-pt2",
     "orca-pt3",
     "psiquantum-omega",
+    "quandela-ascella",
     "quandela-belenos",
     "quandela-canopus-24",
     "quandela-lucy",
@@ -49053,9 +50676,12 @@
     "ibm-starling",
     "ibm-system-two-cscs",
     "iqcc-facility",
+    "iqm-aaltoq20",
     "iqm-emerald-54",
     "iqm-garnet-20",
     "iqm-halocene-150",
+    "iqm-pathfinder-ornl",
+    "iqm-spark-cbnu",
     "iqm-spark-eldorado",
     "iqm-star-24",
     "iqm-star-6",
@@ -49084,6 +50710,7 @@
     "rigetti-cepheus-1-108q",
     "rigetti-cepheus-1-36q",
     "rigetti-novera-9",
+    "riken-144q",
     "riken-64q",
     "riken-fujitsu-256q",
     "riken-fujitsu-64q",
@@ -49097,7 +50724,8 @@
     "ustc-zuchongzhi-3.2",
     "vtt-q50",
     "zhuangzi-2.0",
-    "zju-125q"
+    "zju-125q",
+    "zju-bb36"
    ],
    "alternate": []
   }

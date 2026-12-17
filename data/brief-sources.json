@@ -1405,12 +1405,14 @@
    "title": "Seconds-scale coherence on an optical clock transition in a tweezer array",
    "journal": "Science",
    "volume": "366",
-   "pages": "93",
-   "date": "2019",
+   "pages": "93–97",
+   "date": "2019-10-04",
    "arxiv": "1904.10934",
    "kind": "journal",
    "url": "https://arxiv.org/abs/1904.10934",
-   "verified": false
+   "verified": true,
+   "issue": "6461",
+   "doi": "10.1126/science.aay0644"
   },
   "arxiv:1905.02094": {
    "authors": [
@@ -5352,16 +5354,21 @@
     "Barka Khan",
     "Dhananjay Joshi",
     "Siddharth Singh",
-    "Martijn F. S. Zwanenburg"
+    "Martijn F. S. Zwanenburg",
+    "Eugene Y. Huang",
+    "Nataliia Zhurbina",
+    "Figen Yilmaz",
+    "Lukas Johannes Splitthoff",
+    "Srijit Goswami",
+    "Christian Kraglund Andersen"
    ],
-   "etal": true,
    "n_authors": 12,
    "title": "Flip-chip integrated superconducting qubits using electroplated bump bonds",
    "date": "2026-08-07",
    "arxiv": "2608.07306",
    "kind": "preprint",
    "url": "https://arxiv.org/abs/2608.07306",
-   "verified": false
+   "verified": true
   },
   "arxiv:2608.13110": {
    "authors": [
@@ -7618,9 +7625,16 @@
   },
   "doi:10.1038/s41567-026-03315-2": {
    "authors": [
-    "Kyle DeBry"
+    "Kyle DeBry",
+    "Nadine Meister",
+    "Agustin Valdes Martinez",
+    "Colin D. Bruzewicz",
+    "Xiaoyang Shi",
+    "David Reens",
+    "Robert McConnell",
+    "Isaac L. Chuang",
+    "John Chiaverini"
    ],
-   "etal": true,
    "title": "Error correction of a logical qubit encoded in a single atomic ion",
    "journal": "Nat. Phys.",
    "volume": "22",
@@ -7631,7 +7645,8 @@
    "doi": "10.1038/s41567-026-03315-2",
    "kind": "journal",
    "url": "https://www.nature.com/articles/s41567-026-03315-2",
-   "verified": true
+   "verified": true,
+   "n_authors": 9
   },
   "doi:10.1038/s41567-026-03402-4": {
    "authors": [
@@ -8232,9 +8247,26 @@
   },
   "doi:10.1038/s41928-026-01576-6": {
    "authors": [
-    "Caleb Jordan"
+    "Caleb Jordan",
+    "Jacob Bernhardt",
+    "Joseph Rahamim",
+    "Alex Kirichenko",
+    "Karthik Bharadwaj",
+    "Louis Fry-Bouriaux",
+    "Aaron Somoroff",
+    "Katie Porsch",
+    "Kan-Ting Tsai",
+    "Jason Walter",
+    "Adam Weis",
+    "Meng-Ju Yu",
+    "Mario Renzullo",
+    "Jerome Javelle",
+    "Chris Checkley",
+    "Oleg Mukhanov",
+    "Daniel Yohannes",
+    "Igor Vernik",
+    "Shu-Jen Han"
    ],
-   "etal": true,
    "title": "A quantum computer controlled by superconducting digital electronics at millikelvin temperature",
    "journal": "Nat. Electron.",
    "volume": "9",
@@ -8244,7 +8276,8 @@
    "doi": "10.1038/s41928-026-01576-6",
    "kind": "journal",
    "url": "https://www.nature.com/articles/s41928-026-01576-6",
-   "verified": true
+   "verified": true,
+   "n_authors": 19
   },
   "doi:10.1038/s42005-019-0195-8": {
    "authors": [
@@ -8496,11 +8529,11 @@
     "Wen-Long Ma"
    ],
    "title": "Direct characterization of classical dephasing noise for a qubit",
-   "journal": "",
-   "volume": "",
-   "issue": "",
-   "article": "",
-   "date": "2026",
+   "journal": "Phys. Rev. A",
+   "volume": "114",
+   "issue": "4",
+   "article": "L040401",
+   "date": "2026-10-09",
    "doi": "10.1103/6kzz-gld6",
    "arxiv": "2604.25705",
    "kind": "journal",
@@ -8537,11 +8570,11 @@
     "Robert Löw"
    ],
    "title": "Collective Strong Coupling of Thermal Atoms to Integrated Microring Resonators",
-   "journal": "",
-   "volume": "",
-   "issue": "",
-   "article": "",
-   "date": "2026",
+   "journal": "Phys. Rev. Res.",
+   "volume": "8",
+   "issue": "4",
+   "article": "043063",
+   "date": "2026-10-16",
    "doi": "10.1103/bkxk-dt49",
    "arxiv": "2604.24509",
    "kind": "journal",
@@ -8575,11 +8608,11 @@
     "Pierre-Emmanuel Emeriau"
    ],
    "title": "Learning photonic quantum states",
-   "journal": "",
-   "volume": "",
-   "issue": "",
-   "article": "",
-   "date": "2026",
+   "journal": "PRX Quantum",
+   "volume": "7",
+   "issue": "4",
+   "article": "043038",
+   "date": "2026-11-24",
    "doi": "10.1103/d6k4-4xrz",
    "arxiv": "2510.07240",
    "kind": "journal",
@@ -8636,11 +8669,11 @@
     "Alexandre Blais"
    ],
    "title": "Measurement-induced state transitions across the fluxonium qubit landscape",
-   "journal": "",
-   "volume": "",
-   "issue": "",
-   "article": "",
-   "date": "2026",
+   "journal": "Phys. Rev. Appl.",
+   "volume": "26",
+   "issue": "4",
+   "article": "044084",
+   "date": "2026-10-28",
    "doi": "10.1103/n2qr-9p7z",
    "arxiv": "2604.08515",
    "kind": "journal",
@@ -9094,9 +9127,11 @@
   },
   "doi:10.1364/optica.420973": {
    "authors": [
-    "Cédric Bruynsteen"
+    "Cédric Bruynsteen",
+    "Michael Vanhoecke",
+    "Johan Bauwelinck",
+    "Xin Yin"
    ],
-   "etal": true,
    "n_authors": 4,
    "title": "Integrated balanced homodyne photonic–electronic detector for beyond 20 GHz shot-noise-limited measurements",
    "journal": "Optica",
@@ -9107,7 +9142,7 @@
    "doi": "10.1364/OPTICA.420973",
    "kind": "journal",
    "url": "https://doi.org/10.1364/OPTICA.420973",
-   "verified": false
+   "verified": true
   },
   "doi:10.1364/optica.5.001279": {
    "authors": [

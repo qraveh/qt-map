@@ -298,14 +298,27 @@ def _mcell(m, nid):
     return next((_tup(c) for c in _cells(m, str(n['layer']))[0] if c['node'] == nid), None)
 
 
+# the count at the foot of a machine card and after a machine's name in a list: its label, and the set it counts (review R3, finding Q11,
+# 16 Dec 2026; the same words as map_js.EVC_TIP). The count is machines.json's evidence_counts: every cell of the machine.
+EVC_LABEL = ('verified cells', 'проверено ячеек', 'תאים מאומתים')
+EVC_OF = ('of', 'из', 'מתוך')
+EVC_TIP = ('a cell is one entry of the machine in one layer of the stack, with its source: a technology, an Atlas gap, or the value none or undisclosed. Every cell is counted. ✅ verified: the cited source was opened and shows it in this machine; 🔎 not verified: the source was not re-opened, or the cell is an inference',
+           'ячейка — одна запись машины в одном слое стека вместе с источником: технология, пробел Атласа либо значение none или undisclosed. Считаются все ячейки. ✅ проверено: источник был открыт и показывает это в этой машине; 🔎 не проверено: источник не открывался заново или ячейка — вывод',
+           'תא הוא רשומה אחת של המכונה בשכבה אחת של המחסנית, יחד עם המקור שלה: טכנולוגיה, פער אטלס, או הערך none או undisclosed. כל התאים נספרים. ✅ מאומת: המקור המצוטט נפתח והוא מראה זאת במכונה זו; 🔎 לא מאומת: המקור לא נפתח מחדש, או שהתא הוא הסקה')
+
+
+def _vf_html(L, v):
+    """one cell's check mark (the JS vfHTML)"""
+    return '<span class="vf" title="%s">%s</span>' % (ea(T(L, 'verified', 'проверено', 'מאומת') if v else T(L, 'not verified', 'не проверено', 'לא מאומת')), '✅' if v else '🔎')
+
+
 def _ev_glyph(t): return next((g for k, g in EVG if k in _s(t)), '◌')
 
 
 def _ev_html(L, c):
     g, tl = _ev_glyph(c[3]), ea(c[3] or '')
     a = ('<a class="ev" href="%s" target="_blank" rel="noreferrer" title="%s">%s</a>' % (ea(c[4]), tl, g)) if c[4] else '<span class="ev" title="%s">%s</span>' % (tl, g)
-    return a + ((' <span class="loc">%s</span>' % esc(c[5])) if c[5] else '') + ' <span class="vf" title="%s">%s</span>' % (
-        ea(T(L, 'verified', 'проверено', 'מאומת') if c[6] else T(L, 'not verified', 'не проверено', 'לא מאומת')), '✅' if c[6] else '🔎')
+    return a + ((' <span class="loc">%s</span>' % esc(c[5])) if c[5] else '') + ' ' + _vf_html(L, c[6])
 
 
 def _used_by(L, n, base):
@@ -497,10 +510,10 @@ def machine_card_html(mid, lang, base=''):
             h += '<div class="mc">%s <span class="empty">· %s</span>%s</div>' % (nm, role(c), more(c))
         for c in gp:
             h += ('<div class="mc"><span class="empty">— (%s: %s) · %s</span>%s</div>' % (t('Atlas gap', 'пробел Атласа', 'פער אטלס'), esc(c['node']), role(c), more(c)) if EXTRAS
-                  else '<div class="mc empty">— (%s: %s)</div>' % (t('Atlas gap', 'пробел Атласа', 'פער אטלס'), esc(c['node'])))
+                  else '<div class="mc empty">— (%s: %s) %s</div>' % (t('Atlas gap', 'пробел Атласа', 'פער אטלס'), esc(c['node']), _vf_html(L, _tup(c)[6])))
         for c in na:
             v = esc(T(L, *NA_T.get(str(c['node']), (str(c['node']),) * 2)))
-            h += ('<div class="mc"><span class="empty">— %s</span>%s</div>' % (v, more(c))) if EXTRAS else '<div class="mc empty">— %s</div>' % v
+            h += ('<div class="mc"><span class="empty">— %s</span>%s</div>' % (v, more(c))) if EXTRAS else '<div class="mc empty">— %s %s</div>' % (v, _vf_html(L, _tup(c)[6]))
         rows += '<tr><td class="ln">%s %s</td><td>%s</td></tr>' % (l['n'], esc(pick(L, l)), h or '<span class="empty">—</span>')
     pf = m.get('profile') or {}
     def pword(k, v):
@@ -541,7 +554,7 @@ def machine_card_html(mid, lang, base=''):
         ('<div class="space"><h4>%s</h4>%s</div>' % (t("Register profile — the machine's variant of its architecture", 'Профиль реестра — вариант архитектуры у этой машины (поля реестра — на английском)', 'פרופיל המרשם — הגרסה של המכונה לארכיטקטורה שלה (שדות המרשם באנגלית)'), prof)) if prof else '',
         '<div class="space"><h4>%s</h4><table class="ptab mtab">%s</table></div>' % (t("Technologies by layer — the machine's cell per layer", 'Технологии по слоям — ячейка машины на каждом слое', 'טכנולוגיות לפי שכבה — התא של המכונה בכל שכבה'), rows),
         _records(L, m['records'], True) if EXTRAS and m.get('records') else '',
-        '<div class="mfoot"><span>%s: ✅ %s / %s</span></div>' % (t('evidence', 'источники', 'ראיות'), js_str(ec.get('verified', 0)), js_str(ec.get('total', 0)))])
+        '<div class="mfoot"><span title="%s">%s: ✅ %s %s %s</span></div>' % (ea(T(L, *EVC_TIP)), t(*EVC_LABEL), js_str(ec.get('verified', 0)), t(*EVC_OF), js_str(ec.get('total', 0)))])
 
 
 # ---------- the architecture card (inspectPath)

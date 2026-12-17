@@ -18,6 +18,21 @@ GLYPH_N = [str(len(GRAPH['empty_status']))]
 WILLOW = next(m for m in MACH['machines'] if m['id'] == 'google-willow')
 WILLOW_NODES = {c['node'] for cells in WILLOW['layers'].values() for c in cells if c.get('state', 'station') == 'station'}   # gaps and the cell values none / undisclosed are not nodes
 WILLOW_ALT = {c['node'] for cells in WILLOW['layers'].values() for c in cells if c['role'] == 'alternate' and c.get('state', 'station') == 'station'}
+WILLOW_EV = (WILLOW['evidence_counts']['verified'], WILLOW['evidence_counts']['total'])
+def _badge_fixture(kind):
+    """the first machine with a verified cell of that kind — an Atlas gap, the value undisclosed, the value none: the cells whose check a card
+    counted at its foot without showing it (review R3, finding Q11)"""
+    for m in MACH['machines']:
+        for cells in m['layers'].values():
+            for c in cells:
+                node = str(c['node'])
+                if (node.startswith('∅') if kind == 'gap' else node == kind) and (c.get('evidence') or {}).get('verified'): return m['id']
+    return None
+BADGE_FIX = {k: _badge_fixture(k) for k in ('gap', 'undisclosed', 'none')}
+BADGE_JS = """(a)=>{const [ms,of]=a; const out=[]; for(const [id,v,t] of ms){ const d=document.createElement('div'); d.innerHTML=window.__cardHTML.machine(id);
+  const vf=[...d.querySelectorAll('.mtab .vf')]; const ok=vf.filter(x=>x.textContent==='✅').length; const f=d.querySelector('.mfoot span'); const foot=f?f.textContent:'';
+  if(vf.length!==t||ok!==v||!foot.includes('✅ '+v+' '+of+' '+t)||!(f&&f.title)) out.push([id,vf.length,ok,foot]); } return out;}"""
+BADGE_ALL = [[m['id'], m['evidence_counts']['verified'], m['evidence_counts']['total']] for m in MACH['machines']]
 # lens select (brief E, 17 Sep): the editor's order with plain labels, no coordinate letters, no reading-marks lens;
 # nine lenses since 9 Oct 2026 (D6-1: control modality, destructive readout, carrier affinity, technology status are card rows only)
 LENS_ORDER = ['family', 'g', 'f', 'd', 'place', 'time', 'mech', 'mid', 'det']
@@ -92,7 +107,9 @@ def run(pw, w, h):
     check('willow: lit technologies == its non-gap nodes', set(r['lit']) == WILLOW_NODES, (sorted(set(r['lit']) ^ WILLOW_NODES)))
     check('willow: only path sc lit', set(r['lines']) == {'sc'}, r['lines'])
     check('willow: altuse == nodes used only as alternate', set(r['altuse']) == WILLOW_ALT, (r['altuse'], sorted(WILLOW_ALT)))
-    check('willow: machine card shown (title, page link, evidence footer)', 'Willow' in r['card'] and 'page ↗' in r['card'] and '✅ 14 / 17' in r['card'], r['card'][:120])
+    check('willow: machine card shown (title, page link, evidence footer)', 'Willow' in r['card'] and 'page ↗' in r['card'] and 'verified cells: ✅ %d of %d' % WILLOW_EV in r['card'], r['card'][:120])
+    bad = p.evaluate(BADGE_JS, [BADGE_ALL, 'of'])
+    check(f'every machine card: the marks it shows are the cells its foot counts, and the foot names its set ({NM} machines; fixtures: a gap, an undisclosed cell, a cell with none)', not bad and all(BADGE_FIX.values()) and not any(b[0] in BADGE_FIX.values() for b in bad), (bad[:3], BADGE_FIX))
     check('willow: card shows the Atlas gaps', 'Atlas gap: ∅G-lru' in r['card'], '')
     check('willow: card shows the units of its type (built · in service, 6 Nov 2026)', 'units: ≥1 built · ≥1 in service' in r['card'], r['card'][:160])
     check('willow: no horizontal overflow', not r['hscroll'] and not r['inspOver'], (r['hscroll'], r['inspOver']))
@@ -178,7 +195,9 @@ def run(pw, w, h):
     check('RU: lens select labels', opts == LENS_RU, opts)
     p.select_option('#machine', 'google-willow')
     r = read()
-    check('RU: machine card in Russian', 'страница ↗' in r['card'] and 'источники: ✅ 14 / 17' in r['card'], r['card'][:100])
+    check('RU: machine card in Russian', 'страница ↗' in r['card'] and 'проверено ячеек: ✅ %d из %d' % WILLOW_EV in r['card'], r['card'][:100])
+    bad = p.evaluate(BADGE_JS, [BADGE_ALL, 'из'])
+    check('RU: every machine card counts the marks it shows', not bad, bad[:3])
     check('RU: units item in Russian', 'экземпляры: построено ≥1 · в работе ≥1' in r['card'], r['card'][:160])
     p.evaluate("()=>window.__setLang('en')")
 

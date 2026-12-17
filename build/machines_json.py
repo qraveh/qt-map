@@ -81,6 +81,8 @@ PROFILE_FIELDS = ('qubit_type', 'gate_mechanism', 'connectivity', 'degree', 'con
 #                  release or blog, protocol unstated) | figure (a number whose source class is not yet tagged) | vendor-statement (words only:
 #                  "comparable to", "consistent with") | none. A device is *benchmarked* when a figure of any class exists; the frontier tables
 #                  count benchmarked devices (Condor, "comparable to Osprey", is not one). A blank cell is derived from err_2q_median and the flags.
+#                  The derivation returns «none» whenever err_2q_median_num is empty, so a row whose figure is kept in the text and not
+#                  ranked (a vendor's number with no named protocol, a range, one pair) states its class by hand (16 Dec 2026, review R3).
 #   decoder_mode   none | planned | offline | real-time-throughput (keeps up with the syndrome stream, no feedback into the circuit: Willow)
 #                  | feed-forward (the decoder's output acts inside the run — closed-loop decoding). A blank cell is derived from `realtime`.
 #   qubits_accessible  the qubits a vendor made usable when fewer than the physical count (Osprey: 413 of 433); the frontier counts these.
