@@ -180,6 +180,27 @@ def changelog_missing():
 
 ERRATA = {
  '2026.09': [
+  ('2026-12-17', "the same review R3, third tranche: the register rows of its second and third order and the 86 machine–source pairs behind verified cells that had not been read, each read at its source by two independent readers (data/reviews/R3-2026-12-15.json; data/changes/2026-12-17.json)",
+   "Four ranked two-qubit errors change at their sources. Quantinuum H2 reads 1.57×10⁻³, the average two-qubit randomized-benchmarking infidelity over its four gate zones, where the product page's «>99.9%» "
+   "(1.0×10⁻³, no protocol, no statistic) stood; IonQ Forte reads 4.64×10⁻³, the median over the 435 pairs of its system paper (4.0×10⁻³, a rounded vendor figure); the 125-qubit processor of "
+   "Zhejiang University reads 5.2×10⁻³, the median CZ Pauli error by cross-entropy benchmarking that its supplement defines (4.0×10⁻³, the main text's median fidelity converted); and Kunlun, the "
+   "32-qubit processor of Tsinghua and Zhejiang universities, enters at 9.8×10⁻³, the mean CZ Pauli error over its 84 pairs by simultaneous cross-entropy benchmarking. No frontier moves: superconducting circuits 1.5×10⁻³ (Willow), "
+   "trapped ions 7.9×10⁻⁴ (Helios), neutral atoms 5.0×10⁻³. In H2 the medians read 5.2×10⁻³ over 20 superconducting devices (5.1×10⁻³ over 19), 2.1×10⁻³ over 6 trapped-ion devices (1.9×10⁻³) "
+   "and 5.4×10⁻³ over 2 neutral-atom devices; their spread is ×2.5 (×2.9) and the verdict stays «partly supported»; in its Sensitivity paragraph the spread ranges from ×2.0 to ×3.4 (×5.4) and 6 of "
+   "the 28 single omissions change the verdict (7 of 27). Figure 8.1 shows 29 machines (28) and 51 devices carry a published gate figure (50). Forecast F2 takes the new medians as its «now» "
+   "(5.2×10⁻³ and 2.1×10⁻³), and in its basis the superconducting median trails the frontier by 5 years (3), since 5.2×10⁻³ equals the frontier of 2021; its values for 2027 and 2028 are unchanged. Widths that no source gives leave the number cells: IBM Loon's 112, IBM Starling's "
+   "22,000 (an inference from module counts) and QuiX Carina's 8; the Innsbruck ion chain counts 16 qubits and degree 15 (20 and 19), as its papers do; the degree of Tsinghua University's ion "
+   "crystal is 299, its coupling having been run on 300 ions (511). In H1 the superconducting medians read 36 qubits over 77 devices and 41 over 65 gate-capable ones (38.5 over 78 and 45.5 over 66), "
+   "and the neutral atoms' lead reads ×7.1 and ×2.9 (×6.6 and ×2.6); the verdict stays «supported». Lifetimes of another kind leave the T1 and T2 cells: the bit-flip time of Alice & Bob's Helium 2, "
+   "the 10–100 ms of planqc's MAQCS (earlier experiments) and OQC GENESIS's figure (test devices); Jiuzhang 4's gate time leaves its cell, and PCSS's PIAST-Q gains a T1 (114 ms); the comparison of "
+   "§7 counts 30 machines that publish one of its seven numbers (32), with no family's reading changed. Of the 86 pairs, 42 sources name the machine, 12 are tied to it by its builder and 31 name "
+   "neither; one, Intel Tunnel Falls with a blog whose address now redirects, is left open. The cells that rested on a source naming neither lose the mark, each with a sentence on what the source "
+   "describes, and one cell gains it (QUDORA's microwave control, at the XAPHIRO page): the verified cells number 761 of 2,182, 35% (884, 41%), among superconducting circuits 358 (421), trapped "
+   "ions 151 (170), neutral atoms 97 (123), photonics 72 (78), semiconductor spins 38 (40) and topological machines 5 (12); the verified share of the control layer is 36% (72 of 201; 40%), of the "
+   "code layer 30% (60; 35%) and of the interconnect layer 18% (36; 21%); 41 machines have no verified cell (29); the record of two-die stacks counts six carriers with a checked source (seven); "
+   "65 sources that name a machine, or that its builder ties to it, become listed references, so the verified references number 463 (398). The machine records number 171 (173): GENESIS's T1 record and MAQCS's T2 record leave with their figures. Three narratives and the photonics brief follow in three languages: the linear-trap narrative compares LYNX with Forte's 4.64×10⁻³, the "
+   "alkaline-earth narrative says that MAQCS's 10–100 ms coherence comes from earlier experiments, and the fusion narrative and the brief no longer give Carina 8 qubits. "
+   "No machine is added, renamed or retired and no station's technology changes; 29 questions the sources cannot settle are doubt items for the editor. No hypothesis verdict or forecast range changes."),
   ('2026-12-16', "the editor's answers of 16 Dec 2026 to the numbered decisions of the report on review R3, most of them left to the cloud thread, and a third pass at the sources (data/reviews/R3-2026-12-15.json; data/changes/2026-12-16.json)",
    "Seven machines enter the register: Oak Ridge National Laboratory's Pathfinder, a 20-qubit IQM Radiance in its own laboratory; Aalto University's AaltoQ20 (20 qubits); "
    "the five-qubit IQM Spark of Chungbuk National University; AQT's OTTER at the University of Innsbruck (20 qubits); 叡-Ⅱ, the 144-qubit machine of RIKEN and Osaka University; "

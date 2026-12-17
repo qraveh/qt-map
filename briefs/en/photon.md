@@ -48,7 +48,7 @@ Temporal mismatch between sources is becoming correctable in hardware rather tha
 | 2025-10 | 12-qubit Belenos/Lucy delivered to CEA TGCC | Quandela | [C][176] |
 | 2026 | QD source S3: raw HOM visibility 97.1 ± 0.1%, purity 99.9 ± 0.1% | Sparrow Quantum | [D][338] |
 | 2026-05 | Gaussian boson sampling on squeezed light, 3,050 photon clicks | USTC (Jiuzhang 4.0) | [D][175] |
-| 2026-07 | 8-qubit universal MBQC subsystem (Carina) delivered to DLR QCI | QuiX Quantum | [C][177] |
+| 2026-07 | Core hardware of Carina, a universal MBQC system (no qubit count published), delivered to DLR QCI | QuiX Quantum | [C][177] |
 
 Best-demonstrated and typical-at-scale are further apart here than on any other platform: component fidelities are excellent, the largest fielded universal DV machine is twelve qubits [C][176], and no photonic logical qubit exists as of 2026-09-03. The dominant error term is not a fidelity but per-photon survival through the switch network.
 
