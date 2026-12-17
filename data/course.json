@@ -1,0 +1,6 @@
+{"note": "Course modules published as a preview beside the Atlas (not part of an edition); the pages are built in the course's own repository and uploaded to <site>/course/ at deploy (build/DEPLOY.md).",
+ "base": "https://qodeh.com/publications/quantum-technology-atlas/course/",
+ "modules": {"sc": {"title": "Transmon lattice with tunable couplers", "status": "preview", "language": "en", "index": "sc/index.html",
+   "chapters": [{"n": 1, "title": "The carrier: transmon and fluxonium", "href": "sc/01-carrier.html", "cutoff": "2026-11-07"},
+                {"n": 2, "title": "The encoding: two levels of a ladder", "href": "sc/02-encoding.html", "cutoff": "2026-11-11"},
+                {"n": 3, "title": "The gate: microwave rotations, the coupler's CZ, cross-resonance", "href": "sc/03-gate.html", "cutoff": "2026-11-10"}]}}}

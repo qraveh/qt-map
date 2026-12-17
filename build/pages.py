@@ -54,6 +54,23 @@ T = {
             narrative='הארכיטקטורה בדוח (§8.3)', machines_of='מכונות בארכיטקטורה זו', by_layer='לפי שכבה', chip='בסרגל המפה: %s',
             no_pictures='במרשם המדיה אין עדיין תמונה.', story_note='כל תמונה מלווה בתיאור של מה שהיא מראה ובשורת הקרדיט שלה.'),
 }
+COURSE = os.path.join(ROOT, 'data', 'course.json')   # course modules published as a preview beside the Atlas (not part of an edition)
+COURSE_T = {
+ 'en': dict(h='Course (preview, in English)', p='A course on this architecture, written alongside the Atlas: chapters %s of the module, a working draft published for reading; not part of edition %s.', cut='cut-off', open='Open the module'),
+ 'ru': dict(h='Курс (предварительная версия, на английском)', p='Курс по этой архитектуре, написанный вместе с Атласом: главы %s модуля, рабочий черновик для чтения; не входит в издание %s.', cut='срез данных', open='Открыть модуль'),
+ 'he': dict(h='קורס (גרסה מקדימה, באנגלית)', p='קורס על ארכיטקטורה זו, שנכתב לצד האטלס: פרקים %s של המודול, טיוטת עבודה שפורסמה לקריאה; אינו חלק מהמהדורה %s.', cut='הקפאת נתונים', open='פתח את המודול'),
+}
+def course_block(pid, lang, edition):
+    """the course module of an architecture (data/course.json), linked by absolute URL; titles are English, so they are wrapped in other languages"""
+    if not os.path.exists(COURSE): return ''
+    C = json.load(open(COURSE, encoding='utf-8')); mod = C['modules'].get(pid)
+    if not mod: return ''
+    c = pick(lang, COURSE_T); base = C['base']; ns = [ch['n'] for ch in mod['chapters']]
+    en = (lambda x: html.escape(x)) if lang == 'en' else (lambda x: '<span lang="en" dir="ltr">%s</span>' % html.escape(x))
+    rng = ('%d–%d' % (min(ns), max(ns))) if len(ns) > 1 else '%d' % ns[0]
+    lis = ''.join('<li>%d. <a href="%s">%s</a> — %s %s</li>' % (ch['n'], html.escape(base + ch['href']), en(ch['title']), c['cut'], html.escape(ch['cutoff'])) for ch in mod['chapters'])
+    return (f'<section class="recnarr reccourse"><h2>{c["h"]}</h2><p>{html.escape(c["p"] % (rng, edition))}</p><ol>{lis}</ol>'
+            f'<p><a href="{html.escape(base + mod["index"])}">{c["open"]}: {en(mod["title"])}</a></p></section>')
 KIND_T = {'technology': 'tech', 'machine': 'mach', 'architecture': 'arch', 'organisation': 'org'}
 ORG_LINKS = None   # build_html.link_org_blocks, injected at build time: organisation names link to their pages, block by block (29 Sep 2026)
 TABLES = None      # build_html's table numbering, injected at build time: a page's tables numbered from 1, the report's {{TBL:key}} resolved (20261123-2)
@@ -234,7 +251,7 @@ class Site:
                 narr = f'<section class="recnarr"><h2>{t["narrative"]}</h2>{block}</section>'
             name = pick(lang, p); short = pick(lang, p.get('short') or {}) or ''      # one name per architecture: the full one; the map bar's short label is a note
             desc = '%s — %s' % (name, p.get('actors', ''))
-            body = f'<h1 class="rectitle">{html.escape(name)}' + (f' <span class="recid">{html.escape(t["chip"] % short)}</span>' if short and short != name else '') + f'</h1>{card}{narr}'
+            body = f'<h1 class="rectitle">{html.escape(name)}' + (f' <span class="recid">{html.escape(t["chip"] % short)}</span>' if short and short != name else '') + f'</h1>{card}{narr}{course_block(pid, lang, self.edition)}'
             self.write('architecture', pid, lang, name, desc[:300], body)
 
     # ---------- organisation pages

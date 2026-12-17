@@ -47,9 +47,10 @@ Not part of the site: `build/_out/body.html` (a build intermediate) — since 27
    the repository archive to the reserved record → publish (the DOI now resolves) → `python3 build/release.py stamp --status release --date <publication day> --build`
    → commit, move the tag, push, create the GitHub Release (the workflow attaches the zip). The date stamps the Editions table,
    `CITATION.cff`, `.zenodo.json` and the sitemap's `lastmod` in one go — it must be the publication day, after the data cut-off.
-9. **Smoke test after deploy:** the root URL, `/ru/` and `/he/` (right-to-left, the map left-to-right); one "Open on the map" link from an English, a Russian and a Hebrew record page;
+9. **Course preview.** In the course repository (C:\mine\qt-course, private) run `python build/site_export.py --out <dir>` and upload `<dir>/course/` to `…/quantum-technology-atlas/course/`. The course pages carry noindex and are not in the sitemap or in the Zenodo site zip. Deploy them together with the Atlas build whose architecture page links them (data/course.json).
+10. **Smoke test after deploy:** the root URL, `/ru/` and `/he/` (right-to-left, the map left-to-right); one "Open on the map" link from an English, a Russian and a Hebrew record page;
    the language switch on the three main pages (the fragment loads; no "did not load" notice); one picture; `https://doi.org/<concept DOI>`;
-   the old map URL leads to the new one; `curl -I` shows compression and the cache header.
+   the old map URL leads to the new one; `curl -I` shows compression and the cache header; one course page opens with its formulas typeset, and the block's links on `architecture/sc.html`, `ru/…` and `he/…` open.
 
 ## Later editions
 
