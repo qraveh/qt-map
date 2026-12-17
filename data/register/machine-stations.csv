@@ -59,7 +59,7 @@ ibm-heron-r1,connect,cx_nn,primary,
 ibm-heron-r1,control,ct_rt,primary,
 ibm-heron-r1,readout,ro_disp,primary,
 ibm-heron-r1,code,code_surface,primary,surface-code family memory and lattice surgery on ibm_torino
-ibm-heron-r1,decoder,none,primary,"no decoder, and no deployment-mode axis"
+ibm-heron-r1,decoder,dec_mwpm,primary,offline: the rounds run on ibm_torino were decoded afterwards (arXiv:2404.15989); no real-time path
 ibm-heron-r1,interconnect,none,primary,"monolithic, single module"
 ibm-heron-r1,fab,fab_sc,primary,
 ibm-heron-r2,carrier,transmon,primary,
@@ -683,7 +683,7 @@ aws-ocelot,interconnect,ic_multidie,primary,multi-die packaging inside one qubit
 aws-ocelot,fab,fab_sc,primary,
 aws-dualrail,carrier,transmon,primary,
 aws-dualrail,encoding,enc_dualrail,primary,
-aws-dualrail,gate,g_bos,primary,
+aws-dualrail,gate,none,primary,no entangling gate demonstrated
 aws-dualrail,connect,cx_nn,primary,
 aws-dualrail,control,ct_rt,primary,
 aws-dualrail,readout,ro_erasure,primary,
@@ -986,7 +986,6 @@ uibk-innsbruck-ion,carrier,ion,primary,
 uibk-innsbruck-ion,encoding,enc_opt,primary,optical narrow-line qubit (40Ca+ S–D)
 uibk-innsbruck-ion,gate,g_ms,primary,
 uibk-innsbruck-ion,connect,cx_bus,primary,
-uibk-innsbruck-ion,connect,cx_qccd,alternate,
 uibk-innsbruck-ion,control,ct_ionaod,primary,free-space AOM/AOD laser addressing for ions
 uibk-innsbruck-ion,readout,ro_fluor,primary,
 uibk-innsbruck-ion,code,code_color,primary,
@@ -1799,7 +1798,7 @@ ustc-jiuzhang1,carrier,squeezed,primary,
 ustc-jiuzhang1,encoding,none,primary,no encoding layer (analog and sampling machines)
 ustc-jiuzhang1,gate,g_lointer,primary,fixed linear-optical interferometer with no entangling primitive
 ustc-jiuzhang1,connect,none,primary,fixed interferometer; no switching or routing layer
-ustc-jiuzhang1,control,ct_eo,primary,
+ustc-jiuzhang1,control,∅G-phaselock,primary,phase locking by piezo-electric fibre stretchers and passive stabilisation on a glass plate (arXiv:2012.01625); the electro-optic technology of the map does not describe it
 ustc-jiuzhang1,readout,ro_spd,primary,
 ustc-jiuzhang1,code,none,primary,no code (NISQ)
 ustc-jiuzhang1,decoder,none,primary,"no decoder, and no deployment-mode axis"

@@ -359,7 +359,8 @@ def sec9(lang):
     vs='; '.join(vline(f) for f in fam_order if f in VC); cs='; '.join(x for x in (cline(f) for f in fam_order) if x)
     hi=max(ext,key=lambda e:e[0]) if ext else None; lo=min(ext,key=lambda e:e[0]) if ext else None
     chi=max(cext,key=lambda e:e[0]) if cext else None; clo=min(cext,key=lambda e:e[0]) if cext else None
-    nj=sum(1 for e in ext); nc=len(cext)
+    # nc counts machines, as its sentence does: a machine with both T1 and T2 joined is one machine, not two comparisons (17 Dec 2026)
+    nj=sum(1 for e in ext); nc=len({e[1] for e in cext})
     uj=(f"published records that did not join: {len(unjoined)} — " if en else (f"опубликованных рекордов не соединилось: {len(unjoined)} — " if L=='ru' else f"רשומות שפורסמו ולא צורפו: {len(unjoined)} — "))+('; '.join(unjoined) or '—')
     absent=[k for k in BK if not any(rec(x,k) for x in MS)]; ab=', '.join(f"`{k}`" for k in absent) or '—'
     # which clock terms joined, named in the paragraph (the 2Q gate and the readout join since the keys t2q and t_meas exist, 28 Nov 2026)

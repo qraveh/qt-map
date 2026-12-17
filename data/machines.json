@@ -268,12 +268,12 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "dissipatively stabilised cat qubit on a transmon-free chip: a lumped-element memory mode (1.1 GHz) coupled through an ATS to a 7.9 GHz buffer; bit-flip time 22 s for the squeezed cat at n̄ = 4.1 in the paper, up to 430 s (over 7 min) quoted by Alice & Bob for the cloud chip",
+      "summary": "dissipatively stabilised cat qubit on a transmon-free chip: a lumped-element memory mode (1.1 GHz) coupled through an ATS to a 7.9 GHz buffer; bit-flip time 22 s for the squeezed cat at n̄ = 4.1 in the paper, up to 430 s (over 7 min) quoted by Alice & Bob for the cloud chip; the paper is linked from Alice & Bob's Boson 4 page but names no chip: read as the builder's account (17 Dec 2026)",
       "evidence": {
        "type": "architecture-paper-figure",
        "url": "https://arxiv.org/abs/2502.07892",
        "locator": "§I and Fig. 2A–C (memory mode at 1.1 GHz, buffer at 7.9 GHz, ATS); abstract (22 s bit-flip time); the paper Alice & Bob's Boson 4 page links as Boson 4",
-       "verified": true
+       "verified": false
       }
      }
     ],
@@ -283,11 +283,11 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "two-legged cat stabilised by two-photon dissipation; the paper adds a squeezed (moon-cat) deformation: bit-flip time 22 s at n̄ = 4.1, 160× a standard cat",
+      "summary": "two independent cat qubits per chip, stabilised by two-photon dissipation, with bit-flip lifetimes up to 430 s (Felis documentation); the squeezed (moon-cat) deformation of the paper linked from the Boson 4 page reached 22 s at n̄ = 4.1",
       "evidence": {
-       "type": "architecture-paper-figure",
-       "url": "https://arxiv.org/abs/2502.07892",
-       "locator": "§I (dissipation engineering for squeezed-like cat qubits); Fig. 3 (bit-flip protection by squeezing)",
+       "type": "vendor-architecture-page",
+       "url": "https://felis.alice-bob.com/docs/reference/boson_4_chips/",
+       "locator": "«A Boson 4 chip features two independent cat qubits, which are not coupled with one another.»; «very long bit-flip lifetimes (up to 430 seconds)»",
        "verified": true
       }
      }
@@ -298,12 +298,12 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "bosonic Z gate on a single cat qubit: a Zeno gate, a resonant memory drive orthogonal to the cat axis rolls the fringes while two-photon dissipation pins the basis states",
+      "summary": "bosonic Z gate on a single cat qubit: a Zeno gate, a resonant memory drive orthogonal to the cat axis rolls the fringes while two-photon dissipation pins the basis states; the paper is linked from Alice & Bob's Boson 4 page but names no chip: read as the builder's account (17 Dec 2026)",
       "evidence": {
        "type": "architecture-paper-figure",
        "url": "https://arxiv.org/abs/2502.07892",
        "locator": "§III (Zeno gates); Fig. 4 (Z-gate fidelity with squeezing)",
-       "verified": true
+       "verified": false
       }
      }
     ],
@@ -313,11 +313,11 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "single cat qubit; no qubit–qubit coupling",
+      "summary": "two independent cat qubits per chip, not coupled with one another; no qubit–qubit coupling",
       "evidence": {
-       "type": "technical-whitepaper",
-       "url": "https://alice-bob.com/newsroom/alice-bob-quantum-computing-roadmap/",
-       "locator": "",
+       "type": "vendor-architecture-page",
+       "url": "https://felis.alice-bob.com/docs/reference/boson_4_chips/",
+       "locator": "«A Boson 4 chip features two independent cat qubits, which are not coupled with one another.»",
        "verified": false
       }
      }
@@ -328,12 +328,12 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "room-temperature control: buffer, memory, longitudinal and reset drives up-converted from IQ signals of a Quantum Machines controller",
+      "summary": "room-temperature control: buffer, memory, longitudinal and reset drives up-converted from IQ signals of a Quantum Machines controller; the paper is linked from Alice & Bob's Boson 4 page but names no chip: read as the builder's account (17 Dec 2026)",
       "evidence": {
        "type": "architecture-paper-figure",
        "url": "https://arxiv.org/abs/2502.07892",
        "locator": "App. A2 (room-temperature setup); Fig. A1 (wiring diagram)",
-       "verified": true
+       "verified": false
       }
      }
     ],
@@ -343,12 +343,12 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "readout through the buffer: a longitudinal pump displaces the buffer conditioned on the memory photon number, and Z is measured by a memory displacement followed by that photon-number measurement — the protocol developed on Boson 3 (Réglade et al., Nature 629, 778, 2024)",
+      "summary": "readout through the buffer: a longitudinal pump displaces the buffer conditioned on the memory photon number, and Z is measured by a memory displacement followed by that photon-number measurement — the protocol developed on Boson 3 (Réglade et al., Nature 629, 778, 2024); the paper is linked from Alice & Bob's Boson 4 page but names no chip: read as the builder's account (17 Dec 2026)",
       "evidence": {
        "type": "architecture-paper-figure",
        "url": "https://arxiv.org/abs/2502.07892",
        "locator": "§II ('Measuring Z is done by a memory displacement followed by a photon number measurement'); App. C1 and Fig. C1 (longitudinal photon-number readout calibration)",
-       "verified": true
+       "verified": false
       }
      }
     ],
@@ -403,12 +403,12 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "planar superconducting circuit patterned in a tantalum film sputtered on sapphire, aluminium junctions by the Dolan-bridge technique: a lumped-element memory (fractal capacitor and a 29-junction chain) with a quarter-wavelength coplanar-waveguide filter; no machined 3-D cavity (Boson 3's memory was a quarter-wave coplanar resonator: Réglade et al., Nature 629, 778, 2024)",
+      "summary": "planar superconducting circuit patterned in a tantalum film sputtered on sapphire, aluminium junctions by the Dolan-bridge technique: a lumped-element memory (fractal capacitor and a 29-junction chain) with a quarter-wavelength coplanar-waveguide filter; no machined 3-D cavity (Boson 3's memory was a quarter-wave coplanar resonator: Réglade et al., Nature 629, 778, 2024); the paper is linked from Alice & Bob's Boson 4 page but names no chip: read as the builder's account (17 Dec 2026)",
       "evidence": {
        "type": "architecture-paper",
        "url": "https://arxiv.org/abs/2502.07892",
        "locator": "Fig. 2B (optical micrograph: fractal capacitor, 29-junction chain, ATS, quarter-wavelength coplanar filter); App. A1 (tantalum patterning on sapphire; Dolan-bridge Al junctions)",
-       "verified": true
+       "verified": false
       }
      }
     ]
@@ -431,15 +431,10 @@
     "two-legged-cat"
    ],
    "evidence_counts": {
-    "verified": 7,
+    "verified": 2,
     "total": 10
    },
    "refs": [
-    {
-     "url": "https://arxiv.org/abs/2502.07892",
-     "title": "Enhancing dissipative cat qubit protection by squeezing",
-     "kind": "paper"
-    },
     {
      "url": "https://alice-bob.com/wp-content/uploads/2024/12/Alice-Bob-Roadmap-Long-Version.pdf",
      "title": "",
@@ -1415,7 +1410,7 @@
    "family": "SC",
    "map_path": "sc",
    "status": "DEPLOYED",
-   "status_date": "Dec 2025",
+   "status_date": "25 Sep 2024",
    "physical_qubits_num": 24,
    "access": "public research access (Calcul Quebec)",
    "units": {
@@ -1677,11 +1672,11 @@
     ],
     "3": [
      {
-      "node": "g_bos",
+      "node": "none",
       "role": "primary",
       "gap": false,
-      "state": "station",
-      "summary": "ancilla-mediated gates with continuous parallel erasure detection: median 7.2e-5 error per gate, detection overhead <1e-5 (Apr 2026); the cited paper removes the ancilla («This eliminates the need for an ancillary transmon and its associated control and readout lines») and shows single-qubit gates on the dual-rail qubit, not ancilla-mediated gates",
+      "state": "none",
+      "summary": "no entangling gate demonstrated: the cited paper shows simultaneous single-qubit X90 gates on the dual-rail qubit (24 ns; median error 7.2e-5 per gate with continuous parallel erasure detection, <1e-5 of it added by the monitoring) and removes the ancilla transmon («This eliminates the need for an ancillary transmon and its associated control and readout lines»); no two-qubit gate is described in the pages read",
       "evidence": {
        "type": "architecture-paper",
        "url": "https://arxiv.org/abs/2604.16292",
@@ -2361,9 +2356,7 @@
     "gate_evidence": "device-benchmark",
     "decoder_mode": "none",
     "err_2q_median_num": 0.0098,
-    "flags": [
-     "source-not-confirmed"
-    ],
+    "flags": [],
     "qubits_accessible": null,
     "gate_evidence_derived": false,
     "decoder_mode_derived": true,
@@ -2576,9 +2569,7 @@
     "gate_evidence": "platform-calibration",
     "decoder_mode": "none",
     "err_2q_median_num": null,
-    "flags": [
-     "source-not-confirmed"
-    ],
+    "flags": [],
     "qubits_accessible": null,
     "gate_evidence_derived": false,
     "decoder_mode_derived": true,
@@ -3002,8 +2993,7 @@
     "decoder_mode": "none",
     "err_2q_median_num": null,
     "flags": [
-     "no-published-error-rates",
-     "source-not-confirmed"
+     "no-published-error-rates"
     ],
     "qubits_accessible": null,
     "gate_evidence_derived": true,
@@ -3662,13 +3652,13 @@
   },
   {
    "id": "chalmers-wacqt-25q",
-   "name": "WACQT quantum computer (Chalmers 25-qubit flip-chip processor)",
+   "name": "WACQT quantum computer (Chalmers-made 25-qubit processor)",
    "org": "Chalmers University of Technology (WACQT)",
    "org_id": "ab-se-chalmers",
    "country": "Sweden",
    "family": "SC",
    "map_path": "sc",
-   "status": "DEMONSTRATED (testbed access for algorithms announced for 2025)",
+   "status": "DEMONSTRATED (the WACQT testbed offers the Chalmers-made 25-qubit processor to Swedish industry and academia; its page, updated 12 Nov 2025, says «The WACQT quantum computer is set to launch in 2025»)",
    "status_date": "2023-2024",
    "physical_qubits_num": 25,
    "access": "testbed for Swedish industry and academia (Chalmers Next Labs)",
@@ -3836,7 +3826,18 @@
     "verified": 0,
     "total": 10
    },
-   "refs": [],
+   "refs": [
+    {
+     "url": "https://www.chalmers.se/en/research/centres/wacqt/wacqt-quantum-technology-testbed/",
+     "title": "WACQT quantum technology testbed",
+     "kind": "product"
+    },
+    {
+     "url": "https://www.chalmers.se/en/current/news/wacqt-new-swedish-quantum-computer-to-be-made-available-to-industry/",
+     "title": "WACQT: new Swedish quantum computer to be made available to industry",
+     "kind": "press"
+    }
+   ],
    "profile": {
     "qubit_type": "fixed-frequency transmon (Xmon)",
     "gate_mechanism": "parametric CZ and iSWAP via frequency-tunable couplers",
@@ -3855,7 +3856,7 @@
     "best_logical": "none",
     "decoder": "none",
     "realtime": "none",
-    "roadmap": "40 qubits within a couple of years; 100 qubits by 2029",
+    "roadmap": "40 qubits within a couple of years (Chalmers' news, 23 Jan 2023); 100 qubits by 2029, the target of the WACQT programme",
     "role": "",
     "gate_evidence": "none",
     "decoder_mode": "none",
@@ -4289,7 +4290,7 @@
      "num": 0.0044,
      "unit": "dimensionless",
      "text": "",
-     "scope": "typical",
+     "scope": "typical (mean iSWAP-like Pauli error by simultaneous cross-entropy benchmarking: the 74-qubit sampling subset and all 105 qubits operating give the same 4.4e-3)",
      "date": "Dec 2025",
      "url": "https://arxiv.org/abs/2512.10504"
     },
@@ -6750,15 +6751,6 @@
    },
    "records": [
     {
-     "key": "burst_rate",
-     "num": 1.7e-06,
-     "unit": "per round",
-     "text": "",
-     "scope": "typical (d=25 repetition floor; 1.6e-7 excluding one high-energy event)",
-     "date": "2022",
-     "url": "https://www.nature.com/articles/s41586-022-05434-1"
-    },
-    {
      "key": "idle_err_round",
      "num": 0.02914,
      "unit": "dimensionless",
@@ -7562,6 +7554,11 @@
      "url": "https://www.ibm.com/quantum/blog/large-scale-ftqc",
      "title": "IBM lays out clear path to fault-tolerant quantum computing | IBM Quantum Computing Blog",
      "kind": "blog"
+    },
+    {
+     "url": "https://newsroom.ibm.com/2025-06-10-IBM-Sets-the-Course-to-Build-Worlds-First-Large-Scale,-Fault-Tolerant-Quantum-Computer-at-New-IBM-Quantum-Data-Center",
+     "title": "IBM Sets the Course to Build World's First Large-Scale, Fault-Tolerant Quantum Computer at New IBM Quantum Data Center",
+     "kind": "press"
     }
    ],
    "profile": {
@@ -7579,7 +7576,7 @@
     "t2": "",
     "t_2q": "",
     "t_meas": "",
-    "best_logical": "target 2,000 logical qubits running 1e9 logical gates (IBM release, 10 Jun 2025; not restated in the IBM blog of the same day)",
+    "best_logical": "target: «capable of executing 1 billion quantum operations over 2,000 logical qubits» (IBM's release of 10 Jun 2025, which gives no year for it; not restated in IBM's blog of the same day)",
     "decoder": "Relay-BP",
     "realtime": "intended in-loop",
     "roadmap": "2033+",
@@ -7765,17 +7762,7 @@
      }
     ]
    },
-   "records": [
-    {
-     "key": "err_2q_parallel",
-     "num": 0.035,
-     "unit": "dimensionless",
-     "text": "the 99.3% Aug-2026 l-coupler figure is not in the cited release",
-     "scope": "best benchmarked l-coupler error per gate, 235 ns",
-     "date": "Nov 2024",
-     "url": "https://www.ibm.com/quantum/blog/qdc-2024"
-    }
-   ],
+   "records": [],
    "codes": [
     "gross"
    ],
@@ -8237,17 +8224,7 @@
      }
     ]
    },
-   "records": [
-    {
-     "key": "err_2q_parallel",
-     "num": 0.0074,
-     "unit": "dimensionless",
-     "text": "Eagle r3 fleet spans 7.1e-3 to 1.24e-2",
-     "scope": "typical (median ECR, ibm_sherbrooke, calibration of 3 Jul 2024; the paper names no benchmarking protocol)",
-     "date": "Oct 2024",
-     "url": "https://arxiv.org/html/2410.00916v1"
-    }
-   ],
+   "records": [],
    "codes": [
     "floquet_color",
     "google_dynamic_surface",
@@ -9022,7 +8999,7 @@
     "readout_error": "",
     "t1": "",
     "t2": "",
-    "t_2q": "2.35e-7",
+    "t_2q": "",
     "t_meas": "",
     "best_logical": "none",
     "decoder": "none",
@@ -9096,7 +9073,7 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "native CZ via flux-tunable coupler, ZZ-free idling; median CZ error 2.46×10⁻³ (r1, 2023)",
+      "summary": "native CZ via flux-tunable coupler, ZZ-free idling; median CZ error 4.769×10⁻³ on ibm_torino as of 3 Jul 2024 (Table V)",
       "evidence": {
        "type": "architecture-paper",
        "url": "https://arxiv.org/html/2410.00916v1",
@@ -9167,16 +9144,16 @@
     ],
     "8": [
      {
-      "node": "none",
+      "node": "dec_mwpm",
       "role": "primary",
       "gap": false,
-      "state": "none",
-      "summary": "no decoder; no QEC run",
+      "state": "station",
+      "summary": "minimum-weight perfect matching (PyMatching), offline, on the 3CX surface-code and Bacon–Shor rounds run on ibm_torino, weighted by the device's median error rates",
       "evidence": {
-       "type": "press-technical",
-       "url": "https://postquantum.com/industry-news/ibm-heron-r3-pittsburgh/",
-       "locator": "",
-       "verified": false
+       "type": "architecture-paper",
+       "url": "https://arxiv.org/abs/2404.15989",
+       "locator": "§II, p. 2: «we perform error correction using a standard minimum-weight perfect-matching decoder»; §V, p. 6: «We performed the decoding with minimum-weight perfect-matching as described in Sec. IV according to the median error rates of the device»",
+       "verified": true
       }
      }
     ],
@@ -9221,7 +9198,7 @@
     "google_dynamic_surface"
    ],
    "evidence_counts": {
-    "verified": 4,
+    "verified": 5,
     "total": 10
    },
    "refs": [
@@ -9254,21 +9231,21 @@
     "control": "room-temperature RF, high-density flex",
     "control_placement": "room-temp",
     "readout": "multiplexed dispersive",
-    "err_2q_median": "2.46e-3 (vendor dashboard median, a snapshot read at press on 1 Aug 2025; backend and calibration date not given there); arXiv:2410.00916 Table V: 4.769e-3 median CZ on ibm_torino as of 3 Jul 2024, no protocol named",
+    "err_2q_median": "4.77e-3 median CZ error on ibm_torino as of 3 Jul 2024 (Table V of arXiv:2410.00916: «The processor type is Heron r1 (version 1.0.22). As of July 3, 2024, the system demonstrates a median CZ error of 4.769 × 10−3»; the dashboard metric of that time is randomized benchmarking of each edge in isolation); the 2.46e-3 carried until 17 Dec 2026 was a dashboard snapshot read at press on 1 Aug 2025, with no backend or date",
     "err_2q_best": "",
     "readout_error": "4.81e-2",
     "t1": "",
     "t2": "",
     "t_2q": "",
     "t_meas": "",
-    "best_logical": "none",
-    "decoder": "none",
-    "realtime": "none",
+    "best_logical": "logical Bell states between a 3CX surface-code qubit and a Bacon–Shor qubit on ibm_torino, by transversal CX and lattice surgery, d = 2–4 with up to five rounds: F = 93.7% at d = 2, T = 1 with post-selection; at d = 3, T = 1 by error correction alone F = 74.7%, which violates Bell's inequality (arXiv:2404.15989, data of Feb 2024)",
+    "decoder": "minimum-weight perfect matching (PyMatching), offline, on the stabilizer rounds of the 3CX surface code and the Bacon–Shor code run on ibm_torino, weighted by the device's median error rates (arXiv:2404.15989)",
+    "realtime": "offline",
     "roadmap": "superseded by r2/r3",
     "role": "",
     "gate_evidence": "vendor-dashboard",
-    "decoder_mode": "none",
-    "err_2q_median_num": 0.00246,
+    "decoder_mode": "offline",
+    "err_2q_median_num": 0.00477,
     "flags": [
      "conflicting-claim"
     ],
@@ -9332,7 +9309,7 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "native CZ via flux-tunable coupler, ZZ-free idling; median CZ error 2.03×10⁻³ (2nd source ≈3×10⁻³) (r2, 2024)",
+      "summary": "native CZ via flux-tunable coupler, ZZ-free idling; median CZ error 2.848×10⁻³ on ibm_fez as of 4 Jul 2024 (arXiv:2410.00916, Table IV); calibration mean ≈2.9×10⁻³ over 25 chosen qubits of ibm_fez (this paper)",
       "evidence": {
        "type": "architecture-paper-figure",
        "url": "https://www.nature.com/articles/s41598-026-40381-1",
@@ -9567,7 +9544,7 @@
     "control": "room-temperature RF; cryo-CMOS flux control demonstrated Mar 2026 (16 flux channels per ASIC)",
     "control_placement": "room-temp + cryo-CMOS (demo)",
     "readout": "multiplexed dispersive; dynamic circuits in production",
-    "err_2q_median": "2.03e-3 median CZ error (IBM dashboard snapshot read at press, 1 Aug 2025; isolated RB; backend and calibration date not named at the source); second source: calibration mean 2.9e-3 over 25 chosen qubits of ibm_fez (Sci. Rep. 2026), not a median; IBM's roadmap page lists Heron (156 qubits, revision not named) at EPLG 2.64e-3 (IBM roadmap page, Dec 2026; the digest read 2.54e-3 there on 20 Nov 2026) - a live layer-fidelity figure of another class, not a target and not comparable with the isolated-RB median",
+    "err_2q_median": "2.85e-3 median CZ error on ibm_fez as of 4 Jul 2024 (Table IV of arXiv:2410.00916: «The processor type is Heron r2 (version 1.0.0). As of July 4, 2024, the system demonstrates a median CZ error of 2.848 × 10−3»; randomized benchmarking of each edge in isolation, the dashboard metric of that time); the 2.03e-3 carried until 17 Dec 2026 was a dashboard snapshot read at press on 1 Aug 2025, with no backend or date; second source: calibration mean 2.9e-3 over 25 chosen qubits of ibm_fez (Sci. Rep. 2026), not a median; IBM's roadmap page lists Heron (156 qubits, revision not named) at EPLG 2.64e-3 (IBM roadmap page, Dec 2026; the digest read 2.54e-3 there on 20 Nov 2026) - a live layer-fidelity figure of another class, not a target and not comparable with the isolated-RB median",
     "err_2q_best": "",
     "readout_error": "1.67e-2",
     "t1": "",
@@ -9581,7 +9558,7 @@
     "role": "",
     "gate_evidence": "vendor-dashboard",
     "decoder_mode": "none",
-    "err_2q_median_num": 0.00203,
+    "err_2q_median_num": 0.00285,
     "flags": [],
     "qubits_accessible": null,
     "gate_evidence_derived": true,
@@ -9643,7 +9620,7 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "native CZ via flux-tunable coupler, ZZ-free idling; median CZ error 1.52×10⁻³ (Jul 2025)",
+      "summary": "native CZ via flux-tunable coupler, ZZ-free idling; error per layered gate 2.6–4.2×10⁻³ on the three Heron r3 systems (IBM's table of systems, 17 Dec 2026); the press snapshot of Jul 2025 gave a median CZ error of 1.52×10⁻³",
       "evidence": {
        "type": "press-technical",
        "url": "https://postquantum.com/industry-news/ibm-heron-r3-pittsburgh/",
@@ -9821,15 +9798,6 @@
      "url": "https://newsroom.ibm.com/2026-07-30-ibm-and-the-university-of-chicago-demonstrate-quantum-advantage,-establishing-trusted-quantum-computation-on-logical-circuits"
     },
     {
-     "key": "err_2q_parallel",
-     "num": 0.00152,
-     "unit": "dimensionless",
-     "text": "",
-     "scope": "best (median CZ)",
-     "date": "Jul 2025",
-     "url": "https://postquantum.com/industry-news/ibm-heron-r3-pittsburgh/"
-    },
-    {
      "key": "quops",
      "num": 204.0,
      "unit": "count",
@@ -9852,7 +9820,7 @@
      "num": 0.013,
      "unit": "dimensionless",
      "text": "",
-     "scope": "typical (median readout error)",
+     "scope": "typical (median readout assignment error, basis states prepared and measured; the dashboard as a news site read it on 1 Aug 2025)",
      "date": "Jul 2025",
      "url": "https://postquantum.com/industry-news/ibm-heron-r3-pittsburgh/"
     },
@@ -9939,7 +9907,7 @@
     "control": "room-temperature RF, high-density flex",
     "control_placement": "room-temp",
     "readout": "multiplexed dispersive",
-    "err_2q_median": "1.52e-3 (IBM dashboard snapshot read at press, 1 Aug 2025; backend and calibration date not named in the source's table)",
+    "err_2q_median": "2.74e-3 error per layered gate (EPLG, the best 100-qubit chain), the median of the three Heron r3 systems in IBM's table of systems: ibm_boston 2.588e-3, ibm_aachen 2.740e-3, ibm_pittsburgh 4.200e-3 (read 17 Dec 2026; calibration-dependent: on 27 Oct 2026 the same table gave 2.650e-3, 3.708e-3 and 3.001e-3); the 1.52e-3 carried until 17 Dec 2026 was a dashboard snapshot read at press on 1 Aug 2025, with no backend or date, and IBM's table no longer prints a median isolated two-qubit error",
     "err_2q_best": "<1e-3 on 57 of 176 pairs",
     "readout_error": "1.3e-2",
     "t1": "",
@@ -9953,7 +9921,7 @@
     "role": "",
     "gate_evidence": "vendor-dashboard",
     "decoder_mode": "none",
-    "err_2q_median_num": 0.00152,
+    "err_2q_median_num": 0.00274,
     "flags": [
      "conflicting-claim"
     ],
@@ -10193,7 +10161,7 @@
    "country": "USA",
    "family": "SC",
    "map_path": "sc",
-   "status": "DEMONSTRATED (component testbed)",
+   "status": "DEMONSTRATED (component testbed; unveiled on 12 Nov 2025 as the experimental processor that «demonstrates all hardware elements of fault-tolerant quantum computing», while IBM's blog of the same day said it was almost out of fabrication; measured since: T1 about 200 µs, reset time constants of 20–40 ns, gate errors with medians near 0.3%, IBM's blog of 11 Nov 2026)",
    "status_date": "Nov 2025",
    "physical_qubits_num": null,
    "access": "lab-only",
@@ -10417,6 +10385,16 @@
      "url": "https://www.ibm.com/quantum/blog/qdc-2025",
      "title": "Scaling for quantum advantage and beyond | IBM Quantum Computing Blog",
      "kind": "blog"
+    },
+    {
+     "url": "https://www.ibm.com/quantum/blog/path-to-ibm-quantum-starling",
+     "title": "Tracking progress on the path to IBM Quantum Starling",
+     "kind": "blog"
+    },
+    {
+     "url": "https://newsroom.ibm.com/2025-11-12-ibm-delivers-new-quantum-processors,-software,-and-algorithm-breakthroughs-on-path-to-advantage-and-fault-tolerance",
+     "title": "IBM Delivers New Quantum Processors, Software, and Algorithm Breakthroughs on Path to Advantage and Fault Tolerance",
+     "kind": "press"
     }
    ],
    "profile": {
@@ -10427,7 +10405,7 @@
     "control": "room-temperature RF",
     "control_placement": "room-temp",
     "readout": "dispersive; integrated qubit reset gadgets",
-    "err_2q_median": "not published",
+    "err_2q_median": "not published as a two-qubit figure; IBM's blog of 11 Nov 2026 says Loon's gates «had median error rates near 0.3%», without naming the gates or the protocol",
     "err_2q_best": "",
     "readout_error": "",
     "t1": "",
@@ -10941,15 +10919,6 @@
     ]
    },
    "records": [
-    {
-     "key": "d2_layers",
-     "num": 7500.0,
-     "unit": "gates",
-     "text": "",
-     "scope": "best (2Q gates with accurate observable estimation)",
-     "date": "Aug 2026",
-     "url": "https://www.ibm.com/quantum/blog/nighthawk-r2"
-    },
     {
      "key": "reset_err",
      "num": 0.04,
@@ -15102,7 +15071,7 @@
     "control": "QubiC 2.0 (Xilinx ZCU216 RFSoC + custom analog front end); Zurich Instruments HDAWG/UHFQA/PQSC",
     "control_placement": "room-temp",
     "readout": "multiplexed dispersive readout with TWPA; three-state readout fidelity >95%",
-    "err_2q_median": "8-qubit fixed-frequency ring (nearest neighbour): CR CNOT error 1-4% (interleaved RB), all-microwave CZ error 0.5-1% (interleaved RB and CB); 9-qubit flux-tunable MIT-LL chip: parametric CZ error below 4%; ranges as published, no median",
+    "err_2q_median": "AQT's capabilities page gives ranges by gate type, not by chip: cross-resonance CNOT between fixed-frequency qubits 1–4% and microwave CZ between fixed-frequency qubits 0.5–1%, both by interleaved RB and cycle benchmarking; parametric flux-modulation CZ (fSim) below 4%, no protocol named; the QPU available to users is the 8-qubit ring; ranges as published, no median",
     "err_2q_best": "5e-3 (CZ on the 8-qubit fixed-frequency ring, interleaved RB and CB; low end of published range)",
     "readout_error": "below 5% (three-state readout fidelity >95%)",
     "t1": "~100 µs",
@@ -15615,15 +15584,6 @@
      "url": "https://www.nordquantique.com/wp-content/uploads/2026/02/Nord_Quantique_-_Tesseract_Technical_Paper.pdf"
     },
     {
-     "key": "d2_layers",
-     "num": 32.0,
-     "unit": "cycles",
-     "text": "12.6(2)% of shots discarded per round, about 1.3% left after 32 rounds; on all shots the logical error is 3.5(3)e-2 per 3.73 us round",
-     "scope": "best (consecutive QEC rounds with no resolvable logical decay among the shots that pass every flag)",
-     "date": "May 2025",
-     "url": "https://www.nordquantique.com/wp-content/uploads/2026/02/Nord_Quantique_-_Tesseract_Technical_Paper.pdf"
-    },
-    {
      "key": "idle_err_round",
      "num": 0.021,
      "unit": "dimensionless",
@@ -15931,7 +15891,7 @@
    "family": "SC",
    "map_path": "dualrail",
    "status": "PLANNED",
-   "status_date": "2034",
+   "status_date": "2035",
    "physical_qubits_num": 1000000,
    "access": "n/a",
    "units": {
@@ -16136,7 +16096,7 @@
     "best_logical": "target 50,000 logical qubits at 1e-12 logical error, 10 MHz clock",
     "decoder": "",
     "realtime": "",
-    "roadmap": "final named OQC roadmap system; roadmap page (read 6 Nov 2026) dates ATLAS «2035 onwards» (was 2034)",
+    "roadmap": "final named OQC roadmap system; roadmap page (read 6 Nov 2026) dates ATLAS «2035 onwards» (the register gave 2034 until 17 Dec 2026)",
     "role": "",
     "gate_evidence": "none",
     "decoder_mode": "none",
@@ -16646,7 +16606,7 @@
     "best_logical": "target 200 logical qubits at 1e-6 logical error, 1 MHz clock",
     "decoder": "",
     "realtime": "",
-    "roadmap": "after GENESIS (16 logical, 2026); then ATHENA 2031, ATLAS 2034; roadmap page (read 6 Nov 2026): TITAN 2028-2030, ATHENA 2031-2034, ATLAS 2035 onwards",
+    "roadmap": "after GENESIS (16 logical, 2026); then ATHENA 2031, ATLAS 2035 onwards; roadmap page (read 6 Nov 2026): TITAN 2028-2030, ATHENA 2031-2034, ATLAS 2035 onwards",
     "role": "",
     "gate_evidence": "none",
     "decoder_mode": "none",
@@ -17123,12 +17083,12 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "transmon, 180 computational + 251 coupling qubits on a single-core chip (4th gen, May 2026); claimed T1 ≈40 µs, T2 ≈20 µs",
+      "summary": "transmon (the Wukong line's qubit); 180 computational qubits and 251 coupling qubits on a single-core chip (4th generation, launched 9 May 2026): «另有251个耦合量子比特»; the launch report gives the counts, not the qubit type",
       "evidence": {
-       "type": "press-technical",
-       "url": "https://thequantuminsider.com/2026/05/15/10-plus-companies-leading-the-quantum-technologies-race-in-china/",
-       "locator": "",
-       "verified": true
+       "type": "press",
+       "url": "https://news.10jqka.com.cn/20260509/c676559605.shtml",
+       "locator": "CCTV News flash as carried by 10jqka, 9 May 2026",
+       "verified": false
       }
      }
     ],
@@ -17272,7 +17232,7 @@
    "codes": [],
    "codes_run": [],
    "evidence_counts": {
-    "verified": 2,
+    "verified": 1,
     "total": 10
    },
    "refs": [
@@ -17308,8 +17268,8 @@
     "err_2q_median": "1e-2 (two-qubit gate fidelity 99%: «单比特逻辑门保真度99.9%，双比特逻辑门保真度99%，读取保真度99%», the launch report of CCTV News of 9 May 2026 as carried by 10jqka and UDN; no protocol, statistic or number of pairs named; a launch figure, not ranked); the 1e-3 the register carried came from a trade-press summary that gives 99.90% for the two-qubit gate and the readout alike, against the launch reports",
     "err_2q_best": "",
     "readout_error": "",
-    "t1": "4.0e-5",
-    "t2": "2.0e-5",
+    "t1": "not published in the sources read (the 4.0e-5 the row carried rests on none of them)",
+    "t2": "not published in the sources read (the 2.0e-5 the row carried rests on none of them)",
     "t_2q": "",
     "t_meas": "",
     "best_logical": "none",
@@ -17766,11 +17726,11 @@
    },
    "records": [
     {
-     "key": "err_2q_parallel",
+     "key": "err_2q_undetected",
      "num": 0.00029,
      "unit": "dimensionless",
-     "text": "",
-     "scope": "best-of-line (post-selected CZ infidelity; erasure ~5e-3 per gate, bit-flip ~1e-6)",
+     "text": "the arXiv version (2503.10935v2, May 2025) gives a post-selected infidelity of 0.03% per gate; moved from err_2q_parallel on 17 Dec 2026",
+     "scope": "best-of-line (post-selected CZ infidelity left after erasure detection; erasure ~5e-3 per gate, bit-flip ~1e-6)",
      "date": "Aug 2026",
      "url": "https://www.nature.com/articles/s41586-026-10822-y"
     },
@@ -17818,7 +17778,7 @@
     "control": "room-temperature control; Real-Time Control Flow (mid-circuit measurement, conditional branching, qubit reuse, fast feedback)",
     "control_placement": "room-temp",
     "readout": "three-outcome readout 0 / 1 / * exposed to the user; erasure detection efficiency >90%",
-    "err_2q_median": "1.08(5)e-3 per CZ by interleaved RB, post-selected on no erasure (IRB on seven two-qubit systems, statistic not stated); erasure probability 0.53(2)% per CZ not included",
+    "err_2q_median": "1.08(5)e-3 per CZ by interleaved RB, post-selected on no erasure; erasure probability 0.53(2)% per CZ not included; the register read «IRB on seven two-qubit systems», statistic not stated, in the Nature paper (5 Aug 2026), which the cloud cannot open, while its arXiv version (2503.10935v2, May 2025) reports one interleaved estimate, «error per CZ gate of 0.1%», on one pair, and a post-selected infidelity of 0.03% per gate; a post-selected figure, not ranked",
     "err_2q_best": "2.9(6)e-4 post-selected CZ infidelity; bit-flip 2.8(4)e-6",
     "readout_error": "5.3(2)e-3 erasure per gate",
     "t1": ">1e-3",
@@ -20277,24 +20237,6 @@
    },
    "records": [
     {
-     "key": "err_2q_parallel",
-     "num": 0.009,
-     "unit": "dimensionless",
-     "text": "",
-     "scope": "typical (median 2Q at 108 q, 99.1%)",
-     "date": "Apr 2026",
-     "url": "https://aws.amazon.com/blogs/quantum-computing/amazon-braket-launches-rigetti-cepheus-1-108q-superconducting-device/"
-    },
-    {
-     "key": "spread",
-     "num": 0.996,
-     "unit": "ratio",
-     "text": "the most useful public datum about chiplet scaling; both medians from Rigetti's table of systems (read 16 Dec 2026); the 99.8% at 9 q and 99.6% at 36 q carried until 16 Dec 2026 are not at the Amazon Braket blog they cited, which gives only the 99.1%",
-     "scope": "fidelity kept from four chiplets to twelve: median CZ 99.5% at 36 q (Cepheus-1-36Q) against 99.1% at 108 q at launch",
-     "date": "Apr 2026",
-     "url": "https://www.rigetti.com/what-we-build"
-    },
-    {
      "key": "yield",
      "num": 0.974,
      "unit": "fraction",
@@ -22391,24 +22333,6 @@
      "url": "https://arxiv.org/abs/2601.21616"
     },
     {
-     "key": "t1",
-     "num": 0.0062,
-     "unit": "s",
-     "text": "",
-     "scope": "best-of-line (logical, effective relaxation postselected against erasures)",
-     "date": "Jan 2026",
-     "url": "https://arxiv.org/abs/2601.21616"
-    },
-    {
-     "key": "t2",
-     "num": 0.0031,
-     "unit": "s",
-     "text": "",
-     "scope": "best-of-line (logical, CPMG-echoed dephasing postselected against erasures)",
-     "date": "Jan 2026",
-     "url": "https://arxiv.org/abs/2601.21616"
-    },
-    {
      "key": "t_erasure_check",
      "num": 1.1e-06,
      "unit": "s",
@@ -22446,8 +22370,8 @@
     "err_2q_median": "none (one-qubit device); logical single-qubit gate error 2.9e-3",
     "err_2q_best": "",
     "readout_error": "",
-    "t1": "6.2e-3 logical (effective |1L>→|0L> relaxation, erasure checks every 11.9 µs, postselected against erasures; erasure rate (0.2 ms)^-1)",
-    "t2": "3.1e-3 logical (CPMG-echoed dephasing, postselected against erasures)",
+    "t1": "not a physical T1: 6.2 ms is the logical qubit's effective |1L>→|0L> relaxation time (erasure checks every 11.9 µs, postselected against erasures; erasure rate (0.2 ms)^-1)",
+    "t2": "not a physical T2: 3.1 ms is the logical qubit's CPMG-echoed dephasing time, postselected against erasures",
     "t_2q": "",
     "t_meas": "",
     "best_logical": "erasure bias >265; coherence gain ~6.0x vs break-even; relaxation/erasure hierarchy 31x, dephasing/erasure 15x",
@@ -22870,15 +22794,6 @@
      "unit": "Hz",
      "text": "",
      "scope": "best (idle residual ZZ of 2π × 6.3 kHz in magnitude, the paper's figure; «best published» is not the paper's claim)",
-     "date": "Nov 2024",
-     "url": "https://www.global.toshiba/ww/technology/corporate/rdc/rd/topics/24/2411-03.html"
-    },
-    {
-     "key": "err_2q_parallel",
-     "num": 0.001,
-     "unit": "dimensionless",
-     "text": "",
-     "scope": "best-of-line (99.90 ± 0.01% total CZ fidelity incl. leakage; interleaved RB on the single pair Q1-Q2, temporal mean of six runs over 12 h; an isolated pair, not a parallel figure)",
      "date": "Nov 2024",
      "url": "https://www.global.toshiba/ww/technology/corporate/rdc/rd/topics/24/2411-03.html"
     },
@@ -23900,15 +23815,6 @@
    },
    "records": [
     {
-     "key": "d2_layers",
-     "num": 40.0,
-     "unit": "cycles",
-     "text": "",
-     "scope": "best (QEC cycles at d=7)",
-     "date": "Dec 2025",
-     "url": "https://journals.aps.org/prl/abstract/10.1103/rqkg-dw31"
-    },
-    {
      "key": "leak_rate",
      "num": 0.00064,
      "unit": "population",
@@ -24631,15 +24537,6 @@
      "unit": "fraction",
      "text": "17.6% of runs survive leakage rejection",
      "scope": "worst published (0.06% retention on the balanced Deutsch-Jozsa instance)",
-     "date": "Jun 2026",
-     "url": "https://arxiv.org/html/2606.06598"
-    },
-    {
-     "key": "err_2q_parallel",
-     "num": 0.0052,
-     "unit": "dimensionless",
-     "text": "",
-     "scope": "typical (median CZ XEB Pauli error, SI Fig. S4; main text: median fidelity 0.996; parallel operation not stated)",
      "date": "Jun 2026",
      "url": "https://arxiv.org/html/2606.06598"
     },
@@ -27174,12 +27071,12 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "GB8 [[102,22,9]] memory, BB7 [[70,6,9]] memory with a magic factory; IonQ's Superion release names the 10K as the first generation built to run Walking Cat (sweep 7 Oct 2026, source read)",
+      "summary": "GB8 [[102,22,9]] memory, BB7 [[70,6,9]] memory with a magic factory; IonQ's Superion release names the 10K as the first generation built to run Walking Cat (sweep 7 Oct 2026, source read); IonQ's release ties the machine to the architecture by its name, not to this paper: read as the builder's account (17 Dec 2026)",
       "evidence": {
        "type": "architecture-paper",
        "url": "https://arxiv.org/abs/2604.19481",
        "locator": "abstract; architecture section",
-       "verified": true
+       "verified": false
       }
      }
     ],
@@ -27249,15 +27146,10 @@
    ],
    "codes_run": [],
    "evidence_counts": {
-    "verified": 4,
+    "verified": 3,
     "total": 11
    },
    "refs": [
-    {
-     "url": "https://arxiv.org/abs/2604.19481",
-     "title": "Fault-Tolerant Quantum Computing with Trapped Ions: The Walking Cat Architecture",
-     "kind": "paper"
-    },
     {
      "url": "https://www.ionq.com/news/ionq-launches-superion-product-line-industry-leading-upgradeable-platform-designed-to-scale-manufacturable-fault-tolerant-quantum-computing",
      "title": "IonQ | IonQ Debuts Superion 256 Quantum Computing Platform",
@@ -27663,7 +27555,7 @@
       "role": "primary",
       "gap": false,
       "state": "none",
-      "summary": "none",
+      "summary": "no decoder on Tempo itself; the qLDPC run and its offline beam-search decoder are on the testbed row",
       "evidence": {
        "type": "inferred",
        "url": "https://www.ionq.com/quantum-systems/tempo",
@@ -27752,13 +27644,13 @@
     "t2": "",
     "t_2q": "",
     "t_meas": "",
-    "best_logical": "none on Tempo; the 40-ion Ba-133 qLDPC run (arXiv:2606.06455) does not name Tempo — see that row",
-    "decoder": "beam search (Delfosse)",
-    "realtime": "offline",
+    "best_logical": "none on Tempo; the 40-ion Ba-133 qLDPC run (arXiv:2606.06455) is the testbed row, «a Tempo engineering test system» in IonQ's release of 8 Sep 2026",
+    "decoder": "none on Tempo; the offline beam-search decoder (Delfosse) of the qLDPC run is on the testbed row (ionq-ba133-qldpc-testbed), which IonQ's release of 8 Sep 2026 calls «a Tempo engineering test system»",
+    "realtime": "none",
     "roadmap": "Tempo product (availability \"Late 2026\"): 100 physical qubits (IonQ: \"target qubits\"), 2Q 99.9% (\"target fidelity\"), 1Q 99.99%, \"many-to-many\" connectivity; one 100-qubit Tempo sold to KISTI (Dec 2025), delivery not dated; then Superion 256",
     "role": "",
     "gate_evidence": "none",
-    "decoder_mode": "offline",
+    "decoder_mode": "none",
     "err_2q_median_num": null,
     "flags": [
      "no-published-error-rates"
@@ -28815,7 +28707,7 @@
     "control": "room-temperature electronics + free-space laser beams focused into gate zones, propagating parallel to the trap surface; ~10 control signals per qubit",
     "control_placement": "room-temp + optics",
     "readout": "fluorescence, destructive per ion; mid-circuit measurement and reset",
-    "err_2q_median": "1e-3 typical two-qubit gate infidelity, maximum 3e-3 (Quantinuum's H1 product data sheet v8.0.1 of 9 Jun 2025, headed «Quantinuum H1-1 Specifications»: «The typical infidelities reported on this product data sheet are an average over all operational zones.»; measured by two-qubit randomized benchmarking run in parallel in the gate zones, per Quantinuum's Error Measurements page); a rounded data-sheet value averaged over the gate zones, not a median over pairs; the product page's «>99.9%» and the Azure emulator's ~3e-3 are not measurements",
+    "err_2q_median": "1e-3 typical two-qubit gate infidelity, maximum 3e-3 (Quantinuum's H1 product data sheet v8.0.1 of 9 Jun 2025, headed «Quantinuum H1-1 Specifications»: «The typical infidelities reported on this product data sheet are an average over all operational zones.»; measured by two-qubit randomized benchmarking run in parallel in the gate zones, per Quantinuum's Error Measurements page); a rounded data-sheet value averaged over the gate zones, not a median over pairs; the product page's «>99.9%» is not a measurement",
     "err_2q_best": "",
     "readout_error": "3e-3 (H1-2 noise-model parameter from RB, 2022; not a device median)",
     "t1": "",
@@ -32039,19 +31931,6 @@
        "locator": "Fig. 1c (any ion pair i,j addressable)",
        "verified": true
       }
-     },
-     {
-      "node": "cx_qccd",
-      "role": "alternate",
-      "gap": false,
-      "state": "station",
-      "summary": "segmented traps for the QCCD variants",
-      "evidence": {
-       "type": "architecture-paper",
-       "url": "https://arxiv.org/abs/2111.12654",
-       "locator": "",
-       "verified": false
-      }
      }
     ],
     "5": [
@@ -32205,7 +32084,7 @@
    ],
    "evidence_counts": {
     "verified": 10,
-    "total": 14
+    "total": 13
    },
    "refs": [
     {
@@ -33438,15 +33317,6 @@
    },
    "records": [
     {
-     "key": "d2_layers",
-     "num": 90.0,
-     "unit": "rounds",
-     "text": "logical error per cycle 0.63(3)% and 0.64(4)% with reloading; Λ_Z = 1.9(1) without (arXiv:2606.04079, Sec. V)",
-     "scope": "best (successive syndrome-extraction cycles with reservoir reloading: 90 for the smaller twisted toric code, 70 for the larger)",
-     "date": "Jun 2026",
-     "url": "https://arxiv.org/abs/2606.04079"
-    },
-    {
      "key": "t2",
      "num": 42.0,
      "unit": "s",
@@ -33454,15 +33324,6 @@
      "scope": "best (echo T2 of the 87Sr nuclear-spin qubit on Phoenix, Gen-1: 42 ± 6 s; T2* 21 ± 7 s - not the Gen-2 171Yb array)",
      "date": "Aug 2021",
      "url": "https://arxiv.org/abs/2108.04790"
-    },
-    {
-     "key": "yield",
-     "num": 0.963,
-     "unit": "fraction",
-     "text": "",
-     "scope": "typical (1,180 of 1,225 sites filled)",
-     "date": "Oct 2023",
-     "url": "https://www.nextbigfuture.com/2023/10/atom-computing-first-to-exceed-1000-qubits-with-1180-qubit-neutral-atom-quantum-computer.html"
     }
    ],
    "codes": [
@@ -34442,29 +34303,11 @@
    },
    "records": [
     {
-     "key": "d2_layers",
-     "num": 27.0,
-     "unit": "layers",
-     "text": "",
-     "scope": "best (deepest logical circuit)",
-     "date": "Nov 2025",
-     "url": "https://www.nature.com/articles/s41586-025-09848-5"
-    },
-    {
      "key": "idle_err_round",
      "num": 0.0062,
      "unit": "dimensionless",
      "text": "",
      "scope": "typical (per round at d=5; ~1e-3 on loss-free shots)",
-     "date": "Nov 2025",
-     "url": "https://www.nature.com/articles/s41586-025-09848-5"
-    },
-    {
-     "key": "spread",
-     "num": 2.14,
-     "unit": "ratio",
-     "text": "",
-     "scope": "best (below-threshold factor)",
      "date": "Nov 2025",
      "url": "https://www.nature.com/articles/s41586-025-09848-5"
     },
@@ -34520,7 +34363,7 @@
     "control": "SLM tweezers + AOD moves + Rydberg lasers",
     "control_placement": "optics (room temperature)",
     "readout": "non-destructive spin-resolved imaging that also detects atom loss; superchecks recover error information from the loss flags",
-    "err_2q_median": "~5e-3 (CZ fidelity 99.3-99.6% by randomized benchmarking, global Rydberg pulse on many pairs; error budget 'roughly 0.5%'; statistic over pairs not named)",
+    "err_2q_median": "~5e-3 (CZ fidelity 99.3-99.6% by randomized benchmarking of the global Rydberg gate, run on the pairs of the array at once, so an average over them; 99.3% with gates close together and 99.5% with 100 µs between them, ED Fig. 6g; error budget 'roughly 0.5%')",
     "err_2q_best": "",
     "readout_error": "",
     "t1": "",
@@ -36147,9 +35990,9 @@
    "physical_qubits_num": 100,
    "access": "GENCI/CEA, EuroHPC; cloud via Azure Quantum (targets FRESNEL and FRESNEL_CAN1, 100 qubits)",
    "units": {
-    "built": "1",
-    "in_service": "1",
-    "evidence": "the register's row: one machine"
+    "built": "2",
+    "in_service": "2",
+    "evidence": "https://learn.microsoft.com/en-gb/azure/quantum/provider-pasqal — two Azure Quantum targets, FRESNEL and FRESNEL_CAN1 (100 qubits each): «FRESNEL is a hardware neutral atoms QPU (Quantum Processing Unit) - Orion Beta generation.» (read 16 Dec 2026); Orion's row counts the on-premises systems (Ruby, Jade)"
    },
    "layers": {
     "1": [
@@ -36633,7 +36476,7 @@
    "units": {
     "built": "≥2",
     "in_service": "≥2",
-    "evidence": "https://www.datacenterdynamics.com/en/news/pasqal-delivers-two-neutral-atom-quantum-computers-to-jsc-and-cea/ — Ruby at GENCI/CEA TGCC, Jade at JSC Jülich (inaugurated Nov 2025)"
+    "evidence": "https://www.datacenterdynamics.com/en/news/pasqal-delivers-two-neutral-atom-quantum-computers-to-jsc-and-cea/ — Ruby at GENCI/CEA TGCC, Jade at JSC Jülich (inaugurated Nov 2025); the two Azure QPUs of the Orion Beta generation (FRESNEL, FRESNEL_CAN1) are counted in the Fresnel row"
    },
    "layers": {
     "1": [
@@ -36880,7 +36723,7 @@
    "map_path": "atom_rb",
    "status": "ANNOUNCED (orders 2026; deliveries from 2027; Pasqal's 'first quantum advantage' QPU)",
    "status_date": "2027 (deliveries)",
-   "physical_qubits_num": 256,
+   "physical_qubits_num": 200,
    "access": "n/a",
    "units": {
     "built": "",
@@ -37715,15 +37558,6 @@
      "unit": "fraction",
      "text": "the post-selected 3.6(1)x is not the architecturally relevant number",
      "scope": "best (the 1.9(4)x decoding gain is unconditional)",
-     "date": "Jun 2026",
-     "url": "https://arxiv.org/html/2506.13724"
-    },
-    {
-     "key": "leak_rate",
-     "num": 0.38,
-     "unit": "fraction",
-     "text": "threshold rises from 0.94% to 1.45%",
-     "scope": "best (fraction of CZ errors converted to erasures)",
      "date": "Jun 2026",
      "url": "https://arxiv.org/html/2506.13724"
     },
@@ -40798,15 +40632,6 @@
      "scope": "best (SPAM error, 99.98 +- 0.01%, conditional on photon detection; loss not counted; Fig. 3e of arXiv:2404.17570)",
      "date": "Feb 2025",
      "url": "https://www.psiquantum.com/news-import/omega"
-    },
-    {
-     "key": "yield",
-     "num": 0.934,
-     "unit": "fraction",
-     "text": "next-generation PNRDs: 98.9% median (Fig. 4e), a different detector",
-     "scope": "typical (median on-chip efficiency of screened baseline hairpin SNSPDs, not photon-number-resolving)",
-     "date": "Feb 2025",
-     "url": "https://arxiv.org/abs/2404.17570"
     }
    ],
    "codes": [
@@ -42344,11 +42169,16 @@
      "url": "https://thequantuminsider.com/2024/11/11/riken-ntt-and-amplify-inc-introduce-general-purpose-quantum-computer/",
      "title": "The Quantum Insider — RIKEN, NTT and Fixstars Amplify introduce a general-purpose optical quantum computer (11 Nov 2024)",
      "kind": "press"
+    },
+    {
+     "url": "https://sj.jst.go.jp/news/202412/n1223-02k.html",
+     "title": "World first general-purpose photonic quantum computer developed by RIKEN and NTT",
+     "kind": "press"
     }
    ],
    "profile": {
     "qubit_type": "squeezed-light continuous-variable modes, time-division multiplexed (optical pulse width 10 ns)",
-    "gate_mechanism": "measurement-induced (measurement-based) operations on a time-multiplexed cluster state; «linear calculations are possible at a speed equivalent to a clock speed of 100 MHz»",
+    "gate_mechanism": "measurement-induced (measurement-based) operations on a time-multiplexed cluster state; «linear calculations are possible at a speed equivalent to a clock speed of 100 MHz» (Science Japan, JST, 23 Dec 2024)",
     "connectivity": "",
     "degree": "",
     "control": "electro-optic; NTT's broadband optical parametric amplifier (6 THz bandwidth) as the squeezed-light source; 100 MHz operation (trade press)",
@@ -42459,10 +42289,10 @@
     ],
     "5": [
      {
-      "node": "ct_eo",
+      "node": "∅G-phaselock",
       "role": "primary",
-      "gap": false,
-      "state": "station",
+      "gap": true,
+      "state": "gap",
       "summary": "phase control by piezo-electric fibre stretchers with active locking, and passive stabilisation on a glass plate; no electro-optic control is described (arXiv:2012.01625)",
       "evidence": {
        "type": "inferred",
@@ -43228,15 +43058,6 @@
      "unit": "samples/s",
      "text": "",
      "scope": "best (1 / 25.6 us sampling rate)",
-     "date": "May 2026",
-     "url": "https://www.nature.com/articles/s41586-026-10523-6"
-    },
-    {
-     "key": "yield",
-     "num": 0.51,
-     "unit": "fraction",
-     "text": "",
-     "scope": "typical (overall system efficiency)",
      "date": "May 2026",
      "url": "https://www.nature.com/articles/s41586-026-10523-6"
     }
@@ -45462,7 +45283,7 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "Pando Tree demultiplexer at 10–20 mK: bias and pulses to up to 64 qubit terminals from one signal line + nine digital lines (Horse Ridge II), on the same PCB as a Tunnel Falls chip (20 Jun 2024)",
+      "summary": "Pando Tree demultiplexer at 10–20 mK: bias and pulses to up to 64 qubit terminals from one signal line + nine digital lines (Horse Ridge II), on the same PCB as a Tunnel Falls chip (20 Jun 2024); the post has redirected since 17 Dec 2026; the register read it before (the record's correction of 26 Sep 2026 rests on it); The Quantum Insider's report of 21 Jun 2024 and PostQuantum's Intel page describe Pando Tree without naming Tunnel Falls",
       "evidence": {
        "type": "vendor-architecture-page",
        "url": "https://community.intel.com/t5/Blogs/Tech-Innovation/Data-Center/Intel-s-Millikelvin-Quantum-Research-Control-Chip-Provides/post/1608558",
@@ -45492,7 +45313,7 @@
      "key": "lines_per_qubit",
      "num": 0.156,
      "unit": "lines/qubit",
-     "text": "corrected 26 Sep 2026: the earlier 1.56e-2 counted one line and read terminals as qubits; dated 20 Jun 2024 by Intel",
+     "text": "corrected 26 Sep 2026: the earlier 1.56e-2 counted one line and read terminals as qubits; dated 20 Jun 2024 by Intel; the post has redirected since 17 Dec 2026; The Quantum Insider's report of 21 Jun 2024 gives «up to 64 qubit terminals» and «a single signal line and multiple digital control signals», without the number nine",
      "scope": "best (Pando Tree: 1 signal + 9 digital lines from Horse Ridge II for 64 qubit terminals — per terminal; per qubit higher, a spin qubit uses several terminals)",
      "date": "2024",
      "url": "https://community.intel.com/t5/Blogs/Tech-Innovation/Data-Center/Intel-s-Millikelvin-Quantum-Research-Control-Chip-Provides/post/1608558"
@@ -46757,7 +46578,7 @@
    "units": {
     "built": "3",
     "in_service": "?",
-    "evidence": "https://quantumcomputingreport.com/quantum-brilliance-and-ornl-pioneer-quantum-classical-hybrid-computing-with-on-site-qpu-cluster/ — Pawsey Supercomputing Centre (QDK 1.0, 2022); Fraunhofer IAF Freiburg; ORNL Quoll cluster (3 QPUs, 6 qubits, 2025)"
+    "evidence": "https://quantumcomputingreport.com/quantum-brilliance-and-ornl-pioneer-quantum-classical-hybrid-computing-with-on-site-qpu-cluster/ — «The cluster, named Quoll, consists of three Quantum Development Kits (QDKs)», «three parallelized QPUs for a total of six qubits» at Oak Ridge (2 Sep 2025): three physically separate QDKs at one named site; the QDK 1.0 at the Pawsey Supercomputing Centre (2022) and the system at Fraunhofer IAF are earlier deliveries, not named Quoll and not counted here"
    },
    "layers": {
     "1": [
@@ -46935,6 +46756,11 @@
     {
      "url": "https://postquantum.com/quantum-computing-companies/quantum-brilliance",
      "title": "Quantum Brilliance",
+     "kind": "press"
+    },
+    {
+     "url": "https://quantumcomputingreport.com/quantum-brilliance-and-ornl-pioneer-quantum-classical-hybrid-computing-with-on-site-qpu-cluster/",
+     "title": "Quantum Brilliance and ORNL Pioneer Quantum-Classical Hybrid Computing with On-Site QPU Cluster",
      "kind": "press"
     }
    ],
@@ -49117,7 +48943,6 @@
     "psiquantum-omega",
     "quix-carina",
     "riken-optical-qc",
-    "ustc-jiuzhang1",
     "ustc-jiuzhang2",
     "ustc-jiuzhang3",
     "ustc-jiuzhang4",
@@ -49538,8 +49363,7 @@
     "universal-quantum-iqpu"
    ],
    "alternate": [
-    "ionq-oxford-quartet",
-    "uibk-innsbruck-ion"
+    "ionq-oxford-quartet"
    ]
   },
   "cx_reload": {
@@ -49626,6 +49450,7 @@
     "google-sycamore-72",
     "google-willow",
     "ibm-falcon",
+    "ibm-heron-r1",
     "psiquantum-omega",
     "xanadu-aurora",
     "yaqumo-yb",
@@ -50253,7 +50078,6 @@
     "aliceandbob-boson-4",
     "aliceandbob-helium",
     "aliceandbob-helium-2",
-    "aws-dualrail",
     "aws-ocelot",
     "dwave-dualrail-17",
     "nordquantique-gkp",

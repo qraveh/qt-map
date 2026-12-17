@@ -180,6 +180,19 @@ def changelog_missing():
 
 ERRATA = {
  '2026.09': [
+  ('2026-12-17', "the editor's word of 17 Dec 2026 on the 29 doubt items of the third tranche of review R3, which left the decisions to the cloud thread: each decided at its sources (data/reviews/R3-2026-12-15.json; data/changes/2026-12-17.json)",
+   "Three ranked two-qubit errors change at their sources, where undated dashboard snapshots read by a news site on 1 Aug 2025 stood: IBM Heron r1 reads 4.77×10⁻³ (2.46×10⁻³) and Heron r2 "
+   "2.85×10⁻³ (2.03×10⁻³), the medians that IBM's benchmarking paper (arXiv:2410.00916, Tables IV and V) gives for ibm_torino and ibm_fez in July 2024, and Heron r3 reads 2.74×10⁻³ (1.52×10⁻³), "
+   "the median of the median layered errors (EPLG) of ibm_boston, ibm_aachen and ibm_pittsburgh in IBM's table of systems on 17 Dec 2026; Pasqal Vela's ranked width reads 200 (256), its "
+   "builder's latest statements. The superconducting frontier (Willow, 1.5×10⁻³) and F2's values do not move; F2's frontier series reads 4.8×10⁻³ for 2023 (2.5×10⁻³). H1 stays «supported» "
+   "(MonarQ joins the 2024 cohort with its inauguration of 25 Sep 2024), H2 «partly supported» (×2.5; 13 superconducting devices with a class-consistent figure, 12 before), and no other "
+   "verdict or forecast range moves. Twenty-one machine records held a quantity other than their key's: twenty leave (err_2q_parallel on six machines whose figures are medians or single "
+   "pairs measured in isolation, yield on three, leak_rate on one, t1 and t2 on SUSTech's logical qubit, d2_layers on five, spread on two, burst_rate on Sycamore-72) and one moves "
+   "(QCI's post-selected CZ infidelity to err_2q_undetected); t_decode is relabelled «decoder latency» and defined. Three cells change technology (the AWS dual-rail gate to none, "
+   "Heron r1's decoder to dec_mwpm, run offline, Jiuzhang 1.0's control to the new gap ∅G-phaselock), and Innsbruck's ion trap no longer lists QCCD as an alternate connectivity. Seven cells lose the verified mark and one "
+   "gains it (755 of 2,181, 761 of 2,182 before); ten sources become listed references. The Chalmers row is named as its testbed's page names the machine, «WACQT quantum computer (Chalmers-made 25-qubit processor)» («Chalmers 25-qubit flip-chip processor»), and the multi-die brief lists it among the unverified carriers, as its cell has been since the third "
+   "tranche, without the spread of the inter-chip gap, which its source does not report. §7's comparison of machine clocks counts the machines that publish a coherence time, not their "
+   "comparisons, which counted a machine with both T1 and T2 twice."),
   ('2026-12-17', "the same review R3, third tranche: the register rows of its second and third order and the 86 machine–source pairs behind verified cells that had not been read, each read at its source by two independent readers (data/reviews/R3-2026-12-15.json; data/changes/2026-12-17.json)",
    "Four ranked two-qubit errors change at their sources. Quantinuum H2 reads 1.57×10⁻³, the average two-qubit randomized-benchmarking infidelity over its four gate zones, where the product page's «>99.9%» "
    "(1.0×10⁻³, no protocol, no statistic) stood; IonQ Forte reads 4.64×10⁻³, the median over the 435 pairs of its system paper (4.0×10⁻³, a rounded vendor figure); the 125-qubit processor of "
