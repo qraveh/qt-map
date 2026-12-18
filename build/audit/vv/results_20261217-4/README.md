@@ -1,0 +1,13 @@
+# results_20261217-4 — the single suite on the build that packs the main page's machine data (cloud thread, 17–18 Dec 2026)
+
+`VV_PAGE=<abs path>/dist/Quantum-Technology-Atlas-2026.09.html python runner.py single --out results_20261217-4/` run from `build/audit/vv/` on the dist of the commit that carries this folder (English page, sha256 32cc26b3a6c02480…), with a Playwright 1.63 venv (Chromium of `/opt/pw-browsers`) in the cloud (`PLAYWRIGHT_BROWSERS_PATH=/opt/pw-browsers`).
+
+| suite | states | disagreements | seconds | note |
+|---|---|---|---|---|
+| single | 409 | 0 | ≈ 250 | the states of results_20261217-3; every state's expected and actual values equal those of that run |
+
+**What changed.** Generator only (`build/build_html.py`): `window.__MACH` carries the strings that repeat from cell to cell (a station cell's role, evidence type, source URL and locator; a reference's kind and URL) once, in a list `strs`, and the same script puts them back (`MACH_UNPACK_JS`) before any other script reads it. Why: CloudFront compresses only objects of 1,000 to 10,000,000 bytes, and the Russian main page was 10,027,829 bytes at f870d88; now 9,892,817 (English 8,077,039, Hebrew 8,912,300; each 135,012 bytes smaller). The unpacked object equals `mach_slim()` (checked in Node and in Python on all three pages), and every byte of each page outside that blob and its unpacking statement is identical to f870d88. No data, text or page chrome changed. The same change was first built and checked on e6c4b78 (9,881,627 bytes there); it was rebuilt here once the decisions on the 29 doubt items reached main first.
+
+`single.console.txt` holds 143 lines `Failed to load resource: net::ERR_FILE_NOT_FOUND`: the pictures, which the cloud clone does not have (`dist/media/` is filled at deploy, `build/DEPLOY.md`), as in results_20261217-3.
+
+**The other checks of this change**, all on the same tree: two builds with equal sha256 of the three main pages, `manifest.json` and `page-lastmod.json`, and the same five sha256 from an independent build of this change in another cloud container; the CI list — `edges_check` 0 errors, `links_check` and `links_check --records` PASS, `briefs_meta_check` 0 differences, `records_check` 0 denials, `text_lint` 0 findings, `propagate --check` OK, `brief_refs --check` OK, `media --check` 0 problems, `manifest --check` up to date; `table_check` 0 problems; `machines_json_check` PASS; `c2_smoke` PASS (both window sizes, Russian and Hebrew labels, 0 page errors); `mobile_check` 68 checks pass, and the three that fail are the pictures of the technology card, which need the laptop's `media/` folder and fail in the cloud by design.

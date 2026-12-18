@@ -89,6 +89,33 @@ def mach_slim():
     import regvocab
     return {'machines':out,'by_node':by_node,'families':MACH_FAMILIES,'urls':MACH_URLS,'t':regvocab.TABLES}   # t: the register's enumerations per language, {lang: table} (build/regvocab.py); a language without a table prints the register's English
 
+MACH_PACK=((1,3,4,5),(0,1))   # the positions packed by mach_packed(): a layer cell's role, evidence type, source URL and locator; a reference's kind and URL
+def mach_packed(M=None):
+    """window.__MACH as the main page carries it: mach_slim() with the strings that repeat from cell to cell (MACH_PACK) replaced by
+    their index in one list `strs`, in order of first appearance (machines, layers 1–10, cells, then the machine's refs), so the same
+    input still gives identical bytes; MACH_UNPACK_JS, in the same script, puts the strings back before any other script runs, so every
+    reader sees mach_slim() unchanged. Why: CloudFront compresses only objects of 1,000 to 10,000,000 bytes, and the Russian main page
+    reached 10,016,242 bytes at e6c4b78 (17 Dec 2026), so it was served uncompressed; one source URL stood in its cells up to ten
+    times. The packing takes ~120 KB off each language's main page."""
+    M=mach_slim() if M is None else M
+    S=[]; ix={}
+    def put(x):
+        if x not in ix: ix[x]=len(S); S.append(x)
+        return ix[x]
+    cpos,rpos=MACH_PACK
+    out=[]
+    for m in M['machines']:
+        m=dict(m)
+        m['layers']={L:[[put(v) if k in cpos else v for k,v in enumerate(c)] for c in cells] for L,cells in m['layers'].items()}
+        m['refs']=[[put(v) if k in rpos else v for k,v in enumerate(r)] for r in m['refs']]
+        out.append(m)
+    P=dict(M); P['machines']=out
+    if S: P['strs']=S
+    return P
+MACH_UNPACK_JS=('(function(M){var S=M&&M.strs;if(!S)return;delete M.strs;(M.machines||[]).forEach(function(m){var L=m.layers||{};'
+                'for(var k in L)L[k].forEach(function(c){'+''.join('c[%d]=S[c[%d]];'%(i,i) for i in MACH_PACK[0])+'});'
+                '(m.refs||[]).forEach(function(r){'+''.join('r[%d]=S[r[%d]];'%(i,i) for i in MACH_PACK[1])+'});});})(window.__MACH);')
+
 # ---------- math: $...$ → HTML
 GREEK={'Lambda':'Λ','lambda':'λ','mu':'µ','varepsilon':'ε','epsilon':'ε','kappa':'κ','alpha':'α','beta':'β','gamma':'γ','delta':'δ','Delta':'Δ','eta':'η','theta':'θ','sigma':'σ','pi':'π','tau':'τ','omega':'ω','Omega':'Ω','rho':'ρ','phi':'φ','chi':'χ','psi':'ψ','nu':'ν'}
 SYM={'times':'×','sim':'∼','approx':'≈','le':'≤','ge':'≥','leq':'≤','geq':'≥','ll':'≪','gg':'≫','pm':'±','to':'→','rightarrow':'→','infty':'∞','propto':'∝','cdot':'·','diamond':'◇','rangle':'⟩','langle':'⟨','lvert':'|','rvert':'|','ast':'∗','circ':'∘','neq':'≠','ne':'≠','sqrt':'√','in':'∈','cup':'∪','cap':'∩','dots':'…','ldots':'…'}
@@ -1164,7 +1191,7 @@ def compose(cfg,page_lang,prose,briefs_page,tocs,mapsecs,B,others,lang_base,fall
 <script>window.__LANGS={LG.js_config()};
 // the page's scripts write a UI string as one span per language: __LS(English, Russian[, Hebrew]) — a missing language shows the English text, marked (29 Sep 2026)
 window.__LS=function(){{var a=arguments,G=window.__LANGS;return G.list.map(function(L,i){{var x=a[i],fb=(x==null||x==='');return '<span class="lang-'+L+'"'+(fb&&i?' lang="en"'+(G.dir[L]==='rtl'?' dir="ltr"':''):'')+'>'+(fb?a[0]:x)+'</span>';}}).join('');}};</script>
-<script>window.__GRAPH={json.dumps(G,ensure_ascii=False,separators=(',',':'))};window.__MACH={json.dumps(mach_slim(),ensure_ascii=False,separators=(',',':'))};window.__SHORT={json.dumps(SHORT,ensure_ascii=False,separators=(',',':'))};window.__TABLE={json.dumps(node_table.table_json(G),ensure_ascii=False,separators=(',',':'))};window.__KEYREFS={json.dumps(BR.key_refs_slim(BR.key_refs_all(B)),ensure_ascii=False,separators=(',',':'))}</script>
+<script>window.__GRAPH={json.dumps(G,ensure_ascii=False,separators=(',',':'))};window.__MACH={json.dumps(mach_packed(),ensure_ascii=False,separators=(',',':'))};{MACH_UNPACK_JS}window.__SHORT={json.dumps(SHORT,ensure_ascii=False,separators=(',',':'))};window.__TABLE={json.dumps(node_table.table_json(G),ensure_ascii=False,separators=(',',':'))};window.__KEYREFS={json.dumps(BR.key_refs_slim(BR.key_refs_all(B)),ensure_ascii=False,separators=(',',':'))}</script>
 <script>window.__PICS={json.dumps(pics_slim(),ensure_ascii=False,separators=(',',':'))};window.__ORGS={json.dumps(orgs_slim(),ensure_ascii=False,separators=(',',':'))}</script>
 <script>window.__SECTITLES={json.dumps(sectitles,ensure_ascii=False,separators=(',',':'))};</script>
 <script>{D3}</script>
