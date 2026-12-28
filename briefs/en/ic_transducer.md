@@ -6,7 +6,7 @@ status: empty slot
 since: "—"
 one_line: "A quantum-coherent microwave-to-telecom converter good enough to entangle superconducting processors in separate refrigerators; nothing in 2026 comes close."
 verdict: "No device combines efficiency above 50%, added noise well below one photon and MHz repetition; IBM's analysis puts the gap at three orders of magnitude on all three axes at once."
-updated: 2026-12-13
+updated: 2026-12-28
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -35,13 +35,14 @@ Each record belongs to a different device; no two can be had at once.
 | 2024 | Total efficiency 3×10⁻⁶, ~10 µs repetition, 15 MHz bandwidth, 6 added photons | Weaver et al., QphoX | [D][786] |
 | 2025-02 | Optical readout of a superconducting qubit through a transducer | QphoX, Rigetti, Qblox | [C][787] |
 | 2025 | Added noise 0.12 photons at 30 MHz bandwidth (thin-film LiNbO₃) | Warner et al. | [P][775] |
+| 2026 | A single microwave photon from a transmon converted to a telecom photon: transducer added noise 0.012 photons at a 1 kHz trigger rate and 0.12 at 20 kHz, 1.3 MHz conversion bandwidth; a photon detected in (1.32 ± 0.03)×10⁻⁵ of pulses through the whole apparatus, which is not a conversion efficiency | Werner et al., ISTA | [P][1086] |
 
 **Best demonstrated against needed**
 
 | Quantity | Best demonstrated | Needed | Shortfall |
 |---|---|---|---|
 | Total efficiency | 15% pulsed [P][775]; 3×10⁻⁶ against a real qubit [D][786] | > 50% [S][775] | ~3× at 15%; ~5 orders at 3×10⁻⁶ |
-| Added noise | 0.12–0.16 photons [P][775] | ≪ 1 | in isolation only |
+| Added noise | 0.012 photons at a 1 kHz trigger rate, 0.12 at 20 kHz, in a 1.3 MHz bandwidth [P][1086]; 0.12 at 30 MHz bandwidth and 0.16 pulsed, in other devices [P][775] | ≪ 1 | in isolation only |
 | Repetition | 5.9–10 µs at low efficiency [D][786] | MHz, continuous | 1–3 orders |
 | All three at once | none | — | 3 orders each [S][306] |
 
@@ -63,7 +64,7 @@ The only architecture served is superconducting transmons (Google, IBM, Rigetti,
 
 Total efficiency is a calibrated scattering ratio between microwave and optical ports, so the number depends on where the reference planes sit — internal efficiency excludes coupling and is not what a link cares about. Added noise is input-referred with the pump running. The protocols miss duty cycle and thermal recovery time, routinely absent from headline claims, and end-to-end link fidelity with a real qubit at each end, never reported between two refrigerators. Conflicts: [775] lists 47% (2018) as the efficiency record while [786] tabulates 0.38 (2022) with the repetition time that makes it meaningful — both correct, incomparable; the figures reported alongside a duty cycle [786] are the ones to trust. The headline device in the technology-graph record (15% total, 0.16 photons) and the device used to read a qubit (3×10⁻⁶) differ by ~5×10⁴ [P][775][D][786].
 
-The per-platform records (Sahu 2022, Higginbotham 2018, Warner 2025, Sonar 2025) come from the tables of review [775], a preprint by authors with no experimental record in the field, not from the primary papers. [306] (IBM) requires three orders of magnitude of improvement in noise, efficiency and repetition rate, while [786] (QphoX/IST) claims >99% Bell fidelity with existing transducer performance through protocol design; the two remain unreconciled. The most recent primary device figures date to 2025. The title, authors, publication date and measured readout fidelity of the Nature Physics paper on the QphoX–Rigetti–Qblox optical readout are not given in [787], and [790] is paywalled. Not published: the ECCN for microwave-optical transducers under the BIS interim final rule of 2024-09-06; a dated patent-family count from a named database; QphoX's funding after 2024-01; and Nu Quantum's cumulative funding.
+The per-platform records (Sahu 2022, Higginbotham 2018, Warner 2025, Sonar 2025) come from the tables of review [775], a preprint by authors with no experimental record in the field, not from the primary papers. [306] (IBM) requires three orders of magnitude of improvement in noise, efficiency and repetition rate, while [786] (QphoX/IST) claims >99% Bell fidelity with existing transducer performance through protocol design; the two remain unreconciled. The most recent primary device figures are those of a preprint of January 2026, taken from the preprint itself [P][1086]: its (1.32 ± 0.03)×10⁻⁵ is the probability of detecting a photon per pulse through the whole apparatus, not a conversion efficiency, and its noise figures hold at their trigger rates, 1 kHz and 20 kHz, which are not bandwidths. The title, authors, publication date and measured readout fidelity of the Nature Physics paper on the QphoX–Rigetti–Qblox optical readout are not given in [787], and [790] is paywalled. Not published: the ECCN for microwave-optical transducers under the BIS interim final rule of 2024-09-06; a dated patent-family count from a named database; QphoX's funding after 2024-01; and Nu Quantum's cumulative funding.
 
 ## Actors & economics
 
@@ -125,3 +126,4 @@ Open questions. (1) Does pump power per channel scale sub-linearly, or does the 
 [790] M. Abdel-Kareem, “QphoX, Rigetti, and Qblox Demonstrate Optical Readout Technique for Superconducting Qubits,” Quantum Computing Report, Feb. 14, 2025. [Online]. Available: https://quantumcomputingreport.com/qphox-rigetti-and-qblox-demonstrate-optical-readout-technique-for-superconducting-qubits/ [P]
 [939] T. H. Haug *et al.*, “A quasiparticle-protected superconducting qubit,” [arXiv:2610.12227](https://arxiv.org/abs/2610.12227), Oct. 2026. [P]
 [986] C. Ma *et al.*, “Universal two-qubit control across dilution refrigerators via a 10-km coherent optical link,” [arXiv:2611.12481](https://arxiv.org/abs/2611.12481), Nov. 2026. [P]
+[1086] T. Werner *et al.*, “Electro-optic conversion of itinerant Fock states,” [arXiv:2602.00928](https://arxiv.org/abs/2602.00928), Jan. 2026. [P]

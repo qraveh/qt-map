@@ -4138,26 +4138,6 @@
    "url": "https://arxiv.org/abs/2503.12869",
    "verified": true
   },
-  "arxiv:2503.13908": {
-   "authors": [
-    "Kyle DeBry",
-    "Nadine Meister",
-    "Agustin Valdes Martinez",
-    "Colin D. Bruzewicz",
-    "Xiaoyang Shi",
-    "David Reens",
-    "Robert McConnell",
-    "Isaac L. Chuang",
-    "John Chiaverini"
-   ],
-   "n_authors": 9,
-   "title": "Error correction of a logical qubit encoded in a single atomic ion",
-   "date": "2025-03-18",
-   "arxiv": "2503.13908",
-   "kind": "preprint",
-   "url": "https://arxiv.org/abs/2503.13908",
-   "verified": true
-  },
   "arxiv:2503.14798": {
    "authors": [
     "Matthew P. Bland"
@@ -4788,6 +4768,24 @@
    "arxiv": "2601.20956",
    "kind": "journal",
    "url": "https://arxiv.org/abs/2601.20956",
+   "verified": true
+  },
+  "arxiv:2602.00928": {
+   "authors": [
+    "Thomas Werner",
+    "Erfan Riyazi",
+    "Samarth Hawaldar",
+    "Rishabh Sahu",
+    "Georg Arnold",
+    "Paul Falthansl-Scheinecker"
+   ],
+   "etal": true,
+   "n_authors": 13,
+   "title": "Electro-optic conversion of itinerant Fock states",
+   "date": "2026-01-31",
+   "arxiv": "2602.00928",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2602.00928",
    "verified": true
   },
   "arxiv:2602.06587": {
@@ -7643,6 +7641,7 @@
    "date": "2026-07-13",
    "pubdate": "2026-09",
    "doi": "10.1038/s41567-026-03315-2",
+   "arxiv": "2503.13908",
    "kind": "journal",
    "url": "https://www.nature.com/articles/s41567-026-03315-2",
    "verified": true,
@@ -8274,6 +8273,7 @@
    "pages": "287–294",
    "date": "2026-03-10",
    "doi": "10.1038/s41928-026-01576-6",
+   "arxiv": "2503.09879",
    "kind": "journal",
    "url": "https://www.nature.com/articles/s41928-026-01576-6",
    "verified": true,
@@ -14863,7 +14863,7 @@
     "grade": "P"
    },
    {
-    "work": "arxiv:2503.13908",
+    "work": "doi:10.1038/s41567-026-03315-2",
     "grade": "P"
    },
    {
@@ -16003,7 +16003,7 @@
     "grade": "S"
    },
    {
-    "work": "arxiv:2503.13908",
+    "work": "doi:10.1038/s41567-026-03315-2",
     "grade": "P"
    },
    {
@@ -18639,6 +18639,10 @@
    {
     "work": "arxiv:2611.12481",
     "grade": "P"
+   },
+   {
+    "work": "arxiv:2602.00928",
+    "grade": "P"
    }
   ],
   "ion": [
@@ -18987,6 +18991,10 @@
    {
     "work": "report:P10#1",
     "grade": "S"
+   },
+   {
+    "work": "report:P50#0",
+    "grade": "D"
    }
   ],
   "qd_spin": [

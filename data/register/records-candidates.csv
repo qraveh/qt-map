@@ -42,7 +42,7 @@ t1,7.2e-5,s,typical,Mar 2025,ustc-zuchongzhi-3.0,https://www.eurekalert.org/news
 t2,5.8e-5,s,typical,Mar 2025,ustc-zuchongzhi-3.0,https://www.eurekalert.org/news-releases/1076296,
 spam,8.2e-3,dimensionless,typical (readout error; sources give 8.2e-3 and 8.7e-3),Mar 2025,ustc-zuchongzhi-3.0,https://www.eurekalert.org/news-releases/1076296,
 degree,3.5,neighbours,typical (mean),Mar 2025,ustc-zuchongzhi-3.0,https://www.eurekalert.org/news-releases/1076296,
-leak_rate,6.4e-4,population,"best in the field (leakage after 40 cycles, 72x suppression)",Dec 2025,ustc-zuchongzhi-3.2,https://journals.aps.org/prl/abstract/10.1103/rqkg-dw31,"all-microwave LRU, no extra DC lines"
+leak_rate,6.4e-4,population,leakage population after 40 cycles (72x suppression by the leakage-reduction unit),Dec 2025,ustc-zuchongzhi-3.2,https://journals.aps.org/prl/abstract/10.1103/rqkg-dw31,"all-microwave LRU, no extra DC lines"
 spam,9.5e-3,dimensionless,typical (readout error in a 300 ns window),Dec 2025,ustc-zuchongzhi-3.2,https://journals.aps.org/prl/abstract/10.1103/rqkg-dw31,
 idle_err_round,2.4e-2,dimensionless,typical (data-qubit idle error per cycle),Jun 2026,zju-125q,https://arxiv.org/html/2606.06598,
 spam,2.5e-2,dimensionless,typical (two-state; 4.9e-2 three-state),Jun 2026,zju-125q,https://arxiv.org/html/2606.06598,

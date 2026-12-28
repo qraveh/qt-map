@@ -97,7 +97,7 @@ D₅/₂ = רמת המדף המטא-יציבה 3D₅/₂ של ⁴⁰Ca⁺ (J = 5
 
 ## מקורות
 
-[396] K. DeBry *et al.*, “Error correction of a logical qubit encoded in a single atomic ion,” [arXiv:2503.13908](https://arxiv.org/abs/2503.13908), Mar. 2025. [P]
+[396] K. DeBry *et al.*, “Error correction of a logical qubit encoded in a single atomic ion,” *Nat. Phys.*, vol. 22, no. 9, pp. 1446–1452, Sep. 2026, doi: [10.1038/s41567-026-03315-2](https://doi.org/10.1038/s41567-026-03315-2). [arXiv:2503.13908](https://arxiv.org/abs/2503.13908). [P]
 [1017] Y. Li *et al.*, “Beating the break-even point with autonomous quantum error correction,” [arXiv:2504.16746](https://arxiv.org/abs/2504.16746), Apr. 2025. [P]
 [1065] K. DeBry *et al.*, “Error-tolerant gate set for single-ion logical qubits,” [arXiv:2611.40935](https://arxiv.org/abs/2611.40935), Nov. 2026. [P]
 [1066] J. A. Gross, “Designing codes around interactions: The case of a spin,” *Phys. Rev. Lett.*, vol. 127, Art. no. 010504, 2021, doi: [10.1103/PhysRevLett.127.010504](https://doi.org/10.1103/PhysRevLett.127.010504). [arXiv:2005.10910](https://arxiv.org/abs/2005.10910). [S]

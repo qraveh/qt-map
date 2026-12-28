@@ -175,7 +175,46 @@ def effective(model, state):
     return iso, mid, foc
 
 
-def expected(model, state):
+def after_gesture(model, state, kind):
+    """ADJ-12 for gestures in any order (28 Dec 2026; effective() above is the same rule in the driver's fixed order). `kind` names
+    the selection just made, "isolate", "machine" or "focus": it stays, and each older selection that cannot share a line with it
+    is released. The two predicates are effective()'s: an isolate and a machine share a line when the machine is on that path; a
+    focused station shares a line with a path that passes through it. Returns (isolate, machine_id, focus) as the page ends up
+    holding them; any other `kind` releases nothing."""
+    iso, mid, foc = state.get("isolate"), state.get("machine"), state.get("focus")
+    mpath = model.machines[mid].path if mid else None
+    if kind == "isolate" and iso:
+        if foc and iso not in model.station_paths[foc]:
+            foc = None
+        if mid and mpath != iso:
+            mid = None
+    elif kind == "machine" and mid:
+        if iso and iso != mpath:
+            iso = None
+        if foc and mpath not in model.station_paths[foc]:
+            foc = None
+    elif kind == "focus" and foc:
+        if iso and iso not in model.station_paths[foc]:
+            iso = None
+        if mid and mpath not in model.station_paths[foc]:
+            mid = None
+    return iso, mid, foc
+
+
+PHONE_TABLE_MAX = 600   # the Table view draws cards, not a table, in a window of at most this many px
+
+
+def table_layer(model, state, width, all_layers=False):
+    """The layer that scopes the Table view's phone renderer (28 Dec 2026): in a window of at most PHONE_TABLE_MAX px a focused
+    technology shows the rows of its own layer only, until the reader asks for all layers. None in a wider window, with no
+    focus, or after "show all layers"."""
+    _iso, _mid, foc = effective(model, state)
+    if width > PHONE_TABLE_MAX or not foc or all_layers:
+        return None
+    return model.nodes[foc]["layer"]
+
+
+def expected(model, state, table_layer=None):
     all_st = set(model.station_ids)
     on = _on_types(state)
     lens, values = state.get("lens"), set(state.get("values") or ())
@@ -246,6 +285,8 @@ def expected(model, state):
     visible = set(lens_set) & iso_set & mach_set
     if foc:
         visible.add(foc)
+    if table_layer is not None:   # the phone renderer's scope: the focused technology's layer (table_layer() above)
+        visible = {s for s in visible if model.nodes[s]["layer"] == table_layer}
     table = {"visible": visible, "dimmed": visible - lit}
     return {"stations": lit, "lines": lines, "edges": edges, "table": table}   # the strip and its pc_* mirror went on 9 Oct 2026 (D6-2)
 

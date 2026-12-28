@@ -28,7 +28,9 @@ _READ_JS = r"""() => {
     if(r.left<-1||r.right>vw+1) over.push((e.id||e.className&&e.className.baseVal===undefined&&e.className||e.tagName)+''); });
   // the Table view's rows (20261106-1): hidden = .out, dimmed = .dim — read from the DOM in either view (the rows are kept in step with the map)
   const tt=document.getElementById('maptable'); const trows=tt?[...tt.querySelectorAll('[data-id]')]:[];
-  const table=trows.length?{visible:trows.filter(r=>!r.classList.contains('out')).map(r=>r.dataset.id), dimmed:trows.filter(r=>r.classList.contains('dim')&&!r.classList.contains('out')).map(r=>r.dataset.id)}:null;
+  // phone: the renderer of a window of at most 600 px (cards); layer_scope: a focused technology there shows the rows of its layer only, until the reader asks for all layers (28 Dec 2026)
+  const table=trows.length?{visible:trows.filter(r=>!r.classList.contains('out')).map(r=>r.dataset.id), dimmed:trows.filter(r=>r.classList.contains('dim')&&!r.classList.contains('out')).map(r=>r.dataset.id),
+    phone:!!tt.querySelector('.tcards'), layer_scope:!!tt.querySelector('[data-tscope="all"]')}:null;
   return {stations, lines, edges, legend, altuse, machine_card, table,
     machine_select: (document.getElementById('machine')||{value:null}).value||null,
     path_card: insp.hidden?'':insp.innerText.trim(),
@@ -46,6 +48,8 @@ class MapPage:
         self._browser = self._pw.chromium.launch(headless=headless)
         self.page = None
         self._errors = []
+        self.absent_media = []
+        self.covered = []
         self._state = None
 
     # ---------- lifecycle
@@ -55,7 +59,7 @@ class MapPage:
             ctx_args['color_scheme'] = theme
         self._ctx = self._browser.new_context(**ctx_args)
         self.page = p = self._ctx.new_page()
-        p.on('console', lambda m: m.type == 'error' and self._errors.append(m.text))
+        p.on('console', self._on_console)
         p.on('pageerror', lambda e: self._errors.append('pageerror: ' + str(e)))
         # the sandbox has no outbound network for Chromium: external requests (web fonts) are answered empty so that
         # a missing network is not reported as a page console error; they are logged in self.external
@@ -90,12 +94,53 @@ class MapPage:
         finally:
             self._pw.stop()
 
+    def _on_console(self, msg):
+        if msg.type != 'error':
+            return
+        url = (msg.location or {}).get('url', '')
+        # the cards' pictures live in media/, which the deploy copies from the laptop: a picture absent from this copy of dist/ is
+        # counted apart and is no error of the page (the rule of build/audit/c2_smoke.py; here since 28 Dec 2026, review R4, CORE-08)
+        if 'ERR_FILE_NOT_FOUND' in msg.text and '/media/' in url:
+            self.absent_media.append(url)
+            return
+        self._errors.append(msg.text + (' @ ' + url if url and 'Failed to load resource' in msg.text else ''))
+
     def errors(self):
         return list(self._errors)
 
     # ---------- helpers
     def _pressed(self, sel, val):
         self.page.wait_for_function("([s,v])=>{const e=document.querySelector(s); return e&&e.getAttribute('aria-pressed')===v;}", arg=[sel, val])
+
+    _HIT_JS = """([s,centre])=>{const e=document.querySelector(s); if(!e) return {laid:false};
+        if(centre) e.scrollIntoView({block:'center',inline:'nearest'});
+        const r=e.getBoundingClientRect(); if(!r.width||!r.height) return {laid:false};
+        const x=r.left+r.width/2, y=r.top+r.height/2; const h=document.elementFromPoint(x,y);
+        if(h&&(h===e||e.contains(h))) return {laid:true,hit:true};
+        const own=h&&h.closest('[id]');
+        return {laid:true,hit:false,by:h?(h.closest('#insp')?'#insp':(own?'#'+own.id:h.tagName.toLowerCase())):'outside the window'};}"""
+
+    def offered(self, sel):
+        """True when the page lays the control out (a phone has no "fit height": the control is there and not displayed)."""
+        return bool(self.page.evaluate(self._HIT_JS, [sel, False]).get('laid'))
+
+    def _press(self, sel, modifiers=None):
+        """Click the control `sel` (a CSS selector). A window narrower than 1200 px floats the card over the map's frame, where it
+        can lie on a control of the bar or on a technology; a reader moves or closes the card first. The driver leaves the card
+        where it is: it sends the click to the control and lists the case in self.covered, so a suite can say where the card lay
+        on what. A control that only the phone's bar hides, or that stands outside the window, is brought to the middle of the
+        window and clicked there (28 Dec 2026, review R4, finding CORE-08: three of fifteen random sequences stopped on a
+        covered control)."""
+        st = self.page.evaluate(self._HIT_JS, [sel, False])
+        if st.get('laid') and not st.get('hit'):
+            self.page.evaluate(self._HIT_JS, [sel, True])
+            self.page.evaluate("()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(()=>r(true))))")
+            st = self.page.evaluate(self._HIT_JS, [sel, False])
+            if st.get('laid') and not st.get('hit') and st.get('by') == '#insp':
+                self.covered.append({'control': sel, 'by': 'the card', 'width': self.page.viewport_size['width']})
+                self.page.locator(sel).dispatch_event('click', {'ctrlKey': True} if modifiers else {})
+                return
+        self.page.locator(sel).click(modifiers=modifiers or [])
 
     # ---------- controls
     def set_lens(self, name):
@@ -108,7 +153,7 @@ class MapPage:
         value = str(value)
         btn = self.page.locator(f'#lenslegend [data-lv="{value}"]')
         before = btn.get_attribute('aria-pressed')
-        btn.click(modifiers=['Control'] if multi else [])
+        self._press(f'#lenslegend [data-lv="{value}"]', ['Control'] if multi else None)
         s = self._state['values']
         if multi:
             s.symmetric_difference_update({value})
@@ -134,7 +179,7 @@ class MapPage:
     def clear_values(self):
         clr = self.page.locator('#lenslegend [data-lv=""]')
         if clr.count():
-            clr.click()
+            self._press('#lenslegend [data-lv=""]')
             self.page.wait_for_function("!document.querySelector('#lenslegend [data-lv=\"\"]')")
         self._state['values'] = set()
 
@@ -142,14 +187,14 @@ class MapPage:
         tid = TOGGLE_ID[edge_type]
         cur = self.page.locator('#' + tid).get_attribute('aria-pressed') == 'true'
         if cur != on:
-            self.page.locator('#' + tid).click()
+            self._press('#' + tid)
             self._pressed('#' + tid, 'true' if on else 'false')
         self._state['toggles'][edge_type] = on
 
     def isolate(self, path_id):
         sel = f'#pathchips [data-chip-path="{path_id}"]'
         if self.page.locator(sel).get_attribute('aria-pressed') != 'true':
-            self.page.locator(sel).click()
+            self._press(sel)
             self._pressed(sel, 'true')
         self._state['isolate'] = path_id   # C2: isolating no longer clears the focused station (the terms narrow each other)
 
@@ -157,7 +202,7 @@ class MapPage:
         pid = self._state['isolate'] or self.page.evaluate("()=>{const c=document.querySelector('#pathchips .chip[aria-pressed=\"true\"]'); return c?c.dataset.chipPath:null;}")
         if pid:
             sel = f'#pathchips [data-chip-path="{pid}"]'
-            self.page.locator(sel).click()
+            self._press(sel)
             self._pressed(sel, 'false')
         self._state['isolate'] = None
 
@@ -167,7 +212,15 @@ class MapPage:
             self._state['focus'] = node_id
             return
         loc.scroll_into_view_if_needed()
-        loc.locator('rect.box').click(force=False)
+        box = loc.locator('rect.box')
+        # the card can lie on the technology in a window narrower than 1200 px: the click then goes to the technology itself, as in _press()
+        under = box.evaluate("""b=>{const r=b.getBoundingClientRect(); const h=document.elementFromPoint(r.left+r.width/2,r.top+r.height/2);
+            return !!(h&&h.closest('#insp')&&!b.contains(h)&&!h.contains(b));}""")
+        if under:
+            self.covered.append({'control': f'technology {node_id}', 'by': 'the card', 'width': self.page.viewport_size['width']})
+            box.dispatch_event('click')
+        else:
+            box.click(force=False)
         self.page.wait_for_function("id=>[...document.querySelectorAll('#mapwrap g.station.sel')].some(g=>g.querySelector('text.id').textContent===id)", arg=node_id)
         self._state['focus'] = node_id
 
@@ -191,14 +244,14 @@ class MapPage:
         self.select_machine(None)
 
     def reset(self):
-        self.page.locator('#tg-reset').click()
+        self._press('#tg-reset')
         self.page.wait_for_function("document.getElementById('lens').value==='family' && !document.querySelector('#mapwrap g.station.sel') && !document.querySelector('#pathchips .chip[aria-pressed=\"true\"]') && !((document.getElementById('machine')||{}).value)")
         self._state = {'lens': 'family', 'values': set(), 'isolate': None, 'focus': None, 'machine': None,
                        'toggles': {'requires': False, 'alternatives': False, 'conflicts': False}}
 
     def zoom(self, percent):
         zl = self.page.locator('#zoomlvl')
-        zl.click()
+        zl.focus()   # the field takes the value from the keyboard; a click would need the pointer to reach it (28 Dec 2026)
         zl.fill(str(int(percent)))
         zl.press('Enter')
         # the percentage is relative to the fitted width (23 Sep 2026); the scale factor is clamped to [0.2, 2.5], so the value
@@ -207,7 +260,7 @@ class MapPage:
 
     def _zoom_changed_after(self, sel):
         w0 = self.page.evaluate("()=>document.querySelector('#mapwrap svg').getAttribute('width')")
-        self.page.locator(sel).click()
+        self._press(sel)
         # the fit may legitimately equal the current zoom; wait for layout to settle either way
         self.page.wait_for_function("()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(()=>r(true))))")
         self.wait_scroll_settled()
@@ -234,9 +287,39 @@ class MapPage:
         self.page.evaluate("t=>document.documentElement.setAttribute('data-theme',t)", theme)
         self.page.wait_for_function("t=>document.documentElement.getAttribute('data-theme')===t", arg=theme)
 
+    def langs(self):
+        """The page's languages in the order of its switch (a page built before Hebrew lists two)."""
+        return self.page.evaluate("()=>[...new Set([...document.querySelectorAll('[data-setlang]')].map(b=>b.dataset.setlang))]")
+
+    def lang(self):
+        return self.page.evaluate("()=>document.getElementById('app').getAttribute('data-lang')")
+
     def set_lang(self, lang):
-        b = self.page.locator(f'[data-setlang="{lang}"]').filter(visible=True).first
-        b.click()
+        # The page carries its language switch three times: in the masthead, in the floating switch that takes over once the
+        # masthead has scrolled away (until then it is transparent and lets the pointer through) and in the phone's bar. The click
+        # goes to the one a reader can press: the first whose centre point is its own. Until 28 Dec 2026 the driver took the first
+        # one with a box, which is the floating switch; at the top of the page the masthead received the pointer and the click
+        # timed out (review R4, finding CORE-08).
+        pick = """l=>{const hit=b=>{const r=b.getBoundingClientRect(); if(!r.width||!r.height) return false;
+              const x=r.left+r.width/2, y=r.top+r.height/2; if(x<0||y<0||x>=window.innerWidth||y>=window.innerHeight) return false;
+              const e=document.elementFromPoint(x,y); return !!e&&(e===b||b.contains(e));};
+            return [...document.querySelectorAll('[data-setlang="'+l+'"]')].findIndex(hit);}"""
+        sel = f'[data-setlang="{lang}"]'
+        i = self.page.evaluate(pick, lang)
+        if i < 0:
+            # none is within reach where the page stands: bring a laid-out one into view, as a reader scrolls to it, and look again
+            for k in range(self.page.locator(sel).count()):
+                b = self.page.locator(sel).nth(k)
+                if not b.evaluate("b=>{const r=b.getBoundingClientRect(); return r.width>0&&r.height>0;}"):
+                    continue
+                b.scroll_into_view_if_needed()
+                self.wait_scroll_settled()
+                i = self.page.evaluate(pick, lang)
+                if i >= 0:
+                    break
+        if i < 0:
+            raise RuntimeError(f'no language control for "{lang}" receives the pointer')
+        self.page.locator(sel).nth(i).click()
         self.page.wait_for_function("l=>document.getElementById('app').getAttribute('data-lang')===l", arg=lang)
 
     def set_viewport(self, w, h):
@@ -259,7 +342,8 @@ class MapPage:
         r['edges'] = {tuple(e) for e in r['edges']}
         r['edges_toggle_names'] = {(u, v, EDGE_TYPE.get(t, t)) for u, v, t in r['edges']}
         if r.get('table'):   # the Table view (20261106-1); None on a page without it (the frozen baseline)
-            r['table'] = {'visible': set(r['table']['visible']), 'dimmed': set(r['table']['dimmed'])}
+            r['table'] = {'visible': set(r['table']['visible']), 'dimmed': set(r['table']['dimmed']),
+                          'phone': bool(r['table'].get('phone')), 'layer_scope': bool(r['table'].get('layer_scope'))}
         r['bbox_overflow'] = bool(r['overflow_elems']) or r['doc_hscroll']
         return r
 

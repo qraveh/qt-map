@@ -564,7 +564,7 @@ def architecture_card_html(pid, lang, base=''):
     rows = ''.join('<tr><td class="ln">%s %s</td><td>%s</td></tr>' % (l['n'], esc(pick(L, l)), '<span class="empty"> · </span>'.join(
         _st(base, i, L, 'alt' if j else 'prim') for j, i in enumerate(sl.get(str(l['n'])) or [])) or (('<span class="empty">— %s</span>' % esc(T(L, *p['na'][str(l['n'])]))) if str(l['n']) in (p.get('na') or {}) else '<span class="empty">∅ %s</span>' % t('empty slot', 'пустой слот', 'משבצת ריקה')))
         for l in G['layers'])
-    R = p.get('round') or {}; RP = R.get('parts') or {}; RX = p.get('react') or {}; CO = p.get('coh') or {}; pn = dict(PN)
+    R = p.get('round') or {}; RP = R.get('parts') or {}; MS = R.get('missing') or []; RX = p.get('react') or {}; CO = p.get('coh') or {}; pn = dict(PN)
     fS = lambda x: '—' if x is None else ('0' if x == 0 else fmt_t(js_log10(x)))
     fE = lambda x: '—' if x is None else to_exponential(x, 1).replace('e+', 'e', 1).replace('e-', 'e−', 1)
     rel = [e for e in G['edges'] if e['src'] in mset and e['dst'] in mset and e['type'] in ('requires', 'replaces', 'conflicts')]
@@ -582,10 +582,10 @@ def architecture_card_html(pid, lang, base=''):
     rel_html = (rel_rows('requires', t('dependencies', 'зависимости', 'תלויות'), '→') + rel_rows('conflicts', t('conflicts', 'конфликты', 'התנגשויות'), '✕') +
                 rel_rows('replaces', t('alternatives', 'альтернативы', 'חלופות'), '⇄')) if rel else '<div class="empty">%s</div>' % t('no recorded relations among these technologies', 'между этими технологиями связей не записано', 'לא נרשמו קשרים בין הטכנולוגיות האלה')
     lim = R.get('limiter')
-    clocks = ('<dt>%s</dt><dd><b>%s</b>%s</dd>' % (t('syndrome round', 'раунд синдрома', 'סבב סינדרום'), fS(R.get('total')), (' · %s: %s · %s %s%s' % (
+    clocks = ('<dt>%s</dt><dd><b>%s</b>%s</dd>' % (t('syndrome round', 'раунд синдрома', 'סבב סינדרום'), ('≥ ' if MS else '') + fS(R.get('total')), (' · %s: %s · %s %s%s' % (
         t('limiter', 'ограничитель', 'גורם מגביל'), esc(T(L, *pn.get(lim, (_s(lim), _s(lim))))), t('round of', 'раунд кода', 'סבב של הקוד'), esc(R.get('code') or ''),
         (' (d₂ = %s%s)' % (js_str(R['d2']), (', d₁ = ' + js_str(R['d1'])) if R.get('d1') else '')) if R.get('d2') else '')) if R.get('total') else '') +
-        (('<dt>%s</dt><dd>%s</dd>' % (t('parts', 'части', 'חלקים'), ' · '.join('%s %s' % (esc(T(L, *v)), fS(RP.get(k))) for k, v in PN))) if R.get('total') else '') +
+        (('<dt>%s</dt><dd>%s</dd>' % (t('parts', 'части', 'חלקים'), ' · '.join('%s %s' % (esc(T(L, *v)), t('unpublished', 'не опубл.', 'לא פורסם') if k in MS else fS(RP.get(k))) for k, v in PN))) if R.get('total') else '') +
         '<dt>%s</dt><dd>%s</dd>' % (t('measured cycle', 'измеренный цикл', 'מחזור נמדד'), esc(p.get('cycle') or '—')) +
         '<dt>%s</dt><dd>%s%s %s %s</dd>' % (t('reaction time', 'время реакции', 'זמן תגובה'), ('<b>%s</b> %s · ' % (fS(RX['loop']), t('(published loop)', '(опубликованный контур)', '(לולאה שפורסמה)'))) if RX.get('loop') is not None else '',
                                            t('floor', 'нижняя граница', 'חסם תחתון'), fS(RX.get('floor')),

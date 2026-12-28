@@ -4414,6 +4414,80 @@
    "verified": true
   }
  ],
+ "X21": [
+  {
+   "authors": [
+    "Ruslan Shaydulin",
+    "Changhao Li",
+    "Shouvanik Chakrabarti",
+    "Matthew DeCross",
+    "Dylan Herman",
+    "Niraj Kumar"
+   ],
+   "n_authors": 29,
+   "title": "Evidence of scaling advantage for the quantum approximate optimization algorithm on a classically intractable problem",
+   "journal": "Science Advances",
+   "volume": "10",
+   "issue": "22",
+   "article": "eadm6761",
+   "date": "2024-05-29",
+   "doi": "10.1126/sciadv.adm6761",
+   "arxiv": "2308.02342",
+   "kind": "journal",
+   "url": "https://doi.org/10.1126/sciadv.adm6761",
+   "hint": "Shaydulin et al., QAOA on the low-autocorrelation binary sequences problem: scaling from noiseless simulation of up to 40 qubits (Science Advances, May 2024)",
+   "verified": true
+  }
+ ],
+ "X22": [
+  {
+   "authors": [
+    "Elijah Pelofske",
+    "Andreas Bärtschi",
+    "Lukasz Cincio",
+    "John Golden",
+    "Stephan Eidenbenz"
+   ],
+   "n_authors": 5,
+   "title": "Scaling whole-chip QAOA for higher-order Ising spin glass models on heavy-hex graphs",
+   "journal": "npj Quantum Information",
+   "volume": "10",
+   "issue": "1",
+   "article": "109",
+   "date": "2023-12-02",
+   "pubdate": "2024-11-06",
+   "doi": "10.1038/s41534-024-00906-w",
+   "arxiv": "2312.00997",
+   "kind": "journal",
+   "url": "https://arxiv.org/abs/2312.00997",
+   "hint": "Pelofske et al., QAOA on whole IBM processors of 16, 27 and 127 qubits (npj Quantum Information, Nov 2024)",
+   "verified": true
+  },
+  {
+   "authors": [
+    "Guido Pagano",
+    "Aniruddha Bapat",
+    "Patrick Becker",
+    "Katherine S. Collins",
+    "Arinjoy De",
+    "Paul W. Hess"
+   ],
+   "n_authors": 16,
+   "title": "Quantum approximate optimization of the long-range Ising model with a trapped-ion quantum simulator",
+   "journal": "PNAS",
+   "volume": "117",
+   "issue": "41",
+   "pages": "25396-25401",
+   "date": "2020-10-06",
+   "doi": "10.1073/pnas.2006373117",
+   "arxiv": "1906.02700",
+   "kind": "journal",
+   "url": "https://doi.org/10.1073/pnas.2006373117",
+   "hint": "Pagano et al., QAOA on up to 40 ions in an analogue simulator (PNAS, Oct 2020)",
+   "verified": true,
+   "note": "a correction to the article was published: Proc. Natl. Acad. Sci. USA 118 (34), e2112935118, doi 10.1073/pnas.2112935118"
+  }
+ ],
  "A8": [
   {
    "org": "D-Wave",
@@ -6127,6 +6201,31 @@
    "hint": "Quandela cloud, list of processors",
    "verified": true,
    "note": "no publication date shown; read 16 Dec 2026"
+  }
+ ],
+ "P50": [
+  {
+   "authors": [
+    "Kai Sun",
+    "Ze-Yan Hao",
+    "Yan Wang",
+    "Jia-Kun Li",
+    "Xiao-Ye Xu",
+    "Jin-Shi Xu"
+   ],
+   "n_authors": 9,
+   "title": "Optical demonstration of quantum fault-tolerant threshold",
+   "journal": "Light Sci. Appl.",
+   "volume": "11",
+   "issue": "1",
+   "article": "203",
+   "date": "2022-07-05",
+   "doi": "10.1038/s41377-022-00891-9",
+   "arxiv": "2012.08927",
+   "kind": "journal",
+   "url": "https://doi.org/10.1038/s41377-022-00891-9",
+   "hint": "USTC, two logical qubits of an error-detecting code on the spatial modes of two photons (Light: Science & Applications, Jul 2022)",
+   "verified": true
   }
  ]
 }

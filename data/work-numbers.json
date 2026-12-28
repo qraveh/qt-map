@@ -1,5 +1,5 @@
 {
- "next": 1082,
+ "next": 1087,
  "works": [
   {
    "n": 1,
@@ -9237,6 +9237,55 @@
     "u:https://www.quandela.com/products-and-services/cloud",
     "t:quandela cloud"
    ]
+  },
+  {
+   "n": 1082,
+   "ids": [
+    "doi:10.1038/s41377-022-00891-9",
+    "arxiv:2012.08927",
+    "u:https://doi.org/10.1038/s41377-022-00891-9",
+    "t:optical demonstration of quantum fault tolerant threshold"
+   ],
+   "label": "SHW+22"
+  },
+  {
+   "n": 1083,
+   "ids": [
+    "doi:10.1126/sciadv.adm6761",
+    "arxiv:2308.02342",
+    "u:https://doi.org/10.1126/sciadv.adm6761",
+    "t:evidence of scaling advantage for the quantum approximate op"
+   ],
+   "label": "SLC+24"
+  },
+  {
+   "n": 1084,
+   "ids": [
+    "doi:10.1038/s41534-024-00906-w",
+    "arxiv:2312.00997",
+    "u:arxiv:2312.00997",
+    "t:scaling whole chip qaoa for higher order ising spin glass mo"
+   ],
+   "label": "PBC+24"
+  },
+  {
+   "n": 1085,
+   "ids": [
+    "doi:10.1073/pnas.2006373117",
+    "arxiv:1906.02700",
+    "u:https://doi.org/10.1073/pnas.2006373117",
+    "t:quantum approximate optimization of the long range ising mod"
+   ],
+   "label": "PBB+20"
+  },
+  {
+   "n": 1086,
+   "ids": [
+    "arxiv:2602.00928",
+    "u:arxiv:2602.00928",
+    "t:electro optic conversion of itinerant fock states"
+   ],
+   "label": "WRH+26"
   }
  ]
 }

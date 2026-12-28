@@ -1,0 +1,409 @@
+{
+ "id": "R4",
+ "date": "2026-12-18",
+ "reviewer": "an independent review of the Atlas and of the course by Codex (package AR-20261218 of 18 Dec 2026, received as a folder): an index of 94 records, 72 on the Atlas and 22 on the course, each with a decision word, a locator, a primary source, what must be preserved and an acceptance test. Of the 72, the review marks 26 CORRECT, 28 PROPOSE, 10 INVESTIGATE and 6 KEEP, and two carry two words",
+ "edition_reviewed": "the Atlas at f870d88 (edition 2026.09 and its updates, data through 17 Dec 2026)",
+ "verdict_quoted": "none quoted: each record of the package carries its own decision word (KEEP, CORRECT, INVESTIGATE, DEFER or PROPOSE)",
+ "editor_verdict": "«вноси» (28 Dec 2026), in answer to the question whether to enter the review into the Atlas beginning with its 26 corrections. First pass, 28 Dec 2026: every record marked CORRECT checked against the data and, where it names a figure, against the primary source; what held up is applied in data/changes/2026-12-28.json. The records marked INVESTIGATE and PROPOSE follow in later passes; a proposal of a new machine or technology is shown to the editor before it is entered",
+ "findings": [
+  {
+   "id": "R4-D01",
+   "claim": "The roadmap cell of eleQtron's JION, a trapped-ion machine, carries the target of another project: «Q-STAR.NRW toward up to 200 qubits» is a separate procurement of a semiconductor quantum computer for JUNIQ.",
+   "verdict": "confirmed at Forschungszentrum Jülich's page of 3 Sep 2026 (JION is realised in the EPIQ project; the page gives no qubit target for it)",
+   "class": "B",
+   "disposition": "fixed — the roadmap cell says that no qubit target is published for JION and names the projects it does belong to; the page becomes a verified reference of the machine. The cell is printed on no page; the machine stays a 30-ion machine with electronic control.",
+   "fix_commit": "r4-2026-12-18, first commit (28 Dec 2026)",
+   "pages": [
+    "record: eleqtron-jion (references)"
+   ]
+  },
+  {
+   "id": "R4-D19",
+   "claim": "The doubt item of 6 Nov 2026 on the model that ORCA and Toyota Tsusho installed in Japan can be closed at ORCA's release of 16 Jun 2026: it names a PT-2, and its upgrade to a PT-3 is a plan that must stay a plan.",
+   "verdict": "confirmed at the release («Installing ORCA's PT-2 quantum system within an enterprise environment in under one week»; the customer is not named; «Later this year, the system will be upgraded to ORCA's next-generation PT-3 platform»)",
+   "class": "B",
+   "disposition": "fixed — the installation is recorded on the PT-2 row (access, units evidence, a verified reference); the count of units stays a lower bound of one, because a unit needs a named site; no PT-3 is recorded from the release.",
+   "fix_commit": "r4-2026-12-18, first commit (28 Dec 2026)",
+   "pages": [
+    "record: orca-pt2"
+   ]
+  },
+  {
+   "id": "R4-X08",
+   "claim": "The microwave-to-optical transducer's «best» joins an efficiency of one device with the noise of another, and the brief's best added noise, 0.12–0.16 photons, is a row of a review's table without its operating points; a preprint of January 2026 reports a lower noise at a stated trigger rate.",
+   "verdict": "confirmed at the preprint (arXiv:2602.00928, read in full on 28 Dec 2026: added noise 0.012 quanta at a 1 kHz trigger rate and 0.12 at 20 kHz; a photon detected in (1.32 ± 0.03)×10⁻⁵ of pulses through the whole apparatus, which is not a conversion efficiency; 1.3 MHz conversion bandwidth)",
+   "class": "B",
+   "disposition": "fixed — the technology's description, a new attribute, the brief's records row, gap table and evidence paragraph, and the generated gap sentence of §7 give each figure with its device and operating point, in three languages; the preprint is work 1086. The gap of about three orders of magnitude stays.",
+   "fix_commit": "r4-2026-12-18, first commit (28 Dec 2026)",
+   "pages": [
+    "§7 numeric gaps",
+    "technology card: ic_transducer",
+    "brief ic_transducer"
+   ]
+  },
+  {
+   "id": "R4-REG-001",
+   "claim": "When review R3 was filed, the integrator «corrected» its finding M28: the fraction of data retained after leakage rejection in the logical-memory experiment of the Zhejiang–Tsinghua processor was changed from 0.32% in each basis to 0.38% (Z) and 0.32% (X). The reviewer's figure was right.",
+   "verdict": "confirmed at the preprint's supplement (arXiv:2612.22522v1, Table S3: logical memory Z 0.32%, X 0.32%; 0.38% and 0.32% are the reference experiment's, in the neighbouring columns); also confirmed column by column by another project thread",
+   "class": "B",
+   "disposition": "fixed — a dated correction is appended to finding R3-M28 of data/reviews/R3-2026-12-15.json; the verdict and the ledger note of 16 Dec 2026 stay as written, as history. No register cell, no text and no page carried the pair.",
+   "fix_commit": "r4-2026-12-18, first commit (28 Dec 2026)",
+   "pages": [
+    "data/reviews/R3-2026-12-15.json"
+   ]
+  },
+  {
+   "id": "R4-REG-002",
+   "claim": "Four cells of the Zhejiang–Tsinghua 36-qubit processor say that its decoder is not named in the pages read. The paper names it.",
+   "verdict": "confirmed at the preprint (arXiv:2612.22522, pp. 3, 4 and 10: Relay-BP with an exact fallback for the memory and transversal-gate runs, an exact maximum-likelihood decoder for the single-cycle experiments, the corrections applied in post-processing); also confirmed by another project thread",
+   "class": "B",
+   "disposition": "fixed — the machine row, the code row, the decoder cell's summary and locator, the attribute on code_qldpc and the brief name the decoders. Not applied: the decoder cell keeps the technology «none» with the mode offline, since the map's Relay-BP technology is the real-time one; a doubt item recommends dec_relaybp with the mode offline, as was done for IBM Heron r1 on 17 Dec 2026. H4's count of machines that decode in the loop does not change.",
+   "fix_commit": "r4-2026-12-18, first commit (28 Dec 2026)",
+   "pages": [
+    "record: zju-bb36",
+    "technology card: code_qldpc",
+    "brief code_qldpc"
+   ]
+  },
+  {
+   "id": "R4-REG-003",
+   "claim": "Figure 8.1 calls every one of its 29 marks a median two-qubit error; by the register's own class table they are five kinds of statistic.",
+   "verdict": "confirmed by recount from the class table (13 medians over pairs, 9 means over pairs, 3 averages over gate zones, 3 best chains or pairs, 1 with no recorded statistic); the same count was reproduced by another project thread",
+   "class": "A",
+   "disposition": "fixed in presentation — the axis and title read «reported two-qubit error», the caption counts the marks by statistic, and each mark's tooltip gives its statistic, protocol, scope and conditioning in words, in three languages. No mark moves. Restricting the ranking itself to one class is finding R1-1, open since 1 Oct 2026 and the next edition's.",
+   "fix_commit": "r4-2026-12-18, first commit (28 Dec 2026)",
+   "pages": [
+    "§8 Figure 8.1"
+   ]
+  },
+  {
+   "id": "R4-REG-004",
+   "claim": "A mark of Figure 8.1 can join two hardware configurations: a width from one and an error measured on another. The review names AQT LYNX (drawn at 31 ions, measured on a 24-ion register), IBM Heron r3 (the median of three systems under the name of one) and Willow (a figure of 103 working qubits), and proposes to store Willow's 103 in the accessible-width cell.",
+   "verdict": "confirmed for the configurations, each from the quote the row already held; the proposed cell for Willow not followed",
+   "class": "B",
+   "disposition": "fixed — the class table gains two columns, the width a figure was measured on (twelve rows) and the systems it is taken over (three rows), defined in data/register/machine-2q-classes.md and printed in the tooltip of Figure 8.1; no ranked figure and no width on the axis changes. Disagreement, with the reason: Willow's 103 is not stored in the accessible-width cell, which is the width a builder makes usable and which the frontier series count; it is the working count of one chip in one experiment, and it is recorded as the width its figure was measured on. Not applied: renaming «IBM Quantum Heron r3 (ibm_pittsburgh)», a doubt item for the editor.",
+   "fix_commit": "r4-2026-12-18, first commit (28 Dec 2026)",
+   "pages": [
+    "§8 Figure 8.1",
+    "record: google-willow",
+    "data/register/machine-2q-classes.md"
+   ]
+  },
+  {
+   "id": "R4-REG-005",
+   "claim": "The frontier series behind forecasts F1 and F2 set a device's latest width and latest error at the year of its first status, so later upgrades are read as earlier achievements: System Model H1 stands at 2020 with 20 qubits, which it has had since June 2022, and with an error from a data sheet of 2025.",
+   "verdict": "confirmed — the witnesses read at their sources on 28 Dec 2026 (H1: 10 qubits in 2020, 12 from 2021, 20 since June 2022; H2: 32 in May 2023, 56 since June 2024; the Heron r1 figure measured on 3 Jul 2024; the ten-qubit H1 of July 2021 at 3.0(1)×10⁻³), and the review's arithmetic reproduced with the series' own formulas (≈143 against ≈128 for 2027)",
+   "class": "A",
+   "disposition": "fixed as a statement beside the forecasts, not as a change of them — a generated paragraph of §8.5, «Dating the series», says what a point of a series is and shows one substitution at a time (the trapped-ion count series would grow ×1.46 a year where ×1.30 stands, the lower end of F1c would read 140 where 120 stands; the error frontier would improve ×1.25 a year where ×1.04 stands); the dated widths of H1 and H2 enter their rows with two verified references. The forecasts keep their frozen wording and ranges. Not applied: a series dated by measurement, which needs dated widths and figures the register does not hold — a doubt item for the editor.",
+   "fix_commit": "r4-2026-12-18, first commit (28 Dec 2026)",
+   "pages": [
+    "§8.5",
+    "record: quantinuum-h1",
+    "record: quantinuum-h2"
+   ]
+  },
+  {
+   "id": "R4-REG-007",
+   "claim": "The decision of 17 Dec 2026 on doubt item 23 removed the Azure emulator's parameters from System Model H1, because the example they come from selects the H2-1 emulator; they left the two-qubit cell and stayed in the summary of the gate cell, and with it in data/machines.json and on the machine's page.",
+   "verdict": "confirmed in the register; also confirmed by another project thread",
+   "class": "B",
+   "disposition": "fixed — the clause is removed from the gate cell's summary. H1's ranked error, the zone average of 1.0×10⁻³, does not change.",
+   "fix_commit": "r4-2026-12-18, first commit (28 Dec 2026)",
+   "pages": [
+    "record: quantinuum-h1"
+   ]
+  },
+  {
+   "id": "R4-REG-008",
+   "claim": "H2's paragraph on comparability classes counts, under «isolated-pair figures admitted», every figure whose scope the class table does not record; and a verdict on three families rests on families of very unequal size.",
+   "verdict": "confirmed for the count (reproduced: three superconducting devices with no recorded scope — Baihua, the 125-qubit processor of Zhejiang University, ETH Zurich's 41-qubit processor — were counted as isolated pairs); the dependence on single devices is already printed under H2 (6 of 28 single omissions change the verdict)",
+   "class": "A",
+   "disposition": "fixed for the count — superconducting circuits read 13 (17; scope not recorded: 3) where 13 (20) stood, in three languages. Found on the way: the sentence on surrogates had read «0 of the register's figures» since 17 Dec 2026, because it counted the ranked rows; it counts the class table's own rows (38 of 74). Not applied: a guard on the number of families, which changes the frozen rule — a doubt item recommends it for the class-restricted hypothesis of the next edition. H2 stays «partly supported».",
+   "fix_commit": "r4-2026-12-18, first commit (28 Dec 2026)",
+   "pages": [
+    "§8.4 H2"
+   ]
+  },
+  {
+   "id": "R4-REG-009",
+   "claim": "H4's series «share that has run a code» divides the machines on which a code was run by every register row of the cohort, announced and planned machines included; and two rows of the code table carry a date in the cell `checked`, which allows yes, partial or no.",
+   "verdict": "confirmed (reproduced: for 2026, 11 of 64 rows against 10 of 41 built devices; for 2023 the two are the same, 5 of 18); the two rows re-read at their preprints on 28 Dec 2026",
+   "class": "A",
+   "disposition": "fixed — the series is printed over the cohort's register rows and over its built devices, and the sentence after the verdict says whether the two agree, in three languages; the two rows are checked (the code table reads yes 143, partial 37, no 3) and one of them names its decoder. The frozen rule reads neither series; H4 stays «partly supported».",
+   "fix_commit": "r4-2026-12-18, first commit (28 Dec 2026)",
+   "pages": [
+    "§8.4 H4",
+    "record: ibm-nighthawk-r2",
+    "record: quantinuum-h2"
+   ]
+  },
+  {
+   "id": "R4-REG-012",
+   "claim": "Two forecasts cannot be scored as written: F3 names two minima and a falsifier that leave a band between them unassigned and does not say which rows it counts; F6 says «two of three» without naming the three.",
+   "verdict": "confirmed (reproduced from the register and the frozen ledger: 71 rows list a code against lower bounds of 55 and 65; four roadmaps carry a date up to 2028 and one of them a single year)",
+   "class": "A",
+   "disposition": "fixed as a statement — a generated paragraph of §8.5, «Scoring F3 and F6», says what each forecast is counted over and where it stands today, in three languages. The integrator's own analysis is added to it: of the rows that list a code today, 26 did not at the freeze, and for 22 of them the source is older than the freeze, so the count grew mostly by reading. The frozen text and ranges do not change. Not applied: the scoring rule itself — a doubt item for the editor.",
+   "fix_commit": "r4-2026-12-18, first commit (28 Dec 2026)",
+   "pages": [
+    "§8.5"
+   ]
+  },
+  {
+   "id": "R4-REG-014",
+   "claim": "The acceptance record of Helios's [[80,48,4]] experiment gives the error-correction cycle an acceptance of about 0.50. That product belongs to the state-preparation-and-measurement experiment; in the cycle 708 and 958 of 5,000 shots per basis were kept.",
+   "verdict": "confirmed at arXiv:2602.22211v1 (Table III and Supplement II); also confirmed by two independent readings of another project thread",
+   "class": "B",
+   "disposition": "fixed — the record is three, one per experiment (the cycle 0.167, state preparation and measurement 0.50, the logical GHZ state 0.253), each with its counts; the key receives a definition; the code row, the attribute, the fact chip and the brief say which experiment each figure belongs to, in three languages. The 48 logical qubits and the bound of 4×10⁻⁵ per logical qubit stay.",
+   "fix_commit": "r4-2026-12-18, first commit (28 Dec 2026)",
+   "pages": [
+    "§7 records",
+    "technology card: code_highrate",
+    "brief code_highrate",
+    "record: quantinuum-helios"
+   ]
+  },
+  {
+   "id": "R4-REG-015",
+   "claim": "The logical gate error of about 1×10⁻⁴ stands beside Helios's 48 error-corrected logical qubits as if measured on them; it was measured on gates inside and between four-logical-qubit [[6,4,2]] iceberg blocks, an error-detecting code.",
+   "verdict": "confirmed at arXiv:2602.22211v1 (p. 4 and Methods C)",
+   "class": "B",
+   "disposition": "fixed — §2, the trapped-ion narrative, the machine row, the attribute and the briefs ion and code_highrate name the blocks, in three languages. Found on the way: the bound on logical state preparation and measurement is 8.3×10⁻⁶ in the paper (8×10⁻⁶ stood), and the Steane-code T gate is 2.7(4)×10⁻³ in the preprint's version of 19 Nov 2026 (2.6×10⁻³ stood).",
+   "fix_commit": "r4-2026-12-18, first commit (28 Dec 2026)",
+   "pages": [
+    "§2",
+    "narrative ion_qccd",
+    "brief ion",
+    "brief code_highrate",
+    "brief ro_fluor",
+    "record: quantinuum-helios"
+   ]
+  },
+  {
+   "id": "R4-REG-019",
+   "claim": "Quobly's number cell holds 15, the width an emulator exposed, while the text says that the builder states no width; the review proposes an empty number until the builder gives one.",
+   "verdict": "confirmed in part — the 15 is an emulator's width of 22 Sep 2026; read on 28 Dec 2026, the provider's page calls Pioneer a «10-qubit silicon spin-qubit QPU» and a news site writes of a «10-qubit Alloy Pioneer»",
+   "class": "B",
+   "disposition": "fixed otherwise than proposed — the number is 10, with its provenance and the earlier 15 in the text; the carrier cell says that 100 qubits are the target of a later chip. Disagreement, with the reason: two sources state the processor's own width, so the cell is not emptied; a doubt item puts the choice to the editor. The machine is planned and enters no series of built devices.",
+   "fix_commit": "r4-2026-12-18, first commit (28 Dec 2026)",
+   "pages": [
+    "record: quobly"
+   ]
+  },
+  {
+   "id": "R4-REG-020",
+   "claim": "The record `d2_layers` of algorithmic fault tolerance holds 1, the depth of a transversal logical gate between two blocks; the key counts the two-qubit layers of one syndrome round.",
+   "verdict": "confirmed at the paper (arXiv:2406.17653: it bounds the number of extraction rounds per logical operation and gives no depth of an extraction circuit of its own)",
+   "class": "B",
+   "disposition": "fixed — the record is an explicit null with the reason. No architecture takes its round from this technology, so no clock of §7.4 changes.",
+   "fix_commit": "r4-2026-12-18, first commit (28 Dec 2026)",
+   "pages": [
+    "§7 records",
+    "technology card: code_aft"
+   ]
+  },
+  {
+   "id": "R4-REG-022",
+   "claim": "The review asks to keep the Atlas's distinctions between leakage figures of different dimensions, and to correct one superlative: a leakage population after 40 cycles is called «best in the field».",
+   "verdict": "confirmed against the data for the superlative (the map's other leakage records are per gate, per Clifford and per atom per gate: no comparison set exists); the figure itself not re-read, since the journal page refuses the cloud",
+   "class": "B",
+   "disposition": "fixed for the superlative — the scope says what the number is. The distinctions are kept as they are.",
+   "fix_commit": "r4-2026-12-18, first commit (28 Dec 2026)",
+   "pages": [
+    "record: ustc-zuchongzhi-3.2"
+   ]
+  },
+  {
+   "id": "R4-CORE-01",
+   "claim": "§3.1 says that any single ±1 change of a score reverses an order among the three leading platforms, which stand at 15, 14 and 13; a change of one point cannot cross a gap of one.",
+   "verdict": "confirmed by enumeration (of the 24 single changes, 16 make a tie and 8 leave the order; none reverses it)",
+   "class": "B",
+   "disposition": "fixed — the sentence says that a single change can bring two neighbours level and that reversing an order takes two, in three languages. The scores and the reading as a group stay.",
+   "fix_commit": "r4-2026-12-18, first commit (28 Dec 2026)",
+   "pages": [
+    "§3.1"
+   ]
+  },
+  {
+   "id": "R4-CORE-03",
+   "claim": "The note «no code on this architecture» is printed for architectures whose code slot holds a code: the timing model clears its code field when an architecture has no conventional syndrome round, and the note reads that field.",
+   "verdict": "confirmed in the generator and on the page (the fusion-based and the continuous-variable photonic architectures)",
+   "class": "B",
+   "disposition": "fixed — the note is printed only when the code slot holds no existing technology. Found on the way: on the two tweezer architectures the reset by optical pumping, which no record publishes, entered the round as a silent 0; it is named as a missing term, and the total prints as a lower bound («≥») in §7.4, on the card and in the map's panel, as the rule of 26 Sep 2026 prescribes. No duration changes.",
+   "fix_commit": "r4-2026-12-18, first commit (28 Dec 2026)",
+   "pages": [
+    "§7.4",
+    "architecture cards",
+    "map panel"
+   ]
+  },
+  {
+   "id": "R4-CORE-06",
+   "claim": "A control for REG-014: the logical GHZ state of the same paper has its own counts, 790 (X) and 1,233 (Z) of 4,000 shots per basis, and must not inherit either of the other two acceptances.",
+   "verdict": "confirmed at arXiv:2602.22211v1 (Table VII; the 0.53 and 0.67 it prints are conditional on the leakage stage, as the counts show); also confirmed by another project thread",
+   "class": "B",
+   "disposition": "applied with REG-014 — the GHZ state is the third record of the key (0.253).",
+   "fix_commit": "r4-2026-12-18, first commit (28 Dec 2026)",
+   "pages": [
+    "§7 records",
+    "technology card: code_highrate"
+   ]
+  },
+  {
+   "id": "R4-CORE-07",
+   "claim": "Two works are printed in two forms under one number, the journal paper in some briefs and the preprint in others.",
+   "verdict": "confirmed in the bibliography of the briefs (works 304 and 396 each had two records)",
+   "class": "C",
+   "disposition": "fixed — one record each, the preprint as an alias; the reference lists of ten briefs written again in three languages. The figures quoted from the preprints were not compared with the journal versions: the grade [P] of work 396 in two briefs is kept and filed as a doubt item.",
+   "fix_commit": "r4-2026-12-18, first commit (28 Dec 2026)",
+   "pages": [
+    "§9",
+    "briefs ct_fluxdac, ct_ionmw, ct_rt, ct_sfq, cx_nn, dec_auton, enc_omg, enc_spincat, ic_multidie, transmon"
+   ]
+  },
+  {
+   "id": "R4-CORE-08",
+   "claim": "The browser suite's random runs no longer tell anything: every sequence disagrees and the process still reports success; and the check of the record pages reads two of the three languages.",
+   "verdict": "confirmed (reproduced on the build of f870d88: 15 of 15 random sequences disagree with exit code 0; the static suite died at its fifth check of six and three of the four it finished had examined nothing; the links check read 878 of 1,317 record pages)",
+   "class": "C",
+   "disposition": "fixed in the test tools — the runner, the driver and the oracle are repaired (a suite that does not finish says so and fails; the oracle models the release of an older selection and the phone table; the driver presses a control as a reader can), and the links check reads every language and asks for each page's twin. The review's eleven sequences that still differed after its workaround are diagnosed, none a fault of the page. The repaired suite then found one: the table kept the other renderer when the window crossed the phone width, fixed in the same commit.",
+   "fix_commit": "r4-2026-12-18, first commit (28 Dec 2026)",
+   "pages": [
+    "build/audit/vv",
+    "build/audit/links_check.py",
+    "main page: Table view"
+   ]
+  },
+  {
+   "id": "R4-CORE-09",
+   "claim": "On a phone the tables of the course pages run past the screen.",
+   "verdict": "a record on the course, not on this repository; confirmed and handled by the course's own thread",
+   "class": "C",
+   "disposition": "not in this repository — the course is built from its own repository.",
+   "fix_commit": null,
+   "pages": []
+  },
+  {
+   "id": "R4-CORE-12",
+   "claim": "On a phone, record pages are wider than the screen: a long web address or a long label pushes the page out.",
+   "verdict": "confirmed in the browser on the build of f870d88 at 390 px (31 English, 106 Russian and 31 Hebrew record pages wider than the screen, by this thread's count with the fonts of the cloud; the review counts 33, 110 and 29)",
+   "class": "C",
+   "disposition": "fixed — narrower selectors than the review's candidate, as it prefers: an address breaks inside itself, a word of the title wider than the screen breaks, the labels of a card's attribute list wrap below 700 px, the list stands in one column below 480 px, and there a word of the table of technologies by layer may break; measured after the fix, no record page is wider than the screen at 320, 360, 390, 480 or 600 px, with the fonts of the cloud and with a wider face standing in for the site's web fonts, which the cloud cannot load. Beyond the review's count: on a phone a line of the card's block of actors and goals was a row of three columns whose first shrank to two letters a line in every language; below 700 px it flows as a paragraph. Found on the way, on the main page: in Russian the attribute list of 83 architecture and technology cards ran past the card's edge at a window of 1,600 px; a long label now wraps. Left for the editor as a doubt item: the same block on the main page's card, which in Russian is wider than the card on 30 technology cards.",
+   "fix_commit": "r4-2026-12-18, first commit (28 Dec 2026)",
+   "pages": [
+    "record pages",
+    "main page: cards"
+   ]
+  },
+  {
+   "id": "R4-CORE-13",
+   "claim": "In a course calculation a rounding error changes the hardware that the result requires.",
+   "verdict": "a record on the course, not on this repository; confirmed by another project thread and handled by the course's own thread",
+   "class": "B",
+   "disposition": "not in this repository — the course is built from its own repository.",
+   "fix_commit": null,
+   "pages": []
+  },
+  {
+   "id": "R4-G4-S",
+   "claim": "§4 says that spin qubits have not shown a logical qubit. Encoded qubits have run in silicon: a distance-5 repetition code and [[4,2,2]] blocks, both of which the Atlas already cites.",
+   "verdict": "confirmed at the two sources the Atlas cites as [Q2] and [Q8]",
+   "class": "B",
+   "disposition": "fixed — §4 says what has not been shown, a code that corrects both error types with a measured suppression, and names what has run, in three languages. No score of §3 and no ranking of §4 changes.",
+   "fix_commit": "r4-2026-12-18, first commit (28 Dec 2026)",
+   "pages": [
+    "§4 G4"
+   ]
+  },
+  {
+   "id": "R4-G4-P",
+   "claim": "§2, §4, §5 and two briefs say that no photonic logical qubit exists. Two logical qubits of a four-qubit error-detecting code have run on the spatial modes of two entangled photons (USTC, 2022), with errors injected on purpose, detected runs discarded and photon loss outside the model.",
+   "verdict": "confirmed at the paper (Light: Science & Applications 11, 203, read in its arXiv version; its record checked in PubMed)",
+   "class": "B",
+   "disposition": "fixed — the sentences say «no error-corrected photonic logical qubit» and name the experiment, in three languages; the paper is work 1082, source [P50]. The integrator's own change, filed as a doubt item: the confirm trigger of the photon brief's verdict now asks for a suppression of the hardware's own errors, photon loss included, since the old wording could be read as already met.",
+   "fix_commit": "r4-2026-12-18, first commit (28 Dec 2026)",
+   "pages": [
+    "§2",
+    "§4 G4",
+    "§5",
+    "brief photon",
+    "brief cx_switch"
+   ]
+  },
+  {
+   "id": "R4-G5-SC",
+   "claim": "§4 says that the evidence for QAOA is noiseless simulation of up to 40 qubits, which reads as if the algorithm had not run on hardware.",
+   "verdict": "confirmed at three papers (IBM processors of 16, 27 and 127 qubits, for instances a classical solver solves exactly in under two seconds; 40 trapped ions in an analogue simulator; the scaling paper's own runs on Quantinuum's H1 and H2)",
+   "class": "B",
+   "disposition": "fixed — the sentence separates the evidence of scaling, which is simulation, from the runs on hardware, which claim no advantage, in three languages; works 1083–1085, sources [X21] and [X22]. The assessment of G5 does not change.",
+   "fix_commit": "r4-2026-12-18, first commit (28 Dec 2026)",
+   "pages": [
+    "§4 G5"
+   ]
+  }
+ ],
+ "pending": {
+  "INVESTIGATE": [
+   "D13",
+   "D18",
+   "REG-006",
+   "REG-010",
+   "REG-013",
+   "REG-017",
+   "REG-018",
+   "CORE-02",
+   "CORE-04",
+   "G7-B"
+  ],
+  "PROPOSE": [
+   "D02",
+   "D03",
+   "D04",
+   "D05",
+   "D06",
+   "D07",
+   "D08",
+   "D09",
+   "D10",
+   "D11",
+   "D12",
+   "D14",
+   "D15",
+   "D16",
+   "D17",
+   "X01",
+   "X02",
+   "X03",
+   "X04",
+   "X05",
+   "X06",
+   "X07",
+   "REG-011",
+   "REG-023",
+   "CORE-10",
+   "G2-I",
+   "G6-A",
+   "G7-A"
+  ],
+  "KEEP": [
+   "D20",
+   "X09",
+   "REG-016",
+   "CORE-05",
+   "CORE-11"
+  ],
+  "KEEP / INVESTIGATE": [
+   "REG-021"
+  ]
+ },
+ "what_checks_out": [
+  "the count behind REG-003, reproduced exactly from the class table (13, 9, 3, 3 and 1 of the 29 marks)",
+  "the Helios acceptance counts of REG-014 and CORE-06 (708 and 958 of 5,000; 790 and 1,233 of 4,000), each at its table",
+  "REG-001: the review's own earlier figure, which the integrator had wrongly corrected",
+  "the arithmetic of REG-005, reproduced with the generator's formulas, and each of its dated witnesses at its source",
+  "the two populations of REG-009 (11 of 64 rows, 10 of 41 built devices)",
+  "the enumeration of CORE-01 (a tie in 16 of 24 single changes, no reversal)",
+  "the failure of the browser suite's random runs and its exit code (CORE-08)",
+  "the encoded qubits in silicon and on photons (G4-S, G4-P) and the hardware runs of QAOA (G5-SC), each at its paper"
+ ],
+ "integrator_note": "Classes as in the earlier ledgers: A changes what a reader concludes, B is a wrong fact, C is presentation or tooling. The key `pending` lists, by the review's decision word, the records not yet filed; each is filed as a finding when it is examined. The 22 course records are handled in the course's repository by its own thread and are not filed here; CORE-09, CORE-11 and CORE-13 of the Atlas part are course records too. The package is private and stays out of the repository: each claim above is the integrator's short wording of the finding. Ten of the records had been confirmed by another project thread before this pass (D01, REG-001, -002, -003, -007, -009, -014, -015, CORE-06, CORE-13); they were applied on that confirmation and on the integrator's own reading of the source. Where the Atlas does otherwise than the review proposes, the disposition says «disagreement» and gives the reason (REG-004, REG-019). What the integrator added beyond the review is marked «found on the way» here and «not the review's» in the change ledger: the count of surrogate figures under H2, the analysis of F3's growth, two figures of the Helios paper, the lower bound on the tweezer architectures' round, the Russian card's attribute list, the table that kept its renderer across the phone width, the note above the list of works, and the reworded trigger of the photon brief. Three faults of Find fixed in the same commit were found by another project thread and are no part of this review. The conclusions guard ran after the build: no hypothesis verdict changed and no forecast range moved; data/forecast-ledger.json and data/hypotheses-history.json are byte-identical to f870d88's."
+}

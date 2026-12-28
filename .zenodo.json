@@ -2564,6 +2564,26 @@
     {
       "identifier": "10.48550/arXiv.2612.22522",
       "relation": "cites"
+    },
+    {
+      "identifier": "10.1038/s41377-022-00891-9",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.1126/sciadv.adm6761",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.1038/s41534-024-00906-w",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.1073/pnas.2006373117",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2602.00928",
+      "relation": "cites"
     }
   ],
   "publication_date": "2026-09-30"

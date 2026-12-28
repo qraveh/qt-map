@@ -1,0 +1,740 @@
+{
+ "date": "2026-12-28",
+ "source": "external review R4 of 18 Dec 2026 — a review of the live Atlas by Codex, package AR-20261218, filed finding by finding in data/reviews/R4-2026-12-18.json — applied on the editor's word of 28 Dec 2026 («вноси»): the records the review marks for correction, each checked against the data and the primary source by the project thread on 28 Dec 2026; with them the faults that thread found on the way and three faults of Find that another project thread found the same day, each marked in its item as not the review's",
+ "changelog": {
+  "en": "Another outside review of the Atlas was checked against the sources, finding by finding; its corrections that held up are in, with a few faults found on the way. Figure 8.1 no longer calls each of its 29 points a median two-qubit error: 13 are medians over pairs, 9 means, 3 averages over gate zones, 3 a best pair or chain, and for one the statistic is not on record; hovering over a point tells which. On Quantinuum's Helios, the error-correction cycle of the [[80,48,4]] code kept 1,666 of 10,000 shots, not half of them, and the logical gate error of about 1×10⁻⁴ belongs to small error-detecting blocks, not to the 48 logical qubits. §8 counts codes that were run against built machines as well as against all rows of the register, and two new notes say how the frontier series are dated and where forecasts F3 and F6 stand against their thresholds. The text no longer says that photonics and spin qubits have shown no logical qubit: encoded qubits have run on both, though not in a code that corrects both kinds of error. Two works that were printed in two forms under one number have one form each. Record pages fit a phone's screen, a Russian card no longer cuts the values of its attribute list, and Find treats «ё» as «е», a no-break space as a space, and word boundaries in every script. No hypothesis changed its verdict and no forecast range moved.",
+  "ru": "Ещё одна внешняя рецензия на Атлас проверена по первоисточникам, находка за находкой; подтвердившиеся исправления внесены, а с ними несколько ошибок, найденных по дороге. Рисунок 8.1 больше не называет каждую из своих 29 точек медианной двухкубитной ошибкой: 13 из них медианы по парам, 9 средние, 3 средние по зонам вентилей, 3 лучшие пары или цепочки, а у одной статистика не записана; подсказка у точки говорит, какая именно. У Helios (Quantinuum) цикл коррекции ошибок кода [[80,48,4]] сохранил 1 666 из 10 000 прогонов, а не половину, а логическая ошибка вентиля около 1×10⁻⁴ относится к малым блокам с обнаружением ошибок, а не к 48 логическим кубитам. В §8 запущенные коды сосчитаны и по построенным машинам, и по всем строкам реестра, а две новые заметки говорят, как датированы серии фронта и где прогнозы F3 и F6 стоят относительно своих порогов. В тексте больше не сказано, что фотоника и спиновые кубиты не показали логического кубита: закодированные кубиты работали на обеих платформах, но не в коде, исправляющем оба вида ошибок. Две работы, которые под одним номером печатались в двух видах, теперь печатаются в одном. Страницы записей помещаются на экране телефона, русская карточка больше не обрезает значения в списке атрибутов, а поиск по Атласу считает «ё» и «е» одной буквой, неразрывный пробел пробелом и находит границы слов в любой письменности. Ни один вердикт гипотез не изменился, и ни один диапазон прогнозов не сдвинулся.",
+  "he": "סקירה חיצונית נוספת של האטלס נבדקה מול המקורות, ממצא אחר ממצא; התיקונים שאושרו הוכנסו, ועמם כמה תקלות שנמצאו בדרך. איור 8.1 כבר אינו מכנה כל אחת מ-29 הנקודות שלו שגיאה דו-קיוביטית חציונית: 13 מהן חציונים על פני זוגות, 9 ממוצעים, 3 ממוצעים על פני אזורי שערים, 3 הן הזוג או השרשרת הטובים ביותר, ובאחת הסטטיסטיקה אינה רשומה; ריחוף מעל נקודה מגלה איזו. ב-Helios של Quantinuum, מחזור תיקון השגיאות של הקוד [[80,48,4]] שמר 1,666 מתוך 10,000 הרצות, ולא מחצית מהן, ושגיאת השער הלוגי של כ-1×10⁻⁴ שייכת לבלוקים קטנים לגילוי שגיאות, ולא ל-48 הקיוביטים הלוגיים. ב-§8 הקודים שהורצו נספרים גם מול המכונות הבנויות וגם מול כל שורות המרשם, ושתי הערות חדשות מסבירות כיצד מתוארכות סדרות החזית והיכן עומדות התחזיות F3 ו-F6 מול הספים שלהן. הטקסט כבר אינו אומר שפוטוניקה וקיוביטי ספין לא הציגו קיוביט לוגי: קיוביטים מקודדים רצו בשתיהן, אך לא בקוד המתקן את שני סוגי השגיאות. שתי עבודות שהודפסו בשתי צורות תחת מספר אחד מודפסות כעת בצורה אחת. דפי הרשומה נכנסים למסך של טלפון, כרטיס ברוסית כבר אינו חותך את הערכים ברשימת התכונות שלו, והחיפוש מתייחס ל-«ё» כאל «е», לרווח קשיח כאל רווח, ומזהה גבולות מילים בכל כתב. אף אחד מפסקי ההשערות לא השתנה ואף טווח תחזית לא זז."
+ },
+ "items": [
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "eleqtron-jion"
+   },
+   "fields": {
+    "roadmap": "no qubit target published for JION, which is realised in the EPIQ project (North Rhine-Westphalia, about EUR 21 million over four and a half years from March 2024); eleQtron's SQALING project (up to about EUR 25 million of ERDF/JTF funds) works toward scalable chip-based platforms (Forschungszentrum Jülich, 3 Sep 2026)",
+    "refs": "jion;fzj-jion-launch"
+   },
+   "old": {
+    "roadmap": "Q-STAR.NRW toward up to 200 qubits",
+    "refs": "jion"
+   },
+   "note": "Review R4, finding D01 (confirmed at the source): the roadmap cell gave this trapped-ion machine the target of another project. Forschungszentrum Jülich, 3 Sep 2026: JION is realised in the EPIQ project, and Q-STAR.NRW is a separate procurement of a semiconductor quantum computer for JUNIQ «with up to 200 qubits». The page gives no qubit target for JION. The cell is not printed on any page; the machine stays a 30-ion machine with electronic control, hosted at JUNIQ. The page is added to the machine's verified references (fzj-jion-launch).",
+   "sources": [
+    "https://www.fz-juelich.de/en/news/archive/press-release/2026/launch-jion-quantum-computer-juelich"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "orca-pt2"
+   },
+   "fields": {
+    "access": "on-prem sold (NQCC photonic testbed, delivered from Q1 2025; a PT-2 installed with Toyota Tsusho at an enterprise customer in Japan that the release does not name, 16 Jun 2026)",
+    "refs": "orca;tqi-photonic9;orca-japan",
+    "units_evidence": "https://orcacomputing.com/installation-marks-key-milestone-in-the-uks-121m-quantum-initiative-advancing-practical-quantum-research/ — the photonic testbed installed at the NQCC; https://orcacomputing.com/https-orcacomputing-com-knowledge-hub-news/ — the PT-2 shipped to the NQCC («40 qumodes», a 19-inch rack); https://orcacomputing.com/orca-toyota-tsusho-deploy-to-enterprise-customer/ — «Installing ORCA's PT-2 quantum system within an enterprise environment in under one week» at «a major enterprise customer in Japan» with Toyota Tsusho (16 Jun 2026): a second unit at a site the release does not name, so the count stays a lower bound of one named unit; «Later this year, the system will be upgraded to ORCA's next-generation PT-3 platform» is a plan"
+   },
+   "old": {
+    "access": "on-prem sold (NQCC photonic testbed, delivered from Q1 2025)",
+    "refs": "orca;tqi-photonic9",
+    "units_evidence": "https://orcacomputing.com/installation-marks-key-milestone-in-the-uks-121m-quantum-initiative-advancing-practical-quantum-research/ — the photonic testbed installed at the NQCC; https://orcacomputing.com/https-orcacomputing-com-knowledge-hub-news/ — the PT-2 shipped to the NQCC («40 qumodes», a 19-inch rack)"
+   },
+   "note": "Review R4, finding D19 (confirmed at the source): the doubt item of 6 Nov 2026 asked which model ORCA and Toyota Tsusho installed in Japan. The release of 16 Jun 2026 names it: «Installing ORCA's PT-2 quantum system within an enterprise environment in under one week», at «a major enterprise customer in Japan» that it does not name; «Later this year, the system will be upgraded to ORCA's next-generation PT-3 platform» is a plan. The installation is recorded on the PT-2 row. The count of units stays a lower bound of one, because a unit needs a named site (data/register/units.md); no PT-3 is recorded from this release. The release is added to the verified references (orca-japan).",
+   "sources": [
+    "https://orcacomputing.com/orca-toyota-tsusho-deploy-to-enterprise-customer/"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "zju-bb36"
+   },
+   "fields": {
+    "decoder": "relay-BP with an exact minimum-weight fallback (mixed-integer programming) for the memory and transversal-gate runs; an exact maximum-likelihood decoder for the single-cycle experiments (automorphisms, fold-Hadamard, entangled states); offline, the corrections applied in post-processing",
+    "code row qcga, decoder": "relay-BP with an exact minimum-weight fallback (mixed-integer programming) for the memory and transversal-gate runs; an exact maximum-likelihood decoder for the single-cycle experiments (automorphisms, fold-Hadamard, entangled states); offline, the corrections applied in post-processing",
+    "code row qcga, note": "«We achieve a memory error rate of 5.83% per logical qubit per cycle.»; «Using logical randomized benchmarking, we find that transversal Clifford gates introduce an additional error of 1.17% per logical qubit per gate.» The paper does not name the device; read by retrieval, not in full: p. 1, p. 3, Supplement Sec. 1 and 2.1, Fig. S3 and the Acknowledgments. The decoders: p. 3 («the relay-belief-propagation (relay-BP) decoder [48], supplemented by an exact decoding fallback»; «For single-cycle experiments … we apply an exact maximum-likelihood decoder»), p. 4 and Methods, p. 10, read 28 Dec 2026.",
+    "decoder cell, usage_summary": "no real-time decoder is reported: the syndromes are decoded after the runs, by relay-BP with an exact minimum-weight fallback (memory and transversal-gate runs) and by an exact maximum-likelihood decoder (single-cycle experiments), and the corrections are applied in post-processing",
+    "decoder cell, evidence_locator": "p. 3; p. 4; Methods, p. 10"
+   },
+   "old": {
+    "decoder": "offline (the decoder is not named in the pages read)",
+    "code row qcga, decoder": "not named in the pages read; offline",
+    "code row qcga, note": "«We achieve a memory error rate of 5.83% per logical qubit per cycle.»; «Using logical randomized benchmarking, we find that transversal Clifford gates introduce an additional error of 1.17% per logical qubit per gate.» The paper does not name the device; read by retrieval, not in full: p. 1, p. 3, Supplement Sec. 1 and 2.1, Fig. S3 and the Acknowledgments.",
+    "decoder cell, usage_summary": "no real-time decoder is reported; the decoder is not named in the pages read, and the logical error rates are computed after the runs",
+    "decoder cell, evidence_locator": ""
+   },
+   "note": "Review R4, finding REG-002 (confirmed at the preprint): four cells said that the decoder is not named in the pages read. The paper names it: «the relay-belief-propagation (relay-BP) decoder [48], supplemented by an exact decoding fallback» for the memory and transversal-gate runs, an exact maximum-likelihood decoder for the single-cycle experiments (p. 3), the corrections applied in post-processing (p. 4; Methods, p. 10). The cells now name the decoders. The decoder cell keeps the technology «none» and the mode stays offline: the paper reports no FPGA and no feedback, and the map's Relay-BP technology is the real-time one (a doubt item of this ledger asks the editor). H4's count of machines that decode in the loop does not change.",
+   "sources": [
+    "https://arxiv.org/abs/2612.22522"
+   ]
+  },
+  {
+   "kind": "doubt",
+   "subject": {
+    "type": "machine",
+    "id": "zju-bb36"
+   },
+   "fields": {
+    "field": "decoder cell: «none», or Relay-BP run offline"
+   },
+   "note": "Review R4, finding REG-002, the part not applied. The paper decodes with Relay-BP after the run; the map's technology dec_relaybp is labelled «Relay-BP for qLDPC (FPGA)», a real-time decoder. On 17 Dec 2026 the decoder cell of IBM Heron r1 was set to dec_mwpm with the mode «offline» for the same situation. Recommendation: do the same here, dec_relaybp with decoder_mode offline, so that the cell names the algorithm that was run. A cell's technology is the editor's.",
+   "sources": [
+    "https://arxiv.org/abs/2612.22522"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "google-willow"
+   },
+   "fields": {
+    "physical_qubits": "105 on one monolithic square-lattice die; the chip of the Quantum Echoes experiment ran as a grid of 103, two qubits being inoperable (broken coupler bias lines), and the ranked two-qubit figure is measured on those 103",
+    "qubits_accessible": ""
+   },
+   "old": {
+    "physical_qubits": "105 on one monolithic square-lattice die",
+    "qubits_accessible": "103 operable of 105 (two inoperable: broken coupler bias lines; Quantum Echoes, Nature 2025)"
+   },
+   "note": "Review R4, finding REG-004 (confirmed; applied in another place than the review proposes). The accessible-width cell held a sentence that begins with 103, so the exported number was empty. The review proposes to store the integer there. That cell is the width a builder makes usable when it is below the physical count (Osprey: 413 of 433), and the frontier series count it; 103 is the working count of one Willow chip in one experiment (arXiv:2506.10191: a grid of 103, two qubits inoperable), while the Atlas's record of the chip of the 2024 error-correction experiment averages over 105 operating qubits. The sentence therefore moves to the physical-width text, the accessible cell is empty, and 103 is recorded where it belongs: as the width on which the ranked two-qubit figure was measured (class table, err_2q_width), printed in the tooltip of Figure 8.1. The ranked error and the width on the axis, 105, do not change.",
+   "sources": [
+    "https://arxiv.org/abs/2506.10191"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "quantinuum-h1"
+   },
+   "fields": {
+    "physical_qubits": "20 Yb-171 (Ba-138 co-trapped for sympathetic cooling); the machine started with 10 qubits in 2020, ran 12 from 2021 and has run 20 since June 2022 (Quantinuum, 14 Jun 2022: «we expanded the number of fully connected qubits from 12 to 20»; «Last year, we added two fully connected qubits to the 10 qubits H1-1 already had»)",
+    "refs": "azure-quantinuum;jpmc-logical;qtm-tech;qtm-h1-sheet;qtm-errmeas;qtm-h1-20q",
+    "gate cell, usage_summary": "laser Mølmer–Sørensen; native arbitrary-angle RZZ(θ), general SU(4); typical two-qubit gate infidelity 1×10⁻³, an average over the gate zones by two-qubit randomized benchmarking (H1-1 data sheet v8.0.1, Jun 2025)"
+   },
+   "old": {
+    "physical_qubits": "20 Yb-171 (Ba-138 co-trapped for sympathetic cooling)",
+    "refs": "azure-quantinuum;jpmc-logical;qtm-tech;qtm-h1-sheet;qtm-errmeas",
+    "gate cell, usage_summary": "laser Mølmer–Sørensen; native arbitrary-angle RZZ(θ), general SU(4); typical two-qubit gate infidelity 1×10⁻³, an average over the gate zones by two-qubit randomized benchmarking (H1-1 data sheet v8.0.1, Jun 2025); the Azure emulator's p1 = 4×10⁻⁵ and p2 = 3×10⁻³ are model parameters"
+   },
+   "note": "Review R4, two findings. REG-007 (confirmed): the decision on doubt item 23 of 17 Dec 2026 said that the Azure emulator's parameters (p1 = 4×10⁻⁵, p2 = 3×10⁻³) leave the two-qubit and gate cells of H1, because the example they come from selects the H2-1 emulator. The two-qubit cell lost them; the summary of the gate cell kept them, and with it data/machines.json and the machine's page. The clause is removed there too. REG-005 (witness): the physical-width text now carries the machine's dated widths, 10 qubits at its start in 2020, 12 from 2021 and 20 since June 2022 (Quantinuum, 14 Jun 2022), read on the builder's Japanese-site copy of the English post, which becomes a verified reference (qtm-h1-20q). The ranked width, 20, and the ranked error, 1.0×10⁻³, do not change.",
+   "sources": [
+    "https://www.quantinuum.com/jp/blog/with-20-qubits-the-h1-1-quantum-runs-more-complex-algorithm",
+    "https://learn.microsoft.com/en-us/azure/quantum/provider-quantinuum"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "quantinuum-h2"
+   },
+   "fields": {
+    "physical_qubits": "56 Yb-171 on a racetrack with two connected linear sections; 32 at its launch on 9 May 2023 (Quantinuum: «starting off with 32 qubits whereas H1 started with 10»), 56 since the upgrade reported in June 2024 (arXiv:2406.02501, p. 2: «An initial 32-qubit configuration of H2 was described in detail in Ref. [6] ... Here we describe the system performance following a recent operational upgrade to 56 qubits»)",
+    "refs": "teleport;codeswitch;tesseract-nature;qtm-rcs;certrand;jpmc-logical;qtm-h2;qtm-h2-launch"
+   },
+   "old": {
+    "physical_qubits": "56 Yb-171 on a racetrack with two connected linear sections",
+    "refs": "teleport;codeswitch;tesseract-nature;qtm-rcs;certrand;jpmc-logical;qtm-h2"
+   },
+   "note": "Review R4, finding REG-005 (witness, confirmed at the sources): the physical-width text carries the machine's dated widths, 32 qubits at its launch on 9 May 2023 and 56 since the upgrade reported in June 2024 (arXiv:2406.02501, p. 2: «An initial 32-qubit configuration of H2 was described in detail in Ref. [6] ... Here we describe the system performance following a recent operational upgrade to 56 qubits»). The launch post becomes a verified reference (qtm-h2-launch) and the note of the reference qtm-rcs quotes page 2. The ranked width, 56, and the ranked error do not change.",
+   "sources": [
+    "https://www.quantinuum.com/jp/blog/quantinuum-launches-the-most-benchmarked-quantum-computer-in-the-world-and-publishes-all-the-data",
+    "https://arxiv.org/abs/2406.02501"
+   ]
+  },
+  {
+   "kind": "doubt",
+   "subject": {
+    "type": "machine",
+    "id": "quantinuum-h2"
+   },
+   "fields": {
+    "field": "status_date: «Jun 2023», while the launch post is dated 9 May 2023"
+   },
+   "note": "Found while applying review R4 (finding REG-005), not changed: the builder's launch post of System Model H2 is dated 9 May 2023 and the register's status date says June 2023. The cohort year is the same, so no series moves. Recommendation: set the date to 9 May 2023 with the post as its source.",
+   "sources": [
+    "https://www.quantinuum.com/jp/blog/quantinuum-launches-the-most-benchmarked-quantum-computer-in-the-world-and-publishes-all-the-data"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "quantinuum-helios"
+   },
+   "fields": {
+    "best_logical": "iceberg [[2m,2m-2,2]] concatenated to effective d=4: 94 logical qubits entangled in a GHZ state with fidelity 0.949(+7/−9) using leakage-heralded readout at 25% acceptance (0.87(1) without; «∼95%» in the main text; arXiv:2602.22211 SI Table VI), 50 error-detected logical qubits at break-even and 48 error-corrected logical qubits (2:1) out of 98 physical; logical gates inside and between four-logical-qubit [[6,4,2]] iceberg blocks cycle-benchmarked at ~1e-4 (an error-detecting code; shots with a detected error discarded); logical fidelity 99.9995% (five errors per million operations) on Helios, 21 Oct 2026 — the owner's claim of a 100× reduction vs the best published result in any other modality; the release of 19 Oct 2026 ties the 99.9995% to «a well-known “color code”»: the d=7 triangular colour-code memory of arXiv:2610.24077 (preprint), 5(+4/−2)e-6 per round from 3 failures in 29,000 shots of 20 rounds (Table I), beside 5.5(4)e-4 at d=3 and 3.8(+1.0/−0.8)e-5 at d=5, Λ = 12(+3/−2), decoded offline; in the same preprint transversal logical two-qubit Clifford benchmarking at d=3 and d=5 gives 7(1)e-4 and 7(3)e-5 per Clifford against 9.5(+0.6/−1.4)e-4 unencoded; a universal gate set on Bring's code [[30,8,3]] — eight logical qubits in 30 physical — with S and T gates teleported from a [[7,1,3]] block and the branch decisions decoded on a GPU during the run (arXiv:2612.02257, preprint of 1 Dec 2026; Quantinuum blog, 2 Dec 2026): T–T† mirror circuit 83.5(12)% code-block fidelity, Toffoli truth-table agreement 64.6(14)% on the 75.3% of shots kept after discarding leakage and T-preparation flags; the authors state the aim as integration in one architecture, not break-even",
+    "code row many_hypercube, best_instance": "two-level concatenated iceberg I_8∘I_6 = [[80,48,4]]: 48 logical qubits, QEC-cycle infidelity per logical qubit <4e-5, with no logical error in the 708 (X) and 958 (Z) shots kept of 5,000 per basis after leakage, preparation and QEC selection (the QEC stage alone accepts 0.62(2) of the shots that reach it); logical GHZ with no error in the 790 (X) and 1,233 (Z) shots kept of 4,000 per basis",
+    "code row steane, best_instance": "fault-tolerant Steane-code QAOA (LABS to N=9; portfolio optimisation on 12 logical / 97 physical, 2132 2Q gates, better than random) and HHL with active QEC cycles; FT logical T gate 2.7(4)e-3, benchmarked on H2-1 by a Ramsey sequence of 16 T gates (fidelity 0.960(6))",
+    "code row steane, note": "Perlin/He et al.; same paper also ran on H2-1 and H2-2; the T-gate figure read 2.6e-3 here until 28 Dec 2026, the preprint's version of 19 Nov 2026 prints 2.7(4)e-3 (abstract and p. 2) | also 2026: [[7,1,3]] blocks as the resource states for S and T gates teleported into Bring's code, the T states prepared by a flagged Hadamard-measurement circuit (arXiv:2612.02257)"
+   },
+   "old": {
+    "best_logical": "iceberg [[2m,2m-2,2]] concatenated to effective d=4: 94 logical qubits entangled in a GHZ state with fidelity 0.949(+7/−9) using leakage-heralded readout at 25% acceptance (0.87(1) without; «∼95%» in the main text; arXiv:2602.22211 SI Table VI), 50 error-detected logical qubits at break-even and 48 error-corrected logical qubits (2:1) out of 98 physical; logical gates cycle-benchmarked at ~1e-4; logical fidelity 99.9995% (five errors per million operations) on Helios, 21 Oct 2026 — the owner's claim of a 100× reduction vs the best published result in any other modality; the release of 19 Oct 2026 ties the 99.9995% to «a well-known “color code”»: the d=7 triangular colour-code memory of arXiv:2610.24077 (preprint), 5(+4/−2)e-6 per round from 3 failures in 29,000 shots of 20 rounds (Table I), beside 5.5(4)e-4 at d=3 and 3.8(+1.0/−0.8)e-5 at d=5, Λ = 12(+3/−2), decoded offline; in the same preprint transversal logical two-qubit Clifford benchmarking at d=3 and d=5 gives 7(1)e-4 and 7(3)e-5 per Clifford against 9.5(+0.6/−1.4)e-4 unencoded; a universal gate set on Bring's code [[30,8,3]] — eight logical qubits in 30 physical — with S and T gates teleported from a [[7,1,3]] block and the branch decisions decoded on a GPU during the run (arXiv:2612.02257, preprint of 1 Dec 2026; Quantinuum blog, 2 Dec 2026): T–T† mirror circuit 83.5(12)% code-block fidelity, Toffoli truth-table agreement 64.6(14)% on the 75.3% of shots kept after discarding leakage and T-preparation flags; the authors state the aim as integration in one architecture, not break-even",
+    "code row many_hypercube, best_instance": "two-level concatenated iceberg I_8∘I_6 = [[80,48,4]]: 48 logical qubits, QEC-cycle infidelity per logical qubit <4e-5 (0 errors / 5000 shots) at 0.62 acceptance; logical GHZ with 0 errors",
+    "code row steane, best_instance": "fault-tolerant Steane-code QAOA (LABS to N=9; portfolio optimisation on 12 logical / 97 physical, 2132 2Q gates, better than random) and HHL with active QEC cycles; FT logical T gate 2.6e-3",
+    "code row steane, note": "Perlin/He et al.; same paper also ran on H2-1 and H2-2 | also 2026: [[7,1,3]] blocks as the resource states for S and T gates teleported into Bring's code, the T states prepared by a flagged Hadamard-measurement circuit (arXiv:2612.02257)"
+   },
+   "note": "Review R4, findings REG-015 and REG-014 with their control CORE-06 (each confirmed at arXiv:2602.22211v1). REG-015: the logical gate error of (1.0–1.2)×10⁻⁴ stood beside the 48 logical qubits of the [[80,48,4]] block; it was cycle-benchmarked on gates inside and between four-logical-qubit [[6,4,2]] iceberg blocks, an error-detecting code, with the shots that show a detected error discarded (p. 4; Methods C). The clause now says so. REG-014: the code row said «0 errors / 5000 shots at 0.62 acceptance»; in the error-correction cycle 708 (X) and 958 (Z) of the 5,000 shots submitted per basis were kept after the leakage, preparation and error-correction selections (Table III), and 0.62(2) is the last stage alone. CORE-06: the logical GHZ state kept 790 (X) and 1,233 (Z) of 4,000 shots per basis (Table VII). The 48 logical qubits, the 80 physical qubits, the distance and the bound of 4×10⁻⁵ per logical qubit stay. Found on the way, not the review's: the fault-tolerant T gate of the Steane-code row read 2.6×10⁻³, and the preprint's version of 19 Nov 2026 prints 2.7(4)×10⁻³, benchmarked on H2-1 by a Ramsey sequence of 16 T gates.",
+   "sources": [
+    "https://arxiv.org/abs/2602.22211",
+    "https://arxiv.org/abs/2603.04584"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "quobly"
+   },
+   "fields": {
+    "physical_qubits": "10 per qBraid's provider page (read 28 Dec 2026): «Alloy Forge is Quobly's physics-based emulator of Pioneer, their 10-qubit silicon spin-qubit QPU», on a linear nearest-neighbour map; QCR reports a '10-qubit Alloy Pioneer'; not stated by Quobly itself; on 22 Sep 2026 the same emulator exposed 15 qubits, the number this cell carried until 28 Dec 2026; the earlier 100-qubit figure is a chip target, not Pioneer",
+    "physical_qubits_num": "10",
+    "carrier cell, usage_summary": "Si FD-SOI gate-defined spin qubits (CEA-Leti lineage); PLANNED; the 100 physical qubits of the cited page are the builder's target for a later commercial chip, not Alloy Pioneer; no device result published"
+   },
+   "old": {
+    "physical_qubits": "not stated by Quobly; the Alloy Forge emulator 'modeling the silicon spin qubits of Quobly's Pioneer processor' exposes 15 qubits on a linear nearest-neighbour map (22 Sep 2026); QCR reports a '10-qubit Alloy Pioneer'; the earlier 100-qubit figure is a chip target, not Pioneer",
+    "physical_qubits_num": "15",
+    "carrier cell, usage_summary": "Si FD-SOI gate-defined spin qubits (CEA-Leti lineage); PLANNED, target 100 physical qubits on a commercial chip; no device result published"
+   },
+   "note": "Review R4, finding REG-019 (confirmed in part). The number cell held 15, the width an emulator exposed on 22 Sep 2026, while the text said that Quobly states no width. Read on 28 Dec 2026, qBraid's provider page says «Alloy Forge is Quobly's physics-based emulator of Pioneer, their 10-qubit silicon spin-qubit QPU», and Quantum Computing Report writes of a «10-qubit Alloy Pioneer». The review proposes an empty number until the builder gives one; the cell is set to 10 instead, because two sources state the processor's own width, not the emulator's, and the text keeps the provenance and the earlier 15 with its date (a doubt item of this ledger asks the editor). The 100 qubits of the carrier cell's page are the builder's target for a later commercial chip, and the cell now says so. The machine is planned and enters no series of built devices.",
+   "sources": [
+    "https://docs.qbraid.com/v2/sdk/user-guide/providers/quobly"
+   ]
+  },
+  {
+   "kind": "doubt",
+   "subject": {
+    "type": "machine",
+    "id": "quobly"
+   },
+   "fields": {
+    "field": "physical_qubits_num: 10 on a provider page and a news site, or empty until Quobly states a width"
+   },
+   "note": "Review R4, finding REG-019: the review would clear the number until dated evidence from the builder. It is set to 10 on the word of qBraid's provider page and of Quantum Computing Report, both of which name the processor's width; Quobly's own pages give none. Recommendation: keep 10, with its provenance in the text as it now stands. If a number may only come from the builder, the cell should be emptied and the machine leaves the width tables.",
+   "sources": [
+    "https://docs.qbraid.com/v2/sdk/user-guide/providers/quobly"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine-code",
+    "id": "ibm-nighthawk-r2/triangular_color"
+   },
+   "fields": {
+    "checked": "yes",
+    "note": "preprint arXiv:2611.00404v1 (30 Oct 2026); the paper writes \"honeycomb color code\", never 6.6.6; all figures post-selected | also 2026: Q-CTRL (Liao; Schutzman; Munizzi; Mundada; Hartnett; Baum): magic-state cultivation in the [[7,1,3]] Steane code on ibm_phoenix, kickback-tomography T-state error 2.0e-5 (68% interval 1.2-3.2e-5; 6 errors in 300,462 retained shots) at 25.0(8)% retainment - the error before escape from the cultivation code; then lattice-surgery escape into a [[25,1,5]] rotated surface code, fidelity 0.994(3) after ten rounds at 3.8% retainment (Secs. III A, III B 2; the paper names Nighthawk, no revision) (https://arxiv.org/abs/2611.22035) | the row was entered on 7 Nov 2026; the preprint re-read 28 Dec 2026 names the device («ibm_phoenix, a Nighthawk R2 superconducting processor») and the code (d = 3 colour-code patches, Steane-code stabilisers, seven data qubits); the two acceptance figures of the synthesized state (4.28 %, 0.93 %) were not on the pages read on 28 Dec 2026"
+   },
+   "old": {
+    "checked": "2026-11-07",
+    "note": "preprint arXiv:2611.00404v1 (30 Oct 2026); the paper writes \"honeycomb color code\", never 6.6.6; all figures post-selected | also 2026: Q-CTRL (Liao; Schutzman; Munizzi; Mundada; Hartnett; Baum): magic-state cultivation in the [[7,1,3]] Steane code on ibm_phoenix, kickback-tomography T-state error 2.0e-5 (68% interval 1.2-3.2e-5; 6 errors in 300,462 retained shots) at 25.0(8)% retainment - the error before escape from the cultivation code; then lattice-surgery escape into a [[25,1,5]] rotated surface code, fidelity 0.994(3) after ten rounds at 3.8% retainment (Secs. III A, III B 2; the paper names Nighthawk, no revision) (https://arxiv.org/abs/2611.22035)"
+   },
+   "note": "Review R4, finding REG-009 (confirmed): the cell `checked` held the date 2026-11-07 where the code table allows yes, partial or no (data/register/machine-codes.md). The preprint was re-read on 28 Dec 2026: it names the device («ibm_phoenix, a Nighthawk R2 superconducting processor») and the code (distance-3 colour-code patches with the Steane code's stabilisers), so the row is checked; the date of entry moves to the note.",
+   "sources": [
+    "https://arxiv.org/abs/2611.00404"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine-code",
+    "id": "quantinuum-h2/generalized_bicycle"
+   },
+   "fields": {
+    "checked": "yes",
+    "decoder": "the Tesseract most-likely-error decoder, offline, across three rounds of syndrome extraction",
+    "note": "preprint arXiv:2610.39067 (28 Oct 2026; Luthra and Owens, UCL / National Quantum Computing Centre); a second independent group for qLDPC on ions beside IonQ. The paper: «The [[10,2,3]] code can be equivalently constructed as a rotated toric code» (Sec. II A) - the code of quantinuum-h1/toric and quantinuum-helix/toric; the three rows keep their ids by the editor's word of 28 Nov 2026 | the row was entered on 7 Nov 2026; the preprint re-read 28 Dec 2026 names the device («Quantinuum's H2-2 trapped ion processor») and the code, and the decoder: «Decoding is performed offline with the Tesseract most-likely-error decoder»"
+   },
+   "old": {
+    "checked": "2026-11-07",
+    "decoder": "offline decoding across three rounds of syndrome extraction",
+    "note": "preprint arXiv:2610.39067 (28 Oct 2026; Luthra and Owens, UCL / National Quantum Computing Centre); a second independent group for qLDPC on ions beside IonQ. The paper: «The [[10,2,3]] code can be equivalently constructed as a rotated toric code» (Sec. II A) - the code of quantinuum-h1/toric and quantinuum-helix/toric; the three rows keep their ids by the editor's word of 28 Nov 2026"
+   },
+   "note": "Review R4, finding REG-009 (confirmed): the same malformed cell. The preprint was re-read on 28 Dec 2026: it names the device («Quantinuum's H2-2 trapped ion processor»), the code and the decoder («Decoding is performed offline with the Tesseract most-likely-error decoder»); the row is checked, the decoder is named, and the date of entry moves to the note. With the two rows the code table reads yes 143, partial 37, no 3.",
+   "sources": [
+    "https://arxiv.org/abs/2610.39067"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "ustc-zuchongzhi-3.2"
+   },
+   "fields": {
+    "record candidate leak_rate, scope": "leakage population after 40 cycles (72x suppression by the leakage-reduction unit)"
+   },
+   "old": {
+    "record candidate leak_rate, scope": "best in the field (leakage after 40 cycles, 72x suppression)"
+   },
+   "note": "Review R4, finding REG-022 (the part marked for correction; confirmed against the data): the scope called a leakage population after 40 cycles «best in the field», while the map's other leakage records are per gate, per Clifford and per atom per gate, so no comparison set exists. The superlative is removed and the scope says what the number is. The journal page refuses the cloud, so the figure itself was not re-read; it is not changed.",
+   "sources": [
+    "https://journals.aps.org/prl/abstract/10.1103/rqkg-dw31"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "register",
+    "id": "machine-2q-classes"
+   },
+   "fields": {
+    "err_2q_width (new column)": "the number of qubits of the register, chain or subset the figure was measured on, where the source states it; empty — not recorded. Twelve rows carry one: AQT IBEX Q1 12, Tianyan-287 74, Willow 103, the IBM rows that rank a layered error 100 (Heron r3, Nighthawk r1, Nighthawk r2), IonQ Forte 30, Quantinuum H2 8, Helios 16, Zuchongzhi 3.0 83, Zuchongzhi 3.2 65, AQT LYNX 24",
+    "err_2q_systems (new column)": "when the ranked figure joins several systems of one type: the aggregate, the number of systems, the systems with their values and the date read. Three rows carry one: IBM Heron r3 (median of 3: ibm_boston 2.588e-3, ibm_aachen 2.740e-3, ibm_pittsburgh 4.200e-3), Nighthawk r1 (midpoint of 2) and Nighthawk r2 (midpoint of 2)"
+   },
+   "note": "Review R4, findings REG-003 and REG-004 (both confirmed): a mark of Figure 8.1 could join two configurations. AQT LYNX is drawn at the 31 ions its trap holds while its median, 2.7×10⁻³, was measured over the 276 pairs of a 24-ion register (arXiv:2610.32518; at 31 ions the paper samples ten pairs, with a mean near 1×10⁻²); IBM Heron r3 carries the median of three systems under the name of one; Willow's figure is that of 103 working qubits. Each value was copied from what the row's own quote and note had already read at the source; no ranked figure changes. The columns are defined in data/register/machine-2q-classes.md.",
+   "sources": [
+    "https://arxiv.org/abs/2610.32518",
+    "https://arxiv.org/abs/2506.10191"
+   ]
+  },
+  {
+   "kind": "doubt",
+   "subject": {
+    "type": "machine",
+    "id": "ibm-heron-r3"
+   },
+   "fields": {
+    "field": "name: «IBM Quantum Heron r3 (ibm_pittsburgh)», while the ranked error is the median of three systems"
+   },
+   "note": "Review R4, finding REG-004, the part not applied: since 17 Dec 2026 the row's ranked error is the median of the layered errors of ibm_boston, ibm_aachen and ibm_pittsburgh, and its name still singles out one of them, whose own value is 4.2×10⁻³. The class table now records the three systems. Recommendation: name the row «IBM Quantum Heron r3». A rename is the editor's.",
+   "sources": [
+    "https://quantum.cloud.ibm.com/computers"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "map",
+    "id": "code_highrate"
+   },
+   "fields": {
+    "record accept (the error-correction cycle), new": "0.1666 — «Helios [[80,48,4]] QEC cycle, 5,000 shots per basis: 708 kept in X and 958 in Z (1,666 of 10,000) after leakage (0.431(7), 0.453(7)), state-preparation (0.57(1), 0.64(1)) and QEC (0.58, 0.66(1)) selection, each stage conditional on the one before; no logical error in the shots kept»",
+    "record accept (state preparation and measurement)": "0.5 — «Helios [[80,48,4]] state preparation and measurement, 4,000 shots: leakage acceptance 0.775, pre-acceptance 0.654(8), post-acceptance 0.987(2), each conditional on the stage before -> ~0.50 of the shots kept»; its note says that this experiment runs no syndrome-extraction cycle",
+    "record accept (the logical GHZ state), new": "0.2529 — «Helios [[80,48,4]] logical GHZ state, 4,000 shots per basis: 790 kept in X and 1,233 in Z (2,023 of 8,000) after leakage (0.372, 0.462) and the remaining selection (0.53(1), 0.67), the second conditional on the first; no logical error in the shots kept»",
+    "definition of the key accept (data/graph_data.py RECDEF; EN, RU, HE)": "the fraction of the shots submitted that are kept after the selections the source applies, per experiment; the record names the experiment, the basis and the stages of selection and says whether a stage is conditional on the one before; a fraction measured in one experiment does not carry over to another",
+    "attribute «Helios [[80,48,4]]»": "«48 corrected logical qubits; QEC cycle <4×10⁻⁵ per logical qubit on the shots kept (708 and 958 of 5,000 per basis)»",
+    "new attribute «Helios logical gates inside and between four-logical-qubit [[6,4,2]] iceberg blocks»": "«1.0–1.2×10⁻⁴ per gate vs ~8×10⁻⁴ physical; error detection, shots with a detected error discarded»",
+    "brief code_highrate (EN, RU, HE)": "the acceptance sentence, the best-demonstrated sentence and the records row say which experiment each figure belongs to",
+    "fact chip HELIOS-ICEBERG-2026-02 (data/facts.json)": "the chip names the shots kept in the cycle, the stage that 0.62(2) describes, and the blocks on which the logical gates were benchmarked"
+   },
+   "old": {
+    "record accept": "0.5 — «Helios [[80,48,4]] QEC cycle: leakage acceptance 0.775, pre-acceptance 0.654(8), post-acceptance 0.987(2) -> ~0.50 combined»",
+    "attribute «Helios [[80,48,4]]»": "«48 corrected logical qubits; logical gate error 1.0–1.2×10⁻⁴»"
+   },
+   "note": "Review R4, findings REG-014, CORE-06 and REG-015 (each confirmed at arXiv:2602.22211v1; REG-014 also by two independent readings of another project thread). One record gave the error-correction cycle of the [[80,48,4]] block an acceptance of about 0.50, the product 0.775 × 0.654 × 0.987. Those three stages are the state-preparation-and-measurement experiment's (Supplement II, 4,000 shots); in the cycle 708 of 5,000 shots were kept in the X basis and 958 in the Z basis, 14.2% and 19.2% (Table III), so the printed figure was about three times too high. The record is now three, one per experiment, each with its counts; the key received a definition, which it lacked. The logical gate error (1.0–1.2)×10⁻⁴ stood in the attribute beside the 48 logical qubits and belongs to four-logical-qubit [[6,4,2]] blocks (finding REG-015; p. 4 and Methods C). The 0.53 and 0.67 that Table VII prints for the GHZ state are conditional on the leakage stage, as the counts show. The 48 logical qubits, the block and the bound of 4×10⁻⁵ per logical qubit stay.",
+   "sources": [
+    "https://arxiv.org/abs/2602.22211"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "map",
+    "id": "code_aft"
+   },
+   "fields": {
+    "record d2_layers": "null — «No separate count: the depth-1 circuit of the source is the transversal logical gate, physical CNOTs between two blocks; the syndrome round is the host code's, four physical CNOTs per stabiliser in the paper's surface-code simulations»; note: «Honest null: the technique changes the number of rounds per logical operation, one where Θ(d) stood, and this key does not hold that number.»"
+   },
+   "old": {
+    "record d2_layers": "1 — «Transversal round: one depth-1 layer of physical CNOTs between blocks; then 'only a constant number of extraction rounds' is needed, vs O(d)»"
+   },
+   "note": "Review R4, finding REG-020 (confirmed at the paper): the key counts the two-qubit layers of one syndrome round, and the record held 1, the depth of a transversal logical gate. The paper bounds the number of extraction rounds per logical operation by a constant and gives no depth of an extraction circuit of its own. No architecture takes its round from this technology, so no clock of §7.4 changes.",
+   "sources": [
+    "https://arxiv.org/abs/2406.17653"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "map",
+    "id": "code_qldpc"
+   },
+   "fields": {
+    "attribute «Zhejiang/Tsinghua [[18,4,4]] on a 36-qubit processor: logical Clifford gates inside the block (preprint)»": "«… leakage-post-selected; decoded offline (Relay-BP with an exact minimum-weight fallback; exact maximum likelihood for the single-cycle runs)»",
+    "brief code_qldpc (EN, RU, HE)": "the records row names the decoders; the evidence paragraph says the gates are «leakage-post-selected and decoded after the run»"
+   },
+   "note": "Review R4, finding REG-002 (confirmed at the preprint, pp. 3, 4 and 10): the decoder the paper names is now told where the experiment is told. The figures do not change.",
+   "sources": [
+    "https://arxiv.org/abs/2612.22522"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "review",
+    "id": "R3-2026-12-15/R3-M28"
+   },
+   "fields": {
+    "correction (a new key of the finding)": "«The correction in this verdict was itself wrong. Table S3 of arXiv:2612.22522v1 gives the fraction of data retained after leakage rejection at six cycles as 0.32% in the Z basis and 0.32% in the X basis for the logical memory, as review R3 had it; 0.38% (Z) and 0.32% (X) are the reference experiment's, in the neighbouring columns of the same table. …»"
+   },
+   "note": "Review R4, finding REG-001 (confirmed at the preprint's supplement, Table S3): when review R3 was filed on 16 Dec 2026 the integrator «corrected» the reviewer's retained fraction of the memory experiment, 0.32% in each basis, to 0.38% (Z) and 0.32% (X). The table's columns are: logical memory Z 0.32%, X 0.32%; reference Z 0.38%, X 0.32%, M 0.32%; interleaved benchmarking 0.33%. The reviewer was right and the correction took the Z column of the reference experiment. The verdict and the note of 16 Dec 2026 stay as written, as history, with the correction appended; no register cell, no text and no page carried the pair.",
+   "sources": [
+    "https://arxiv.org/abs/2612.22522"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "map",
+    "id": "ic_transducer"
+   },
+   "fields": {
+    "description (EN, RU, HE)": "«Best in one device: η_tot 15% with N_add 0.16, pulsed (EO, 2022); lowest added noise 0.012 at a 1 kHz trigger rate, with a photon detected in 1.3×10⁻⁵ of pulses through the whole apparatus (EO, preprint 2026); useful regime needs η > 1/2 and N_add ≪ 1; ~3 orders of magnitude short (IBM analysis).»",
+    "new attribute «single microwave photon to telecom photon (ISTA, preprint)»": "«transducer added noise 0.012 quanta at a 1 kHz trigger rate, 0.12 at 20 kHz; signal-to-noise 4.4(6) at 1 kHz; a photon detected in 1.32(3)×10⁻⁵ of pulses through the whole apparatus; conversion bandwidth 1.3 MHz»",
+    "brief ic_transducer (EN, RU, HE)": "a records row for the experiment; the added-noise row of the gap table gives each figure with its operating point; the evidence paragraph says that the detection probability is the whole apparatus's and that 1 kHz and 20 kHz are trigger rates, not bandwidths",
+    "§7 numeric gaps (generated sentence, build/make_sections.py)": "«η_tot 15% with N_add 0.16 in one device, N_add 0.012 at a 1 kHz trigger rate in another; vs η > 1/2 and N_add ≪ 1 at once; ~3 orders of magnitude (IBM)»",
+    "bibliography": "work 1086 (Werner et al., «Electro-optic conversion of itinerant Fock states», arXiv:2602.00928, 31 Jan 2026), cited [P] in the brief"
+   },
+   "old": {
+    "description (EN, RU, HE)": "«Best: η_tot 15%, N_add 0.16 (EO); useful regime needs η > 1/2 and N_add ≪ 1; ~3 orders of magnitude short (IBM analysis).»",
+    "brief ic_transducer, gap table": "«Added noise | 0.12–0.16 photons [P][775]»",
+    "§7 numeric gaps": "«η_tot 15%, N_add 0.16 vs η > 1/2, N_add ≪ 1; ~3 orders of magnitude (IBM)»"
+   },
+   "note": "Review R4, finding X08 (confirmed at the preprint, read in full on 28 Dec 2026): the brief's best added noise, «0.12–0.16 photons», was a row of a review's table without its operating points, and the Atlas's «best» joined an efficiency of one device with the noise of another. The preprint of January 2026 gives an input-referred added noise of 0.012 quanta at a 1 kHz trigger rate and 0.12 at 20 kHz, a signal-to-noise ratio of 5.1 ± 1.1 at 250 Hz, 4.4 ± 0.6 at 1 kHz and 1.2 ± 0.1 at 20 kHz, and a mean probability of detecting a photon per pulse of (1.32 ± 0.03)×10⁻⁵, which is the whole apparatus's and not a conversion efficiency. Each figure now stands with its device and operating point. The gap, about three orders of magnitude, stays.",
+   "sources": [
+    "https://arxiv.org/abs/2602.00928"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "generator",
+    "id": "graph_data, cards, map_js"
+   },
+   "fields": {
+    "round note «no code on this architecture» (data/graph_data.py compute)": "printed only when the architecture's code slot holds no technology that exists; the fusion-based and the continuous-variable photonic architectures, whose slots hold codes, no longer carry it — they have no conventional syndrome round, which their clock already says",
+    "syndrome round of the architectures that read by imaging (neutral atoms)": "the reset by optical pumping, whose duration no record publishes, is named as a missing term: the total prints as a lower bound («≥») in §7.4, on the architecture card and in the map's panel, and the part reads «unpublished» where a silent 0 stood"
+   },
+   "note": "Review R4, finding CORE-03 (confirmed in the code and on the page). The timing model clears its code field when an architecture has no conventional syndrome round, and the note read that field as if it were the architecture's code slot. Separately, where the atom reload is amortised the per-round reset entered the sum as 0 without being named, against the rule of 26 Sep 2026 that a term no record publishes is named and makes the total a lower bound. The durations themselves do not change, and no reset time is inferred. The words «≥» and «unpublished» on the card and in the panel are the integrator's addition, in English, Russian and Hebrew.",
+   "sources": []
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "generator",
+    "id": "fig81"
+   },
+   "fields": {
+    "Figure 8.1, axis and title": "«reported two-qubit error» where «median two-qubit error» stood (EN, RU, HE)",
+    "Figure 8.1, caption": "counts the marks by the statistic the class table records for each: median over pairs, mean over pairs, average over gate zones, best chain or pair, not recorded",
+    "Figure 8.1, tooltip of a mark": "the statistic with the pairs, the qubits measured and the systems it is over, then the protocol, the scope and the conditioning, each in words; «not recorded» where the class table is empty"
+   },
+   "note": "Review R4, finding REG-003 (confirmed by recount; another project thread reproduced the same count): the figure called every one of its 29 marks a median. By the register's class table 13 are medians over pairs, 9 means over pairs, 3 averages over gate zones, 3 best chains or pairs and 1 has no recorded statistic. No mark moves: the figure says what each point is. Review R1's finding 1 (open since 1 Oct 2026) asks for the ranking itself to be restricted to one class; that stays open, and this is its presentation half.",
+   "sources": []
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "generator",
+    "id": "machines_chapter"
+   },
+   "fields": {
+    "§8.4 H2, «Comparability classes»": "the devices whose figure names its protocol while the class table records no scope for it are counted apart: superconducting 13 (17; scope not recorded: 3), where «13 (20)» stood",
+    "§8.4 H2, the sentence on surrogates": "«The class table holds 74 two-qubit figures; 38 of them are surrogates or conditioned values … that no class admits, and none of them is ranked.»"
+   },
+   "note": "Review R4, finding REG-008 (reproduced). The count in brackets admitted isolated-pair figures and silently added every figure with no recorded scope: three superconducting devices (Baihua, the 125-qubit processor of Zhejiang University, ETH Zurich's 41-qubit processor) were counted as isolated pairs. They are printed apart. Found on the way, not the review's: after the surrogate figures left the ranking on 17 Dec 2026 the next sentence read «0 of the register's figures are surrogates», because it counted the ranked rows; it now counts the class table's own rows. H2's test, rule and verdict are frozen with the edition and do not change; the sensitivity paragraph printed since 16 Dec 2026 stays. The review's further proposal, that a comparison of three families require three families with enough devices, is a change of the rule: a doubt item of this ledger.",
+   "sources": []
+  },
+  {
+   "kind": "doubt",
+   "subject": {
+    "type": "hypothesis",
+    "id": "H2"
+   },
+   "fields": {
+    "field": "a guard on the number of families in H2's comparison"
+   },
+   "note": "Review R4, finding REG-008, the part not applied. H2 compares the median two-qubit error of the families; two neutral-atom devices of one organisation carry the atoms' median, and the verdict changes when one device is left out in 6 of 28 cases (printed under H2). The review proposes that a three-family verdict require three families that each reach a stated number of devices. The hypothesis's wording and rule are frozen with edition 2026.09. Recommendation: write the guard into the class-restricted hypothesis of the next edition, where the comparison is already announced, and leave H2 as it is.",
+   "sources": []
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "generator",
+    "id": "machines_chapter"
+   },
+   "fields": {
+    "§8.4 H4, result": "the run series is given twice: «share of the cohort's register rows on which a code was run …, and of its built devices …», and the sentence after the verdict says whether the two agree"
+   },
+   "note": "Review R4, finding REG-009 (reproduced): the series «share that has run a code» divided the machines on which a code was run by every register row of the cohort, announced and planned machines included, on which no code can have been run. For 2026 that is 11 of 64 rows against 10 of 41 built devices; for 2023 the two are the same, 5 of 18. Both series are printed. The frozen rule reads neither, and H4 stays «partly supported».",
+   "sources": []
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "generator",
+    "id": "machines_chapter"
+   },
+   "fields": {
+    "§8.5, new paragraph «Dating the series.»": "a point of a frontier series is a device's present width, or its present ranked error, set at the year its status date names; the witnesses (H1: 10 qubits in 2020, 12 from 2021, 20 since June 2022; H2: 32 in 2023, 56 since June 2024; the Heron r1 error standing at 2023 measured on 3 July 2024; the H1 error standing at 2020 from a data sheet of June 2025, the ten-qubit H1 of July 2021 having measured 3.0(1)×10⁻³); one substitution at a time: with H1's starting width the trapped-ion count series grows ×1.46 a year where ×1.30 stands and gives ≈143 for 2027, so that the lower end of F1c would read 140 where 120 stands; with the 2021 error the trapped-ion error frontier improves ×1.25 a year where ×1.04 stands",
+    "§8.5, new paragraph «Scoring F3 and F6.»": "where F3's count and F6's three roadmaps stand against the thresholds the forecasts name, with the population each is counted over"
+   },
+   "note": "Review R4, findings REG-005 and REG-012 (both reproduced; the witnesses of REG-005 read at their sources on 28 Dec 2026). The forecasts keep their frozen wording and ranges and are scored against them: the notes change no forecast. REG-005: the series behind F1 and F2 place a device's latest width and error at the year of its first status, so later upgrades are read as earlier achievements. The review's arithmetic is reproduced by the series' own formulas (98 × (98/10)^(1/6) = 143.4 against 127.7). A series dated by measurement needs, for every device and year, the width in service and the figure measured then, which the register does not hold. REG-012: F3 names two minima and a falsifier that leave a band between them unscored, and F6 says «two of three» without naming the three. Both are stated on the page beside the ledger; the adjudication itself is the editor's (two doubt items of this ledger).",
+   "sources": [
+    "https://www.quantinuum.com/jp/blog/with-20-qubits-the-h1-1-quantum-runs-more-complex-algorithm",
+    "https://arxiv.org/abs/2406.02501",
+    "https://arxiv.org/abs/2410.00916",
+    "https://arxiv.org/abs/2107.07505"
+   ]
+  },
+  {
+   "kind": "doubt",
+   "subject": {
+    "type": "forecast",
+    "id": "F1, F2"
+   },
+   "fields": {
+    "field": "frontier series dated by the device's first status, not by the measurement"
+   },
+   "note": "Review R4, finding REG-005, the part not applied. With System Model H1 at the 10 qubits it started with, the lower end of F1c would be 140 where the frozen range gives 120; with its error of 2021 the trapped-ion error frontier improves by ×1.25 a year where ×1.04 stands. Each is one substitution, not a rebuilt series. A forecast's range is frozen with the edition. Recommendation: keep the ranges, and for the next edition add to the register the dated widths and dated figures of the devices that set a frontier (about a dozen rows), so that the series can be dated by measurement.",
+   "sources": []
+  },
+  {
+   "kind": "doubt",
+   "subject": {
+    "type": "forecast",
+    "id": "F3, F6"
+   },
+   "fields": {
+    "field": "how F3 and F6 are scored"
+   },
+   "note": "Review R4, finding REG-012, the part not applied. F3: «at least 55 in 2027 and 65 in 2028» with the falsifier «fewer than 52, or fewer than six loops» leaves 52–54 unscored, and both minima are already met by the machines dated through 2026. F6: «at least two of three roadmaps miss in 2028» names no three; of the roadmaps that cross 2025–28 only one has a single 2028 date. Recommendation: before the next edition, name for each forecast its population, its horizon, the excluded rows and three outcomes (met, missed, not decidable), without changing the frozen text.",
+   "sources": []
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "generator",
+    "id": "pages"
+   },
+   "fields": {
+    "record pages (RECORD_CSS)": "the web address in a picture's credit and in an organisation's card breaks inside the address; a word of the title that is wider than the screen breaks; below 700 px the labels of a card's attribute list wrap, its values may break, and a line of the card's «Actors & goals» block flows as a paragraph; below 480 px the attribute list stands in one column and a word in the card's table of technologies by layer may break; the address of the edition in the footer and an address printed in a line of «Key sources» break inside the address"
+   },
+   "note": "Review R4, finding CORE-12 (reproduced in the browser on the build of f870d88 at 390 px: 31 English, 106 Russian and 31 Hebrew record pages wider than the screen, by this thread's count with the fonts of the cloud; the review counts 33, 110 and 29). The review's candidate, a rule on the whole body, is replaced by narrower selectors, as it prefers. The addresses stay whole and copyable; nothing is cut. After the fix no record page is wider than the screen at 320, 360, 390, 480 or 600 px (1,317 pages a width, measured in the browser by the page's width and by every run of text that passes the edge). The cloud cannot load the site's web fonts, so the measurement was made with the fonts of the cloud, with a wider face, DejaVu Sans, standing in for the text and display faces, and at 320 and 360 px with that face spaced a further 3 % apart; the result is the same each time. The wider faces found three cases the fonts of the cloud did not show, all at 320 px: the table of technologies by layer 4 to 7 px wider than the screen on three architecture pages, and, with the spacing, the address of the edition in the footer of every page (13 px) and an address printed in «Key sources» on two technology pages (18 px). Two things beyond the review's count, found by the same measurement: one Russian title held a word wider than a 360 px screen, and on a phone the «Actors & goals» block of a card was a row of three columns whose first, the architecture's name, shrank to two letters a line in English, Russian and Hebrew (the block of code_color at 360 px: 2,143 px tall in Russian, 745 px as paragraphs).",
+   "sources": []
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "generator",
+    "id": "audit/vv (driver, oracle, runner), audit/links_check"
+   },
+   "fields": {
+    "build/audit/vv/runner.py": "the random suite runs again (a local variable no longer shadows the oracle's function); it follows the page's languages, Hebrew included; a suite that does not finish writes INCOMPLETE and the process exits 1, as it does on any disagreement; a failed action saves a trace and a picture; the static suite checks every link of the cards, the fallbacks of every translated string, Table 7.2 in each language against the graph's own count of technologies",
+    "build/audit/vv/driver.py, oracle.py": "the driver presses a control as a reader can (a control under the floating card is reported and pressed by script), picks the language switch that is on screen, and tells a missing picture of the cloud from a page error; the oracle models the release of an older selection by a newer gesture (rule ADJ-12) and the phone table's layer scope",
+    "build/audit/links_check.py --records": "reads the record pages of every language of build/langs.py and asks for each page's twin in the others: 1,317 files where 878 were read"
+   },
+   "note": "Review R4, finding CORE-08 (reproduced: on the build of f870d88 the random suite disagreed in 15 of 15 sequences and the process still exited 0; the static suite died at its fifth check of six, when the page's masthead took the press meant for the language switch, and three of the four it had finished had examined nothing: no link of a card, no pair of strings, no call of the translation function). The review's eleven sequences that still differ after its workaround are diagnosed, none of them a fault of the page: the driver's bookkeeping did not model rule ADJ-12, the oracle did not model the phone table's layer scope, two actions press a control the phone layout hides by design, and three press a control that lies under the floating card at 1,024 px. The repaired suite then found one fault of the page, the next item.",
+   "sources": []
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "generator",
+    "id": "map_js"
+   },
+   "fields": {
+    "Table view": "the table is drawn again when the window crosses the phone width (600 px)"
+   },
+   "note": "Found by the repaired random suite of build/audit/vv, not by the review: a window resized, or a phone turned, across 600 px kept the other renderer until the next selection — the wide table in a narrow window, the cards in a wide one. Confirmed in the browser on the build of f870d88 before the fix.",
+   "sources": []
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "generator",
+    "id": "find_js"
+   },
+   "fields": {
+    "Find": "«ё» and «е» match each other, a no-break or thin space matches a space, and the word-boundary and word-character classes of a pattern (\\b, \\B, \\w, \\W) follow the letters of every script"
+   },
+   "note": "Not from review R4: three faults another project thread found on 28 Dec 2026 on the Russian page of the build of f870d88 — «\\bкубит» found nothing while «кубит» found more than 3,000 places; «решетка» found nothing while «решётка» found 409; «10 000» found 12 places while «10\\s000» found 73. The index keeps a folded copy of each run of text; a hit is shown in the page's own spelling. build/audit/mobile_check.py asserts the three cases.",
+   "sources": []
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "text",
+    "id": "report/report_{EN,RU,HE}.md §2; report/paths/ion_qccd.{en,ru,he}.md; briefs ion, code_highrate, ro_fluor (EN, RU, HE)"
+   },
+   "fields": {
+    "§2 trapped ions, fault tolerance": "«Helios: 48 error-corrected logical qubits ([[80,48,4]]) with logical SPAM <8.3×10⁻⁶, logical gates inside and between four-logical-qubit [[6,4,2]] iceberg blocks — an error-detecting code, shots with a detected error discarded — at ∼1×10⁻⁴ vs 8×10⁻⁴ physical, …»; the Steane-code T gate reads 2.7(4)×10⁻³",
+    "narrative ion_qccd, «Where it stands»": "«on it ran 48 error-corrected logical qubits in one [[80,48,4]] block, and logical gates at ~1×10⁻⁴ inside and between four-logical-qubit [[6,4,2]] error-detecting blocks»",
+    "brief ion, records row": "«48 corrected logical qubits ([[80,48,4]]); logical gate infidelity 1.0–1.2×10⁻⁴ inside and between four-logical-qubit [[6,4,2]] iceberg blocks (error detection)»",
+    "brief ro_fluor": "«logical SPAM in the [[80,48,4]] code is below 8.3×10⁻⁶»"
+   },
+   "old": {
+    "§2 trapped ions, fault tolerance": "«Helios: 48 error-corrected logical qubits ([[80,48,4]]) with logical gate error ∼1×10⁻⁴ vs 8×10⁻⁴ physical, logical SPAM <8×10⁻⁶, …»; «a Steane-code T gate at 2.6×10⁻³»",
+    "narrative ion_qccd, «Where it stands»": "«on it ran 48 error-corrected logical qubits at ~1×10⁻⁴ logical gate error»",
+    "brief ion, records row": "«48 corrected logical qubits ([[80,48,4]]), logical gate infidelity 1.0–1.2×10⁻⁴»"
+   },
+   "note": "Review R4, finding REG-015 (confirmed at arXiv:2602.22211v1, p. 4 and Methods C): in the report, the narrative and two briefs the logical gate error of about 1×10⁻⁴ stood beside the 48 logical qubits as if measured on them. Each place now names the blocks it was measured on, in English, Russian and Hebrew. Two figures found on the way, not the review's, are corrected in the same sentences: the bound on logical state preparation and measurement is 8.3×10⁻⁶ in the paper, where 8×10⁻⁶ stood, and the Steane-code T gate of the trapped-ion paragraph is 2.7(4)×10⁻³ in the preprint's version of 19 Nov 2026, where 2.6×10⁻³ stood.",
+   "sources": [
+    "https://arxiv.org/abs/2602.22211",
+    "https://arxiv.org/abs/2603.04584"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "text",
+    "id": "report/report_{EN,RU,HE}.md §3.1"
+   },
+   "fields": {
+    "Sensitivity": "«On A–D the three leading platforms stand one point apart — superconducting circuits 15, neutral atoms 14, trapped ions 13 — so a single ±1 change can bring two neighbours level (16 of the 24 possible single changes do) but cannot reverse an order, which takes two changes; read them as a group: …»"
+   },
+   "old": {
+    "Sensitivity": "«… and any single ±1 change reverses an order, so read them as a group: …»"
+   },
+   "note": "Review R4, finding CORE-01 (confirmed by enumeration): the sentence said that any single ±1 change reverses an order. With totals of 15, 14 and 13 a change of one point cannot cross a gap of one: of the 24 single changes (three platforms, four axes, two directions) 16 make a tie and 8 leave the order as it is. The scores and the reading as a group stay.",
+   "sources": []
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "text",
+    "id": "report/report_{EN,RU,HE}.md §2, §4, §5; briefs photon, cx_switch (EN, RU, HE)"
+   },
+   "fields": {
+    "§2 photonics, fault tolerance": "«no error-corrected photonic logical qubit exists. What has run is an encoding without correction: two logical qubits of a four-qubit error-detecting code on the spatial modes of two entangled photons, with errors introduced on purpose, runs with a detected error discarded and photon loss left out (USTC, 2022) [P50]»",
+    "§4, G4": "«Superconducting is the only fast platform with a demonstrated Λ on a code that corrects both error types; bosonic codes, photonics and spins are fast by design but have not shown such a logical qubit (photonics and spins, where encoded qubits have run only in codes that correct one error type or detect errors: in silicon a d=5 repetition code with Λ₅/₃=4.7 and [[4,2,2]] blocks [Q2][Q8], in photonics a four-qubit error-detecting code [P50]) or a working phase-flip budget (cats)»",
+    "§5, photonics": "«no error-corrected photonic logical qubit exists»",
+    "brief photon": "the verdict line, the best-demonstrated sentence and the outlook say «error-corrected» and name the 2022 experiment [D][1082]; the confirm trigger reads «an encoded photonic qubit with measured suppression of the hardware's own errors, photon loss included»",
+    "brief cx_switch": "«no error-corrected photonic logical qubit exists without closing the loss gap»",
+    "bibliography": "source [P50], work 1082: Sun et al., «Optical demonstration of quantum fault-tolerant threshold», Light: Science & Applications 11, 203 (2022)"
+   },
+   "old": {
+    "§2 photonics, fault tolerance": "«no photonic logical qubit exists.»",
+    "§4, G4": "«Superconducting is the only fast platform with demonstrated Λ; bosonic codes, photonics and spins are fast by design but have not shown a logical qubit (photonic, spin) or a working phase-flip budget (cats)»",
+    "brief photon, confirm trigger": "«if any group demonstrates an encoded photonic qubit with measured error suppression»"
+   },
+   "note": "Review R4, findings G4-P and G4-S (both confirmed at the sources). The Atlas said that no photonic logical qubit exists and that photonics and spins have not shown a logical qubit. Encoded qubits have run on both: in photonics two logical qubits of a four-qubit error-detecting code, with errors injected on purpose, detected runs discarded and loss outside the model (USTC; the paper was read in its arXiv version and its record checked in PubMed); in silicon a distance-5 repetition code and [[4,2,2]] blocks, which the Atlas already cites as [Q2] and [Q8]. What neither has shown is a code that corrects both error types with a measured suppression, and the sentences now say that. The words «on a code that corrects both error types» for the superconducting result, and the reworded confirm trigger of the photon brief, are the integrator's (the trigger is a doubt item of this ledger). No score of §3 and no ranking of §4 changes.",
+   "sources": [
+    "https://doi.org/10.1038/s41377-022-00891-9",
+    "https://doi.org/10.1038/s41565-026-02140-1"
+   ]
+  },
+  {
+   "kind": "doubt",
+   "subject": {
+    "type": "text",
+    "id": "briefs/{en,ru,he}/photon.md"
+   },
+   "fields": {
+    "field": "the confirm trigger of the verdict"
+   },
+   "note": "Changed while applying review R4 (finding G4-P), for the editor to confirm: the trigger read «if any group demonstrates an encoded photonic qubit with measured error suppression». The 2022 experiment that the brief now cites measures a suppression of errors that were injected on purpose, so the old wording could be read as already met. It now reads «with measured suppression of the hardware's own errors, photon loss included». A verdict's trigger is the editor's: the earlier wording is in this item if he prefers it.",
+   "sources": [
+    "https://doi.org/10.1038/s41377-022-00891-9"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "text",
+    "id": "report/report_{EN,RU,HE}.md §4"
+   },
+   "fields": {
+    "§4, G5": "«… and the evidence that QAOA's time to solution grows more slowly with problem size than classical solvers' is noiseless simulation at ≤40 qubits [X21]. QAOA has run on hardware — on whole 127-qubit superconducting chips, for instances a classical solver solves exactly in under two seconds, on 40 ions in an analogue simulator [X22], and in error-corrected form on trapped ions at up to 12 logical qubits [I10] — with no claim of advantage.»",
+    "bibliography": "sources [X21] (work 1083: Shaydulin et al., Science Advances 10, eadm6761, 2024) and [X22] (work 1084: Pelofske et al., npj Quantum Information 10, 109, 2024; work 1085: Pagano et al., PNAS 117, 25396, 2020)"
+   },
+   "old": {
+    "§4, G5": "«… decoded quantum interferometry (DQI) gains on a contrived problem [X6], QAOA evidence is noiseless simulation ≤40 qubits.»"
+   },
+   "note": "Review R4, finding G5-SC (confirmed at the three papers): the sentence «QAOA evidence is noiseless simulation ≤40 qubits» read as if the algorithm had not run on hardware. It has: on IBM processors of 16, 27 and 127 qubits at up to five rounds, for instances solved exactly by a classical solver in under two seconds (Pelofske et al.); on 40 trapped ions in an analogue simulator at one round (Pagano et al.); and the scaling paper itself ran it on Quantinuum's H1 and H2 up to 18 qubits at one round beside its simulation of up to 40 qubits. The sentence now separates the evidence of scaling, which is simulation, from the runs on hardware, which claim no advantage. The assessment of G5 does not change.",
+   "sources": [
+    "https://doi.org/10.1126/sciadv.adm6761",
+    "https://arxiv.org/abs/2312.00997",
+    "https://doi.org/10.1073/pnas.2006373117"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "map",
+    "id": "bibliography"
+   },
+   "fields": {
+    "work 304": "one record: Jordan et al., Nature Electronics 9, 287–294 (2026), with its preprint arXiv:2503.09879 as an alias, printed the same way in every brief that cites it",
+    "work 396": "one record: DeBry et al., Nature Physics 22, 1446–1452 (2026), with its preprint arXiv:2503.13908 as an alias; the briefs dec_auton and enc_spincat, which cited the preprint's record, cite this one and keep the grade [P]",
+    "new works": "1082–1086, each appended with its number: 1082 Sun et al. 2022; 1083 Shaydulin et al. 2024; 1084 Pelofske et al. 2024; 1085 Pagano et al. 2020; 1086 Werner et al. 2026 (preprint)"
+   },
+   "note": "Review R4, finding CORE-07 (confirmed): two works were printed in two forms under one number, the journal paper in some briefs and the preprint in others, because the bibliography of the briefs held two records for each. Each now has one record with the preprint as an alias; the reference lists of ten briefs were written again from it in English, Russian and Hebrew (ct_fluxdac, ct_ionmw, ct_rt, ct_sfq, cx_nn, dec_auton, enc_omg, enc_spincat, ic_multidie, transmon). The figures quoted from the preprints were not compared with the journal versions; the grade [P] of work 396 in two briefs is kept for that reason (a doubt item of this ledger). No number changes: numbers are permanent.",
+   "sources": [
+    "https://arxiv.org/abs/2503.09879",
+    "https://www.nature.com/articles/s41567-026-03315-2"
+   ]
+  },
+  {
+   "kind": "doubt",
+   "subject": {
+    "type": "map",
+    "id": "bibliography"
+   },
+   "fields": {
+    "field": "grade of work 396 in the briefs dec_auton and enc_spincat"
+   },
+   "note": "Found while applying review R4 (finding CORE-07), not changed: the two briefs cite DeBry et al. with the grade [P], as a preprint; the work appeared in Nature Physics in 2026 and the brief enc_omg cites it [D]. The passages were written from the preprint. Recommendation: compare the quoted figures with the journal version, then grade [D] in all three briefs.",
+   "sources": [
+    "https://www.nature.com/articles/s41567-026-03315-2"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "generator",
+    "id": "page_css"
+   },
+   "fields": {
+    "the card of the main page": "a long label of the card's attribute list wraps and the value keeps its column"
+   },
+   "note": "Found while checking finding CORE-12 of review R4, which is about the record pages; not the review's. On the Russian main page, at a window of 1,600 px, the attribute list of 83 of the 143 architecture and technology cards was wider than the card and its values were cut at the card's edge (all 17 architecture cards among them); none in English or Hebrew. Measured in the browser before and after: no card stays cut by its attribute list in Russian, and no card's layout changes in English or Hebrew (194 cards a language at 1,600 and at 1,024 px).",
+   "sources": []
+  },
+  {
+   "kind": "doubt",
+   "subject": {
+    "type": "generator",
+    "id": "page_css, map_js, cards"
+   },
+   "fields": {
+    "field": "the card's block «Actors & goals — annotations»"
+   },
+   "note": "Found with the same measurement, not changed: on a technology card each architecture of that block is one row of three squeezed columns (the architecture's name, «(alternate)», the organisations and goals). In Russian the row is wider than the card on 30 technology cards at 1,600 px and on 39 at 1,024 px, and the organisations' names are cut at the edge; in English and Hebrew the row fits, in narrow columns. Recommendation: let the row flow as a paragraph, in the three languages, as the record pages now do below 700 px (where the same row had shrunk the architecture's name to two letters a line). The layout of the main page's card is the editor's.",
+   "sources": []
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "generator",
+    "id": "build_html"
+   },
+   "fields": {
+    "§9, the note above the list of works (EN, RU, HE)": "«This list holds all 1,086 works the Atlas cites, in that shared numbering. The report cites 362 of them; the others entered through the technology briefs, which repeat their own entries under their text.»"
+   },
+   "old": {
+    "§9, the note above the list of works (EN, RU, HE)": "«This list holds all 1,081 works the Atlas cites, in that shared numbering: 1–358 are the works the report cites, in order of first citation; the works after them entered through the technology briefs, which repeat their own entries under their text.»"
+   },
+   "note": "Found while reading the page after this update's new works, not the review's: the note said «1–358 are the works the report cites, in order of first citation». The number was the count of the works the report cites, not the end of a range. Only the numbers 1–281 are the report's in unbroken order; a work the report came to cite later carries the number it received on entry, up to 1,085 today, and most of the numbers 282–358 are works of the briefs. The sentence now gives the count as a count.",
+   "sources": []
+  },
+  {
+   "kind": "doubt",
+   "subject": {
+    "type": "generator",
+    "id": "map_js, page_css"
+   },
+   "fields": {
+    "field": "three observations of the repaired browser suite on the page's controls"
+   },
+   "note": "Found while repairing the browser suite (review R4, finding CORE-08), not changed. (1) Below 1,200 px the card floats over the map, as designed on 9 Nov 2026, and at 1,024 px it covers the left controls of the map bar until it is moved or folded. (2) The floating language switch stays in the keyboard's tab order while it is invisible. (3) The label of mid-circuit measurement is left in English on the Hebrew page by three generators (map_js, cards, node_table), while data/i18n/he-terms.md gives «באמצע המעגל». Recommendation: (2) and (3) are small fixes worth making; (1) is a matter of design.",
+   "sources": []
+  }
+ ]
+}

@@ -72,8 +72,8 @@ function walkInto(root,lg,runs,metas,card){
   function flush(run,lgx){ if(!run.length) return; var nodes=[]; for(var i=0;i<run.length;i++){ var n=run[i]; if(n.nodeType===3) nodes.push(n); else textNodesOf(n,nodes); }
     if(!nodes.length) return; var segs=[], text='', pos=0;
     for(var k=0;k<nodes.length;k++){ var t=nodes[k].nodeValue; if(!t) continue; segs.push({node:nodes[k],start:pos,end:pos+t.length}); text+=t; pos+=t.length; }
-    if(text.trim()) runs.push({text:text,segs:segs,lang:lgx,card:card||null}); }
-  function meta(el,lgx){ if(card) return; var a=['title','aria-label','alt']; for(var i=0;i<a.length;i++){ var v=el.getAttribute&&el.getAttribute(a[i]); if(v&&v.trim()) metas.push({el:el,attr:a[i],text:v,lang:lgx}); } }
+    if(text.trim()){ var ft=fold(text); runs.push({text:text,f:ft===text?null:ft,segs:segs,lang:lgx,card:card||null}); } }
+  function meta(el,lgx){ if(card) return; var a=['title','aria-label','alt']; for(var i=0;i<a.length;i++){ var v=el.getAttribute&&el.getAttribute(a[i]); if(v&&v.trim()){ var fv=fold(v); metas.push({el:el,attr:a[i],text:v,f:fv===v?null:fv,lang:lgx}); } } }
   function walk(el,lgx){
     if(el.nodeType!==1||SKIP[el.tagName]||(el.matches&&el.matches(EXCL))) return;
     var l=langOf(el)||lgx; meta(el,l);
@@ -107,8 +107,25 @@ window.__findInvalidate=function(){ index=null; cards={}; lastKey=''; };
 (window.__hydrators=window.__hydrators||[]).push(function(){ index=null; lastKey=''; });
 // ---------- the query: a regular expression; a literal fallback while it does not parse
 function esc(s){ return s.replace(/[.*+?^${}()|[\]\\\/]/g,'\\$&'); }
-function makeRe(query){ var flags='gu'+(opts.cs?'':'i'), src=query, lit=false;
-  try{ new RegExp(src,flags); }catch(e){ src=esc(query); lit=true; }
+// 28 Dec 2026: a query finds what the page prints. Three habits of the engine hid text from it: "ё" and "е" are two letters to it
+// (решетка missed решётка); a typed space is not the no-break space the page sets inside 10 000; and \b \w know Latin letters only
+// (\bкубит found nothing). The text is matched in a copy of the same length in which "ё" reads "е" and every other space of a
+// line reads as a typed one, the query is read the same way, and \b \B \w \W in a query go by the letters and digits of every
+// script. A hit keeps its place: the list and the highlight show the page's own characters.
+var FOLD=/[\u0451\u0401\u00a0\u1680\u2000-\u200a\u202f\u205f\u3000]/g;
+function fold(s){ return s.replace(FOLD,function(c){ return c==='\u0451'?'\u0435':(c==='\u0401'?'\u0415':' '); }); }
+var WCH='[\\p{L}\\p{N}_]', WB='(?:(?<='+WCH+')(?!'+WCH+')|(?<!'+WCH+')(?='+WCH+'))', NWB='(?:(?<='+WCH+')(?='+WCH+')|(?<!'+WCH+')(?!'+WCH+'))';
+function uni(src){ var out='', inC=false;   // inside [...] \b is a backspace and stays; \W cannot be written there and stays the engine's
+  for(var i=0;i<src.length;i++){ var ch=src[i];
+    if(ch==='\\'&&i+1<src.length){ var n=src[++i];
+      if(n==='b'&&!inC) out+=WB; else if(n==='B'&&!inC) out+=NWB; else if(n==='w') out+=inC?'\\p{L}\\p{N}_':WCH; else if(n==='W'&&!inC) out+='[^\\p{L}\\p{N}_]'; else out+='\\'+n;
+      continue; }
+    if(ch==='['&&!inC) inC=true; else if(ch===']'&&inC) inC=false;
+    out+=ch; }
+  return out; }
+function makeRe(query){ var flags='gu'+(opts.cs?'':'i'), src=fold(query), lit=false;
+  try{ new RegExp(src,flags); }catch(e){ src=esc(src); lit=true; }
+  if(!lit) src=uni(src);
   if(opts.whole) src='(?<![\\p{L}\\p{N}_])(?:'+src+')(?![\\p{L}\\p{N}_])';
   var re=null; try{ re=new RegExp(src,flags); }catch(e){ try{ re=new RegExp(src,'g'+(opts.cs?'':'i')); }catch(e2){ re=null; } }
   if(mode) mode.textContent=lit?T('literal','буквально','מילולי'):'regex';
@@ -129,10 +146,10 @@ function search(query,done){
     while(Date.now()-t0<12){
       if(phase<pools.length){ var pool=pools[phase]; if(pos>=pool.length){ phase++; pos=0; continue; }
         var r=pool[pos++]; if(n>=MAXH||!inScope(r.lang)) continue; re.lastIndex=0; var m;
-        while((m=re.exec(r.text))){ if(!m[0].length){ re.lastIndex++; continue; } var h={kind:'text',run:r,start:m.index,end:m.index+m[0].length,lang:r.lang};
+        while((m=re.exec(r.f||r.text))){ if(!m[0].length){ re.lastIndex++; continue; } var h={kind:'text',run:r,start:m.index,end:m.index+m[0].length,lang:r.lang};
           if(r.card){ h.kind='card'; h.card=r.card; var ck=r.card.kind+':'+r.card.id; cardK[ck]=(cardK[ck]||0); h.k=cardK[ck]++; }
           hits.push(h); if(++n>=MAXH) break; } }
-      else if(phase===pools.length){ if(pos>=index.metas.length){ phase++; pos=0; continue; } var x=index.metas[pos++]; if(n>=MAXH||!inScope(x.lang)) continue; re.lastIndex=0; var mm=re.exec(x.text); if(mm){ hits.push({kind:'meta',el:x.el,attr:x.attr,text:x.text,lang:x.lang}); n++; } }
+      else if(phase===pools.length){ if(pos>=index.metas.length){ phase++; pos=0; continue; } var x=index.metas[pos++]; if(n>=MAXH||!inScope(x.lang)) continue; re.lastIndex=0; var mm=re.exec(x.f||x.text); if(mm){ hits.push({kind:'meta',el:x.el,attr:x.attr,text:x.text,lang:x.lang}); n++; } }
       else break;
     }
     cnt.textContent=(cur>=0?(cur+1):'—')+' / '+n+(n>=MAXH?'+':'');
@@ -178,7 +195,7 @@ function go(i){ if(!hits.length){ show(); return; } i=((i%hits.length)+hits.leng
   else if(h.kind==='card'){ var L=h.lang; if(L&&L!==lang()&&window.__setLang) window.__setLang(L);
     openCard(h.card); var insp=document.getElementById('insp'); var w=document.getElementById('mapwrap');
     if(insp&&!insp.hidden){ var runs=[]; walkInto(insp,L,runs,[],h.card); var re=makeRe(q.value.trim()); var k=0, found=null;
-      if(re) for(var a=0;a<runs.length&&!found;a++){ re.lastIndex=0; var m; while((m=re.exec(runs[a].text))){ if(!m[0].length){ re.lastIndex++; continue; } if(k===h.k){ found={run:runs[a],start:m.index,end:m.index+m[0].length}; break; } k++; } }
+      if(re) for(var a=0;a<runs.length&&!found;a++){ re.lastIndex=0; var m; while((m=re.exec(runs[a].f||runs[a].text))){ if(!m[0].length){ re.lastIndex++; continue; } if(k===h.k){ found={run:runs[a],start:m.index,end:m.index+m[0].length}; break; } k++; } }
       if(found){ var rr=rangeOf(found); if(rr){ var hostEl=rr.startContainer.parentElement; try{ hostEl.scrollIntoView({block:'nearest'}); }catch(e){} paintRange(rr,hostEl); } }
       else if(w) scrollTo(w); }
     else if(w) scrollTo(w);

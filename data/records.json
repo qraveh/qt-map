@@ -2146,14 +2146,38 @@
  {
   "node": "code_highrate",
   "key": "accept",
-  "num": 0.5,
+  "num": 0.1666,
   "unit": "fraction",
-  "text": "Helios [[80,48,4]] QEC cycle: leakage acceptance 0.775, pre-acceptance 0.654(8), post-acceptance 0.987(2) -> ~0.50 combined",
+  "text": "Helios [[80,48,4]] QEC cycle, 5,000 shots per basis: 708 kept in X and 958 in Z (1,666 of 10,000) after leakage (0.431(7), 0.453(7)), state-preparation (0.57(1), 0.64(1)) and QEC (0.58, 0.66(1)) selection, each stage conditional on the one before; no logical error in the shots kept",
   "scope": "typical",
   "date": "2026-02",
   "url": "https://arxiv.org/abs/2602.22211",
   "tag": "D",
-  "note": "num is the product of the three stated acceptance stages; 4-logical I2oI2 single cycle keeps 0.989-0.991."
+  "note": "num is the shots kept over the shots submitted, the two bases together (Table III). The 0.62(2) of the main text is the QEC stage alone, conditional on no leakage and an accepted preparation; a four-logical-qubit I2oI2 block passes that stage at 0.989 (X) and 0.991 (Z) in one cycle."
+ },
+ {
+  "node": "code_highrate",
+  "key": "accept",
+  "num": 0.5,
+  "unit": "fraction",
+  "text": "Helios [[80,48,4]] state preparation and measurement, 4,000 shots: leakage acceptance 0.775, pre-acceptance 0.654(8), post-acceptance 0.987(2), each conditional on the stage before -> ~0.50 of the shots kept",
+  "scope": "typical",
+  "date": "2026-02",
+  "url": "https://arxiv.org/abs/2602.22211",
+  "tag": "D",
+  "note": "num is the product of the three stated stages of the state-preparation-and-measurement experiment (Supplement II), which runs no syndrome-extraction cycle; the cycle has its own record."
+ },
+ {
+  "node": "code_highrate",
+  "key": "accept",
+  "num": 0.2529,
+  "unit": "fraction",
+  "text": "Helios [[80,48,4]] logical GHZ state, 4,000 shots per basis: 790 kept in X and 1,233 in Z (2,023 of 8,000) after leakage (0.372, 0.462) and the remaining selection (0.53(1), 0.67), the second conditional on the first; no logical error in the shots kept",
+  "scope": "typical",
+  "date": "2026-02",
+  "url": "https://arxiv.org/abs/2602.22211",
+  "tag": "D",
+  "note": "num is the shots kept over the shots submitted, the two bases together (Table VII, whose «overall accept rate» column is conditional on leakage acceptance)."
  },
  {
   "node": "code_highrate",
@@ -2290,14 +2314,14 @@
  {
   "node": "code_aft",
   "key": "d2_layers",
-  "num": 1,
+  "num": null,
   "unit": "count",
-  "text": "Transversal round: one depth-1 layer of physical CNOTs between blocks; then 'only a constant number of extraction rounds' is needed, vs O(d)",
+  "text": "No separate count: the depth-1 circuit of the source is the transversal logical gate, physical CNOTs between two blocks; the syndrome round is the host code's, four physical CNOTs per stabiliser in the paper's surface-code simulations",
   "scope": "theory",
   "date": "2024-06",
   "url": "https://arxiv.org/abs/2406.17653",
   "tag": "G",
-  "note": "Depth-1 is definitional for a transversal gate; the paper's quoted claim is the O(d)->O(1) round count."
+  "note": "Honest null: the technique changes the number of rounds per logical operation, one where Θ(d) stood, and this key does not hold that number."
  },
  {
   "node": "code_aft",

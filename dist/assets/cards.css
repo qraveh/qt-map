@@ -35,9 +35,10 @@
 .card .meta{color:var(--muted);font-family:"JetBrains Mono",monospace;font-size:11.5px;margin-bottom:10px}
 .card .space{margin:12px 0;padding:10px 12px;border-radius:8px;background:var(--surface2)}
 .card .space h4{margin:0 0 6px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-family:"JetBrains Mono",monospace}
-.card dl{display:grid;grid-template-columns:auto 1fr;gap:3px 10px;margin:0}
-.card dt{color:var(--muted);white-space:nowrap}
-.card dd{margin:0}
+which is about the record pages */
+.card dl{display:grid;grid-template-columns:fit-content(46%) minmax(0,1fr);gap:3px 10px;margin:0}
+.card dt{color:var(--muted)}
+.card dd{margin:0;min-width:0;overflow-wrap:anywhere}
 .card .def{border-top:1px dashed var(--rule);padding:6px 0}
 .card .def:first-of-type{border-top:0}
 .card .def .k{color:var(--ink2)}

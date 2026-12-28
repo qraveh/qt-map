@@ -5,8 +5,8 @@ layer: "1 Carrier"
 status: demonstrated
 since: 2001
 one_line: "A qubit carried by one optical quantum in path, time-bin or polarisation modes; entangling is probabilistic and the dominant error is loss."
-verdict: "Best component metrics of any platform, worst system result: no photonic logical qubit exists as of 2026-09-03 and loss sits 20–24× above threshold."
-updated: 2026-12-16
+verdict: "Best component metrics of any platform, worst system result: no error-corrected photonic logical qubit exists as of 2026-09-03 and loss sits 20–24× above threshold."
+updated: 2026-12-28
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -50,7 +50,7 @@ Temporal mismatch between sources is becoming correctable in hardware rather tha
 | 2026-05 | Gaussian boson sampling on squeezed light, 3,050 photon clicks | USTC (Jiuzhang 4.0) | [D][175] |
 | 2026-07 | Core hardware of Carina, a universal MBQC system (no qubit count published), delivered to DLR QCI | QuiX Quantum | [C][177] |
 
-Best-demonstrated and typical-at-scale are further apart here than on any other platform: component fidelities are excellent, the largest fielded universal DV machine is twelve qubits [C][176], and no photonic logical qubit exists as of 2026-09-03. The dominant error term is not a fidelity but per-photon survival through the switch network.
+Best-demonstrated and typical-at-scale are further apart here than on any other platform: component fidelities are excellent, the largest fielded universal DV machine is twelve qubits [C][176], and no error-corrected photonic logical qubit exists as of 2026-09-03: what has run is an encoding without correction — two logical qubits of a four-qubit error-detecting code on the spatial modes of two entangled photons, with errors introduced on purpose, runs with a detected error discarded and photon loss left out (USTC, 2022) [D][1082]. The dominant error term is not a fidelity but per-photon survival through the switch network.
 
 ## Manufacturing, materials & supply chain
 
@@ -117,9 +117,9 @@ PsiQuantum's $31.8 M Stage C award is dated 2025-09 in some sources and placed i
 
 ## Outlook & open questions
 
-**Confirm** if PsiQuantum publishes a fusion-network result with measured end-to-end loss, or DARPA advances it past Stage C; if QuiX commissions Carina and runs a universal feed-forward MBQC circuit by mid-2027; if any group demonstrates an encoded photonic qubit with measured error suppression. **Demote** if there is no PsiQuantum hardware publication by end-2027 while Brisbane slips again; if Quandela reaches end-2027 without one logical qubit while holding a 50-logical-by-2028 target; if PT-3's modes, loops and loss stay unpublished through 2027.
+**Confirm** if PsiQuantum publishes a fusion-network result with measured end-to-end loss, or DARPA advances it past Stage C; if QuiX commissions Carina and runs a universal feed-forward MBQC circuit by mid-2027; if any group demonstrates an encoded photonic qubit with measured suppression of the hardware's own errors, photon loss included. **Demote** if there is no PsiQuantum hardware publication by end-2027 while Brisbane slips again; if Quandela reaches end-2027 without one logical qubit while holding a 50-logical-by-2028 target; if PT-3's modes, loops and loss stay unpublished through 2027.
 
-Best case 2029: deterministic sources above 70% system efficiency on a foundry PIC, switch loss below 50 mdB, a first photonic logical qubit, a utility-scale machine in commissioning. Worst case 2029: loss within 3× of today, no logical qubit, the computing claim migrating to spin–photon hybrids while photonics consolidates into networking.
+Best case 2029: deterministic sources above 70% system efficiency on a foundry PIC, switch loss below 50 mdB, a first error-corrected photonic logical qubit, a utility-scale machine in commissioning. Worst case 2029: loss within 3× of today, no error-corrected logical qubit, the computing claim migrating to spin–photon hybrids while photonics consolidates into networking.
 
 Open questions. (1) Can QD sources be integrated at foundry scale without breaking the 2 K budget or abandoning telecom wavelengths? (2) Is there a feed-forward technology whose optical delay costs less loss than the multiplexing it enables? (3) How much loss is heralded rather than silent? (4) Why has PsiQuantum published nothing since Omega? (5) Do RSGs scale sub-linearly in switch count?
 
@@ -146,3 +146,4 @@ Open questions. (1) Can QD sources be integrated at foundry scale without breaki
 [1019] Y. Lim, “Boson sampling is fragile to loss,” [arXiv:2611.01434](https://arxiv.org/abs/2611.01434), Nov. 2026. [S]
 [1022] S. Bartolucci *et al.*, “Comparison of schemes for highly loss tolerant photonic fusion based quantum computing,” [arXiv:2506.11975](https://arxiv.org/abs/2506.11975), Jun. 2025. [S]
 [1035] J. Mohan *et al.*, “Deterministic photon waveform adaptation for quantum connectivity,” [arXiv:2609.26889](https://arxiv.org/abs/2609.26889), Sep. 2026. [P]
+[1082] K. Sun *et al.*, “Optical demonstration of quantum fault-tolerant threshold,” *Light Sci. Appl.*, vol. 11, no. 1, Art. no. 203, Jul. 2022, doi: [10.1038/s41377-022-00891-9](https://doi.org/10.1038/s41377-022-00891-9). [arXiv:2012.08927](https://arxiv.org/abs/2012.08927). [D]

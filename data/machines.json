@@ -23819,7 +23819,7 @@
      "num": 0.00064,
      "unit": "population",
      "text": "all-microwave LRU, no extra DC lines",
-     "scope": "best in the field (leakage after 40 cycles, 72x suppression)",
+     "scope": "leakage population after 40 cycles (72x suppression by the leakage-reduction unit)",
      "date": "Dec 2025",
      "url": "https://journals.aps.org/prl/abstract/10.1103/rqkg-dw31"
     },
@@ -24737,11 +24737,11 @@
       "role": "primary",
       "gap": false,
       "state": "none",
-      "summary": "no real-time decoder is reported; the decoder is not named in the pages read, and the logical error rates are computed after the runs",
+      "summary": "no real-time decoder is reported: the syndromes are decoded after the runs, by relay-BP with an exact minimum-weight fallback (memory and transversal-gate runs) and by an exact maximum-likelihood decoder (single-cycle experiments), and the corrections are applied in post-processing",
       "evidence": {
        "type": "inferred",
        "url": "https://arxiv.org/abs/2612.22522",
-       "locator": "",
+       "locator": "p. 3; p. 4; Methods, p. 10",
        "verified": false
       }
      }
@@ -24811,7 +24811,7 @@
     "t_2q": "80 ns (CZ layer)",
     "t_meas": "",
     "best_logical": "bivariate bicycle [[18,4,4]] (4 logical qubits): memory error 5.83% per logical qubit per cycle (Z 5.73%, X 5.93%); six transversal logical Clifford operations add 1.17% per logical qubit per gate by logical randomized benchmarking; shift automorphisms and the fold-Hadamard gate at an average 6.69% per logical qubit per gate; logical GHZ and Bell states (arXiv:2612.22522, Dec 2026)",
-    "decoder": "offline (the decoder is not named in the pages read)",
+    "decoder": "relay-BP with an exact minimum-weight fallback (mixed-integer programming) for the memory and transversal-gate runs; an exact maximum-likelihood decoder for the single-cycle experiments (automorphisms, fold-Hadamard, entangled states); offline, the corrections applied in post-processing",
     "realtime": "offline",
     "roadmap": "none published",
     "role": "",
@@ -25698,6 +25698,11 @@
    },
    "refs": [
     {
+     "url": "https://www.fz-juelich.de/en/news/archive/press-release/2026/launch-jion-quantum-computer-juelich",
+     "title": "Forschungszentrum Jülich — launch of the JION quantum computer (3 Sep 2026)",
+     "kind": "press"
+    },
+    {
      "url": "https://theroboticsmedia.com/article/julich-eleqtron-jion-trapped-ion-quantum-computer-juniq-nrw-september-3-2026",
      "title": "Jülich And eleQtron Launch JION, Germany's First Integrated Trapped-Ion Quantum Computer",
      "kind": "press"
@@ -25721,7 +25726,7 @@
     "best_logical": "none",
     "decoder": "none",
     "realtime": "none",
-    "roadmap": "Q-STAR.NRW toward up to 200 qubits",
+    "roadmap": "no qubit target published for JION, which is realised in the EPIQ project (North Rhine-Westphalia, about EUR 21 million over four and a half years from March 2024); eleQtron's SQALING project (up to about EUR 25 million of ERDF/JTF funds) works toward scalable chip-based platforms (Forschungszentrum Jülich, 3 Sep 2026)",
     "role": "",
     "gate_evidence": "none",
     "decoder_mode": "none",
@@ -28452,7 +28457,7 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "laser Mølmer–Sørensen; native arbitrary-angle RZZ(θ), general SU(4); typical two-qubit gate infidelity 1×10⁻³, an average over the gate zones by two-qubit randomized benchmarking (H1-1 data sheet v8.0.1, Jun 2025); the Azure emulator's p1 = 4×10⁻⁵ and p2 = 3×10⁻³ are model parameters",
+      "summary": "laser Mølmer–Sørensen; native arbitrary-angle RZZ(θ), general SU(4); typical two-qubit gate infidelity 1×10⁻³, an average over the gate zones by two-qubit randomized benchmarking (H1-1 data sheet v8.0.1, Jun 2025)",
       "evidence": {
        "type": "architecture-paper",
        "url": "https://arxiv.org/abs/2107.07505",
@@ -28687,6 +28692,11 @@
      "url": "https://docs.quantinuum.com/systems/data_sheets/Quantinuum%20H1%20Product%20Data%20Sheet.pdf",
      "title": "Quantinuum System Model H1 Product Data Sheet",
      "kind": "docs"
+    },
+    {
+     "url": "https://www.quantinuum.com/jp/blog/with-20-qubits-the-h1-1-quantum-runs-more-complex-algorithm",
+     "title": "Quantinuum — With 20 qubits, the H1-1 runs more complex algorithms (14 Jun 2022)",
+     "kind": "blog"
     },
     {
      "url": "https://www.quantinuum.com/blog/technical-perspective-by-the-end-of-the-decade-we-will-deliver-universal-fault-tolerant-quantum-computing",
@@ -29046,6 +29056,11 @@
      "url": "https://www.quantinuum.com/products-solutions/quantinuum-systems/system-model-h2",
      "title": "System Model H2: Next-Gen Ion Trap Quantum Computing | Quantinuum",
      "kind": "product"
+    },
+    {
+     "url": "https://www.quantinuum.com/jp/blog/quantinuum-launches-the-most-benchmarked-quantum-computer-in-the-world-and-publishes-all-the-data",
+     "title": "Quantinuum — launch of System Model H2 (9 May 2023)",
+     "kind": "blog"
     },
     {
      "url": "https://postquantum.com/quantum-computing/quantinuum-helios-architecture/",
@@ -29542,7 +29557,7 @@
     "t2": "",
     "t_2q": "7.0e-5",
     "t_meas": "",
-    "best_logical": "iceberg [[2m,2m-2,2]] concatenated to effective d=4: 94 logical qubits entangled in a GHZ state with fidelity 0.949(+7/−9) using leakage-heralded readout at 25% acceptance (0.87(1) without; «∼95%» in the main text; arXiv:2602.22211 SI Table VI), 50 error-detected logical qubits at break-even and 48 error-corrected logical qubits (2:1) out of 98 physical; logical gates cycle-benchmarked at ~1e-4; logical fidelity 99.9995% (five errors per million operations) on Helios, 21 Oct 2026 — the owner's claim of a 100× reduction vs the best published result in any other modality; the release of 19 Oct 2026 ties the 99.9995% to «a well-known “color code”»: the d=7 triangular colour-code memory of arXiv:2610.24077 (preprint), 5(+4/−2)e-6 per round from 3 failures in 29,000 shots of 20 rounds (Table I), beside 5.5(4)e-4 at d=3 and 3.8(+1.0/−0.8)e-5 at d=5, Λ = 12(+3/−2), decoded offline; in the same preprint transversal logical two-qubit Clifford benchmarking at d=3 and d=5 gives 7(1)e-4 and 7(3)e-5 per Clifford against 9.5(+0.6/−1.4)e-4 unencoded; a universal gate set on Bring's code [[30,8,3]] — eight logical qubits in 30 physical — with S and T gates teleported from a [[7,1,3]] block and the branch decisions decoded on a GPU during the run (arXiv:2612.02257, preprint of 1 Dec 2026; Quantinuum blog, 2 Dec 2026): T–T† mirror circuit 83.5(12)% code-block fidelity, Toffoli truth-table agreement 64.6(14)% on the 75.3% of shots kept after discarding leakage and T-preparation flags; the authors state the aim as integration in one architecture, not break-even",
+    "best_logical": "iceberg [[2m,2m-2,2]] concatenated to effective d=4: 94 logical qubits entangled in a GHZ state with fidelity 0.949(+7/−9) using leakage-heralded readout at 25% acceptance (0.87(1) without; «∼95%» in the main text; arXiv:2602.22211 SI Table VI), 50 error-detected logical qubits at break-even and 48 error-corrected logical qubits (2:1) out of 98 physical; logical gates inside and between four-logical-qubit [[6,4,2]] iceberg blocks cycle-benchmarked at ~1e-4 (an error-detecting code; shots with a detected error discarded); logical fidelity 99.9995% (five errors per million operations) on Helios, 21 Oct 2026 — the owner's claim of a 100× reduction vs the best published result in any other modality; the release of 19 Oct 2026 ties the 99.9995% to «a well-known “color code”»: the d=7 triangular colour-code memory of arXiv:2610.24077 (preprint), 5(+4/−2)e-6 per round from 3 failures in 29,000 shots of 20 rounds (Table I), beside 5.5(4)e-4 at d=3 and 3.8(+1.0/−0.8)e-5 at d=5, Λ = 12(+3/−2), decoded offline; in the same preprint transversal logical two-qubit Clifford benchmarking at d=3 and d=5 gives 7(1)e-4 and 7(3)e-5 per Clifford against 9.5(+0.6/−1.4)e-4 unencoded; a universal gate set on Bring's code [[30,8,3]] — eight logical qubits in 30 physical — with S and T gates teleported from a [[7,1,3]] block and the branch decisions decoded on a GPU during the run (arXiv:2612.02257, preprint of 1 Dec 2026; Quantinuum blog, 2 Dec 2026): T–T† mirror circuit 83.5(12)% code-block fidelity, Toffoli truth-table agreement 64.6(14)% on the 75.3% of shots kept after discarding leakage and T-preparation flags; the authors state the aim as integration in one architecture, not break-even",
     "decoder": "colour-code memory decoded offline (Tesseract, Frontier, CNN and RTT decoders); Bring's code decoded during the run by BP+OSD on an NVIDIA Grace Hopper GPU: 67 us median decoding time on a three-round memory over NVQLink, logical error 5.4x below the undecoded value (Nov 2025); correlated decoding of logical circuits with feed-forward at a 1.17 ms median processing time per decoder call, 11.54 ms at the 99th percentile (Dec 2026 preprint)",
     "realtime": "in-loop on Bring's code (GPU BP+OSD decides the branches of teleported gates during the run; the final decode of the Toffoli run is offline); offline for the colour-code memory",
     "roadmap": "Sol, then Apollo; a Helios unit assembling in Singapore for spring-2027 commissioning (release of 19 Oct 2026)",
@@ -39983,11 +39998,11 @@
    "status": "DEPLOYED",
    "status_date": "2024-2026",
    "physical_qubits_num": null,
-   "access": "on-prem sold (NQCC photonic testbed, delivered from Q1 2025)",
+   "access": "on-prem sold (NQCC photonic testbed, delivered from Q1 2025; a PT-2 installed with Toyota Tsusho at an enterprise customer in Japan that the release does not name, 16 Jun 2026)",
    "units": {
     "built": "≥1",
     "in_service": "≥1",
-    "evidence": "https://orcacomputing.com/installation-marks-key-milestone-in-the-uks-121m-quantum-initiative-advancing-practical-quantum-research/ — the photonic testbed installed at the NQCC; https://orcacomputing.com/https-orcacomputing-com-knowledge-hub-news/ — the PT-2 shipped to the NQCC («40 qumodes», a 19-inch rack)"
+    "evidence": "https://orcacomputing.com/installation-marks-key-milestone-in-the-uks-121m-quantum-initiative-advancing-practical-quantum-research/ — the photonic testbed installed at the NQCC; https://orcacomputing.com/https-orcacomputing-com-knowledge-hub-news/ — the PT-2 shipped to the NQCC («40 qumodes», a 19-inch rack); https://orcacomputing.com/orca-toyota-tsusho-deploy-to-enterprise-customer/ — «Installing ORCA's PT-2 quantum system within an enterprise environment in under one week» at «a major enterprise customer in Japan» with Toyota Tsusho (16 Jun 2026): a second unit at a site the release does not name, so the count stays a lower bound of one named unit; «Later this year, the system will be upgraded to ORCA's next-generation PT-3 platform» is a plan"
    },
    "layers": {
     "1": [
@@ -40158,6 +40173,11 @@
      "url": "https://orcacomputing.com/orca-pt-2/",
      "title": "ORCA PT-2 | ORCA Computing",
      "kind": "product"
+    },
+    {
+     "url": "https://orcacomputing.com/orca-toyota-tsusho-deploy-to-enterprise-customer/",
+     "title": "ORCA Computing and Toyota Tsusho deploy first quantum system to an enterprise customer in Japan (16 Jun 2026)",
+     "kind": "press"
     },
     {
      "url": "https://thequantuminsider.com/2026/07/24/9-quantum-computing-companies-working-with-photonic-technology",
@@ -45636,7 +45656,7 @@
    "map_path": "spin_qd",
    "status": "PLANNED",
    "status_date": "end-2026 target (cloud access for early users)",
-   "physical_qubits_num": 15,
+   "physical_qubits_num": 10,
    "access": "n/a",
    "units": {
     "built": "",
@@ -45650,7 +45670,7 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "Si FD-SOI gate-defined spin qubits (CEA-Leti lineage); PLANNED, target 100 physical qubits on a commercial chip; no device result published",
+      "summary": "Si FD-SOI gate-defined spin qubits (CEA-Leti lineage); PLANNED; the 100 physical qubits of the cited page are the builder's target for a later commercial chip, not Alloy Pioneer; no device result published",
       "evidence": {
        "type": "press-technical",
        "url": "https://quantumzeitgeist.com/top-silicon-spin-quantum-computing-companies/",

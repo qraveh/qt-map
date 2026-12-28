@@ -376,7 +376,7 @@ function gripHTML(){ const sheet=insp.classList.contains('sheet-max');
 function inspectPathHTML(p){ const L=lang();
   const members=new Set(Object.values(p.slots).flat());
   const rows=G.layers.map(l=>{const ids=p.slots[String(l.n)]||[]; return `<tr><td class="ln">${l.n} ${esc(N(l))}</td><td>${ids.length?ids.map((id,i)=>`<a href="#" data-goto="${id}" class="${i?'alt':'prim'}">${esc(N(NODE[id]))}</a>`).join('<span class="empty"> · </span>'):((p.na||{})[String(l.n)]?`<span class="empty">— ${esc(T(...p.na[String(l.n)]))}</span>`:`<span class="empty">∅ ${T('empty slot','пустой слот','משבצת ריקה')}</span>`)}</td></tr>`;}).join('');
-  const R=p.round||{}, RP=R.parts||{}, RX=p.react||{}, CO=p.coh||{}; const PN={gates:['gates','вентили','שערים'],transport:['transport','транспорт','הובלה'],'1q':['1Q','1Q','1Q'],readout:['readout','считывание','קריאה'],reset:['reset','сброс','איפוס']};
+  const R=p.round||{}, RP=R.parts||{}, MS=R.missing||[], RX=p.react||{}, CO=p.coh||{}; const PN={gates:['gates','вентили','שערים'],transport:['transport','транспорт','הובלה'],'1q':['1Q','1Q','1Q'],readout:['readout','считывание','קריאה'],reset:['reset','сброс','איפוס']};
   const fS=x=>{if(x==null)return '—'; if(x===0)return '0'; return fmtT(Math.log10(x));}; const fE=x=>x==null?'—':x.toExponential(1).replace('e+','e').replace('e-','e−');
   const offs=[...members].filter(id=>NODE[id].offdiag&&NODE[id].offdiag.length), empties=[...members].filter(id=>NODE[id].status==='X');
   const rel=G.edges.filter(e=>members.has(e.src)&&members.has(e.dst)&&(e.type==='requires'||e.type==='replaces'||e.type==='conflicts'));
@@ -388,8 +388,8 @@ function inspectPathHTML(p){ const L=lang();
   return `${gripHTML()}<h3><i class="sw" style="--c:${FAMC[p.family]}"></i> ${esc(N(p))}</h3><div class="meta">${T('architecture','архитектура','ארכיטקטורה')} · ${p.id} · ${stationsT(members.size)} · ${pageLink('architecture',p.id)}</div>
   <div class="space"><h4>${T('Actors & goals','Участники и цели','שחקנים ויעדים')}</h4><div>${linkOrgs(esc(p.actors))}</div><div class="empty">${T('goals','цели','יעדים')}: ${esc(p.goals)}</div></div>
   <div class="space"><h4>${T('Derived clocks','Выведенные такты','שעונים נגזרים')}</h4><dl>
-   <dt>${T('syndrome round','раунд синдрома','סבב סינדרום')}</dt><dd><b>${fS(R.total)}</b>${R.total?` · ${T('limiter','ограничитель','גורם מגביל')}: ${T(...(PN[R.limiter]||[R.limiter,R.limiter]))} · ${T('round of','раунд кода','סבב של הקוד')} ${esc(R.code||'')}${R.d2?' (d₂ = '+R.d2+(R.d1?', d₁ = '+R.d1:'')+')':''}`:''}</dd>
-   ${R.total?`<dt>${T('parts','части','חלקים')}</dt><dd>${Object.keys(PN).map(k=>`${T(...PN[k])} ${fS(RP[k])}`).join(' · ')}</dd>`:''}
+   <dt>${T('syndrome round','раунд синдрома','סבב סינדרום')}</dt><dd><b>${(MS.length?'≥ ':'')+fS(R.total)}</b>${R.total?` · ${T('limiter','ограничитель','גורם מגביל')}: ${T(...(PN[R.limiter]||[R.limiter,R.limiter]))} · ${T('round of','раунд кода','סבב של הקוד')} ${esc(R.code||'')}${R.d2?' (d₂ = '+R.d2+(R.d1?', d₁ = '+R.d1:'')+')':''}`:''}</dd>
+   ${R.total?`<dt>${T('parts','части','חלקים')}</dt><dd>${Object.keys(PN).map(k=>`${T(...PN[k])} ${MS.includes(k)?T('unpublished','не опубл.','לא פורסם'):fS(RP[k])}`).join(' · ')}</dd>`:''}
    <dt>${T('measured cycle','измеренный цикл','מחזור נמדד')}</dt><dd>${esc(p.cycle||'—')}</dd>
    <dt>${T('reaction time','время реакции','זמן תגובה')}</dt><dd>${RX.loop!=null?`<b>${fS(RX.loop)}</b> ${T('(published loop)','(опубликованный контур)','(לולאה שפורסמה)')} · `:''}${T('floor','нижняя граница','חסם תחתון')} ${fS(RX.floor)} ${RX.loop==null?`<span class="empty">· ${T('no published loop time with a decoder on this architecture','нет опубликованного времени контура с декодером на этой архитектуре','לא פורסם זמן לולאה עם מפענח בארכיטקטורה זו')}</span>`:''}</dd>
    <dt>${T('coherence','когерентность','קוהרנטיות')}</dt><dd>T1 ${fS(CO.t1)} · T2 ${fS(CO.t2)}${CO.t2_scope&&CO.t2_scope!=='typical'?' ('+CO.t2_scope+')':''} · ${T('ops per coherence','операций на когерентность','פעולות לזמן קוהרנטיות')} <b>${fE(CO.ops_per_coh)}</b></dd>
@@ -744,6 +744,8 @@ function tableSync(){ if(!mtab||!mtab.firstChild||typeof litSets!=='function')re
     tsh.querySelectorAll('[data-tunscope]').forEach(b=>b.addEventListener('click',()=>{ if(b.dataset.tunscope==='arch'){ if(state.isolate)isolatePath(state.isolate); } else setMachine(null); })); }
   if(f&&f!==lastFocus&&state.view==='table')scrollRow(f); lastFocus=f;
   renderTray(); writeFragment(); }
+// 28 Dec 2026: the table follows the window across the phone width at once. Until then a window resized, or a phone turned, across 600 px kept the other renderer (the wide table in a narrow window, the cards in a wide one) until the next selection — found by the random suite of build/audit/vv once it ran again (review R4, finding CORE-08)
+window.addEventListener('resize',()=>{ if(mtab&&mtab.firstChild&&phoneTable()!==!!mtab.querySelector('.tcards'))renderTable(); });
 // ---- the compare tray (≤ 4 pinned technologies, under the stage, in both views)
 function togglePin(id,on){ if(!NODE[id])return false; const has=state.cmp.includes(id); if(on===undefined)on=!has;
   if(on&&!has){ if(state.cmp.length>=4){ setStatus(T('four technologies at most — unpin one to add another','не больше четырёх технологий — снимите одну, чтобы добавить другую','ארבע טכנולוגיות לכל היותר — הסירו אחת כדי להוסיף אחרת')); return false; } state.cmp.push(id); }

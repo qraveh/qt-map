@@ -375,9 +375,13 @@ select.sel{font:inherit;font-size:13px;padding:4px 8px;border:1px solid var(--ru
 .insp .meta{color:var(--muted);font-family:"JetBrains Mono",monospace;font-size:11.5px;margin-bottom:10px}
 .insp .space{margin:12px 0;padding:10px 12px;border-radius:8px;background:var(--surface2)}
 .insp .space h4{margin:0 0 6px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-family:"JetBrains Mono",monospace}
-.insp dl{display:grid;grid-template-columns:auto 1fr;gap:3px 10px;margin:0}
-.insp dt{color:var(--muted);white-space:nowrap}
-.insp dd{margin:0}
+/* 28 Dec 2026: a long label of the card's attribute list wraps, and the value keeps its column. Until then a label never wrapped and took the width
+   it asked for, so on the Russian page the values of 83 of the 143 architecture and technology cards ran past the card's edge and were cut
+   there at a window of 1,600 px (none in English or Hebrew, whose cards this rule leaves as they were) — found while checking finding CORE-12
+   of review R4, which is about the record pages */
+.insp dl{display:grid;grid-template-columns:fit-content(46%) minmax(0,1fr);gap:3px 10px;margin:0}
+.insp dt{color:var(--muted)}
+.insp dd{margin:0;min-width:0;overflow-wrap:anywhere}
 .insp .def{border-top:1px dashed var(--rule);padding:6px 0}
 .insp .def:first-of-type{border-top:0}
 .insp .def .k{color:var(--ink2)}

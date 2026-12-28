@@ -6,7 +6,7 @@ status: demonstrated
 since: 2015
 one_line: Electro-optic and MEMS switches route photons between waveguides on a real-time heralding decision, the loss-dominated transport layer every photonic architecture shares.
 verdict: Best published in-line switch loss is 100 mdB (PsiQuantum BTO), ~14× the ~7 mdB fault-tolerance budget as of 4 Sep 2026; non-volatile devices fix static power, not loss.
-updated: 2026-12-16
+updated: 2026-12-28
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -63,7 +63,7 @@ The main report's "waveguide loss 0.5 dB/m" for Omega conflicts with the paper's
 | 2026-07-22 | PsiQuantum | QBI Stage C expanded | $125M after $31.8M | DARPA | official [P][181] |
 | 2026-08-28 | Xanadu | Toronto factory funding | CAD 195M | Government of Canada | closed [C][178] |
 
-**Market & supply chain.** The enabling equipment is not quantum: 300 mm CMOS (GlobalFoundries), fibre-array assembly (Corning), wafer singulation (DISCO), a thin-film-lithium-niobate base of two small suppliers [P][518]. Concentration sits in mainstream chains where a photonic quantum company has no bargaining power and no second source for fibre-array attach. G3 and G4 pay for this component — no photonic logical qubit exists without closing the loss gap — G1/G5 do not.
+**Market & supply chain.** The enabling equipment is not quantum: 300 mm CMOS (GlobalFoundries), fibre-array assembly (Corning), wafer singulation (DISCO), a thin-film-lithium-niobate base of two small suppliers [P][518]. Concentration sits in mainstream chains where a photonic quantum company has no bargaining power and no second source for fibre-array attach. G3 and G4 pay for this component — no error-corrected photonic logical qubit exists without closing the loss gap — G1/G5 do not.
 
 **IP & standards.** No patent family specific to quantum photonic switching surfaced; the nearest adjacent grant is ORCA Computing's US 12,437,225 on linear-optical encoded GHZ measurements (2025-10-07) [G:ORCA-DUALRAIL-PATENT-2025]. Classical MZI-switch IP is extensive and non-quantum; PatSnap's counts are not disaggregated to this layer [P][G:PATSNAP-2026-06]. No standards body, no litigation, no shared feed-forward interface.
 

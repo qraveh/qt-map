@@ -6,7 +6,7 @@ status: demonstrated
 since: 2024
 one_line: "Many logical qubits per block (iceberg, tesseract, concatenated [[4,2,2]]), Clifford gates transversal, paid for with all-to-all connectivity and post-selection."
 verdict: "The reason ions and atoms quote 48–96 logical qubits while superconducting quotes 1–2; holds only at distance 2–4 and only where acceptance stays above ~50%."
-updated: 2026-09-30
+updated: 2026-12-28
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -21,13 +21,13 @@ Attributes: no carrier of its own (affinity 0.0), it inherits the platform's; no
 
 [[80,48,4]] costs 1.67 physical qubits per logical at distance 4 [D][105], the tesseract 2.67 [D][674]; a teraquop surface code (sized for 10¹² reliable operations) costs 650 under 0.1% noise [S][655], IBM's [[144,12,12]] 24 at distance 12 [D][248]. The comparison is not like-for-like, and that is the limitation: distance 4 corrects one error, suppression goes roughly as p², and there is no Λ-style exponential handle. Distance 2 corrects nothing — it detects, and detection means discarding.
 
-Hence acceptance: the [[80,48,4]] cycle accepted 0.62(2) of shots after post-selecting uncorrectable errors [D][105], and the 64-logical XY-model simulation accepted 3.2% at algorithmic depth [D][97]. Acceptance falls exponentially in circuit volume, so a claim here that omits it is unreadable.
+Hence acceptance: in the [[80,48,4]] cycle the error-correction stage accepted 0.62(2) of the shots that reached it, while 708 (X basis) and 958 (Z basis) of the 5,000 shots submitted per basis passed the leakage, state-preparation and error-correction selections together [D][105]; the 64-logical XY-model simulation accepted 3.2% at algorithmic depth [D][97]. Acceptance falls exponentially in circuit volume, so a claim here that omits it is unreadable.
 
 Transversality is not universality (Eastin–Knill): magic states come from outside the block — [[6,2,2]] at 7×10⁻⁵ on ions [D][107], 5-to-1 colour-code distillation on atoms [D][147]. Transversal CNOT correlates errors across blocks, so decoding must be block-wide; algorithmic fault tolerance is the compensating theory, a constant number of syndrome rounds per logical gate rather than d [S][152]. Ion leakage at 1.1×10⁻⁵ per Clifford [D][97] and atom loss are not Pauli errors, so loss-aware decoding is a precondition.
 
 ## Engineering state of the art
 
-Best demonstrated as of 3 Sep 2026: 48 error-corrected logical qubits in one [[80,48,4]] block on a 98-qubit machine, logical gate infidelity (1.0–1.2)×10⁻⁴ against ~8×10⁻⁴ bare physical two-qubit error [D][97], [105]. Typical at scale is thinner — that platform's 94 "logical" qubits are distance-2 iceberg, detection only [D][105].
+Best demonstrated as of 3 Sep 2026: 48 error-corrected logical qubits in one [[80,48,4]] block on a 98-qubit machine; the logical gate infidelity of (1.0–1.2)×10⁻⁴ against ~8×10⁻⁴ bare physical two-qubit error was measured on gates inside and between four-logical-qubit [[6,4,2]] iceberg blocks of that machine, at distance 2 and with detected errors discarded [D][97], [105]. Typical at scale is thinner — that platform's 94 "logical" qubits are distance-2 iceberg, detection only [D][105].
 
 **Records timeline**
 
@@ -36,7 +36,7 @@ Best demonstrated as of 3 Sep 2026: 48 error-corrected logical qubits in one [[8
 | 2024-01 | Iceberg [[k+2,k,2]]: 8 logical qubits, 256 layers, logical quantum volume 2⁸ | Quantinuum | [D][673] |
 | 2024-09 | Tesseract [[16,6,4]]: graph states on 12 logical qubits, 5 correction rounds | Microsoft + Quantinuum | [D][667] |
 | 2025-11 | [[16,6,4]] on 448 atoms: 96 logical qubits active, hundreds of teleportations | Harvard/MIT/QuEra | [D][4] |
-| 2026-02 | [[80,48,4]]: 48 corrected logical qubits, cycle infidelity ≤4×10⁻⁵, acceptance 0.62(2) | Quantinuum Helios | [D][105] |
+| 2026-02 | [[80,48,4]]: 48 corrected logical qubits, cycle infidelity ≤4×10⁻⁵ on the 708 (X) and 958 (Z) shots kept of 5,000 per basis; the error-correction stage alone accepts 0.62(2) | Quantinuum Helios | [D][105] |
 | 2026-06 | Carbon [[12,2,4]] + tesseract: 11×–800× logical-error improvement | Microsoft + Quantinuum | [D][667] |
 
 The dominant budget term is the residual weight-2 error at distance 4 plus the discarded fraction: at 62% acceptance per cycle, a hundred-cycle circuit is out of reach.

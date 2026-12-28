@@ -536,7 +536,12 @@
     "narrative sc",
     "record: tsinghua-kunlun-32",
     "record: zju-bb36"
-   ]
+   ],
+   "correction": {
+    "date": "2026-12-28",
+    "source": "review R4 (AR-20261218), finding REG-001",
+    "text": "The correction in this verdict was itself wrong. Table S3 of arXiv:2612.22522v1 gives the fraction of data retained after leakage rejection at six cycles as 0.32% in the Z basis and 0.32% in the X basis for the logical memory, as review R3 had it; 0.38% (Z) and 0.32% (X) are the reference experiment's, in the neighbouring columns of the same table. The verdict's parenthesis and the note of the item of 16 Dec 2026 in data/changes/2026-12-16.json stay as written, as history; no register cell, no hand-written text and no built page carried the pair."
+   }
   }
  ],
  "what_checks_out": [

@@ -168,6 +168,13 @@ def desktop(pw, shots):
     r4 = p.evaluate("()=>{window.__find.go(0); document.getElementById('findlang').click(); const menu=document.querySelectorAll('#findlangmenu button').length; const names=[...document.querySelectorAll('#findlangmenu button')].map(b=>b.textContent.trim()); document.getElementById('findlang').click(); return {lang:document.getElementById('app').getAttribute('data-lang'), n:window.__find.hits().length, menu:menu, names:names};}"); time.sleep(0.5)
     r4['lang'] = p.evaluate("()=>document.getElementById('app').getAttribute('data-lang')")
     check('desktop: a hit in the other language (scope: that language) switches the page to it; the language menu lists the languages and "all"', n_ru > 0 and r4['lang'] == 'ru' and r4['menu'] >= 3, r4)
+    # 28 Dec 2026: a query finds what the page prints: "е" finds "ё", a typed space finds the no-break space, \b and \w know Cyrillic
+    fq = lambda q: p.evaluate("q=>window.__find.search(q,{scope:'ru',whole:false,cs:false})", q)
+    yo = (fq('решетк'), fq('реш[её]тк'), fq('решётк'))
+    sp = (fq('10 000'), fq('10\\s000'))
+    wb = (fq('\\bрезонатор'), fq('(?<![\\p{L}\\p{N}_])резонатор'), fq('\\bезонатор'), fq('резонатор\\w+'), fq('резонатор\\b'), fq('резонатор'))
+    check('desktop: "решетк" finds "решётк", "10 000" finds the no-break space, \\b and \\w go by Cyrillic letters',
+          0 < yo[0] == yo[1] == yo[2] and 0 < sp[0] == sp[1] and 0 < wb[0] == wb[1] <= wb[5] and wb[2] == 0 and wb[3] > 0 and wb[3] + wb[4] == wb[5], (yo, sp, wb))
     p.evaluate("()=>window.__setLang('en')"); time.sleep(0.3)
     # metadata: a tooltip hit
     n_m = p.evaluate("()=>window.__find.search('show or hide the map controls',{scope:'this',cs:false,whole:false})")

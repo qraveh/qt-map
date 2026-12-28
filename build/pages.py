@@ -404,5 +404,18 @@ figure.media.linkout{padding:10px 14px;border:1px dashed var(--line);border-radi
 .recbrief .bl{display:block} .recbrief .brief-head{margin-top:26px} .recnarr h2{margin-top:30px}
 .recfoot{max-width:1080px;margin:0 auto;padding:18px 20px 40px;border-top:1px solid var(--line);font-size:13.5px;color:var(--ink2)}
 .orgcard h2{margin:6px 0} .orgcard .meta{color:var(--ink2);font-size:14px}
-@media (max-width:700px){.rectitle{font-size:24px}.recmain{padding:12px 14px 50px}}
+/* 28 Dec 2026 (review R4, finding CORE-12): on a phone no record page is wider than the screen. The web address of a picture's credit and of an
+   organisation breaks inside the address; the card's attribute list lets its labels wrap below 700 px and stands in one column below 480 px; a
+   word of the title that is wider than the screen breaks, as the headings of the main page already do (ru/technology/ct_ionaod at 360 px);
+   below 700 px a line of the card's «Actors & goals» block flows as a paragraph: as a row of three columns its architecture name, a link that
+   may break anywhere, shrank to a column two letters wide in every language (code_color at 360 px: 2,143 px tall in Russian, 745 px as a paragraph);
+   below 480 px a word in the card's table of technologies by layer may break: beside the layer's name, which stays on one line, a long word of a
+   cell without a link held the table 4 to 7 px wider than a 320 px screen on three architecture pages when the text face is a wide one; the
+   address of the edition in the footer and an address printed in a line of «Key sources» break inside the address for the same reason */
+figure.media .credit a,.orgcard .meta a,.recfoot a,body.record .card .keys .kr{overflow-wrap:anywhere}
+.rectitle{overflow-wrap:break-word}
+@media (max-width:700px){.rectitle{font-size:24px}.recmain{padding:12px 14px 50px}
+body.record .card dl{grid-template-columns:fit-content(42%) minmax(0,1fr)} body.record .card dt{white-space:normal} body.record .card dd{min-width:0;overflow-wrap:anywhere}
+body.record .card .pathtag{display:block}}
+@media (max-width:480px){body.record .card dl{display:block} body.record .card dt{margin-top:5px} body.record .card .ptab td{overflow-wrap:anywhere}}
 """

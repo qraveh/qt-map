@@ -6,7 +6,7 @@ status: demonstrated
 since: 1995
 one_line: "Single Yb⁺/Ba⁺/Ca⁺ ions in rf traps, entangled through shared motional modes; the highest-fidelity and slowest qubit in commercial service."
 verdict: "Fidelity leader and the only platform running dozens of corrected logical qubits, but throughput is set by transport and cooling, not gates; 2D scaling unproven until Sol (2027)."
-updated: 2026-12-16
+updated: 2026-12-28
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -32,7 +32,7 @@ Best-demonstrated and typical-at-scale have converged unusually far: Helios runs
 | 2024-07 | All-electronic control, 10 qubits / 7 zones: 2Q 99.97(1)% | Oxford Ionics | [D][257][G:OXIONICS-ALLELEC-2024-07] |
 | 2025-10 | 2Q error 8.4(7)×10⁻⁵, no ground-state cooling | Oxford Ionics / IonQ | [D][102][G:ELECGATE-9999-2025-10] |
 | 2025-11 | Helios 98 Ba⁺: 2Q 7.9×10⁻⁴, SPAM 3.3–4.8×10⁻⁴, leakage 1.1×10⁻⁵/Clifford | Quantinuum | [D][97] |
-| 2026-02 | 48 corrected logical qubits ([[80,48,4]]), logical gate infidelity 1.0–1.2×10⁻⁴ | Quantinuum | [D][105][G:HELIOS-ICEBERG-2026-02] |
+| 2026-02 | 48 corrected logical qubits ([[80,48,4]]); logical gate infidelity 1.0–1.2×10⁻⁴ inside and between four-logical-qubit [[6,4,2]] iceberg blocks (error detection) | Quantinuum | [D][105][G:HELIOS-ICEBERG-2026-02] |
 | 2026-05 | Quantum volume 32,768, rack-mounted LYNX | AQT | [C][128] |
 | 2026-06 | qLDPC memory break-even within error bars: 3.95 ± 0.68 s (one code) vs 3.84 ± 0.48 s physical (revised Sep 2026) | IonQ | [D][109][G:IONQ-QLDPC-BREAKEVEN-2026-06] |
 
