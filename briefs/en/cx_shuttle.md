@@ -6,7 +6,7 @@ status: emerging
 since: 2025
 one_line: "Coherent transport of a spin qubit along a gate-defined conveyor, buying distance and layout sparsity with a dephasing budget rather than with wiring."
 verdict: "Transport is no longer the limiting error in a shuttling circuit; the static exchange gates are. Demote if no 300 mm foundry conveyor link reaches 99% per 10 µm by end-2027."
-updated: 2026-12-14
+updated: 2026-12-29
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -31,9 +31,9 @@ Gates at 180 nm pitch driven to 300 MHz make a moving confinement minimum; the c
 | 2024-07-08 | Germanium holes, bucket-brigade: 99.97% per shuttle, basis states only, 312 µm effective | QuTech | [D][512] |
 | 2025-06-09 | Conveyor: 10 µm effective (back and forth) in under 200 ns at 99.54 ± 0.03% spin fidelity | QuTech | [D][196][G:SHUTTLE-DELFT-2025-06] |
 | 2026-05-06 | Controlled-phase gate between two *moving* spins: 98.86 ± 0.29%, 240 nm, 58 ns | QuTech | [D][193] |
-| 2026-07-29 | Weight-four parity, mobile ancilla: 97.7(1)% per 1.2 µm round trip; Z-parity 72.2(6)% | QuTech | [D][349] |
+| 2026-07-29 | Weight-four parity checks with a mobile ancilla on an effective five-qubit processor: parity-check accuracy 72.2(6)% (ZZZZ) and 67.0(7)% (XXXX); two-qubit gates 90–95%; shuttling fidelity 97.7(1)% per 1.2 µm round trip | QuTech | [D][349] |
 
-The dominant error term is counter-intuitive: in the five-qubit parity device the limit is incoherent noise in the exchange interaction, dephasing during shuttling and idling being about a quarter of the total [D][349]. Transport has stopped being the worst thing in a shuttling circuit; the static gates are, and the route past 99% is gate-stack change, not faster conveyors. Typical-at-scale does not exist: every result above is on a research-fab heterostructure, and no conveyor link has been published on a 300 mm device.
+The dominant error term is counter-intuitive: in the five-qubit parity device the limit is incoherent noise in the exchange interaction, dephasing during shuttling and idling being about a quarter of the total [D][349]. Transport has stopped being the worst thing in a shuttling circuit; the static gates are, and the route past 99% runs through changes to the device, the set-up and the gate stack, not faster conveyors. Typical-at-scale does not exist: every result above is on a research-fab heterostructure, and no conveyor link has been published on a 300 mm device.
 
 Bucket-brigade hopping (a spin passed from dot to dot by sequential gate pulses, as opposed to conveyor-mode transport in a moving potential well) now crosses a two-dimensional array: in QuTech's 6×6 germanium hole-dot grid with one shared barrier gate, a spin crossed 26 dot-to-dot transitions over 5.2 µm, with lower bounds of 99.96 ± 0.01% per hop for basis states and 99.68 ± 0.04% for superpositions; the same shuttling tuned 30 of the 36 dots [P][898].
 
@@ -55,7 +55,7 @@ The node belongs to the silicon and germanium quantum-dot spin architecture (Int
 
 The silicon figure comes from interleaved randomised benchmarking of a shuttle "gate" over a 10 µm effective path, shuttled back and forth [D][196]; the germanium figure from exponential fits to a characteristic shuttle number [D][512]. Different observables, routinely quoted side by side: 99.97% per shuttle in germanium is basis-state only, 99.54% in silicon a spin fidelity over a path. Benchmarking a shuttle also assumes twirlability, questionable for a deterministic position-dependent rotation, since motional averaging can flatten the benchmark below the physical error at any single point. Neither protocol reports leakage out of the valley or orbital subspace, and no shuttling result has been cycle- or mirror-benchmarked, so the correlated error a code would see is unmeasured. Conveyor transport is shown at charge level by RWTH Aachen, at spin level by Delft; the 10 µm figure has no independent replication as of 3 Sep 2026.
 
-The germanium "99.97% per shuttle" [512] is a basis-state figure, not comparable with the silicon conveyor spin fidelity [196]. Not published: ARQUE Systems' funding round, amount and investors [515], its headcount and a dated installation milestone at Jülich Supercomputing Centre; and yield, channel-uniformity or per-bus cost data for conveyor structures on any 300 mm line.
+The germanium "99.97% per shuttle" [512] is a basis-state figure, not comparable with the silicon conveyor spin fidelity [196]. Not published: ARQUE Systems' funding round, amount and investors [515], its headcount, and for the five-qubit system that Jülich reports as integrated into its JUNIQ infrastructure the date of that step, acceptance data and gate fidelities [1088]; and yield, channel-uniformity or per-bus cost data for conveyor structures on any 300 mm line.
 
 ## Actors & economics
 
@@ -66,7 +66,7 @@ The germanium "99.97% per shuttle" [512] is a basis-state figure, not comparable
 | QuTech | research | NL | Every conveyor spin record: 10 µm effective shuttle, moving-spin gate, mobile ancilla | [D][193], [196], [349] |
 | RWTH Aachen | research | DE | Invented conveyor mode; SpinBus architecture | [D][510][S][514] |
 | Forschungszentrum Jülich | research | DE | Conveyor co-parent; hosts ARQUE's first system | [C][515] |
-| ARQUE Systems | developer | DE | Sells patented shuttling paths; five-qubit processor | [C][515] |
+| ARQUE Systems | developer | DE | Sells patented shuttling paths; five-qubit computer integrated into Jülich's JUNIQ infrastructure (reported 2026-11-24) | [C][515], [C][1088] |
 | IBM | developer | US | Acquired HRL: exchange-only silicon plus 4 K cryo-CMOS | [G][10] |
 | Diraq | developer | AU | 300 mm silicon MOS with imec; sparse layouts underpin its cost claim | [D][189] |
 | Quantum Motion | developer | UK | 22FDX CMOS, full-stack system at NQCC | [C][355] |
@@ -79,20 +79,21 @@ The germanium "99.97% per shuttle" [512] is a basis-state figure, not comparable
 - 2026-05-21 · Diraq · CHIPS letter of intent · up to $38 M · US Commerce · LOI [G][300][G:CHIPS-LOI-2026-05]
 - 2026-06-03 · Quobly · Series A · €115 M · Bpifrance, SEALSQ, STMicroelectronics · closed [C][350][G:QUOBLY-115M-2026-06]
 - 2026-07-23 · IBM · acquisition of HRL Laboratories · undisclosed · announced; closed 2026-08-26 [G][10][G:IBM-HRL-2026-07][G:IBM-HRL-CLOSED-2026-08]
+- 2026-11-24 · Forschungszentrum Jülich, ARQUE Systems · project Q-STAR.NRW (to the end of 2029): a quantum computer of up to 200 qubits · about €35 M · federal funds under the Coal Regions Investment Act 90%, Jülich's 10% funded by North Rhine-Westphalia · announced [C][1088][G:QSTAR-NRW-2026-11]
 
-None of these is financing for shuttling as such: it is a feature funded inside spin-qubit companies, not a fundable line item, with ARQUE the sole exception — and its funding undisclosed.
+Apart from the last line, none of these is financing for shuttling as such: it is a feature funded inside spin-qubit companies, not a fundable line item. ARQUE is the exception — its own funding undisclosed, its project with Jülich, a machine built on the shuttling process, paid from public funds [C][1088].
 
 **Market & supply chain.** Nobody sells a shuttle. Enabling supply is 300 mm lithography and overlay, SiGe epitaxy, enriched ²⁸Si substrates and multi-channel waveform generation. G3 and G4 pay for it, since sparsity only earns its dephasing cost at code scale; G7 marginally, through the Jülich installation; G1 and G5 nothing.
 
 **IP & standards.** The conveyor family originates with RWTH Aachen and Forschungszentrum Jülich; ARQUE commercialises a patented shuttling mechanism [C][515]. No dated family count from a named database exists for this node, so none is quoted, and no standards body covers spin transport.
 
-**Roadmaps & track record.** (promised 2021-08 · conveyor as a scalable bus · status 2026-09-03: single-channel level only, never on a foundry wafer). (ARQUE Systems, promised 2026 · five-qubit shuttling processor at Jülich · status: installation under way, no acceptance data [C][515]). (QuTech, promised 2026-07 · above-99% shuttled parity via gate-stack change · status: 97.7% per shuttle [D][349]). (Diraq, promised 2026-08-27 · 150 k physical and 1 k logical qubits by 2029 · status: eight-qubit foundry device with one working pair, its own July release saying "thousands by 2029" [C][G:DIRAQ-FUNDING][G:DIRAQ-8Q-2026-07]). QuTech is the strongest actor here; ARQUE is unproven but the only vehicle with a delivery date; Diraq's numbers move faster than its devices.
+**Roadmaps & track record.** (promised 2021-08 · conveyor as a scalable bus · status 2026-09-03: single-channel level only, never on a foundry wafer). (ARQUE Systems, promised 2026 · five-qubit shuttling processor at Jülich · status 2026-11-24: integrated into the JUNIQ infrastructure by Jülich's account, no acceptance data or gate fidelities published [C][515], [C][1088]). (Forschungszentrum Jülich and ARQUE Systems, promised 2026-11-24 · a quantum computer of up to 200 qubits in the project Q-STAR.NRW, which runs to the end of 2029 · status: funded, about €35 M [C][1088]). (QuTech, stated 2026-07 · two-qubit gates above 99% in the shuttling architecture through changes to the device, the set-up and the gate stack · status: two-qubit gates at 90–95%, weight-four parity checks at 72.2(6)% and 67.0(7)%, shuttling at 97.7(1)% per round trip [D][349]). (Diraq, promised 2026-08-27 · 150 k physical and 1 k logical qubits by 2029 · status: eight-qubit foundry device with one working pair, its own July release saying "thousands by 2029" [C][G:DIRAQ-FUNDING][G:DIRAQ-8Q-2026-07]). QuTech is the strongest actor here; ARQUE has a five-qubit system integrated at Jülich with no performance data published, and the only publicly funded successor; Diraq's numbers move faster than its devices.
 
 **Strategic reading.** If the conveyor reaches foundry uniformity, the winners are the CMOS spin vendors whose thesis is density-through-sparsity — IBM with HRL, Diraq, Quantum Motion, Quobly — and the cryogenic control suppliers, since sparse lattices are what make co-located electronics fit. Losers: dense nearest-neighbour exchange architectures, and foundries selling dot uniformity rather than line uniformity. Bargaining power sits with the 300 mm lines and the enriched-silicon suppliers; a transport primitive with no standalone product will be absorbed as an IP position, which is what the Aachen and Jülich patents already are.
 
 ## Outlook & open questions
 
-Falsifiable milestones for 12–24 months. Confirm: a conveyor spin link on a 300 mm foundry device at ≥99% per 10 µm by 2027-09; a shuttled-ancilla parity check above 99%, the target the Delft authors set themselves [D][349]; independent replication by a group other than Delft. Demote: if shuttled-ancilla parity stays below ~90% through 2027, the sparse-architecture argument loses its only experimental leg; or if valley-splitting variation along channels proves irreducible on foundry material. Best case by 2029, a distance-3 to distance-5 surface-code patch on a sparse spin lattice with shuttled syndrome extraction; worst case, shuttling stays a Delft and Aachen speciality on research heterostructures.
+Falsifiable milestones for 12–24 months. Confirm: a conveyor spin link on a 300 mm foundry device at ≥99% per 10 µm by 2027-09; two-qubit gates above 99% in a shuttling processor, the level that the Delft authors say changes to the device, the set-up and the gate stack should make possible [D][349]; independent replication by a group other than Delft. Demote: if shuttled-ancilla parity stays below ~90% through 2027 (it stood at 72.2(6)% and 67.0(7)% in 2026 [D][349]), the sparse-architecture argument loses its only experimental leg; or if valley-splitting variation along channels proves irreducible on foundry material. Best case by 2029, a distance-3 to distance-5 surface-code patch on a sparse spin lattice with shuttled syndrome extraction; worst case, shuttling stays a Delft and Aachen speciality on research heterostructures.
 
 Open questions. (1) Is benchmarking of a shuttle a meaningful fidelity, or an artefact of motional averaging? (2) Does motional averaging survive foundry-level charge disorder, or invert into pinning? (3) What is the leakage rate at valley anticrossings? (4) Can conveyor phase calibration be automated across thousands of buses? (5) Can a spin cross a die boundary? Watch: any 300 mm shuttling result from imec, Intel, GlobalFoundries or STMicroelectronics; ARQUE's acceptance data at Jülich; QuTech's follow-up to the weight-four parity device.
 
@@ -118,3 +119,4 @@ Open questions. (1) Is benchmarking of a shuttle a meaningful fidelity, or an ar
 [898] A. S. Ivlev *et al.*, “Sparse qubit operation in a 6×6 quantum dot array,” [arXiv:2610.07683](https://arxiv.org/abs/2610.07683), Oct. 2026. [P]
 [1036] D. Denora *et al.*, “A Vertically Stacked Semiconductor Spin Qubit Array,” [arXiv:2612.15143](https://arxiv.org/abs/2612.15143), Dec. 2026. [P]
 [1043] Z. Ademi *et al.*, “Distributing entanglement between distant semiconductor qubit registers using a shared-control shuttling link,” [arXiv:2510.26860](https://arxiv.org/abs/2510.26860), Oct. 2025. [D]
+[1088] Forschungszentrum Jülich, “35 Million Euros for Next-Generation Scalable Quantum Computer,” fz-juelich.de, Nov. 24, 2026. [Online]. Available: https://www.fz-juelich.de/en/news/archive/press-release/2026/35-million-euros-for-next-generation-scalable-quantum-computer [C]

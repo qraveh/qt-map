@@ -180,6 +180,24 @@ def changelog_missing():
 
 ERRATA = {
  '2026.09': [
+  ('2026-12-29', "the same review R4, third pass: its proposals that add no machine and no technology, each read at its primary source (data/reviews/R4-2026-12-18.json; data/changes/2026-12-29.json)",
+   "Spin shuttling (cx_shuttle): the brief gave 97.7% as the result of the weight-four parity check of QuTech's five-qubit processor and named «a "
+   "shuttled-ancilla parity check above 99%» as «the target the Delft authors set themselves». In the article (Nature 655, 1160–1166) 97.7(1)% is the "
+   "fidelity of shuttling the ancilla through a 1.2 µm round trip; the parity checks reach an accuracy of 72.2(6)% (ZZZZ) and 67.0(7)% (XXXX), the "
+   "two-qubit gates 90–95%, and what the authors expect from changes to the device, the set-up and the gate stack is two-qubit gate fidelity above 99%. "
+   "The brief's evidence row, its roadmap entry and its two milestones, the brief g_exch, the fact SHUTTLE-PARITY-DELFT-2026-07 and the technology's "
+   "records now give each figure under its own name; the record «weight-4 parity via shuttled ancilla · 97.7% per shuttle» is replaced by two, the parity "
+   "checks and the ancilla's shuttling (the misstatement outside the brief's own rows was found on the way and is not the review's). ARQUE Systems: the "
+   "brief said «installation under way»; Forschungszentrum Jülich's page of 24 Nov 2026 reports a five-qubit computer integrated into its JUNIQ "
+   "infrastructure and a project, Q-STAR.NRW, of about €35 M to the end of 2029 for a machine of up to 200 qubits (work 1088, fact QSTAR-NRW-2026-11); "
+   "the brief's actors row, roadmap entries, money lines and «Not published» sentence follow the page, which gives no date of the integration, no "
+   "acceptance data and no gate fidelity. Annealing (g_anneal): «It runs on the flux-qubit carrier only» reads «In the register it runs on the flux-qubit "
+   "carrier only», followed by the 8-qubit annealer that NEC and AIST built on superconducting parametrons, installed at AIST and announced in June 2023 "
+   "(work 1089); this parametron is told from the quantum flux parametron of flux readout. §4: goal G2 says that Helios's 98 qubits fall just below the "
+   "goal's 100–150; goal G6 gives the entanglement of two rubidium atoms in traps 400 m apart through up to 33 km of fibre (Nature 607, 69–73; source "
+   "[N47], work 1090) before the collaborations; goal G7 names the D-Wave Advantage put into operation at Jülich in January 2022 (source [A17], work "
+   "1091). Left to the editor as doubt items: register rows for ARQUE's system at JUNIQ, for the annealer of NEC and AIST (the map has no carrier for it) "
+   "and for QuTech's parity processor. No hypothesis changed its verdict and no forecast range moved."),
   ('2026-12-29', "the same review R4, second pass: the records it marks INVESTIGATE and KEEP, each checked against the data and the primary source (data/reviews/R4-2026-12-18.json; data/changes/2026-12-29.json)",
    "Ion–photon interconnect (ic_ionphoton): the Atlas gave 9.7 s⁻¹ as the rate of photon-mediated entanglement between two ion traps and 250 s⁻¹ as the best "
    "published rate. The paper of 2025 says of its 9.7 s⁻¹ that the same apparatus had reached 182 s⁻¹ before the extra cooling, and the paper of 2020 reports 182 "

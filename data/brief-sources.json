@@ -11043,6 +11043,15 @@
    "url": "https://www.formfactor.com/product/quantum-cryo/quantum-wafer-multi-chip-cryogenic/iq3000/",
    "verified": true
   },
+  "https://www.fz-juelich.de/en/news/archive/press-release/2026/35-million-euros-for-next-generation-scalable-quantum-computer": {
+   "org": "Forschungszentrum Jülich",
+   "title": "35 Million Euros for Next-Generation Scalable Quantum Computer",
+   "date": "2026-11-24",
+   "kind": "web",
+   "site": "fz-juelich.de",
+   "url": "https://www.fz-juelich.de/en/news/archive/press-release/2026/35-million-euros-for-next-generation-scalable-quantum-computer",
+   "verified": true
+  },
   "https://www.fz-juelich.de/en/news/archive/press-release/2026/julich-aachen-start-up-arque-systems": {
    "org": "Forschungszentrum Jülich",
    "title": "Jülich-Aachen Start-up Paves the Way for Scalable Quantum Computers",
@@ -11404,6 +11413,15 @@
    "kind": "web",
    "site": "Nasdaq (JCN Newswire)",
    "url": "https://www.nasdaq.com/press-release/ulvac-developing-next-generation-dilution-refrigerator-quantum-computing-2026-2025-03",
+   "verified": true
+  },
+  "https://www.nec.com/en/press/202306/global_20230628_01.html": {
+   "org": "NEC Corporation; Tohoku University",
+   "title": "Tohoku University and NEC start joint research on computer systems using a newly developed 8-qubit quantum annealing machine",
+   "date": "2023-06-28",
+   "kind": "web",
+   "site": "NEC Press Releases",
+   "url": "https://www.nec.com/en/press/202306/global_20230628_01.html",
    "verified": true
   },
   "https://www.nec.com/en/press/202406/global_20240603_02.html": {
@@ -14779,6 +14797,10 @@
    {
     "work": "arxiv:2612.15143",
     "grade": "P"
+   },
+   {
+    "work": "https://www.fz-juelich.de/en/news/archive/press-release/2026/35-million-euros-for-next-generation-scalable-quantum-computer",
+    "grade": "C"
    }
   ],
   "cx_switch": [
@@ -17167,6 +17189,10 @@
    {
     "work": "arxiv:2611.08180",
     "grade": "S"
+   },
+   {
+    "work": "https://www.nec.com/en/press/202306/global_20230628_01.html",
+    "grade": "C"
    }
   ],
   "g_bos": [

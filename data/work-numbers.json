@@ -1,5 +1,5 @@
 {
- "next": 1088,
+ "next": 1092,
  "works": [
   {
    "n": 1,
@@ -9296,6 +9296,36 @@
     "t:high rate high fidelity entanglement of qubits across an ele"
    ],
    "label": "SNN+20"
+  },
+  {
+   "n": 1088,
+   "ids": [
+    "u:https://www.fz-juelich.de/en/news/archive/press-release/2026/35-million-euros-for-next-generation-scalable-quantum-computer",
+    "t:35 million euros for next generation scalable quantum comput"
+   ]
+  },
+  {
+   "n": 1089,
+   "ids": [
+    "u:https://www.nec.com/en/press/202306/global_20230628_01.html",
+    "t:tohoku university and nec start joint research on computer s"
+   ]
+  },
+  {
+   "n": 1090,
+   "ids": [
+    "doi:10.1038/s41586-022-04764-4",
+    "u:nature:s41586-022-04764-4",
+    "t:entangling single atoms over 33 km telecom fibre"
+   ],
+   "label": "LBF+22"
+  },
+  {
+   "n": 1091,
+   "ids": [
+    "u:https://www.fz-juelich.de/en/news/archive/press-release/2022/2022-01-17-juniq-europes-first-quantum-computer-with-5000-qubits",
+    "t:europe s first annealing quantum computer with more than 5 0"
+   ]
   }
  ]
 }

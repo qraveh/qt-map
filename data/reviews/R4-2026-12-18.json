@@ -4,7 +4,7 @@
  "reviewer": "an independent review of the Atlas and of the course by Codex (package AR-20261218 of 18 Dec 2026, received as a folder): an index of 94 records, 72 on the Atlas and 22 on the course, each with a decision word, a locator, a primary source, what must be preserved and an acceptance test. Of the 72, the review marks 26 CORRECT, 28 PROPOSE, 10 INVESTIGATE and 6 KEEP, and two carry two words",
  "edition_reviewed": "the Atlas at f870d88 (edition 2026.09 and its updates, data through 17 Dec 2026)",
  "verdict_quoted": "none quoted: each record of the package carries its own decision word (KEEP, CORRECT, INVESTIGATE, DEFER or PROPOSE)",
- "editor_verdict": "«вноси» (28 Dec 2026), in answer to the question whether to enter the review into the Atlas beginning with its 26 corrections. First pass, 28 Dec 2026: every record marked CORRECT checked against the data and, where it names a figure, against the primary source; what held up is applied in data/changes/2026-12-28.json. The records marked INVESTIGATE and PROPOSE follow in later passes; a proposal of a new machine or technology is shown to the editor before it is entered. Second pass, 29 Dec 2026: the ten records marked INVESTIGATE and the six marked KEEP checked the same way; what held up and needs no decision is applied in data/changes/2026-12-29.json, and nine questions that are a rule, a score, a status or a new row are filed there as doubt items for the editor. The 28 proposals remain",
+ "editor_verdict": "«вноси» (28 Dec 2026), in answer to the question whether to enter the review into the Atlas beginning with its 26 corrections. First pass, 28 Dec 2026: every record marked CORRECT checked against the data and, where it names a figure, against the primary source; what held up is applied in data/changes/2026-12-28.json. The records marked INVESTIGATE and PROPOSE follow in later passes; a proposal of a new machine or technology is shown to the editor before it is entered. Second pass, 29 Dec 2026: the ten records marked INVESTIGATE and the six marked KEEP checked the same way; what held up and needs no decision is applied in data/changes/2026-12-29.json, and nine questions that are a rule, a score, a status or a new row are filed there as doubt items for the editor. The 28 proposals remain Third pass, 29 Dec 2026: the proposals that add no machine and no technology are read at their sources and entered group by group in data/changes/2026-12-29.json; a proposed machine row or map node is filed there as a doubt item and waits for the editor's word, and a proposal of a new field or record kind is held for the next edition.",
  "findings": [
   {
    "id": "R4-D01",
@@ -507,15 +507,83 @@
    "pages": [
     "record: rigetti-ankaa-2"
    ]
+  },
+  {
+   "id": "R4-D02",
+   "claim": "ARQUE Systems' five-spin system is reported as integrated into JUNIQ at Jülich, while the brief still says that its installation is under way and the register has no row for it; five is the physical count, 200 the ceiling of a separate funded project, and no access, acceptance score, gate fidelity or shuttling benchmark may be inferred.",
+   "verdict": "confirmed at Forschungszentrum Jülich's page of 24 Nov 2026 (the integration, the project Q-STAR.NRW, about €35 M to the end of 2029; no date of the integration and no performance figure on the page)",
+   "class": "B",
+   "disposition": "fixed for the text — the brief cx_shuttle gives the system as integrated by Jülich's account, lists what is not published, and records the project with its funding (work 1088, a new fact), in three languages. Not added: the register row is the editor's word, a doubt item gives the recommendation (a row with the status of the page and empty cells of error).",
+   "fix_commit": "r4-2026-12-18, third pass (29 Dec 2026)",
+   "pages": [
+    "brief cx_shuttle"
+   ]
+  },
+  {
+   "id": "R4-D05",
+   "claim": "NEC and AIST built an eight-qubit annealer on superconducting parametrons, resonators pumped at twice their resonance that settle into one of two oscillation phases: a computational carrier that the Atlas does not have, while it uses the word parametron for a classical readout latch; announced internet access and a goal of full connectivity prove neither availability nor a measured fully connected graph.",
+   "verdict": "confirmed at NEC's release of 28 Jun 2023",
+   "class": "coverage",
+   "disposition": "fixed for the text — the brief g_anneal limits «flux-qubit carrier only» to the register and describes the machine, telling its parametron from the quantum flux parametron of flux readout (work 1089), in three languages. Not added: the register row and a carrier node are the editor's word; a doubt item gives the recommendation (a row with an empty carrier cell; the carrier as a question for the next edition's map).",
+   "fix_commit": "r4-2026-12-18, third pass (29 Dec 2026)",
+   "pages": [
+    "brief g_anneal"
+   ]
+  },
+  {
+   "id": "R4-D06",
+   "claim": "In Delft's five-spin parity processor the 97.7(1)% round-trip fidelity of one shuttled spin and the 72.2(6)% Z-parity result are different observables; calling 97.7% the status of shuttled parity hides the difference, and the device must not be merged with another five-spin shuttling machine.",
+   "verdict": "confirmed at the journal version (Nature 655, 1160–1166, read in its open-access copy at PubMed Central). Found on the way, not the review's: the brief's milestone called a parity check above 99% «the target the Delft authors set themselves», and the article sets no such target (it speaks of two-qubit gate fidelities above 99% through changes to the device, the set-up and the gate stack); the same misstatement stood in the brief g_exch, in a fact's value and in the technology's record",
+   "class": "B",
+   "disposition": "fixed for the text and the records — the parity accuracies (72.2(6)% ZZZZ, 67.0(7)% XXXX), the two-qubit gates (90–95%) and the transport figure stand each under its own name in the briefs cx_shuttle and g_exch, in the fact and in the technology's records (one record split in two); the roadmap entry and the milestone speak of two-qubit gates above 99%, and the demotion test is paired with the measured parity. Not added: the register row of a laboratory device is the editor's word, a doubt item gives the recommendation.",
+   "fix_commit": "r4-2026-12-18, third pass (29 Dec 2026)",
+   "pages": [
+    "technology card: cx_shuttle",
+    "brief cx_shuttle",
+    "brief g_exch",
+    "§7.8, the table «defines»"
+   ]
+  },
+  {
+   "id": "R4-G2-I",
+   "claim": "§4, goal G2 names a width of 100–150 qubits and cites Helios for per-shot quality without its width: say that its 98 physical qubits fall just below the range, and keep the 74-qubit cross-check in its own class.",
+   "verdict": "confirmed (98 qubits: the register's cell and the title of the machine's paper)",
+   "class": "C",
+   "disposition": "fixed — the parenthesis on Helios says so, in three languages; no run is presented as a workload of the goal's width.",
+   "fix_commit": "r4-2026-12-18, third pass (29 Dec 2026)",
+   "pages": [
+    "§4"
+   ]
+  },
+  {
+   "id": "R4-G6-A",
+   "claim": "§4, goal G6 says that atoms are joining the network nodes and supports it with collaborations only; an experiment exists: two independently trapped rubidium atoms entangled through up to 33 km of fibre, the nodes 400 m apart. The fibre length must not be read as geographic separation or as a distributed processor.",
+   "verdict": "confirmed at the journal article (van Leent et al., Nature 607, 69–73, 2022; its open-access copy at PubMed Central)",
+   "class": "coverage",
+   "disposition": "fixed — the sentence gives the experiment with both lengths before the collaborations, in three languages; the article is source [N47] (work 1090).",
+   "fix_commit": "r4-2026-12-18, third pass (29 Dec 2026)",
+   "pages": [
+    "§4",
+    "§9"
+   ]
+  },
+  {
+   "id": "R4-G7-A",
+   "claim": "§4, goal G7 on machines at users' sites lacks an installed annealer: Jülich put a D-Wave Advantage into operation locally in January 2022 through JUNIQ; the installation is not a measurement of hybrid performance.",
+   "verdict": "confirmed at Forschungszentrum Jülich's page of 17 Jan 2022",
+   "class": "coverage",
+   "disposition": "fixed — a clause names the installation, in three languages; the page is source [A17] (work 1091); no performance of the coupling to the supercomputers is claimed.",
+   "fix_commit": "r4-2026-12-18, third pass (29 Dec 2026)",
+   "pages": [
+    "§4",
+    "§9"
+   ]
   }
  ],
  "pending": {
   "PROPOSE": [
-   "D02",
    "D03",
    "D04",
-   "D05",
-   "D06",
    "D07",
    "D08",
    "D09",
@@ -535,10 +603,7 @@
    "X07",
    "REG-011",
    "REG-023",
-   "CORE-10",
-   "G2-I",
-   "G6-A",
-   "G7-A"
+   "CORE-10"
   ]
  },
  "what_checks_out": [

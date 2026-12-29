@@ -5786,6 +5786,18 @@
    "verified": true
   }
  ],
+ "A17": [
+  {
+   "org": "Forschungszentrum Jülich",
+   "title": "Europe’s First Annealing Quantum Computer with More Than 5,000 Qubits Launched at Jülich",
+   "date": "2022-01-17",
+   "kind": "web",
+   "site": "fz-juelich.de",
+   "url": "https://www.fz-juelich.de/en/news/archive/press-release/2022/2022-01-17-juniq-europes-first-quantum-computer-with-5000-qubits",
+   "hint": "Forschungszentrum Jülich, a D-Wave Advantage annealer put into operation as part of JUNIQ (Jan 2022)",
+   "verified": true
+  }
+ ],
  "N46": [
   {
    "org": "Pasqal",
@@ -5794,6 +5806,30 @@
    "site": "pasqal.com",
    "url": "https://www.pasqal.com/solutions/hardware/",
    "hint": "Pasqal hardware page: Centaurus, 500+ qubits, targeted availability 2028",
+   "verified": true
+  }
+ ],
+ "N47": [
+  {
+   "authors": [
+    "Tim van Leent",
+    "Matthias Bock",
+    "Florian Fertig",
+    "Robert Garthoff",
+    "Sebastian Eppelt",
+    "Yiru Zhou"
+   ],
+   "n_authors": 13,
+   "title": "Entangling single atoms over 33 km telecom fibre",
+   "journal": "Nature",
+   "volume": "607",
+   "issue": "7917",
+   "pages": "69-73",
+   "date": "2022-07-06",
+   "doi": "10.1038/s41586-022-04764-4",
+   "kind": "journal",
+   "url": "https://www.nature.com/articles/s41586-022-04764-4",
+   "hint": "LMU Munich, two single atoms 400 m apart entangled through up to 33 km of fibre (Nature, Jul 2022)",
    "verified": true
   }
  ],
