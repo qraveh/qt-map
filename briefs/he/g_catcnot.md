@@ -6,7 +6,7 @@ status: empty slot
 since: 2030
 one_line: שער שזירה ישיר בין שני קיוביטי חתול דיסיפטיביים, המשמר ללא פגע את הדיכוי המעריכי של היפוכי הביט לאורך האינטראקציה — תאוריה בלבד.
 verdict: לא הודגם נכון ל-2026-09-04; להוריד בדרגה כל הערכה של מספר הקיוביטים בקודי חתול אם עד 2028 אף שער בין שני חתולים לא יציג שימור הטיה שנמדד.
-updated: 2026-12-16
+updated: 2026-12-29
 ---
 
 Λ = מקדם דיכוי השגיאות לכל צעד במרחק הקוד; QBI = DARPA Quantum Benchmarking Initiative (שלב A — רעיון → B — תוכנית מו״פ → C — אימות ותיקוף (V&V) ממשלתיים); G1–G7 = מחלקות היעדים של הדוח (ראו "שחקנים וכלכלה").
@@ -24,6 +24,7 @@ updated: 2026-12-16
 |---|---|---|---|
 | 2025-02 | CX חתול–טרנסמון ב-n̄ = 2, למחזור של 3 µs עם שני שערים: היפוך ביט 3.5(4)×10⁻³, היפוך פאזה 9.6(4)×10⁻² → הטיה > 25 תחת השער, > 30 בסרק | AWS/Caltech (Ocelot) | [D][80] |
 | 2026-07 | הוצע CNOT חתול–חתול אוניטרי; נטען לזיכרון לוגי <10⁻⁶, מרחק 7 / 13 חתולים | Ye et al. | [S][81] |
+| 2026-10 | CX משמר-הטיה בין שני קיוביטי חתול מסוג Kerr, שאותם מחזיקה אי-ליניאריות Kerr ולא דיסיפציה, דרך SQUID בעל שטף א-סימטרי (ATS) המשמש כמצמד (סימולציה): 99.69% ב-50 ns ללא אובדן פוטונים; בחישוב נפרד, באובדן פוטון יחיד של 100 kHz, הטיית רעש של 9922 בנאמנות שער של 77.53% | Yurtseven et al. | [S][1097] |
 | 2030 | 2,000 חתולים → 100 לוגיים ב-10⁻⁶, בדרישה לזמן היפוך ביט של ≥13 min במהלך CNOT | Alice & Bob | [R][412] |
 
 הטכנולוגיה השכנה מראה את צורת התקציב: במחזור של 2.8 µs של Ocelot זזה השגיאה הלוגית רק מ-1.75(2)% במרחק 3 ל-1.65(3)% במרחק 5, משום שהיפוך הפאזה למחזור של 3 µs עם שני שערי CX כבר עומד על ~10⁻¹ [D][80].
@@ -70,3 +71,4 @@ updated: 2026-12-16
 [88] N. Coppola, “Alice & Bob announces Series B Extension,” Alice & Bob, May 22, 2026. [Online]. Available: https://alice-bob.com/newsroom/alice-bob-announces-series-b-extension/ [C]
 [95] É. Gouzien, D. Ruiz, F.-M. Le Régent, J. Guillaud, and N. Sangouard, “Performance Analysis of a Repetition Cat Code Architecture: Computing 256-bit Elliptic Curve Logarithm in 9 Hours with 126133 Cat Qubits,” *Phys. Rev. Lett.*, vol. 131, Art. no. 040602, Jul. 2023, doi: [10.1103/PhysRevLett.131.040602](https://doi.org/10.1103/PhysRevLett.131.040602). [arXiv:2302.06639](https://arxiv.org/abs/2302.06639). [S]
 [412] Alice & Bob, “Roadmap,” Jun. 23, 2026. [Online]. Available: https://alice-bob.com/roadmap/ [R]
+[1097] K. Yurtseven, S. R. Jha, A. Limaye, R. Pokhrel, M. M. Kamelabad, and M. W. Amin, “Bias-Preserving Entanglement of Kerr-Cat Qubits with an ATS Coupler,” [arXiv:2610.28749](https://arxiv.org/abs/2610.28749), Oct. 2026. [S]

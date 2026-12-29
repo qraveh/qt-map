@@ -1076,7 +1076,7 @@ The map is a **layered map**: the ten layers of §7.1 are its columns, left to r
 | `enc_gkp` | error channel | GKP qudit gain beyond break-even (UCSB + Google) | 1.82–1.87 | 2025-05 | https://www.nature.com/articles/s41586-025-08899-y |
 | `enc_gkp` | error channel | best bosonic memory gain (GKP, Yale) | 2.27(7) | 2023-03 | https://www.nature.com/articles/s41586-023-05782-6 |
 | `enc_eo` | error channel | EO 1Q error (18 qubits) | 2×10⁻⁴ mean | 2026-07 | https://arxiv.org/abs/2604.16216 |
-| `enc_parity` | error channel | Z / X parity lifetimes | 12.4 ms / 14.5 µs in the quoted tuning (~9.3 ms / ~4 µs in others; the ~10³ ratio is robust, the point values are not) | 2025-07 | https://arxiv.org/abs/2507.08795 |
+| `enc_parity` | error channel | Z / X parity lifetimes | 12.4 ms / 14.5 µs, switching times under continuous readout at the best tuning (the X time spans 2–15 µs across flux; the ~10³ ratio is robust, the point values are not) | 2025-07 | https://arxiv.org/abs/2507.08795 |
 | `enc_zeeman` | count with quality | LYNX 2Q error, all 276 pairs of a 24-qubit register (31-qubit register: 10 pairs) | 2.84(8)×10⁻³ mean, 2.7×10⁻³ median (1.0(1)×10⁻² in the 31-qubit register) | 2026-10 | https://arxiv.org/abs/2610.32518 |
 | `enc_zeeman` | error channel | LYNX ground-state qubit T₁ / Ramsey T₂ / T₂ with a π pulse every 300 µs | 10(3) s / 0.35(10) s / 3.3(5) s | 2026-10 | https://arxiv.org/abs/2610.32518 |
 | `enc_zeeman` | error channel | single ⁴⁰Ca⁺ Zeeman qubit, two-layer µ-metal + Sm₂Co₁₇ magnets: spin-echo / Ramsey coherence | 2.1(1) s / 300(50) ms (rms field ≤ 2.7 pT) | 2016-09 | https://arxiv.org/abs/1606.07220 |

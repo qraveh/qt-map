@@ -6,7 +6,7 @@ status: demonstrated
 since: 2020
 one_line: קיוביט של מצבים קוהרנטיים המיוצב בדיסיפציה דו-פוטונית, שהיפוכי הביט שלו יורדים מעריכית עם מספר הפוטונים, בעוד שהיפוכי הפאזה עולים איתו ליניארית.
 verdict: ההטיה ממשית אך קטנה במקום שבו נמדדה — הטיה > 25 תחת CX ב-n̄ = 2; הערכות המשאבים מרמזות על זמן חיים של מהוד סביב 50 ms, פי שניים מהטוב ביותר שנבנה אי פעם.
-updated: 2026-12-16
+updated: 2026-12-29
 ---
 
 Λ = מקדם דיכוי השגיאות לכל צעד במרחק הקוד; QBI = DARPA Quantum Benchmarking Initiative (שלב A — רעיון → B — תוכנית מו״פ → C — אימות ותיקוף (V&V) ממשלתיים); G1–G7 = מחלקות היעדים של הדוח (ראו "שחקנים וכלכלה").
@@ -23,6 +23,7 @@ updated: 2026-12-16
 | 2025-02 | למחזור של 3 µs עם שני שערי CX ב-n̄ = 2: היפוך פאזה 9.6(4)×10⁻², היפוך ביט 3.5(4)×10⁻³ → הטיה > 25, בסרק > 30; קוד חזרה 1.75(2)% (d=3, n̄=1) → 1.65(3)% (d=5, n̄=1.5) למחזור של 2.8 µs | AWS/Caltech | [D][80] |
 | 2025-09 | שבב של 12 חתולים: זמן היפוך ביט ממוצע 44 min, שיא 252 min, ראשוני | Alice & Bob | [C][77] |
 | 2025-02 | גרסת החתול הסחוט: זמן היפוך ביט 22 s | Alice & Bob | [D][78] |
+| 2026-11 | גרסת Kerr, שבה אי-ליניאריות Kerr תחת הנעה דו-פוטונית מחזיקה את המצב, עם קירור אוטונומי: זמן היפוך ביט במנוחה 448 ± 57 s ב-n̄ = 33.8, שם זמן היפוך הפאזה לא ניתן למדידה; שניהם נמדדו ב-n̄ = 24.2: 3.55 ± 0.23 s ו-113 ± 24 ns; אין שער דו-קיוביטי | Weizmann Institute | [P][1096] |
 
 היפוך הפאזה שולט: ~10⁻¹ למחזור במקום שבו קוד אכן רץ, לעומת ~10⁻³ שהונחו; דיכוי היפוכי הביט חדל להיות הבעיה לפני שנתיים.
 
@@ -68,3 +69,4 @@ updated: 2026-12-16
 [96] D. Ruiz, J. Guillaud, A. Leverrier, M. Mirrahimi, and C. Vuillot, “LDPC-cat codes for low-overhead quantum computing in 2D,” *Nat. Commun.*, vol. 16, Art. no. 1040, 2025, doi: [10.1038/s41467-025-56298-8](https://doi.org/10.1038/s41467-025-56298-8). [arXiv:2401.09541](https://arxiv.org/abs/2401.09541). [S]
 [319] O. Milul *et al.*, “Superconducting Cavity Qubit with Tens of Milliseconds Single-Photon Coherence Time,” *PRX Quantum*, vol. 4, no. 3, Art. no. 030336, Sep. 2023, doi: [10.1103/PRXQuantum.4.030336](https://doi.org/10.1103/PRXQuantum.4.030336). [D]
 [412] Alice & Bob, “Roadmap,” Jun. 23, 2026. [Online]. Available: https://alice-bob.com/roadmap/ [C]
+[1096] S. Hazanov, M. Svintsov, U. Goldblatt, B. Guttel, F. Lafont, and S. Rosenblum, “Autonomous cooling of Kerr-cat qubits to minutes-long bit-flip times,” [arXiv:2611.04868](https://arxiv.org/abs/2611.04868), Nov. 2026. [P]

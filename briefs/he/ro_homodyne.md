@@ -6,7 +6,7 @@ status: demonstrated
 since: 2012
 one_line: "אופן אות מתאבך עם מתנד מקומי חזק על זוג פוטודיודות מאוזן, שזרם ההפרש שלו דוגם קוודרטורה נבחרת אחת של השדה — המדידה החישובית של מכונות משתנה רציף ו-GKP."
 verdict: "פיזיקת המקלט בשלה — גלאים משולבים נשארים מוגבלי-רעש-ירי עד 9–20 GHz מול שעון מכונה של 1 MHz — אך נכון ל-2026-09-26 אף מכונת משתנה רציף לא פרסמה את הנצילות או את מרווח הרעש האלקטרוני של ערוצי ההומודין החישוביים שלה, והאובדן במעלה הזרם, לא הגלאי, קובע את רצפת השגיאה."
-updated: 2026-09-26
+updated: 2026-12-29
 ---
 
 LO = מתנד מקומי; GKP = מצב סריג של Gottesman–Kitaev–Preskill; MBQC = חישוב קוונטי מבוסס-מדידה; PNR = מבחין במספר הפוטונים; TES = חיישן קצה-מעבר; TIA = מגבר טרנס-אימפדנס; OPA = מגבר פרמטרי אופטי; G1–G7 = מחלקות היעדים של הדוח (ראו "שחקנים וכלכלה").
@@ -27,6 +27,7 @@ LO = מתנד מקומי; GKP = מצב סריג של Gottesman–Kitaev–Preski
 | 2021 | פוטוניקת צורן + TIA מ-GaAs: מוגבל-רעש-ירי מעבר ל-20 GHz, מרווח של 28 dB | Ghent Univ. | [D][639] |
 | 2023 | הגברה מוקדמת ב-OPA: סחיטה של 5.2 ± 0.5 dB, DC–43 GHz, ללא תיקון | Univ. of Tokyo, NTT | [D][640] |
 | 2025 | Aurora: הומודין על השבב, 12 אופנים במחזור של 1 MHz, הזנה קדימה בתוך מחזור אחד | Xanadu | [D][173] |
+| 2026 | הומודין במצלמה: 60 אופני תדר נקראים בבת אחת במצלמת CCD אחת, מרווח מעל 24 dB בכל אחד; ה-95 % הם הנצילות הקוונטית של המצלמה, נצילות המסלול כולו וקצב התמונות לא ניתנו | KAIST | [P][1095] |
 | 2026 | סוחט והומודין על שבב אחד: 34 אופנים, ~3 dB, נצילות 72 % | Univ. of Virginia | [D][641] |
 
 המהירות פתורה שלושה סדרי גודל מעבר לצורך; הנצילות לא. השבב היחיד של יצירה-ועוד-גילוי מגיע ל-72 % [D][641], ו-Aurora אינה מציינת נצילות, רוחב פס או מרווח לערוצים שלה [D][173]. הגברה מוקדמת ב-OPA עוקפת את הגלאי: האובדן השקול שאחרי המגבר יורד מ-92.4 % ל-0.4 % [D][640]. האיבר השולט: אובדן במעלה הזרם — ~56 % בנתיבי הבישור של Aurora, מעל 95 % בנתיביה המבושרים, מול תקציבים של ~1 % [D][173].
@@ -84,3 +85,4 @@ LO = מתנד מקומי; GKP = מצב סריג של Gottesman–Kitaev–Preski
 [640] A. Inoue *et al.*, “Toward a multi-core ultra-fast optical quantum processor: 43-GHz bandwidth real-time amplitude measurement of 5-dB squeezed light using modularized optical parametric amplifier with 5G technology,” *Appl. Phys. Lett.*, vol. 122, Art. no. 104001, 2023, doi: [10.1063/5.0137641](https://doi.org/10.1063/5.0137641). [arXiv:2205.14061](https://arxiv.org/abs/2205.14061). [D]
 [641] H. Chen *et al.*, “Heterogeneously Integrated Squeezed-Light Generation and Detection on a Single Photonic Chip,” [arXiv:2608.13218](https://arxiv.org/abs/2608.13218), Aug. 2026. [D]
 [642] Xanadu, “Xanadu Unveils 1st On-Chip Error-Resistant Photonic Qubit,” HPCwire, Jun. 5, 2025. [Online]. Available: https://www.hpcwire.com/off-the-wire/xanadu-unveils-1st-on-chip-error-resistant-photonic-qubit/ [P]
+[1095] Y.-D. Yoon, C. Roh, G. Gwak, and Y.-S. Ra, “Camera-enabled scalable homodyne detection of multimode quantum light,” [arXiv:2606.10387](https://arxiv.org/abs/2606.10387), Jun. 2026. [P]

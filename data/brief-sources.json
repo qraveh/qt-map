@@ -2073,6 +2073,29 @@
    "url": "https://arxiv.org/abs/2104.05219",
    "verified": true
   },
+  "arxiv:2106.03082": {
+   "authors": [
+    "Mateusz T. Mądzik",
+    "Serwan Asaad",
+    "Akram Youssry",
+    "Benjamin Joecker",
+    "Kenneth M. Rudinger",
+    "Erik Nielsen"
+   ],
+   "etal": true,
+   "n_authors": 20,
+   "title": "Precision tomography of a three-qubit donor quantum processor in silicon",
+   "journal": "Nature",
+   "volume": "601",
+   "issue": "7893",
+   "pages": "348–353",
+   "date": "2022-01-19",
+   "doi": "10.1038/s41586-021-04292-7",
+   "arxiv": "2106.03082",
+   "kind": "journal",
+   "url": "https://arxiv.org/abs/2106.03082",
+   "verified": true
+  },
   "arxiv:2106.07414": {
    "authors": [
     "Kai-Niklas Schymik",
@@ -3452,6 +3475,29 @@
    "url": "https://arxiv.org/abs/2401.16177",
    "verified": true
   },
+  "arxiv:2401.18056": {
+   "authors": [
+    "Carmelo Mordini",
+    "Alfredo Ricci Vasquez",
+    "Yuto Motohashi",
+    "Mose Müller",
+    "Maciej Malinowski",
+    "Chi Zhang"
+   ],
+   "etal": true,
+   "n_authors": 9,
+   "title": "Multi-zone trapped-ion qubit control in an integrated photonics QCCD device",
+   "journal": "Phys. Rev. X",
+   "volume": "15",
+   "issue": "1",
+   "article": "011040",
+   "date": "2025",
+   "doi": "10.1103/PhysRevX.15.011040",
+   "arxiv": "2401.18056",
+   "kind": "journal",
+   "url": "https://arxiv.org/abs/2401.18056",
+   "verified": true
+  },
   "arxiv:2402.03208": {
    "authors": [
     "Patrick M. Harrington",
@@ -4090,6 +4136,29 @@
    "arxiv": "2503.01847",
    "kind": "preprint",
    "url": "https://arxiv.org/abs/2503.01847",
+   "verified": true
+  },
+  "arxiv:2503.06872": {
+   "authors": [
+    "Holly G. Stemp",
+    "Mark R. van Blankenstein",
+    "Serwan Asaad",
+    "Mateusz T. Mądzik",
+    "Benjamin Joecker",
+    "Hannes R. Firgau"
+   ],
+   "etal": true,
+   "n_authors": 14,
+   "title": "Scalable entanglement of nuclear spins mediated by electron exchange",
+   "journal": "Science",
+   "volume": "389",
+   "issue": "6766",
+   "pages": "1234–1238",
+   "date": "2025-09-18",
+   "doi": "10.1126/science.ady3799",
+   "arxiv": "2503.06872",
+   "kind": "journal",
+   "url": "https://arxiv.org/abs/2503.06872",
    "verified": true
   },
   "arxiv:2503.10601": {
@@ -5177,6 +5246,21 @@
    "url": "https://arxiv.org/abs/2606.03500",
    "verified": true
   },
+  "arxiv:2606.10387": {
+   "authors": [
+    "Young-Do Yoon",
+    "Chan Roh",
+    "Geunhee Gwak",
+    "Young-Sik Ra"
+   ],
+   "n_authors": 4,
+   "title": "Camera-enabled scalable homodyne detection of multimode quantum light",
+   "date": "2026-06-09",
+   "arxiv": "2606.10387",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2606.10387",
+   "verified": true
+  },
   "arxiv:2606.14847": {
    "authors": [
     "Margriet van Riggelen",
@@ -5190,6 +5274,20 @@
    "arxiv": "2606.14847",
    "kind": "preprint",
    "url": "https://arxiv.org/html/2606.14847",
+   "verified": true
+  },
+  "arxiv:2606.16741": {
+   "authors": [
+    "Xavier Barcons Planas",
+    "Helen M. Chrzanowski",
+    "Janik Wolters"
+   ],
+   "n_authors": 3,
+   "title": "Hybrid free-space–fiber delay line for scalable heralded single-photon generation via feed-forward switching",
+   "date": "2026-06",
+   "arxiv": "2606.16741",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2606.16741",
    "verified": true
   },
   "arxiv:2606.23951": {
@@ -5292,6 +5390,24 @@
    "arxiv": "2607.04090",
    "kind": "preprint",
    "url": "https://arxiv.org/abs/2607.04090",
+   "verified": true
+  },
+  "arxiv:2607.04896": {
+   "authors": [
+    "Giora Peniakov",
+    "Reza Hekmati",
+    "Johannes Michl",
+    "Mohamed Helal",
+    "Moritz Meinecke",
+    "Jochen Kaupp"
+   ],
+   "etal": true,
+   "n_authors": 12,
+   "title": "Photonic Cluster State Generation from a Quantum Dot Emitting in the Telecom C-band",
+   "date": "2026-07",
+   "arxiv": "2607.04896",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2607.04896",
    "verified": true
   },
   "arxiv:2607.12988": {
@@ -5541,6 +5657,24 @@
    "arxiv": "2609.11730",
    "kind": "preprint",
    "url": "https://arxiv.org/abs/2609.11730",
+   "verified": true
+  },
+  "arxiv:2609.13744": {
+   "authors": [
+    "Shuo Ren",
+    "Rui-Jian Liang",
+    "Qi-Cheng Hu",
+    "Zhen-Xuan He",
+    "Ji-Yang Zhou",
+    "Wu-Xi Lin"
+   ],
+   "etal": true,
+   "n_authors": 11,
+   "title": "Room-Temperature Storage of Entanglement in a Silicon Carbide Quantum Node",
+   "date": "2026-09-12",
+   "arxiv": "2609.13744",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2609.13744",
    "verified": true
   },
   "arxiv:2609.26889": {
@@ -5865,6 +5999,20 @@
    "url": "https://arxiv.org/abs/2610.11540",
    "verified": true
   },
+  "arxiv:2610.12223": {
+   "authors": [
+    "Katharina Laubscher",
+    "Jay D. Sau",
+    "Sankar Das Sarma"
+   ],
+   "n_authors": 3,
+   "title": "Measurement-induced enhancement of the X-parity lifetime in a Majorana tetron",
+   "date": "2026-10-08",
+   "arxiv": "2610.12223",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2610.12223",
+   "verified": true
+  },
   "arxiv:2610.12227": {
    "authors": [
     "Trond Hjerpekjøn Haug",
@@ -6067,6 +6215,23 @@
    "url": "https://arxiv.org/abs/2610.27137",
    "verified": true
   },
+  "arxiv:2610.28749": {
+   "authors": [
+    "Kerem Yurtseven",
+    "Shantanu R. Jha",
+    "Apoorva Limaye",
+    "Risav Pokhrel",
+    "Maral Mahmoudi Kamelabad",
+    "Muhammad Waqar Amin"
+   ],
+   "n_authors": 6,
+   "title": "Bias-Preserving Entanglement of Kerr-Cat Qubits with an ATS Coupler",
+   "date": "2026-10-20",
+   "arxiv": "2610.28749",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2610.28749",
+   "verified": true
+  },
   "arxiv:2610.29986": {
    "authors": [
     "Neereja M. Sundaresan"
@@ -6206,6 +6371,23 @@
    "url": "https://arxiv.org/abs/2611.01434",
    "verified": true
   },
+  "arxiv:2611.04868": {
+   "authors": [
+    "Sergey Hazanov",
+    "Mikhail Svintsov",
+    "Uri Goldblatt",
+    "Barkay Guttel",
+    "Fabien Lafont",
+    "Serge Rosenblum"
+   ],
+   "n_authors": 6,
+   "title": "Autonomous cooling of Kerr-cat qubits to minutes-long bit-flip times",
+   "date": "2026-11-03",
+   "arxiv": "2611.04868",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2611.04868",
+   "verified": true
+  },
   "arxiv:2611.06119": {
    "authors": [
     "Mark Koch"
@@ -6222,6 +6404,24 @@
    "url": "https://arxiv.org/abs/2611.06119",
    "verified": true,
    "pages": "207–218"
+  },
+  "arxiv:2611.06136": {
+   "authors": [
+    "Xin Zhang",
+    "Yi Tao",
+    "Hong Yang Wang",
+    "Gang Fan",
+    "Jie Zhang",
+    "Wei Wu"
+   ],
+   "etal": true,
+   "n_authors": 10,
+   "title": "Robust Geometric Gates for QCCD Architecture",
+   "date": "2026-11-04",
+   "arxiv": "2611.06136",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2611.06136",
+   "verified": true
   },
   "arxiv:2611.06613": {
    "authors": [
@@ -14661,6 +14861,14 @@
    {
     "work": "https://quantumcomputingreport.com/universal-quantum-and-atlas-copco-partner-to-industrialize-vacuum-systems-for-scalable-quantum-computers",
     "grade": "P"
+   },
+   {
+    "work": "arxiv:2611.06136",
+    "grade": "P"
+   },
+   {
+    "work": "arxiv:2401.18056",
+    "grade": "D"
    }
   ],
   "cx_reload": [
@@ -15447,6 +15655,14 @@
    {
     "work": "https://www.federalregister.gov/documents/2024/09/06/2024-19633/implementation-of-additional-export-controls-certain-advanced-computing-items-supercomputer-and",
     "grade": "G"
+   },
+   {
+    "work": "arxiv:2106.03082",
+    "grade": "D"
+   },
+   {
+    "work": "arxiv:2503.06872",
+    "grade": "D"
    }
   ],
   "e_neon": [
@@ -15557,6 +15773,10 @@
    {
     "work": "report:S28#0",
     "grade": "G"
+   },
+   {
+    "work": "arxiv:2611.04868",
+    "grade": "P"
    }
   ],
   "enc_dualrail": [
@@ -17305,6 +17525,10 @@
    {
     "work": "report:S28#0",
     "grade": "G"
+   },
+   {
+    "work": "arxiv:2610.28749",
+    "grade": "S"
    }
   ],
   "g_cr": [
@@ -17430,6 +17654,10 @@
    },
    {
     "work": "report:Q13#0",
+    "grade": "P"
+   },
+   {
+    "work": "arxiv:2609.13744",
     "grade": "P"
    }
   ],
@@ -17773,6 +18001,10 @@
    {
     "work": "report:T5#0",
     "grade": "C"
+   },
+   {
+    "work": "arxiv:2610.12223",
+    "grade": "S"
    }
   ],
   "g_ms": [
@@ -18911,6 +19143,10 @@
    {
     "work": "https://www.itpro.com/technology/bell-labs-michael-eggleston-on-nokias-research-into-topological-quantum-computing",
     "grade": "P"
+   },
+   {
+    "work": "arxiv:2610.12223",
+    "grade": "S"
    }
   ],
   "phonon": [
@@ -19595,6 +19831,10 @@
    {
     "work": "report:P5#0",
     "grade": "D"
+   },
+   {
+    "work": "arxiv:2606.10387",
+    "grade": "P"
    }
   ],
   "ro_img": [
@@ -19977,6 +20217,14 @@
    {
     "work": "report:P10#1",
     "grade": "S"
+   },
+   {
+    "work": "arxiv:2607.04896",
+    "grade": "P"
+   },
+   {
+    "work": "arxiv:2606.16741",
+    "grade": "P"
    }
   ],
   "transmon": [

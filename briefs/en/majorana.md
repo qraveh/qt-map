@@ -6,7 +6,7 @@ status: emerging
 since: 2025
 one_line: "Fermion parity stored non-locally in a gate-defined semiconductor–superconductor wire pair; only single-wire parity readout has been measured."
 verdict: "No topological qubit exists as of 2026-09-03: one measured basis, no X-basis lifetime, no two-qubit operation, no independent replication of the topological claim."
-updated: 2026-09-30
+updated: 2026-12-29
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -28,7 +28,7 @@ Attributes (technology graph):
 
 The intended floor is exponential: a parity error requires a quasiparticle to cross between MZMs separated by many coherence lengths, so the rate should fall as exp(−L/ξ). That is the argument, not the demonstration. Two scales govern the devices: the induced gap, which sets the thermal quasiparticle population and is why lead replaced aluminium; and the hybridisation splitting, resolved on InAs–Pb to µeV precision from h/2e-periodic quantum-capacitance shifts [C][21].
 
-Failure modes divide into quasiparticle poisoning — one unpaired fermion entering the island flips parity, which is what the ~20 s figure bounds — and dephasing between parity states, which is what an X loop measures. The published asymmetry is the whole story: Z loop 12.4 ms against X loop 14.5 µs, roughly 1000× shorter [D][20]. Long Z with short X is equally consistent with a well-isolated charge island and says nothing about topology. With no X loop re-measured on InAs–Pb, the physics that would move the floor — larger gap, lower disorder, longer wires — stays untested against the only discriminating observable.
+Failure modes divide into quasiparticle poisoning — one unpaired fermion entering the island flips parity, which is what the ~20 s figure bounds — and dephasing between parity states, which is what an X loop measures. The published asymmetry is the whole story: Z loop 12.4 ms against X loop 14.5 µs, roughly 1000× shorter [D][20]. A 2026 model adds a caution: the coupling to the measurement dot opens a splitting that itself stabilises the measured X states, so a switching time seen under continuous readout is no direct indication that the idle qubit's coherence is long [S][1102] (theory only). Long Z with short X is equally consistent with a well-isolated charge island and says nothing about topology. With no X loop re-measured on InAs–Pb, the physics that would move the floor — larger gap, lower disorder, longer wires — stays untested against the only discriminating observable.
 
 ## Engineering state of the art
 
@@ -136,3 +136,4 @@ Open questions: why no X-loop number exists for the lead generation; what fracti
 [369] J. Burt, “Bell Labs Takes A Topological Approach To Quantum 2.0,” The Next Platform, Jul. 21, 2025. [Online]. Available: https://www.nextplatform.com/2025/07/21/bell-labs-takes-a-topological-approach-to-quantum-2-0/ [P]
 [370] M. U. Rehman, “Microsoft Opens 2026 Quantum Pioneers Program for Measurement-Based Topological Computing Research,” The Quantum Insider, Jan. 23, 2026. [Online]. Available: https://thequantuminsider.com/2026/01/23/microsoft-2026-quantum-pioneers-program-measurement-based-computing/ [P]
 [371] P. R. Allison, “Bell Labs' Michael Eggleston on Nokia's research into topological quantum computing,” IT Pro, Apr. 28, 2026. [Online]. Available: https://www.itpro.com/technology/bell-labs-michael-eggleston-on-nokias-research-into-topological-quantum-computing [P]
+[1102] K. Laubscher, J. D. Sau, and S. D. Sarma, “Measurement-induced enhancement of the X-parity lifetime in a Majorana tetron,” [arXiv:2610.12223](https://arxiv.org/abs/2610.12223), Oct. 2026. [S]

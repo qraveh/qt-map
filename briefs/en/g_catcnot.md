@@ -6,7 +6,7 @@ status: empty slot
 since: 2030
 one_line: A direct entangling gate between two dissipative cat qubits that keeps the exponential bit-flip suppression intact through the interaction — theory only.
 verdict: Undemonstrated as of 2026-09-04; demote every cat-code qubit-count estimate if no two-cat gate shows measured bias preservation by 2028.
-updated: 2026-12-16
+updated: 2026-12-29
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -24,6 +24,7 @@ No cat–cat entangling gate exists in hardware as of 2026-09-04.
 |---|---|---|---|
 | 2025-02 | Cat–transmon CX at n̄ = 2, per 3 µs cycle of two gates: bit-flip 3.5(4)×10⁻³, phase-flip 9.6(4)×10⁻² → bias > 25 under the gate, > 30 idle | AWS/Caltech (Ocelot) | [D][80] |
 | 2026-07 | Unitary cat–cat CNOT proposed; <10⁻⁶ logical memory claimed, distance 7 / 13 cats | Ye et al. | [S][81] |
+| 2026-10 | Bias-preserving CX between two Kerr cats, held by a Kerr nonlinearity instead of dissipation, through an asymmetrically threaded SQUID (ATS) used as a coupler (simulation): 99.69% in 50 ns with no photon loss; in a separate run at 100 kHz single-photon loss a noise bias of 9922 with the gate fidelity at 77.53% | Yurtseven et al. | [S][1097] |
 | 2030 | 2,000 cats → 100 logical at 10⁻⁶, requiring ≥13-min bit-flip during a CNOT | Alice & Bob | [R][412] |
 
 The neighbour shows the budget's shape: Ocelot's 2.8 µs cycle moved logical error only from 1.75(2)% at distance 3 to 1.65(3)% at distance 5, because the phase-flip per 3 µs cycle of two CX gates is already ~10⁻¹ [D][80].
@@ -70,3 +71,4 @@ Confirm by 2028 if a measured two-cat gate holds bit-flip time within 10× of id
 [88] N. Coppola, “Alice & Bob announces Series B Extension,” Alice & Bob, May 22, 2026. [Online]. Available: https://alice-bob.com/newsroom/alice-bob-announces-series-b-extension/ [C]
 [95] É. Gouzien, D. Ruiz, F.-M. Le Régent, J. Guillaud, and N. Sangouard, “Performance Analysis of a Repetition Cat Code Architecture: Computing 256-bit Elliptic Curve Logarithm in 9 Hours with 126133 Cat Qubits,” *Phys. Rev. Lett.*, vol. 131, Art. no. 040602, Jul. 2023, doi: [10.1103/PhysRevLett.131.040602](https://doi.org/10.1103/PhysRevLett.131.040602). [arXiv:2302.06639](https://arxiv.org/abs/2302.06639). [S]
 [412] Alice & Bob, “Roadmap,” Jun. 23, 2026. [Online]. Available: https://alice-bob.com/roadmap/ [R]
+[1097] K. Yurtseven, S. R. Jha, A. Limaye, R. Pokhrel, M. M. Kamelabad, and M. W. Amin, “Bias-Preserving Entanglement of Kerr-Cat Qubits with an ATS Coupler,” [arXiv:2610.28749](https://arxiv.org/abs/2610.28749), Oct. 2026. [S]

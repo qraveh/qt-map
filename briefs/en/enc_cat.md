@@ -6,7 +6,7 @@ status: demonstrated
 since: 2020
 one_line: A two-photon-dissipation-stabilised coherent-state qubit whose bit-flips fall exponentially with photon number while phase-flips rise linearly with it.
 verdict: The bias is real but small where measured — bias > 25 under a CX at n̄ = 2; the resource estimates imply a cavity lifetime near 50 ms, twice the best ever built.
-updated: 2026-12-16
+updated: 2026-12-29
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -23,6 +23,7 @@ A qubit spanned by two coherent states of a cavity mode, held there by engineere
 | 2025-02 | Per 3 µs cycle of two CX gates at n̄ = 2: phase-flip 9.6(4)×10⁻², bit-flip 3.5(4)×10⁻³ → bias > 25, idle > 30; repetition code 1.75(2)% (d=3, n̄=1) → 1.65(3)% (d=5, n̄=1.5) per 2.8 µs cycle | AWS/Caltech | [D][80] |
 | 2025-09 | 12-cat chip: mean bit-flip 44 min, peak 252 min, preliminary | Alice & Bob | [C][77] |
 | 2025-02 | Squeezed-cat variant: 22 s bit-flip | Alice & Bob | [D][78] |
+| 2026-11 | Kerr-cat variant, the cat held by a Kerr nonlinearity under a two-photon drive, with autonomous cooling: idle bit-flip time 448 ± 57 s at n̄ = 33.8, where the phase-flip time could not be measured; both measured at n̄ = 24.2, 3.55 ± 0.23 s and 113 ± 24 ns; no two-qubit gate | Weizmann Institute | [P][1096] |
 
 Phase-flip dominates: ~10⁻¹ per cycle where a code has run, against the ~10⁻³ assumed; bit-flip suppression stopped being the problem two years ago.
 
@@ -68,3 +69,4 @@ Confirm by 2027 if phase-flip per cycle falls below 10⁻² with bias above 100 
 [96] D. Ruiz, J. Guillaud, A. Leverrier, M. Mirrahimi, and C. Vuillot, “LDPC-cat codes for low-overhead quantum computing in 2D,” *Nat. Commun.*, vol. 16, Art. no. 1040, 2025, doi: [10.1038/s41467-025-56298-8](https://doi.org/10.1038/s41467-025-56298-8). [arXiv:2401.09541](https://arxiv.org/abs/2401.09541). [S]
 [319] O. Milul *et al.*, “Superconducting Cavity Qubit with Tens of Milliseconds Single-Photon Coherence Time,” *PRX Quantum*, vol. 4, no. 3, Art. no. 030336, Sep. 2023, doi: [10.1103/PRXQuantum.4.030336](https://doi.org/10.1103/PRXQuantum.4.030336). [D]
 [412] Alice & Bob, “Roadmap,” Jun. 23, 2026. [Online]. Available: https://alice-bob.com/roadmap/ [C]
+[1096] S. Hazanov, M. Svintsov, U. Goldblatt, B. Guttel, F. Lafont, and S. Rosenblum, “Autonomous cooling of Kerr-cat qubits to minutes-long bit-flip times,” [arXiv:2611.04868](https://arxiv.org/abs/2611.04868), Nov. 2026. [P]

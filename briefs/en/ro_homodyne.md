@@ -6,7 +6,7 @@ status: demonstrated
 since: 2012
 one_line: "A signal mode interfered with a strong local oscillator on a balanced photodiode pair, whose difference current samples one chosen field quadrature — the computational measurement of continuous-variable and GKP machines."
 verdict: "The receiver physics is mature — integrated detectors stay shot-noise-limited to 9–20 GHz against a 1 MHz machine clock — but as of 2026-09-26 no CV machine has published the efficiency or electronic-noise clearance of its computational homodyne channels, and upstream loss, not the detector, sets the error floor."
-updated: 2026-09-26
+updated: 2026-12-29
 ---
 
 LO = local oscillator; GKP = Gottesman–Kitaev–Preskill grid state; MBQC = measurement-based quantum computation; PNR = photon-number-resolving; TES = transition-edge sensor; TIA = transimpedance amplifier; OPA = optical parametric amplifier; G1–G7 = the report's goal classes (see Actors & economics).
@@ -27,6 +27,7 @@ Efficiency η acts as loss before an ideal detector: variance V is recorded as �
 | 2021 | Silicon photonics + GaAs TIA: shot-noise-limited beyond 20 GHz, 28 dB clearance | Ghent Univ. | [D][639] |
 | 2023 | OPA pre-amplification: 5.2 ± 0.5 dB squeezing, DC–43 GHz, uncorrected | Univ. of Tokyo, NTT | [D][640] |
 | 2025 | Aurora: on-chip homodyne, 12 modes per 1 MHz cycle, single-cycle feed-forward | Xanadu | [D][173] |
+| 2026 | Camera homodyne: 60 frequency modes read at once on one CCD camera, clearance above 24 dB on each; the 95 % is the camera's quantum efficiency, path efficiency and frame rate not given | KAIST | [P][1095] |
 | 2026 | Squeezer and homodyne on one chip: 34 modes, ~3 dB, 72 % efficiency | Univ. of Virginia | [D][641] |
 
 Speed is solved three orders of magnitude beyond need; efficiency is not. The one generation-plus-detection chip reaches 72 % [D][641], and Aurora states no efficiency, bandwidth or clearance for its channels [D][173]. OPA pre-amplification sidesteps the detector: equivalent post-amplifier loss falls from 92.4 % to 0.4 % [D][640]. Dominant term: loss upstream — ~56 % in Aurora's heralding paths, over 95 % in its heralded paths, against ~1 % budgets [D][173].
@@ -84,3 +85,4 @@ Open questions. (1) Aurora's per-channel efficiency and clearance? (2) Can photo
 [640] A. Inoue *et al.*, “Toward a multi-core ultra-fast optical quantum processor: 43-GHz bandwidth real-time amplitude measurement of 5-dB squeezed light using modularized optical parametric amplifier with 5G technology,” *Appl. Phys. Lett.*, vol. 122, Art. no. 104001, 2023, doi: [10.1063/5.0137641](https://doi.org/10.1063/5.0137641). [arXiv:2205.14061](https://arxiv.org/abs/2205.14061). [D]
 [641] H. Chen *et al.*, “Heterogeneously Integrated Squeezed-Light Generation and Detection on a Single Photonic Chip,” [arXiv:2608.13218](https://arxiv.org/abs/2608.13218), Aug. 2026. [D]
 [642] Xanadu, “Xanadu Unveils 1st On-Chip Error-Resistant Photonic Qubit,” HPCwire, Jun. 5, 2025. [Online]. Available: https://www.hpcwire.com/off-the-wire/xanadu-unveils-1st-on-chip-error-resistant-photonic-qubit/ [P]
+[1095] Y.-D. Yoon, C. Roh, G. Gwak, and Y.-S. Ra, “Camera-enabled scalable homodyne detection of multimode quantum light,” [arXiv:2606.10387](https://arxiv.org/abs/2606.10387), Jun. 2026. [P]

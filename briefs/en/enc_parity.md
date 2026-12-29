@@ -6,7 +6,7 @@ status: theory / design only
 since: 2025
 one_line: One logical qubit in the fermion parity of four Majorana zero modes on two wires; Z and X are parities of different mode pairs, both non-local.
 verdict: Not a working encoding as of 4 Sep 2026 — its X channel lives ~1000× shorter than its Z channel; falsified as fault-tolerance-relevant unless that ratio falls below 10× by 2028.
-updated: 2026-09-04
+updated: 2026-12-29
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -17,7 +17,7 @@ a fabricated (1.0) · b not a gate · c no readout · d no transport
 e no control · f asymmetric, poisoning-dominated · g inherits the wire fab
 
 ## Physics & limits
-Protection is a length and a gap: parity splitting falls exponentially with length over coherence length, poisoning as the gap rises against temperature and quasiparticle density [S][421]. Neither is published. Published instead: 12.4 ms on the Z loop against 14.5 µs on the X loop in one device [D][20]. Both are fermion parities, so the ~1000× factor is geometric: the X loop encloses both wires and captures quasiparticles over a larger cross-section [D][20]. A code needs comparable rates on both bases, and this is not usable bias: the short basis is the one a measurement-based gate projects most. Moving the floor means a larger gap (lead replaced aluminium [D][21]), quasiparticle trapping and a smaller X loop.
+Protection is a length and a gap: parity splitting falls exponentially with length over coherence length, poisoning as the gap rises against temperature and quasiparticle density [S][421]. Neither is measured directly. Published instead: 12.4 ms on the Z loop against 14.5 µs on the X loop in one device [D][20]. Both are fermion parities, but the authors' model gives them different causes: quasiparticles entering from outside set the long time, a fermion tunnelling between the two modes of one wire, whose splitting they estimate at 0.1–0.3 µeV, sets the short one [D][20]. A code needs comparable rates on both bases, and this is not usable bias: the short basis is the one a measurement-based gate projects most. Moving the short time means a smaller splitting: a wire longer against its coherence length, a ratio the authors put at 1 or somewhat more here against the roughly 10 that fault tolerance needs, and a larger topological gap [D][20]; the long time moves with the gap against quasiparticles (lead replaced aluminium [D][21]).
 
 ## Engineering state of the art
 | Year | Figure | Who | Tag+key |
@@ -28,7 +28,7 @@ Protection is a length and a gap: parity splitting falls exponentially with leng
 
 No logical state prepared, no X measurement, no coherence time or logical error rate for a tetron [D][21].
 
-The arXiv text of [20] also gives X ~4 µs and Z ~9.3 ms for other tunings, against the 14.5 µs / 12.4 ms quoted above. No non-Microsoft tetron exists. Not published: a Majorana splitting, a wire length over coherence length or a quasiparticle density for any tetron, so the protection claim cannot be checked numerically; and whether the X/Z asymmetry is geometric or intrinsic.
+The arXiv text of [20] also gives X ~4 µs at another flux point, beside a slow ~9.3 ms switching in the same record put down to quasiparticle poisoning, against the 14.5 µs / 12.4 ms quoted above. No non-Microsoft tetron exists. Not measured: a Majorana splitting (the 0.1–0.3 µeV is a model estimate), a coherence length or a quasiparticle density for any tetron, so the protection claim cannot be checked numerically; and the authors do not rule out non-topological explanations of the signals.
 
 ## Manufacturing, materials & supply chain
 No process of its own; the encoding fixes a geometry. Two wires, a backbone and the dots closing each loop cost more area and steps than a bare wire, and the X loop's coupling elements are exactly what a Z-only measurement avoids. Bring-up is per device: the 2026 rf technique resolves wire-end-state splitting to µeV so array devices can be tuned at all [D][21]. Below it is in-house InAs–Pb epitaxy, unreplicated outside Microsoft; no export-control category specific to it.

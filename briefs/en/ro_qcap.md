@@ -6,7 +6,7 @@ status: emerging
 since: 2025
 one_line: Dispersive gate sensing of a Majorana island's quantum capacitance by rf reflectometry, reading fermion parity without charge transfer; non-destructive and mid-circuit.
 verdict: The method is real and independently replicated; falsified as fault-tolerance-grade unless an assignment error below 10⁻³ at a stated integration time is published by 2028, on any stack.
-updated: 2026-09-04
+updated: 2026-12-29
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -17,7 +17,7 @@ a fabricated (1.0) · b not a gate · c quantum capacitance, ~4 µs, non-destruc
 d no transport · e rf reflectometry from room temperature · f assignment error plus poisoning · g MBE wire stack
 
 ## Physics & limits
-Signal accumulates as √t while parity survives only until a quasiparticle arrives, so assignment error is a race, modelled as err ≈ ½[1 − e^(−2t/τ)·erf(SNR/√2)²] at mean SNR near 1.2 per µs [D][20]. The floor is the poisoning time τ, set by loop geometry, not the amplifier: the same device gives 12.4 ms on the Z loop against 14.5 µs on the X loop, attributed to the two-loop configuration's larger quasiparticle-capture cross-section [D][20]. Lead replaced aluminium to raise τ [D][21]. What it reads is contested: Nature's editor's note says the results do not by themselves establish Majorana zero modes [P][214].
+Signal accumulates as √t while parity survives only until a quasiparticle arrives, so assignment error is a race, modelled as err ≈ ½[1 − e^(−2t/τ)·erf(SNR/√2)²] at mean SNR near 1.2 per µs [D][20]. The floor is the parity lifetime τ of the loop that is read, not the amplifier: the same device gives 12.4 ms on the Z loop, set by quasiparticle poisoning from outside, against 14.5 µs on the X loop, which the authors attribute to parity switches inside a wire [D][20]. Lead replaced aluminium to raise τ [D][21]. What it reads is contested: Nature's editor's note says the results do not by themselves establish Majorana zero modes [P][214].
 
 ## Engineering state of the art
 | Year | Figure | Who | Tag+key |
@@ -28,7 +28,7 @@ Signal accumulates as √t while parity survives only until a quasiparticle arri
 
 Typical at scale is undefined: no multiplexed multi-tetron readout is published; the 2026 device came up one wire at a time [D][21].
 
-The arXiv full text of [20] also gives X ~4 µs and Z ~9.3 ms for other tunings, against the 14.5 µs / 12.4 ms used here. The quasiparticle-poisoning rate during a readout dwell has only been inferred, never measured directly. Not published: a readout-specific R&D spend.
+The arXiv full text of [20] also gives X ~4 µs at another flux point, beside a slow ~9.3 ms switching in the same record put down to quasiparticle poisoning, against the 14.5 µs / 12.4 ms used here. The quasiparticle-poisoning rate during a readout dwell has only been inferred, never measured directly. Not published: a readout-specific R&D spend.
 
 ## Manufacturing, materials & supply chain
 No dedicated process: dots, gates and loop share the wire device's lithography, resonator off-chip. Room-temperature rf drive and demodulation feed a millikelvin amplifier, from the merchant control-electronics base superconducting readout uses [C][G:NVQLINK-LAUNCH-2025-10-28]; no single point of failure beyond the wire stack, and no export-control category specific to it. I/O is a gate line and a resonator per measurable parity, multiplexed on a shared feedline: 10³ is solved packaging. The wall is time: 3.6 µs is fast against 12.4 ms, slow against 14.5 µs, so at 10⁴–10⁶ the limit is how many X projections fit in the shorter window.

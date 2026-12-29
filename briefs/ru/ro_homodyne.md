@@ -6,7 +6,7 @@ status: demonstrated
 since: 2012
 one_line: "Сигнальная мода, интерферирующая с сильным локальным осциллятором на балансной паре фотодиодов, разностный ток которой отбирает одну выбранную квадратуру поля, — вычислительное измерение машин на непрерывных переменных и GKP."
 verdict: "Физика приёмника зрелая — интегральные детекторы остаются ограниченными дробовым шумом до 9–20 GHz при тактовой частоте машины 1 MHz, — но по состоянию на 2026-09-26 ни одна машина на непрерывных переменных не опубликовала эффективность или запас над электронным шумом (clearance) своих вычислительных гомодинных каналов, а пол ошибки задают потери выше по тракту, а не детектор."
-updated: 2026-09-26
+updated: 2026-12-29
 ---
 
 LO = локальный осциллятор (local oscillator); GKP = решёточное состояние Готтесмана–Китаева–Прескилла (Gottesman–Kitaev–Preskill); MBQC = квантовые вычисления на основе измерений (measurement-based quantum computation); PNR = с разрешением числа фотонов (photon-number-resolving); TES = сенсор на крае сверхпроводящего перехода (transition-edge sensor); TIA = трансимпедансный усилитель; OPA = оптический параметрический усилитель; G1–G7 = классы целей отчёта (см. «Участники и экономика»).
@@ -27,6 +27,7 @@ LO = локальный осциллятор (local oscillator); GKP = решё�
 | 2021 | Кремниевая фотоника + TIA на GaAs: ограничен дробовым шумом за пределами 20 GHz, запас 28 dB | Ghent Univ. | [D][639] |
 | 2023 | Предусиление OPA: сжатие 5.2 ± 0.5 dB, DC–43 GHz, без поправок | Univ. of Tokyo, NTT | [D][640] |
 | 2025 | Aurora: гомодин на чипе, 12 мод за цикл 1 MHz, прямая связь за один цикл | Xanadu | [D][173] |
+| 2026 | Гомодин на камере: 60 частотных мод считываются разом одной ПЗС-камерой, запас над шумом выше 24 dB на каждой; 95 % относятся к квантовой эффективности камеры, эффективность всего тракта и частота кадров не приведены | KAIST | [P][1095] |
 | 2026 | Сжиматель и гомодин на одном чипе: 34 моды, ~3 dB, эффективность 72 % | Univ. of Virginia | [D][641] |
 
 Скорость решена с запасом на три порядка сверх необходимого; эффективность — нет. Единственный чип «генерация плюс детектирование» достигает 72 % [D][641], а Aurora не указывает для своих каналов ни эффективности, ни полосы, ни запаса над шумом [D][173]. Предусиление OPA обходит детектор: эквивалентная потеря после усилителя падает с 92.4 % до 0.4 % [D][640]. Доминирующий член: потери выше по тракту — ~56 % в оповещающих (heralding) путях Aurora и более 95 % в её путях с оповещением при бюджетах ~1 % [D][173].
@@ -84,3 +85,4 @@ LO = локальный осциллятор (local oscillator); GKP = решё�
 [640] A. Inoue *et al.*, “Toward a multi-core ultra-fast optical quantum processor: 43-GHz bandwidth real-time amplitude measurement of 5-dB squeezed light using modularized optical parametric amplifier with 5G technology,” *Appl. Phys. Lett.*, vol. 122, Art. no. 104001, 2023, doi: [10.1063/5.0137641](https://doi.org/10.1063/5.0137641). [arXiv:2205.14061](https://arxiv.org/abs/2205.14061). [D]
 [641] H. Chen *et al.*, “Heterogeneously Integrated Squeezed-Light Generation and Detection on a Single Photonic Chip,” [arXiv:2608.13218](https://arxiv.org/abs/2608.13218), Aug. 2026. [D]
 [642] Xanadu, “Xanadu Unveils 1st On-Chip Error-Resistant Photonic Qubit,” HPCwire, Jun. 5, 2025. [Online]. Available: https://www.hpcwire.com/off-the-wire/xanadu-unveils-1st-on-chip-error-resistant-photonic-qubit/ [P]
+[1095] Y.-D. Yoon, C. Roh, G. Gwak, and Y.-S. Ra, “Camera-enabled scalable homodyne detection of multimode quantum light,” [arXiv:2606.10387](https://arxiv.org/abs/2606.10387), Jun. 2026. [P]

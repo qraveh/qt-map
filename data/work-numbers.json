@@ -1,5 +1,5 @@
 {
- "next": 1092,
+ "next": 1103,
  "works": [
   {
    "n": 1,
@@ -9326,6 +9326,108 @@
     "u:https://www.fz-juelich.de/en/news/archive/press-release/2022/2022-01-17-juniq-europes-first-quantum-computer-with-5000-qubits",
     "t:europe s first annealing quantum computer with more than 5 0"
    ]
+  },
+  {
+   "n": 1092,
+   "ids": [
+    "doi:10.1038/s41586-021-04292-7",
+    "arxiv:2106.03082",
+    "u:arxiv:2106.03082",
+    "t:precision tomography of a three qubit donor quantum processo"
+   ],
+   "label": "MAY+22"
+  },
+  {
+   "n": 1093,
+   "ids": [
+    "doi:10.1126/science.ady3799",
+    "arxiv:2503.06872",
+    "u:arxiv:2503.06872",
+    "t:scalable entanglement of nuclear spins mediated by electron "
+   ],
+   "label": "SBA+25"
+  },
+  {
+   "n": 1094,
+   "ids": [
+    "arxiv:2609.13744",
+    "u:arxiv:2609.13744",
+    "t:room temperature storage of entanglement in a silicon carbid"
+   ],
+   "label": "RLH+26"
+  },
+  {
+   "n": 1095,
+   "ids": [
+    "arxiv:2606.10387",
+    "u:arxiv:2606.10387",
+    "t:camera enabled scalable homodyne detection of multimode quan"
+   ],
+   "label": "YRGR26"
+  },
+  {
+   "n": 1096,
+   "ids": [
+    "arxiv:2611.04868",
+    "u:arxiv:2611.04868",
+    "t:autonomous cooling of kerr cat qubits to minutes long bit fl"
+   ],
+   "label": "HSG+26"
+  },
+  {
+   "n": 1097,
+   "ids": [
+    "arxiv:2610.28749",
+    "u:arxiv:2610.28749",
+    "t:bias preserving entanglement of kerr cat qubits with an ats "
+   ],
+   "label": "YJL+26"
+  },
+  {
+   "n": 1098,
+   "ids": [
+    "arxiv:2611.06136",
+    "u:arxiv:2611.06136",
+    "t:robust geometric gates for qccd architecture"
+   ],
+   "label": "ZTW+26a"
+  },
+  {
+   "n": 1099,
+   "ids": [
+    "doi:10.1103/physrevx.15.011040",
+    "arxiv:2401.18056",
+    "u:arxiv:2401.18056",
+    "t:multi zone trapped ion qubit control in an integrated photon"
+   ],
+   "label": "MVM+25a"
+  },
+  {
+   "n": 1100,
+   "ids": [
+    "arxiv:2607.04896",
+    "u:arxiv:2607.04896",
+    "t:photonic cluster state generation from a quantum dot emittin"
+   ],
+   "label": "PHM+26"
+  },
+  {
+   "n": 1101,
+   "ids": [
+    "arxiv:2606.16741",
+    "u:arxiv:2606.16741",
+    "t:hybrid free space fiber delay line for scalable heralded sin"
+   ],
+   "label": "PCW26"
+  },
+  {
+   "n": 1102,
+   "ids": [
+    "arxiv:2610.12223",
+    "u:arxiv:2610.12223",
+    "t:measurement induced enhancement of the x parity lifetime in "
+   ],
+   "label": "LSS26"
   }
  ]
 }

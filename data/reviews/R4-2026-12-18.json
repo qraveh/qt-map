@@ -4,7 +4,7 @@
  "reviewer": "an independent review of the Atlas and of the course by Codex (package AR-20261218 of 18 Dec 2026, received as a folder): an index of 94 records, 72 on the Atlas and 22 on the course, each with a decision word, a locator, a primary source, what must be preserved and an acceptance test. Of the 72, the review marks 26 CORRECT, 28 PROPOSE, 10 INVESTIGATE and 6 KEEP, and two carry two words",
  "edition_reviewed": "the Atlas at f870d88 (edition 2026.09 and its updates, data through 17 Dec 2026)",
  "verdict_quoted": "none quoted: each record of the package carries its own decision word (KEEP, CORRECT, INVESTIGATE, DEFER or PROPOSE)",
- "editor_verdict": "«вноси» (28 Dec 2026), in answer to the question whether to enter the review into the Atlas beginning with its 26 corrections. First pass, 28 Dec 2026: every record marked CORRECT checked against the data and, where it names a figure, against the primary source; what held up is applied in data/changes/2026-12-28.json. The records marked INVESTIGATE and PROPOSE follow in later passes; a proposal of a new machine or technology is shown to the editor before it is entered. Second pass, 29 Dec 2026: the ten records marked INVESTIGATE and the six marked KEEP checked the same way; what held up and needs no decision is applied in data/changes/2026-12-29.json, and nine questions that are a rule, a score, a status or a new row are filed there as doubt items for the editor. The 28 proposals remain Third pass, 29 Dec 2026: the proposals that add no machine and no technology are read at their sources and entered group by group in data/changes/2026-12-29.json; a proposed machine row or map node is filed there as a doubt item and waits for the editor's word, and a proposal of a new field or record kind is held for the next edition.",
+ "editor_verdict": "«вноси» (28 Dec 2026), in answer to the question whether to enter the review into the Atlas beginning with its 26 corrections. First pass, 28 Dec 2026: every record marked CORRECT checked against the data and, where it names a figure, against the primary source; what held up is applied in data/changes/2026-12-28.json. The records marked INVESTIGATE and PROPOSE follow in later passes; a proposal of a new machine or technology is shown to the editor before it is entered. Second pass, 29 Dec 2026: the ten records marked INVESTIGATE and the six marked KEEP checked the same way; what held up and needs no decision is applied in data/changes/2026-12-29.json, and nine questions that are a rule, a score, a status or a new row are filed there as doubt items for the editor. The 28 proposals remained for a third pass. Third pass, 29 Dec 2026: the proposals that add no machine and no technology are read at their sources and entered group by group in data/changes/2026-12-29.json; a proposed machine row or map node is filed there as a doubt item and waits for the editor's word, and a proposal of a new field or record kind is held for the next edition.",
  "findings": [
   {
    "id": "R4-D01",
@@ -578,6 +578,88 @@
     "§4",
     "§9"
    ]
+  },
+  {
+   "id": "R4-D09",
+   "claim": "The donor brief knows one line of devices, SQC's. An ion-implanted line at UNSW has a gate between two nuclei that share one electron (2022) and a link between two donors through the exchange of their electrons (2025): two topologies and two kinds of figure, which must stay apart, must not be assigned to SQC's eleven-qubit machine, and whose Bell-state fidelity must not be turned into a gate fidelity.",
+   "verdict": "confirmed at both papers (Nature 601, 348–353 and Science 389, 1234–1238, verified in PubMed; the figures read in the arXiv texts, the Bell figure of the second from the arXiv text because PubMed's abstract shows it as a formula placeholder)",
+   "class": "coverage",
+   "disposition": "fixed for the text — the brief donor names the second line and gives the two results in two rows, each with its own kind of figure, and says that neither is a figure of SQC's processor (works 1092, 1093), in three languages. Not changed: the brief's verdict («a single practitioner»), a judgement, and the register, where the review would consider rows for the two laboratory devices; a doubt item gives the recommendation (a qualifier in the verdict; no rows).",
+   "fix_commit": "r4-2026-12-18, third pass (29 Dec 2026)",
+   "pages": [
+    "brief donor"
+   ]
+  },
+  {
+   "id": "R4-D10",
+   "claim": "A room-temperature register in silicon carbide stores entanglement in two nuclear memories: three distinct observables, a 240-fold ratio that needs its reference, and a local memory that is neither a remote link nor a reason to select a fabrication node; the review would add it beside the earlier SiC evidence and add a silicon-carbide fabrication alternative.",
+   "verdict": "confirmed at the preprint (arXiv:2609.13744v1). The quotient of the two lifetimes the paper gives, 244 ± 17 µs and 1.06 ± 0.05 µs, is 230; «a factor of 240» is the paper's own wording",
+   "class": "coverage",
+   "disposition": "fixed for the text, placed otherwise than proposed — the register is driven by selective microwave and radio-frequency pulses on strongly coupled nuclei, so by the line that the brief g_ddhf itself draws it is evidence of g_mwspin; it stands in that paragraph, beside the direct RF CNOT in SiC, with its three fidelities, both lifetimes and the words «a local memory at one node, not a link between nodes» (work 1094), in three languages. Held for the next edition: the silicon-carbide fabrication alternative (a doubt item).",
+   "fix_commit": "r4-2026-12-18, third pass (29 Dec 2026)",
+   "pages": [
+    "brief g_ddhf"
+   ]
+  },
+  {
+   "id": "R4-D11",
+   "claim": "A camera reads 60 frequency modes of squeezed light at once: an implementation alternative under homodyne readout. The number of channels, the detector's quantum efficiency, the clearance, the overall loss and the update rate are different quantities; 60 modes are neither a latency, nor a machine count, nor 60 logical qubits.",
+   "verdict": "confirmed at the preprint (arXiv:2606.10387v1); a frame rate and a total detection efficiency are not named in the pages read",
+   "class": "coverage",
+   "disposition": "fixed for the text — a row of the brief ro_homodyne gives the 60 modes, the clearance above 24 dB and the 95 % as the camera's quantum efficiency, and says that the path efficiency and the frame rate are not given (work 1095), in three languages. Held for the next edition: separate fields for these quantities and the comparison with serial time multiplexing (a doubt item).",
+   "fix_commit": "r4-2026-12-18, third pass (29 Dec 2026)",
+   "pages": [
+    "brief ro_homodyne"
+   ]
+  },
+  {
+   "id": "R4-D12",
+   "claim": "A cooled Kerr-cat qubit holds its bit for minutes: a dated operating point of its own under the cat encoding, where a bit-flip lifetime alone is neither a phase lifetime nor a protected memory. A simulated bias-preserving CX through an ATS coupler must not clear the empty slot of the cat–cat gate, and its fidelity without loss and its bias under loss must not appear as one operating point.",
+   "verdict": "confirmed at both preprints (arXiv:2611.04868v1; arXiv:2610.28749v2, a numerical simulation: under the 100 kHz loss at which the bias of 9922 is found, the gate fidelity is 77.53%)",
+   "class": "coverage",
+   "disposition": "fixed for the text — a row of the brief enc_cat gives the 448 ± 57 s with its photon number and without a phase-flip time, and the pair measured together (3.55 ± 0.23 s and 113 ± 24 ns), with the words «no two-qubit gate» (work 1096); a row of the brief g_catcnot gives the simulation as a simulation, grade [S], its two runs apart (work 1097), and the status stays «empty slot»; in three languages.",
+   "fix_commit": "r4-2026-12-18, third pass (29 Dec 2026)",
+   "pages": [
+    "brief enc_cat",
+    "brief g_catcnot"
+   ]
+  },
+  {
+   "id": "R4-D15",
+   "claim": "The brief on shuttling between trap zones says that transport has no benchmark of its own. Two experiments measure an operation with transport inside it: single-qubit gates spread over two and three zones, and a Ramsey sequence split by a 200 µs move. Both absolute pairs of fidelities are to be kept, the 200 µs is not to be combined with the ratios of the other experiment, and nothing is a result of Helios.",
+   "verdict": "confirmed at both papers (arXiv:2611.06136v1; arXiv:2401.18056v4, whose journal version, Phys. Rev. X 15, 011040, is identified by the DOI on the arXiv record and was not read at the publisher). In the first the field gradient that makes the gates differ was introduced for the test",
+   "class": "coverage",
+   "disposition": "fixed for the text — a sentence of the brief cx_qccd gives the Ramsey contrast of 0.989(5) with its 375 µm and 200 µs, and the two pairs of process fidelities with the words that the gradient was applied for the test, and says that neither is a two-qubit gate or a junction figure (works 1098, 1099), in three languages; no ratio is given. Held for the next edition: a transport-conditioned benchmark as a kind of record (a doubt item).",
+   "fix_commit": "r4-2026-12-18, third pass (29 Dec 2026)",
+   "pages": [
+    "brief cx_qccd"
+   ]
+  },
+  {
+   "id": "R4-D16",
+   "claim": "Two values near 0.89 in the photonic resource-state literature of 2026 describe unrelated properties: the photon indistinguishability of a telecom-wavelength quantum dot under narrow filtering, and the transmission per cycle of a delay line. Neither is a fusion yield, the two must not be multiplied, and the microwave fusion result already in the brief [885] must not be entered again as an optical source.",
+   "verdict": "confirmed at both preprints (arXiv:2607.04896v1; arXiv:2606.16741v2). The indistinguishability of the photons after the delay line is the authors' estimate, not a measurement",
+   "class": "coverage",
+   "disposition": "fixed for the text — three sentences of the brief src_resource give the telecom cluster state with its process fidelity and both visibilities, each with its setting, the delay line with its transmission per cycle, its cycle time and its 1/e storage, and the words that the two 0.89 are unrelated quantities and that neither is a fusion success probability (works 1100, 1101), in three languages. Not entered: the review's survival after 19 cycles, which it calls a calculation itself; [885] is not entered again.",
+   "fix_commit": "r4-2026-12-18, third pass (29 Dec 2026)",
+   "pages": [
+    "brief src_resource"
+   ]
+  },
+  {
+   "id": "R4-D17",
+   "claim": "A model of 2026 says that the coupling to the measurement dot stabilises the measured X states of a Majorana tetron, so the X-loop switching time seen under continuous readout need not be the lifetime of the idle qubit. It is a sensitivity of a model, not device data: the measured 12.4 ms and 14.5 µs stay, no bare lifetime is computed back, and no status changes.",
+   "verdict": "confirmed at the preprint (arXiv:2610.12223v1, theory). Found on the way, not the review's: the briefs g_mbq, ro_qcap and enc_parity and the node enc_parity gave the wrong cause of the short X time (a larger cross-section for capturing quasiparticles), where the experiment's authors name parity switches inside a wire, and read a slow switching of ~9.3 ms in an X record as a second Z-loop lifetime",
+   "class": "coverage",
+   "disposition": "fixed for the text — the briefs majorana and g_mbq carry the model's caution with the grade [S] and the words «theory only» (work 1102), in three languages; the record of enc_parity names its protocol, «switching times under continuous readout». The thread's own finding is corrected in the three briefs, in the node's attributes and in the record (its own item in the change ledger, with the sentence that the earlier text had misread). Held for the next edition: a field for the readout protocol (a doubt item).",
+   "fix_commit": "r4-2026-12-18, third pass (29 Dec 2026)",
+   "pages": [
+    "brief majorana",
+    "brief g_mbq",
+    "brief enc_parity",
+    "brief ro_qcap",
+    "technology card: enc_parity"
+   ]
   }
  ],
  "pending": {
@@ -586,14 +668,7 @@
    "D04",
    "D07",
    "D08",
-   "D09",
-   "D10",
-   "D11",
-   "D12",
    "D14",
-   "D15",
-   "D16",
-   "D17",
    "X01",
    "X02",
    "X03",
