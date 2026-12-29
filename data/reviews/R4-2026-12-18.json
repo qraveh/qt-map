@@ -884,8 +884,27 @@
     "R4-REG-015",
     "R4-CORE-06"
    ],
-   "result": "Four files differ between the two commits: this ledger, the change ledger of 29 Dec 2026 and one line in each of machine-codes.csv and machine-stations.csv. In the register rows of the nine findings two fields differ, both notes. The note of ibm-nighthawk-r2 / triangular_color gives p. 11 and the sentence on corrections applied in postprocessing and in real time as the preprint has it; the row's date of check and its figures are as they were. The note of the decoder cell of zju-bb36 says that no decoder technology of the map is assigned, names the decoders and their offline run, and points to the evidence row and to the doubt item of 28 Dec 2026 that asks the editor; the technology stays «none». The exports, the briefs, the report and every built page are identical on the two commits, and so are the 29 points of figure 8.1.",
+   "result": "Four files differ between the two commits: this ledger, the change ledger of 29 Dec 2026 and one line in each of machine-codes.csv and machine-stations.csv. In the register rows of the nine findings two fields differ, both notes. The note of ibm-nighthawk-r2 / triangular_color gives p. 11 and the sentence on corrections applied in postprocessing and in real time as the preprint has it; the row's value of «checked» (yes) and its figures are as they were. The note of the decoder cell of zju-bb36 says that no decoder technology of the map is assigned, names the decoders and their offline run, and points to the evidence row and to the doubt item of 28 Dec 2026 that asks the editor; the technology stays «none». The exports, the briefs, the report and every built page are identical on the two commits, and so are the 29 points of figure 8.1.",
    "not_covered": "The second party built nothing and ran no browser suite, and it covers no commit after d264739. The commit that enters the five machines on the editor's word of 29 Dec 2026, with its texts and ledgers, is therefore not retested by a second party."
+  },
+  {
+   "date": "2026-12-29",
+   "by": "the same second party",
+   "at": "99574b0, the commit that entered the five machines and has been main since 29 Dec 2026, compared with d264739 for the nine findings only; a look, not a retest of that commit",
+   "findings": [
+    "R4-D01",
+    "R4-REG-001",
+    "R4-REG-002",
+    "R4-REG-003",
+    "R4-REG-007",
+    "R4-REG-009",
+    "R4-REG-014",
+    "R4-REG-015",
+    "R4-CORE-06"
+   ],
+   "result": "No field of the register rows of the nine findings differs from d264739, and the 29 points of figure 8.1 are the same. The sentence of H4 prints, in three languages, 5/19, 8/29, 21/53, 18/68, then 5/19, 8/29, 16/53, 11/68, then 5/19, 7/26, 16/41, 10/45, which is the second party's recount on that commit (one new row in the cohort of 2023, four in the cohort of 2026); the in-loop machines are the same six; the accept records, the lines with the gate figure and the lines with the pair of emulator parameters are as they were. For R4-D01 the other side of the finding was compared with the passages the second party had saved on 28 Dec 2026: Q-STAR.NRW stands in the roadmap of the new machine arque-juniq-5q and still not with JION, and that cell (up to 200 qubits, to the end of 2029, about EUR 35 million), the row's five qubits and its qubit type say what the release of 24 Nov 2026 says. The release of 3 Sep 2026 gave «up to around € 25 million» for the same project; the cell gives the later figure and does not mention the earlier one.",
+   "applied_after": "One phrase of the entry above was corrected on the second party's remark: it had said «the row's date of check», where the column «checked» holds «yes» (a date in it was the fault of R4-REG-009) and the dates stand in the note. Whether the earlier funding figure joins the cell is left to the editor; nothing of the register changed.",
+   "not_covered": "Nothing else of the five new rows was compared with a source by the second party, and it read neither the texts nor the ledgers of that commit: the commit has no second-party retest."
   }
  ]
 }
