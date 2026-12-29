@@ -6,7 +6,7 @@ status: demonstrated
 since: 2016
 one_line: "Control and readout lines from room-temperature electronics reach each superconducting qubit through the face of the chip — coaxial pins, contact probes, superconducting vias or a stacked signal die — instead of being routed in the chip plane to its edge."
 verdict: "Carries a 256-qubit processor (RIKEN/Fujitsu) and a >500-qubit wafer-scale package (OQC); it removes the edge-routing wall but not the line count, and line crosstalk has been published only for a four-qubit device as of 2026-09-26."
-updated: 2026-09-30
+updated: 2026-12-29
 ---
 
 TSV = through-silicon via; MXC = mixing chamber, the coldest refrigerator stage; T1, T2e = relaxation and echoed dephasing times; G1–G7 = the report's goal classes (see Actors & economics).
@@ -34,6 +34,8 @@ Heat is set per line, not by the route: OQC's fully wired wafer-scale package is
 | 2026-02 | >500 qubits on a 3-inch die; median T1 97 µs, T2e 129 µs | OQC | [D][311] |
 
 Among the register's carriers, beyond 256 gate-coupled qubits only claims exist: VIO-40K (VIO is QuantWare's vertical-wiring architecture), 40,000 lines for 10,000 qubits in chiplet modules, shipping 2028 [C][536]. No Japanese machine has a two-qubit error in the register, and OQC's package reports coherence and readout, not gates [D][311].
+
+A line through a chip is not a coupler through a chip. In a Nanjing University and Tencent device of May 2026, tunable couplers inside a sapphire carrier chip join qubits on the two chips bonded to its faces; what crosses the carrier chip is a two-qubit interaction, not a control or readout line, so the result is filed with ic_mcm and adds no machine to this family [P][1109].
 
 ## Manufacturing, materials & supply chain
 Vias: MIT Lincoln Laboratory fabricates qubits on a TSV-bearing surface [D][540]; Rigetti's sloped walls let evaporated or sputtered films coat the via [D][539]. Pins: OQC's package manages differential thermal contraction across 3 inches with 0.5 mm pin gaps [D][311]. Stacks: QuantWare integrates "all signal conditioning components" [C][537] and opens KiloFab, Delft, in 2026 at 20× its 2025 capacity [C][536]. Pin, via and bump yields at 10³–10⁴ contacts are unpublished as of 2026-09-26.
@@ -100,3 +102,4 @@ Confirm if, by 2027-12-31, a vertically wired processor above 256 qubits publish
 [545] QuantWare, “D-line QPUs — Build bigger, scale faster.” [Online]. Available: https://quantware.com/product/processors/d-line [C]
 [546] M. Swayne, “How Fujitsu Is Tackling a 10,000-Qubit Quantum Computer for Practical Applications,” The Quantum Insider, Dec. 8, 2025. [Online]. Available: https://thequantuminsider.com/2025/12/08/how-fujitsu-is-tackling-a-10000-qubit-quantum-computer-for-practical-applications/ [P]
 [547] QuantWare, “QuantWare Raises $178 Million to Build World’s Most Powerful Quantum Processors at an Industrial Scale,” May 5, 2026. [Online]. Available: https://quantware.com/news/quantware-raises-178-million [C]
+[1109] X. Liao *et al.*, “Breaking the scalability barrier via a vertical tunable coupler in 3D integrated transmon system,” [arXiv:2605.11488](https://arxiv.org/abs/2605.11488), May 2026. [P]

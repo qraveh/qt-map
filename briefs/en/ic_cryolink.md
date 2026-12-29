@@ -6,7 +6,7 @@ status: emerging
 since: 2020
 one_line: "Superconducting waveguide held below 50 mK along its whole length, carrying itinerant 5–7 GHz photons or squeezed states between two independently cooled dilution refrigerators."
 verdict: "Two groups hold the headlines: ETH Zürich for photon transfer and Bell tests — 30 m, Bell fidelity 80.4% at 12.5 kHz, loophole-free — and TU Munich with VTT for squeezed states over 6.6 m. Loss sits in the demountable joints, not the waveguide, and no architecture puts this on a fault-tolerance critical path."
-updated: 2026-12-13
+updated: 2026-12-29
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -25,10 +25,13 @@ Second, thermal occupation. At 5.6 GHz a photon is worth 0.27 K, so a 50 mK chan
 | 2023-05 | 30 m link, Bell fidelity 80.4% at 12.5 kHz, CHSH S = 2.0747 ± 0.0033 | ETH Zürich | [D][305] |
 | 2025-05 | 6.6 m squeezed link, 2.10 ± 0.02 dB squeezing, negativity 0.501 ± 0.011 | TU Munich | [D][774][G:MUNICH-VTT-CRYOLINK-2025] |
 | 2026-04 | 30 m modular assembly, 26 modules, 6.5 d cooldown, 0.55–0.65 dB transfer loss | ETH Zürich | [D][773] |
+| 2026-10 | A two-qubit gate through the 30 m link, the first with itinerant photons by its authors' account: a conditional phase tunable from π/2 to 0.95π between two cryostats, two-qubit state fidelity 68%, 71% and 67% at 0.57π, 0.79π and 0.95π; remote single-shot readout 82.75%, 87.1% by majority of three | ETH Zürich | [P][1110] |
 
 Interface loss dominates, ~20× the waveguide's own contribution [D][773]; no chained (≥3-fridge) link, no link run during gate execution, and no independent 30 m replication as of 2026-09-04.
 
 The 10 km fibre link between refrigerators reported in November 2026 is a classical link and adds nothing to this family's quantum records: it carries control waveforms and their phase reference as light, and the Bell state made with it, between a transmon and a cavity at 80.6 ± 13.1%, was prepared wholly inside the receiving refrigerator [P][986]. State transfer and entanglement between refrigerators remain with the cold waveguide links, at 5–30 m [D][772], [305].
+
+In October 2026 the ETH Zürich link carried a gate, not only a state: a microwave photon emitted in one cryostat travels to the other, acquires a phase that depends on the state of the qubit there, and returns, which makes a conditional phase tunable between π/2 and 0.95π. The figures are state fidelities, of the state made from |++⟩ against the ideal state with the measured phase, not process fidelities: 68%, 71% and 67% at 0.57π, 0.79π and 0.95π, so the point nearest a full CZ is the 67% one. The limit is the photon's round trip, whose efficiency is 64% at best in the measured sweep (the paper's overview says 67%): about 10 percentage points are lost on each one-way pass in the connections at the two ends, far more than in the 30 m of waveguide. The same operation reads the far qubit from the near node at 82.75% in a single shot, 87.1% by majority of three and 89.4% with seven weighted repetitions [P][1110]. The 2023 Bell test remains this family's entanglement record [D][305]; a direct gate at the 99% level exists only over 30 cm inside one cryostat, by another assay, and is filed under ic_mcm [D][1111].
 
 ## Manufacturing, materials & supply chain
 Every link is bespoke. The ETH 30 m assembly is 26 modules plus two nodes and a central cooling unit, holding the 4 K stage under 6 K across the span; the 6.5-day cooldown, not fidelity, is what makes iteration slow, and simulation puts one cooling unit per ~15 m out to 120 m [D][773][S][773]. Base cryostats come from a concentrated market: Bluefors closed its Cryomech acquisition (pulse-tube and Gifford-McMahon cryocoolers) on 2023-03-28, giving ~600 staff and revenue above EUR 160 M [C][524]; ULVAC is a Japanese third source built with IBM input [C][525][G:ULVAC-IBM-REFRIG-2025]. Export exposure is inherited: ECCN 3A904 (BIS, 2024-09-06) covers refrigerators sustaining ≥600 µW at 0.1 K for 48 h; no ECCN names a link [G][301][G:BIS-QUANTUM-2024].
@@ -79,3 +82,5 @@ Falsifiable (12–24 months): confirm if any group publishes a three-cryostat ch
 [774] W. K. Yam *et al.*, “Cryogenic microwave link for quantum local area networks,” *npj Quantum Inf.*, vol. 11, no. 1, Art. no. 87, May 2025, doi: [10.1038/s41534-025-01046-5](https://doi.org/10.1038/s41534-025-01046-5). [D]
 [775] T. A. Aditto, J. S. Ifty, and K. Zahin, “Toward Scalable Heterogeneous Quantum Networks: Microwave-Optical Transduction Across Platforms,” [arXiv:2605.26976](https://arxiv.org/abs/2605.26976), May 2026. [P]
 [986] C. Ma *et al.*, “Universal two-qubit control across dilution refrigerators via a 10-km coherent optical link,” [arXiv:2611.12481](https://arxiv.org/abs/2611.12481), Nov. 2026. [P]
+[1110] A. Kulikov, J. D. Schär, A. Hernández-Antón, and A. Grigorev, “Arbitrary-phase CZ gate and remote readout across spatially separated superconducting nodes,” [arXiv:2610.05005](https://arxiv.org/abs/2610.05005), Oct. 2026. [P]
+[1111] J. Song *et al.*, “Realization of High-Fidelity Perfect Entanglers between Remote Superconducting Quantum Processors,” *Phys. Rev. Lett.*, vol. 135, no. 5, Art. no. 050603, Aug. 2025, doi: [10.1103/npr7-b7kq](https://doi.org/10.1103/npr7-b7kq). [arXiv:2407.20338](https://arxiv.org/abs/2407.20338). [D]

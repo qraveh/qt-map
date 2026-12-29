@@ -2636,6 +2636,46 @@
     {
       "identifier": "10.48550/arXiv.2610.12223",
       "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2611.26447",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2612.10090",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2603.16203",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2610.41413",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2608.27789",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2607.13121",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2605.11488",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2610.05005",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.1103/npr7-b7kq",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.48550/arXiv.2609.18081",
+      "relation": "cites"
     }
   ],
   "publication_date": "2026-09-30"

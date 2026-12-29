@@ -660,6 +660,91 @@
     "brief ro_qcap",
     "technology card: enc_parity"
    ]
+  },
+  {
+   "id": "R4-X01",
+   "claim": "Both decoder briefs stop before a neural decoder designed together with its FPGA: a placed-and-routed design that keeps pace with a 1 µs cycle at distance 19 on one device (0.944 µs per round, decision latency 20.36 µs; 0.490 µs and 12.98 µs on two), with its accuracy taken from simulated syndromes. It is a tier of its own beside the distance-11 neural and the distance-17 FPGA summaries; it demonstrates neither a hardware loop at distance 19 nor an ASIC, and no reaction-time record of a processor may come of it.",
+   "verdict": "confirmed at the preprint (arXiv:2611.26447v1; its pages 3 and 7 were not returned by the retrieval, and nothing in the pages read reports a run on a board or with a processor). By the same paper's Fig. 1 the real-time variant of AlphaQubit 2 has Λ = 4.6 against 4.4 for the new design",
+   "class": "coverage",
+   "disposition": "fixed for the text — the brief dec_nn gains a row, a third tier («design») beside accuracy and live operation, the share of the FPGA, the reach on paper (the gross code, the colour code), the decision latency and a paragraph on what kind of figures these are; the brief dec_fpga gains a row and a paragraph; every addition carries the grade [S] and the word «simulation» (work 1103), in three languages. The verdict line of dec_nn is corrected where it had become false («to distance 11» now reads «to distance 11 on accelerators and to distance 19 as a placed-and-routed FPGA design») and both wordings are reported to the editor; the verdict line of dec_fpga, a brief on clustering and matching decoders, is unchanged. No live record and no machine record changes. Held for the next edition: separate fields for the algorithm, the substrate, the source of the syndromes, throughput and decision latency (a doubt item).",
+   "fix_commit": "r4-2026-12-18, third pass (29 Dec 2026)",
+   "pages": [
+    "brief dec_nn",
+    "brief dec_fpga"
+   ]
+  },
+  {
+   "id": "R4-X02",
+   "claim": "Two system results of 2026 run a controller and a decoder end to end with no qubit: one on pre-generated distance-3 records (under 3.2 µs for 90% of shots and 2.84 µs for 75%, with matching on a CPU; 236 ns on the controller's own lookup path), one with the gate outputs looped back into the readout (446 ns on three boards). Neither is a live record; the internal path, the mixed average and the percentiles have different denominators, and an input that is a replay or a loopback must not update a live reaction time.",
+   "verdict": "confirmed at both preprints (arXiv:2612.10090v1; arXiv:2603.16203v1). The latencies of the first exclude readout integration and discrimination; the interval of the second runs from the last syndrome bit to the decoded correction, and its distance-21 figure is an extrapolation",
+   "class": "coverage",
+   "disposition": "fixed for the text — two rows of the brief dec_fpga, each with its input named (replayed records; loopback), and a sentence in «Role in the stack» that the two results move neither live record, with the 236 ns as a different path taken only when every ancilla qubit reads 0 (works 1104, 1105), in three languages. Not entered: the mixed averages of 349 and 558 ns. The map gap G-lut and the report's generated sections are unchanged. Held for the next edition: fields for the source of the syndromes and for the endpoints of a timed interval, and G-lut as the place for the controller's lookup path (a doubt item).",
+   "fix_commit": "r4-2026-12-18, third pass (29 Dec 2026)",
+   "pages": [
+    "brief dec_fpga"
+   ]
+  },
+  {
+   "id": "R4-X03",
+   "claim": "A real-time FPGA decoder exists for a high-rate code that is not a bivariate bicycle code, and it is belief propagation that is not relay BP: one core for a [[512,174,8]] product code, 5.1 µs on average and 97.9 µs at a cap of 30 iterations at p = 10⁻⁴, in a one-round setup. The mean and the cap must stay together, and the eight-round accuracy, a separate floating-point simulation, must not be attached to the timed core.",
+   "verdict": "confirmed at the preprint (arXiv:2610.41413v1, read whole). The accuracy set beside Relay-BP's (5 × 10⁻⁷ at p = 10⁻³) needs three cores on three devices whose integration is future work, and the feasibility of the syndrome-extraction circuit is not analysed. Found on the way, not the review's: the brief dec_relaybp said that no tail percentile of Relay-BP is published, and the source of finding X01 models one (157 and 383 iterations per window at the 99th and 99.9th percentiles)",
+   "class": "coverage",
+   "disposition": "fixed for the text — rows and a paragraph in the briefs dec_relaybp and dec_fpga, and a row and a sentence in the brief code_qldpc, give the decoder with its one core, its one round, its mean and its cap (work 1106), in three languages; the eight-round results are named as those of a floating-point decoder. The thread's own finding is entered in dec_relaybp with the grade [S] and the word «simulation» (work 1103), and the sentence of «Evidence» now reads «Not published by the decoder's authors». Held for the next edition: a record of a hardware decoder with the cap on iterations, the idle noise, the window and the number of cores (a doubt item).",
+   "fix_commit": "r4-2026-12-18, third pass (29 Dec 2026)",
+   "pages": [
+    "brief dec_relaybp",
+    "brief dec_fpga",
+    "brief code_qldpc"
+   ]
+  },
+  {
+   "id": "R4-X04",
+   "claim": "The wafer-scale study of junction tuning by alternating-bias-assisted annealing gives a staged count, not one success rate: 136 chiplets on a wafer, 83 through the screen, 74 through tuning without a short, 738 of 747 qubit components among the screened. The four-chiplet processor measured cold misses its design frequency by 132 ± 30 MHz. The result of 2024 (97.4% on target) stays its own study; a part without a short is not a processor qualified cold; the component count is no chiplet yield.",
+   "verdict": "confirmed at the preprint (arXiv:2608.27789v2; its supplementary table was not returned by the retrieval). 74 of 136, 54%, is arithmetic on the paper's counts. The same paper says what the processor's 99.5% is: the median over each edge's best CZ of one optimisation cycle, by interleaved randomised benchmarking on 59 edges",
+   "class": "coverage",
+   "disposition": "fixed for the text — the brief fab_sc gains a row, a sentence that gives the yield as a chain on the one wafer reported, and three sentences that set the predicted 9 ± 12 MHz beside the measured 132 ± 30 MHz; the brief ic_mcm gains a paragraph on the four-chiplet processor (the detuning error inside and between chiplets, what the 99.5% is, the weak correlation with detuning accuracy) (work 1107), in three languages. The register is unchanged. Left to the editor in doubt items: the comparability class of the processor's two-qubit figure, now that its builder names the protocol and the count; the fields for a fabrication figure and the map gap G-calib.",
+   "fix_commit": "r4-2026-12-18, third pass (29 Dec 2026)",
+   "pages": [
+    "brief fab_sc",
+    "brief ic_mcm"
+   ]
+  },
+  {
+   "id": "R4-X05",
+   "claim": "A second cohort of foundry SiMOS qubits, patterned by EUV lithography: 89 of 89 dies pass a room-temperature leakage screen, and four double dots in two triple-dot devices are measured cold, with CZ fidelities of 99.12, 99.06, 98.82 and 98.20% by gate set tomography. The screen and the cold measurement are different sets; the cohort must stay apart from the four-of-four result of 2025 and must not replace it.",
+   "verdict": "confirmed at the preprint (arXiv:2607.13121v1). The screened dies carry a design of 80 nm pitch and the measured devices one of 60 nm pitch; one of the four 95% intervals lies wholly above 99%; no three-qubit operation is reported",
+   "class": "coverage",
+   "disposition": "fixed for the text — a row and a sentence in each of the briefs fab_cmos and qd_spin give the two sets apart and keep the result of 2025 as its own study (work 1108), in three languages. Not changed, and reported to the editor: the verdict line of qd_spin («has sat at 99.0–99.6% on foundry devices for a year»), below whose range the new cohort partly lies. The register row of the eight-qubit device is unchanged.",
+   "fix_commit": "r4-2026-12-18, third pass (29 Dec 2026)",
+   "pages": [
+    "brief fab_cmos",
+    "brief qd_spin"
+   ]
+  },
+  {
+   "id": "R4-X06",
+   "claim": "A laboratory device stacks two four-qubit chips on the two faces of a carrier chip and couples them through vertical tunable couplers in the carrier: CZ 97.5% on average over one pair inside a chip and one across the chips, which share a qubit. It is a paired comparison on two edges, not a distribution over a lattice; vertical signal delivery is another role than a vertical entangling coupler; the review would consider the assembly a device candidate.",
+   "verdict": "confirmed at the preprint (arXiv:2605.11488v1, read whole). The text gives no per-pair value, only the average; four of the eight qubits are used",
+   "class": "coverage",
+   "disposition": "fixed for the text — a row and a paragraph in the brief ic_mcm, and a paragraph in each of the briefs ct_vio and ic_multidie that draws the line (a coupler through a chip is not a line through a chip; a join between qubit dies is not that family's) (work 1109), in three languages. No machine row: a doubt item gives the recommendation (none; a new machine is the editor's word).",
+   "fix_commit": "r4-2026-12-18, third pass (29 Dec 2026)",
+   "pages": [
+    "brief ic_mcm",
+    "brief ct_vio",
+    "brief ic_multidie"
+   ]
+  },
+  {
+   "id": "R4-X07",
+   "claim": "The 30 m cryogenic link between two cryostats has carried a two-qubit gate: a conditional phase with state fidelities of 68%, 71% and 67% at 0.57π, 0.79π and 0.95π, and a remote readout at 82.75%. The point nearest a full CZ is the 67% one, and none is a process fidelity. A direct gate at the 99% level exists over 30 cm in one refrigerator, by another protocol; a proposed adiabatic gate is numerical. The earlier Bell test stays its own record, and a simulation fills no measured slot.",
+   "verdict": "confirmed at the three papers (arXiv:2610.05005v1; arXiv:2407.20338v2, whose journal version, Phys. Rev. Lett. 135, 050603, verified in PubMed, gives the CZ as 98.03 ± 0.04% where the second arXiv version has 98.04; arXiv:2609.18081v1, a proposal with numerics and no decoherence)",
+   "class": "coverage",
+   "disposition": "fixed for the text — the brief ic_cryolink gains a row and a paragraph (state fidelities named as such, the limit in the photon's round trip, the remote readout; the Bell test of 2023 kept as the family's entanglement record) (work 1110); the brief ic_mcm gains two rows, a sentence and a paragraph on the 30 cm cable results (work 1111, grade D; work 1112, grade [S], «simulation»); in three languages. The verdict lines of both briefs are unchanged. Held for the next edition: fields for the distance, the cryostat boundary and the estimator of an interconnect figure (a doubt item).",
+   "fix_commit": "r4-2026-12-18, third pass (29 Dec 2026)",
+   "pages": [
+    "brief ic_cryolink",
+    "brief ic_mcm"
+   ]
   }
  ],
  "pending": {
@@ -669,13 +754,6 @@
    "D07",
    "D08",
    "D14",
-   "X01",
-   "X02",
-   "X03",
-   "X04",
-   "X05",
-   "X06",
-   "X07",
    "REG-011",
    "REG-023",
    "CORE-10"
@@ -696,5 +774,5 @@
   "the equation behind CORE-05 and the round counts behind REG-021, each at its paper",
   "the controls of D20, REG-021 and D13 in the register and in the built data"
  ],
- "integrator_note": "Classes as in the earlier ledgers: A changes what a reader concludes, B is a wrong fact, C is presentation or tooling. The key `pending` lists, by the review's decision word, the records not yet filed; each is filed as a finding when it is examined. The 22 course records are handled in the course's repository by its own thread and are not filed here; CORE-09, CORE-11 and CORE-13 of the Atlas part are course records too. The package is private and stays out of the repository: each claim above is the integrator's short wording of the finding. Ten of the records had been confirmed by another project thread before this pass (D01, REG-001, -002, -003, -007, -009, -014, -015, CORE-06, CORE-13); they were applied on that confirmation and on the integrator's own reading of the source. Where the Atlas does otherwise than the review proposes, the disposition says «disagreement» and gives the reason (REG-004, REG-019). What the integrator added beyond the review is marked «found on the way» here and «not the review's» in the change ledger: the count of surrogate figures under H2, the analysis of F3's growth, two figures of the Helios paper, the lower bound on the tweezer architectures' round, the Russian card's attribute list, the table that kept its renderer across the phone width, the note above the list of works, and the reworded trigger of the photon brief. Three faults of Find fixed in the same commit were found by another project thread and are no part of this review. The conclusions guard ran after the build: no hypothesis verdict changed and no forecast range moved; data/forecast-ledger.json and data/hypotheses-history.json are byte-identical to f870d88's. Second pass (29 Dec 2026): sixteen records filed, of which six are controls that hold (D20, REG-016, REG-021, CORE-05's rates, X09's boundaries, D13's quarantine). Where the Atlas does otherwise than the review implies, the disposition says «kept» with the reason (the statistic of the 448-atom processor under CORE-04). Found on the way and marked so: the two-trap entanglement rate of 2020 (182 s⁻¹), which changes how the ion–photon gap is stated, and the Seeker's connectivity cell. Nine doubt items go to the editor: the Seeker's interconnect cell and F4's reading (REG-010), the width of a benchmarked frontier (REG-006), locators for verified marks (REG-013 with REG-016), the full-width wording of axis A (CORE-04), the score of an undefined clock (CORE-02), the status and access of Alice & Bob's Helium (G7-B), the place of two Pasqal targets (REG-018), the Zeus-256 claim (D13) and one rule for ordered systems (D18). The conclusions guard ran after the build: no hypothesis verdict changed and no forecast range moved; data/forecast-ledger.json and data/hypotheses-history.json are byte-identical to f870d88's."
+ "integrator_note": "Classes as in the earlier ledgers: A changes what a reader concludes, B is a wrong fact, C is presentation or tooling. The key `pending` lists, by the review's decision word, the records not yet filed; each is filed as a finding when it is examined. The 22 course records are handled in the course's repository by its own thread and are not filed here; CORE-09, CORE-11 and CORE-13 of the Atlas part are course records too. The package is private and stays out of the repository: each claim above is the integrator's short wording of the finding. Ten of the records had been confirmed by another project thread before this pass (D01, REG-001, -002, -003, -007, -009, -014, -015, CORE-06, CORE-13); they were applied on that confirmation and on the integrator's own reading of the source. Where the Atlas does otherwise than the review proposes, the disposition says «disagreement» and gives the reason (REG-004, REG-019). What the integrator added beyond the review is marked «found on the way» here and «not the review's» in the change ledger: the count of surrogate figures under H2, the analysis of F3's growth, two figures of the Helios paper, the lower bound on the tweezer architectures' round, the Russian card's attribute list, the table that kept its renderer across the phone width, the note above the list of works, and the reworded trigger of the photon brief. Three faults of Find fixed in the same commit were found by another project thread and are no part of this review. The conclusions guard ran after the build: no hypothesis verdict changed and no forecast range moved; data/forecast-ledger.json and data/hypotheses-history.json are byte-identical to f870d88's. Second pass (29 Dec 2026): sixteen records filed, of which six are controls that hold (D20, REG-016, REG-021, CORE-05's rates, X09's boundaries, D13's quarantine). Where the Atlas does otherwise than the review implies, the disposition says «kept» with the reason (the statistic of the 448-atom processor under CORE-04). Found on the way and marked so: the two-trap entanglement rate of 2020 (182 s⁻¹), which changes how the ion–photon gap is stated, and the Seeker's connectivity cell. Nine doubt items go to the editor: the Seeker's interconnect cell and F4's reading (REG-010), the width of a benchmarked frontier (REG-006), locators for verified marks (REG-013 with REG-016), the full-width wording of axis A (CORE-04), the score of an undefined clock (CORE-02), the status and access of Alice & Bob's Helium (G7-B), the place of two Pasqal targets (REG-018), the Zeus-256 claim (D13) and one rule for ordered systems (D18). The conclusions guard ran after the build: no hypothesis verdict changed and no forecast range moved; data/forecast-ledger.json and data/hypotheses-history.json are byte-identical to f870d88's. Third pass (the proposals): Group 3 (X01–X07): seven findings confirmed at ten papers; eleven briefs, works 1103–1112; no register cell, no node and no record changed. One verdict line was corrected, that of the brief dec_nn, where it had become false: it read «…real-time speed is shown only on recorded or simulated data, to distance 11, and live only at distance 3…» and reads «…to distance 11 on accelerators and to distance 19 as a placed-and-routed FPGA design, and live only at distance 3…»; the line's judgement is the editor's. Verdict lines read and left: dec_fpga (a brief on clustering and matching decoders), dec_relaybp, ic_mcm, ic_cryolink, fab_sc, and qd_spin, whose «99.0–99.6% on foundry devices» the EUV cohort partly undercuts (reported to the editor). The thread's own finding in this group, not the review's: a first tail figure for Relay-BP, from another group's model. Three doubt items: the comparability class of the two-qubit figure of Cepheus-1-36Q; a register row for the vertical-coupler device; the fields the review proposes for the next edition, with the map gaps G-lut and G-calib."
 }

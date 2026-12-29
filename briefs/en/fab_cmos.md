@@ -6,7 +6,7 @@ status: demonstrated
 since: 2022
 one_line: Industrial 300 mm CMOS lines fabricating quantum-dot spin qubits, cryo-CMOS controllers and superconducting wiring; the only qubit manufacturing route with wafer-scale yield statistics.
 verdict: Uniformity is proven (96% device yield, sub-nm CD); fidelity is not yet a foundry deliverable. Demote if no 300 mm device with >20 qubits and all-pairs 2Q ≥ 99.5% appears by end-2027.
-updated: 2026-12-13
+updated: 2026-12-29
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -38,7 +38,7 @@ As the code sees it: coherent, calibratable error (HRL attributes about 80% of C
 
 ## Engineering state of the art
 
-Best demonstrated: four Diraq/imec unit cells, every operation above 99% (1Q 99.97%, CZ 99.04–99.56%, SPAM 99.95% at 100 µs), gate-set tomography, September 2025 [D][189][G:IMEC-300MM-2025]. Typical at scale: Intel's 232 twelve-dot devices on one wafer gave 99.8% dot and 96% full-device yield, May 2024 [D][766]; unmodified 22FDX gave 28–40% "good dot" yield over 1,024 dots, January 2025 [D][767]; imec's eight-qubit array validated one pair of four, July 2026 [D][197]. Intel-fabricated ²⁸Si/SiGe three-qubit devices with micromagnets, measured at RIKEN against a five-qubit reference from RIKEN's own cleanroom, reached primitive π/2-gate fidelities at the 99.99% level with a narrower qubit-to-qubit spread of operating microwave power (±0.81 dB against ±2.31 dB) and Hahn-echo times near 200 µs against about 70 µs; the price of the in-line micromagnet, set farther from the quantum well, is a 7.7 dB higher median drive power [P][1011].
+Best demonstrated: four Diraq/imec unit cells, every operation above 99% (1Q 99.97%, CZ 99.04–99.56%, SPAM 99.95% at 100 µs), gate-set tomography, September 2025 [D][189][G:IMEC-300MM-2025]. Typical at scale: Intel's 232 twelve-dot devices on one wafer gave 99.8% dot and 96% full-device yield, May 2024 [D][766]; unmodified 22FDX gave 28–40% "good dot" yield over 1,024 dots, January 2025 [D][767]; imec's eight-qubit array validated one pair of four, July 2026 [D][197]. Intel-fabricated ²⁸Si/SiGe three-qubit devices with micromagnets, measured at RIKEN against a five-qubit reference from RIKEN's own cleanroom, reached primitive π/2-gate fidelities at the 99.99% level with a narrower qubit-to-qubit spread of operating microwave power (±0.81 dB against ±2.31 dB) and Hahn-echo times near 200 µs against about 70 µs; the price of the in-line micromagnet, set farther from the quantum well, is a 7.7 dB higher median drive power [P][1011]. EUV patterning adds a second cohort of devices that must not be merged with the first: on the wafer of July 2026 all 89 dies of an 80 nm-pitch triple-dot design pass a room-temperature leakage screen, but the qubits measured cold are four double dots in two 60 nm-pitch devices, with CZ fidelities of 99.12(10), 99.06(8), 98.82(15) and 98.20(22)% by gate-set tomography — two of four above 99% and one whose interval lies wholly above it — and no three-qubit operation [P][1108]; the four-of-four result of 2025 stands as its own study [D][189].
 
 | year | figure | who | tag+key |
 |---|---|---|---|
@@ -49,6 +49,7 @@ Best demonstrated: four Diraq/imec unit cells, every operation above 99% (1Q 99.
 | 2025-01 | 1,024 dots on 22FDX, 1:1,024 cryo-CMOS mux, < 10 min | Quantum Motion/GF | [D][767] |
 | 2025-09 | CZ 99.04–99.56% on 300 mm SiMOS, 4 of 4 devices > 99% | Diraq/imec | [D][189] |
 | 2026-04 | 4 K CMOS controller (366 DACs, ≤ 3.5 W) runs d=5 repetition code, Λ = 4.7 | HRL | [D][190][G:HRL-2026] |
+| 2026-07 | SiMOS dots patterned in one EUV exposure on 300 mm: 89 of 89 dies pass a room-temperature gate-leakage screen (80 nm pitch); four double dots in two 60 nm-pitch devices measured cold, CZ 98.20–99.12%, 2 of 4 above 99% | imec/Diraq | [P][1108] |
 
 Dominant error term: the 2Q plateau at 99.0–99.6% is charge noise plus exchange calibration [D][189], [190]; 100 µs readout for 99.9%-class SPAM [D][189] sets a 100–300 µs cycle; no 300 mm device above twelve qubits has published all-pairs 2Q; for transmons the limit is junction spread, not coherence [D][293].
 
@@ -173,3 +174,4 @@ Open questions: can valley splitting and charge noise be made wafer-uniform, or 
 [803] H. Bennie, “Quantum Motion Announces Record Integration of Quantum Devices and Partnership with Semiconductor Manufacturer, GlobalFoundries,” quantummotion.com, Jan. 6, 2025. [Online]. Available: https://quantummotion.com/partnership-with-globalfoundries/ [C]
 [804] Quobly, “Quobly Raises €115M Series A to Industrialize Silicon Quantum Computing,” HPCwire, Jun. 3, 2026. [Online]. Available: https://www.hpcwire.com/off-the-wire/quobly-raises-e115m-series-a-to-industrialize-silicon-quantum-computing/ [P]
 [1011] L. C. Camenzind *et al.*, “Control–Noise Trade-offs in Industrially Integrated ²⁸Si/SiGe Spin-1/2 Qubits,” [arXiv:2610.41890](https://arxiv.org/abs/2610.41890), Oct. 2026. [P]
+[1108] T. Van Caekenberghe *et al.*, “SiMOS quantum-dot spin qubits enabled by extreme-ultraviolet lithography,” [arXiv:2607.13121](https://arxiv.org/abs/2607.13121), Jul. 2026. [P]

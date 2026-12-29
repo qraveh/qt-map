@@ -3777,6 +3777,29 @@
    "url": "https://arxiv.org/abs/2407.10381",
    "verified": true
   },
+  "arxiv:2407.20338": {
+   "authors": [
+    "Juan Song",
+    "Shuang Yang",
+    "Pei Liu",
+    "Hui-Li Zhang",
+    "Guang-Ming Xue",
+    "Zhen-Yu Mi"
+   ],
+   "etal": true,
+   "n_authors": 10,
+   "title": "Realization of High-Fidelity Perfect Entanglers between Remote Superconducting Quantum Processors",
+   "journal": "Phys. Rev. Lett.",
+   "volume": "135",
+   "issue": "5",
+   "article": "050603",
+   "date": "2025-08-01",
+   "doi": "10.1103/npr7-b7kq",
+   "arxiv": "2407.20338",
+   "kind": "journal",
+   "url": "https://arxiv.org/abs/2407.20338",
+   "verified": true
+  },
   "arxiv:2408.16617": {
    "authors": [
     "Xiang Deng"
@@ -4962,6 +4985,22 @@
    "url": "https://arxiv.org/html/2603.13175",
    "verified": true
   },
+  "arxiv:2603.16203": {
+   "authors": [
+    "Junyi Liu",
+    "Yi Lee",
+    "Yilun Xu",
+    "Gang Huang",
+    "Xiaodi Wu"
+   ],
+   "n_authors": 5,
+   "title": "A Scalable Open-Source QEC System with Sub-Microsecond Decoding-Feedback Latency",
+   "date": "2026-03-17",
+   "arxiv": "2603.16203",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2603.16203",
+   "verified": true
+  },
   "arxiv:2603.24237": {
    "authors": [
     "Hugo Perrin",
@@ -5138,6 +5177,24 @@
    "arxiv": "2605.10924",
    "kind": "preprint",
    "url": "https://arxiv.org/abs/2605.10924",
+   "verified": true
+  },
+  "arxiv:2605.11488": {
+   "authors": [
+    "Xudong Liao",
+    "Shuyi Pan",
+    "Zhenxing Zhang",
+    "Sainan Huai",
+    "Zhiwen Zong",
+    "Xiaopei Yang"
+   ],
+   "etal": true,
+   "n_authors": 14,
+   "title": "Breaking the scalability barrier via a vertical tunable coupler in 3D integrated transmon system",
+   "date": "2026-05-12",
+   "arxiv": "2605.11488",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2605.11488",
    "verified": true
   },
   "arxiv:2605.17230": {
@@ -5428,6 +5485,24 @@
    "url": "https://arxiv.org/abs/2607.12988",
    "verified": true
   },
+  "arxiv:2607.13121": {
+   "authors": [
+    "Thomas Van Caekenberghe",
+    "Paul Steinacker",
+    "Bart Raes",
+    "Sofie Beyne",
+    "Clement Godfrin",
+    "Jacques Van Damme"
+   ],
+   "etal": true,
+   "n_authors": 34,
+   "title": "SiMOS quantum-dot spin qubits enabled by extreme-ultraviolet lithography",
+   "date": "2026-07-14",
+   "arxiv": "2607.13121",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2607.13121",
+   "verified": true
+  },
   "arxiv:2607.25998": {
    "authors": [
     "Samantha V. Barron",
@@ -5608,6 +5683,24 @@
    "url": "https://arxiv.org/abs/2608.25503",
    "verified": true
   },
+  "arxiv:2608.27789": {
+   "authors": [
+    "Xiqiao Wang",
+    "Mark Field",
+    "Teng Zhang",
+    "Xian Wu",
+    "Ferhat Aydinoglu",
+    "Joel Howard"
+   ],
+   "etal": true,
+   "n_authors": 21,
+   "title": "Scaling Alternating-Bias-Assisted Annealing for Precision Transmon Frequency Targeting on Superconducting Quantum Processors",
+   "date": "2026-08",
+   "arxiv": "2608.27789",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2608.27789",
+   "verified": true
+  },
   "arxiv:2609.10834": {
    "authors": [
     "A. Pelteku",
@@ -5675,6 +5768,21 @@
    "arxiv": "2609.13744",
    "kind": "preprint",
    "url": "https://arxiv.org/abs/2609.13744",
+   "verified": true
+  },
+  "arxiv:2609.18081": {
+   "authors": [
+    "Si-Yu Xu",
+    "Yi-Rong Jin",
+    "Wen-Gang Zhang",
+    "Hai-Feng Yu"
+   ],
+   "n_authors": 4,
+   "title": "Remote Adiabatic Controlled-Z Gate between Distant Superconducting Qubits",
+   "date": "2026-09-16",
+   "arxiv": "2609.18081",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2609.18081",
    "verified": true
   },
   "arxiv:2609.26889": {
@@ -5881,6 +5989,21 @@
    "arxiv": "2610.03586",
    "kind": "preprint",
    "url": "https://arxiv.org/abs/2610.03586",
+   "verified": true
+  },
+  "arxiv:2610.05005": {
+   "authors": [
+    "Anatoly Kulikov",
+    "Josua D. Schär",
+    "Alonso Hernández-Antón",
+    "Aleksandr Grigorev"
+   ],
+   "n_authors": 4,
+   "title": "Arbitrary-phase CZ gate and remote readout across spatially separated superconducting nodes",
+   "date": "2026-10-04",
+   "arxiv": "2610.05005",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2610.05005",
    "verified": true
   },
   "arxiv:2610.05222": {
@@ -6310,6 +6433,24 @@
    "url": "https://arxiv.org/abs/2610.40329",
    "verified": true
   },
+  "arxiv:2610.41413": {
+   "authors": [
+    "Andreas Kell",
+    "Daniel Herr",
+    "Daniel Bascones García",
+    "Alexandru Paler",
+    "Davide Orsucci",
+    "Francisco Lázaro"
+   ],
+   "etal": true,
+   "n_authors": 7,
+   "title": "Real-time BP decoding of a high-rate QEC code",
+   "date": "2026-10-30",
+   "arxiv": "2610.41413",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2610.41413",
+   "verified": true
+  },
   "arxiv:2610.41524": {
    "authors": [
     "Stefan N. van den Hoven",
@@ -6717,6 +6858,20 @@
    "url": "https://arxiv.org/abs/2611.25095",
    "verified": true
   },
+  "arxiv:2611.26447": {
+   "authors": [
+    "Chenyang Jin",
+    "Susanne F. Yelin",
+    "Andi Gu"
+   ],
+   "n_authors": 3,
+   "title": "Scaling classical hardware for accurate real-time quantum error correction",
+   "date": "2026-11-19",
+   "arxiv": "2611.26447",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2611.26447",
+   "verified": true
+  },
   "arxiv:2611.26735": {
    "authors": [
     "Lillian B. Hughes Wyatt",
@@ -6887,6 +7042,24 @@
    "arxiv": "2612.07454",
    "kind": "preprint",
    "url": "https://arxiv.org/abs/2612.07454",
+   "verified": true
+  },
+  "arxiv:2612.10090": {
+   "authors": [
+    "Yaniv Kurman",
+    "Tom Dvir",
+    "Avishai Ziv",
+    "Ethan Baratz",
+    "Dean Poulos",
+    "Lorenzo Leandro"
+   ],
+   "etal": true,
+   "n_authors": 8,
+   "title": "Real-Time Controller-Decoder Demonstration for Early Logical Non-Clifford Circuits",
+   "date": "2026-12-06",
+   "arxiv": "2612.10090",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2612.10090",
    "verified": true
   },
   "arxiv:2612.12122": {
@@ -13343,6 +13516,10 @@
    {
     "work": "report:S49#0",
     "grade": "P"
+   },
+   {
+    "work": "arxiv:2610.41413",
+    "grade": "P"
    }
   ],
   "code_surface": [
@@ -14385,6 +14562,10 @@
    {
     "work": "report:S34#0",
     "grade": "C"
+   },
+   {
+    "work": "arxiv:2605.11488",
+    "grade": "P"
    }
   ],
   "cx_aod": [
@@ -15283,6 +15464,22 @@
    {
     "work": "https://www.riverlane.com/press-release/riverlane-publishes-qec-technology-roadmap",
     "grade": "C"
+   },
+   {
+    "work": "arxiv:2603.16203",
+    "grade": "P"
+   },
+   {
+    "work": "arxiv:2610.41413",
+    "grade": "P"
+   },
+   {
+    "work": "arxiv:2611.26447",
+    "grade": "S"
+   },
+   {
+    "work": "arxiv:2612.10090",
+    "grade": "P"
    }
   ],
   "dec_gpu": [
@@ -15469,6 +15666,10 @@
    {
     "work": "report:N5#1",
     "grade": "D"
+   },
+   {
+    "work": "arxiv:2611.26447",
+    "grade": "S"
    }
   ],
   "dec_relaybp": [
@@ -15515,6 +15716,14 @@
    {
     "work": "https://www.riverlane.com/press-release/riverlane-raises-75-million-to-meet-surging-global-demand-for-quantum-error-correction-technology",
     "grade": "C"
+   },
+   {
+    "work": "arxiv:2610.41413",
+    "grade": "P"
+   },
+   {
+    "work": "arxiv:2611.26447",
+    "grade": "S"
    }
   ],
   "dec_rl": [
@@ -16631,6 +16840,10 @@
    {
     "work": "arxiv:2610.41890",
     "grade": "P"
+   },
+   {
+    "work": "arxiv:2607.13121",
+    "grade": "P"
    }
   ],
   "fab_cryo_atom": [
@@ -17069,6 +17282,10 @@
    {
     "work": "doi:10.1103/g3nf-fp61",
     "grade": "D"
+   },
+   {
+    "work": "arxiv:2608.27789",
+    "grade": "P"
    }
   ],
   "fab_scd": [
@@ -18497,6 +18714,14 @@
    {
     "work": "arxiv:2611.12481",
     "grade": "P"
+   },
+   {
+    "work": "arxiv:2610.05005",
+    "grade": "P"
+   },
+   {
+    "work": "arxiv:2407.20338",
+    "grade": "D"
    }
   ],
   "ic_fanout": [
@@ -18737,6 +18962,22 @@
    {
     "work": "arxiv:2610.29986",
     "grade": "D"
+   },
+   {
+    "work": "arxiv:2407.20338",
+    "grade": "D"
+   },
+   {
+    "work": "arxiv:2605.11488",
+    "grade": "P"
+   },
+   {
+    "work": "arxiv:2609.18081",
+    "grade": "S"
+   },
+   {
+    "work": "arxiv:2608.27789",
+    "grade": "P"
    }
   ],
   "ic_multidie": [
@@ -18810,6 +19051,10 @@
    },
    {
     "work": "arxiv:2610.21435",
+    "grade": "P"
+   },
+   {
+    "work": "arxiv:2605.11488",
     "grade": "P"
    }
   ],
@@ -19412,6 +19657,10 @@
    },
    {
     "work": "arxiv:2612.15143",
+    "grade": "P"
+   },
+   {
+    "work": "arxiv:2607.13121",
     "grade": "P"
    }
   ],

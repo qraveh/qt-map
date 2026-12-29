@@ -1,5 +1,5 @@
 {
- "next": 1103,
+ "next": 1113,
  "works": [
   {
    "n": 1,
@@ -9428,6 +9428,97 @@
     "t:measurement induced enhancement of the x parity lifetime in "
    ],
    "label": "LSS26"
+  },
+  {
+   "n": 1103,
+   "ids": [
+    "arxiv:2611.26447",
+    "u:arxiv:2611.26447",
+    "t:scaling classical hardware for accurate real time quantum er"
+   ],
+   "label": "JYG26"
+  },
+  {
+   "n": 1104,
+   "ids": [
+    "arxiv:2612.10090",
+    "u:arxiv:2612.10090",
+    "t:real time controller decoder demonstration for early logical"
+   ],
+   "label": "KDZ+26"
+  },
+  {
+   "n": 1105,
+   "ids": [
+    "arxiv:2603.16203",
+    "u:arxiv:2603.16203",
+    "t:a scalable open source qec system with sub microsecond decod"
+   ],
+   "label": "LLX+26"
+  },
+  {
+   "n": 1106,
+   "ids": [
+    "arxiv:2610.41413",
+    "u:arxiv:2610.41413",
+    "t:real time bp decoding of a high rate qec code"
+   ],
+   "label": "KHG+26"
+  },
+  {
+   "n": 1107,
+   "ids": [
+    "arxiv:2608.27789",
+    "u:arxiv:2608.27789",
+    "t:scaling alternating bias assisted annealing for precision tr"
+   ],
+   "label": "WFZ+26"
+  },
+  {
+   "n": 1108,
+   "ids": [
+    "arxiv:2607.13121",
+    "u:arxiv:2607.13121",
+    "t:simos quantum dot spin qubits enabled by extreme ultraviolet"
+   ],
+   "label": "CSR+26"
+  },
+  {
+   "n": 1109,
+   "ids": [
+    "arxiv:2605.11488",
+    "u:arxiv:2605.11488",
+    "t:breaking the scalability barrier via a vertical tunable coup"
+   ],
+   "label": "LPZ+26"
+  },
+  {
+   "n": 1110,
+   "ids": [
+    "arxiv:2610.05005",
+    "u:arxiv:2610.05005",
+    "t:arbitrary phase cz gate and remote readout across spatially "
+   ],
+   "label": "KSHG26"
+  },
+  {
+   "n": 1111,
+   "ids": [
+    "doi:10.1103/npr7-b7kq",
+    "arxiv:2407.20338",
+    "u:arxiv:2407.20338",
+    "t:realization of high fidelity perfect entanglers between remo"
+   ],
+   "label": "SYL+25"
+  },
+  {
+   "n": 1112,
+   "ids": [
+    "arxiv:2609.18081",
+    "u:arxiv:2609.18081",
+    "t:remote adiabatic controlled z gate between distant supercond"
+   ],
+   "label": "XJZY26"
   }
  ]
 }

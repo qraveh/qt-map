@@ -6,7 +6,7 @@ status: emerging
 since: 2025
 one_line: Splitting a superconducting processor across several dies inside one cryostat, joined by bump-bonded chiplet links or metre-scale superconducting l-couplers.
 verdict: Chiplet tiling ships and costs fidelity — 99.5% at four chiplets, 99.1% at twelve; l-couplers reach a 94.75% mean distant CZ between two 120-qubit processors (best link 96.42%, Oct 2026 preprint). Demote if no two-module entangling figure by end-2027.
-updated: 2026-11-07
+updated: 2026-12-29
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -29,7 +29,7 @@ Underneath both is a yield argument: monolithic yield falls as y^N in qubit coun
 
 ## Engineering state of the art
 
-Best demonstrated as of 2026-09-03: inter-module SWAP at the 99% level in under 100 ns between two modules in one cryostat, remote-entanglement error near 1% [D][752]. Typical at scale: Rigetti's Cepheus-1-108Q, 108 qubits from twelve 9-qubit chiplets, median two-qubit 99.1%, single-qubit 99.9%, ~60 ns gates [C][36]. No l-coupled processor exists; IBM's 2026 milestone is two coupled cryogenic cells with no qubits in them [C][50].
+Best demonstrated as of 2026-09-03: inter-module SWAP at the 99% level in under 100 ns between two modules in one cryostat, remote-entanglement error near 1% [D][752]. A direct gate through a cable stands beside it: CNOT 99.15 ± 0.02% and CZ 98.03 ± 0.04% by cross-entropy benchmarking between two single-transmon chips 30 cm apart in one cryostat, published in August 2025 [D][1111]. Typical at scale: Rigetti's Cepheus-1-108Q, 108 qubits from twelve 9-qubit chiplets, median two-qubit 99.1%, single-qubit 99.9%, ~60 ns gates [C][36]. No l-coupled processor exists; IBM's 2026 milestone is two coupled cryogenic cells with no qubits in them [C][50].
 
 **Records timeline**
 
@@ -38,16 +38,25 @@ Best demonstrated as of 2026-09-03: inter-module SWAP at the 99% level in under 
 | 2021-09 | iSWAP 99.1 ± 0.5%, CZ 98.3 ± 0.3% across four dies; Bell violation | Rigetti | [D][747] |
 | 2023-02 | five modules on Al coax, Q 8.1 × 10⁵, transfer and Bell 99%, 12-qubit GHZ 55.8 ± 1.8% | SUSTech | [D][748] |
 | 2023-08 | CZ 99.13 ± 0.15% in 56 ns through a coupler bridging four chips | Rigetti | [D][749] |
+| 2024-07 / 2025-08 | CNOT 99.15 ± 0.02% and CZ 98.03 ± 0.04% by cross-entropy benchmarking between two separately packaged single-transmon chips, through the standing-wave modes of a 30 cm aluminium coaxial cable in one cryostat | BAQIS | [D][1111] |
 | 2024-09 | indium cable-to-chip join, Q 1.24 × 10⁶, contact resistance 8.5 × 10⁻⁴ Ω | IBM | [D][750] |
 | 2024-11 | distant CNOT through an l-coupler at 96.5% on a test device in loopback — IBM's statement at QDC24 | IBM | [P][930] |
 | 2025-02 | remote CNOT 93.3% by randomised benchmarking and state transfer 98.8% over a 60 cm coplanar-waveguide interconnect | IBM | [D][931] |
 | 2025-06 | inter-module SWAP 99% in < 100 ns, remote entanglement error ≈ 1% | Illinois | [D][752] |
 | 2025-07-16 | 36 qubits, four chiplets, median 2Q 99.5%, 2× error cut vs Ankaa-3 | Rigetti | [C][751] |
 | 2026-04-07 | 108 qubits, twelve chiplets, median 2Q 99.1% | Rigetti | [C][36] |
+| 2026-05 | Vertical tunable couplers in a 330 µm sapphire carrier chip join two four-qubit chips bonded to its two faces: CZ 97.5% on average over one in-chip and one cross-chip pair by interleaved randomised benchmarking, four of the eight qubits used | Nanjing University, Tencent | [P][1109] |
 | 2026-08-19 | two cryogenic cells coupled; 0.53 m² wiring, 2.75 m³ vacuum per cell | IBM | [C][50] |
+| 2026-09 | Proposed adiabatic CZ through a multi-mode 30 cm cable between two tunable transmons: infidelity 4.71×10⁻⁷ in 376.7 ns with no decoherence in the model (simulation) | BAQIS | [S][1112] |
 | 2026-10-21 | four l-couplers between two 120-qubit Nighthawk R1 processors over 80 cm of aluminium coax: state transfer 99.00% mean (best 99.29 ± 0.07%), distant CZ 94.75% mean (best 96.42 ± 0.28%) | IBM | [D][932] |
 
 The dominant term is not the interconnect. Rigetti's own comparison isolates it: same chiplet, same join, three times as many, 40 basis points of two-qubit fidelity lost [C][36], [751]. Nothing published attributes that loss, which makes frequency targeting across a tiled set the leading suspect and the leading unknown.
+
+Rigetti's wafer-scale tuning paper gives the first data on that suspect, for the four-chiplet processor only. On Cepheus-1-36Q the error of the detuning between neighbouring qubits is 1 ± 32 MHz against 2 ± 11 MHz predicted, with no significant difference between the edges inside a chiplet and the edges that cross between chiplets. The paper also says what the 99.5% is: interleaved randomised benchmarking on the 59 working edges, 48 inside chiplets and 11 of the 12 between them, the median taken over each edge's best CZ in one optimisation cycle in which pulse duration and rise time were tuned per edge. Best fidelity per edge follows detuning accuracy only weakly, a rank correlation of −0.24 with p = 0.07. Nothing comparable is published for the twelve-chiplet processor, so the 40 basis points remain unattributed [P][1107].
+
+A vertical join is a different geometry with the same job. A Nanjing University and Tencent device stacks two four-qubit chips on the two faces of a sapphire carrier chip and couples them through tunable couplers in that carrier chip; of its eight transmons four were used, and the 97.5% is the average of two CZ gates that share a qubit, one inside a chip and one across the carrier chip, limited mainly by relaxation times near 20 µs and a long gate. It is a comparison of two edges, not a figure for a lattice, and it is not vertical signal delivery: what crosses the carrier chip is a two-qubit interaction, where ct_vio brings control lines through a chip [P][1109].
+
+The 30 cm cable results are a third thing, neither l-couplers between processors nor a link between refrigerators: the CNOT at 99.15 ± 0.02% joins two packages that hold one transmon each, in one cryostat, and its assay is cross-entropy benchmarking [D][1111]. The adiabatic CZ proposed by the same laboratory for tunable qubits, an infidelity of 4.71×10⁻⁷ in 376.7 ns, is a calculation with no decoherence in it and fills no measured slot (simulation) [S][1112].
 
 ## Manufacturing, materials & supply chain
 
@@ -133,3 +142,7 @@ Open questions: what causes the 40-basis-point tiling tax, per-join or per-calib
 [930] J. Russell, “QDC24 Quick Hit: IBM Plows Ahead with Quantum Hardware Development,” HPCwire, Nov. 26, 2024. [Online]. Available: https://www.hpcwire.com/2024/11/26/qdc24-quick-hit-ibm-plows-ahead-with-quantum-hardware-development/ [P]
 [931] K. Heya *et al.*, “Randomized benchmarking of a high-fidelity remote CNOT gate over a meter-scale microwave interconnect,” [arXiv:2502.15034](https://arxiv.org/abs/2502.15034), Feb. 2025. [D]
 [932] N. M. Sundaresan *et al.*, “Meter-scale quantum interconnects between large quantum processors,” [arXiv:2610.29986](https://arxiv.org/abs/2610.29986), Oct. 2026. [D]
+[1107] X. Wang *et al.*, “Scaling Alternating-Bias-Assisted Annealing for Precision Transmon Frequency Targeting on Superconducting Quantum Processors,” [arXiv:2608.27789](https://arxiv.org/abs/2608.27789), Aug. 2026. [P]
+[1109] X. Liao *et al.*, “Breaking the scalability barrier via a vertical tunable coupler in 3D integrated transmon system,” [arXiv:2605.11488](https://arxiv.org/abs/2605.11488), May 2026. [P]
+[1111] J. Song *et al.*, “Realization of High-Fidelity Perfect Entanglers between Remote Superconducting Quantum Processors,” *Phys. Rev. Lett.*, vol. 135, no. 5, Art. no. 050603, Aug. 2025, doi: [10.1103/npr7-b7kq](https://doi.org/10.1103/npr7-b7kq). [arXiv:2407.20338](https://arxiv.org/abs/2407.20338). [D]
+[1112] S.-Y. Xu, Y.-R. Jin, W.-G. Zhang, and H.-F. Yu, “Remote Adiabatic Controlled-Z Gate between Distant Superconducting Qubits,” [arXiv:2609.18081](https://arxiv.org/abs/2609.18081), Sep. 2026. [S]

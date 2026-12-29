@@ -6,7 +6,7 @@ status: demonstrated
 since: 2025
 one_line: "Belief propagation with disordered, partly negative memory strengths, chained in relay legs, decoding bivariate bicycle qLDPC syndromes at 24 ns per iteration on an FPGA."
 verdict: "Removes the OSD post-processor that made qLDPC decoding non-real-time: 24 ns/iteration and under 1 µs average per cycle on FPGA. Never run on live syndromes — no gross-code memory exists on any QPU as of 2026-09-04."
-updated: 2026-11-07
+updated: 2026-12-29
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -25,8 +25,12 @@ That buys latency: 24 ns per BP iteration and an *average* per-cycle decoding ti
 | 2025-06 | Relay-BP beats BP+OSD+CS-10 on bivariate bicycle codes, matching-class on surface codes | IBM | [D][734] |
 | 2025-10 | FPGA: 24 ns/iteration, average < 1 µs per cycle at p < 3×10⁻³, simulated syndromes | IBM | [D][48][G:GROSSCODE-FPGA-2025-10] |
 | 2025-12 | Local Clustering Decoder: < 1 µs/round to d=17 using ≈6% of a Xilinx VU19P's LUTs | Riverlane | [D][238][G:RIVERLANE-LCD-2025-12] |
+| 2026-10 | Belief propagation in real time without relay: an ensemble of serial min-sum decoders with memory for a [[512,174,8]] product code, no OSD; one FPGA core 3.264 µs per iteration, 5.1 µs mean and 97.9 µs at the cap of 30 iterations (p = 10⁻⁴, one syndrome round) | d-fine, Complutense Madrid, Aalto, DLR | [P][1106] |
+| 2026-11 | A neural design for the gross code against real-time Relay-BP: 0.33 µs per round on two FPGAs, decision latency 8.0 µs, 16 times more accurate at p = 0.1% in its authors' comparison; the same paper models Relay-BP's tail (simulation) | UC Berkeley, Harvard | [S][1103] |
 
 Both FPGA results are simulation-driven: no gross-code memory has run on any QPU, so Relay-BP has never consumed a hardware syndrome [R][72][G:IBM-ROADMAP]. The target code is IBM's [[144,12,12]], 288 physical qubits at a 0.8% threshold on a degree-6 Tanner graph [D][248][G:IBM-BBCODE-2024]; the only qLDPC break-even claim anywhere is IonQ's trapped-ion result — within error bars, in one code the paper does not identify, leakage post-selected [D][109][G:IONQ-QLDPC-BREAKEVEN-2026-06].
+
+Real-time belief propagation need not be relay BP. A group around d-fine and the Complutense University of Madrid decodes a [[512,174,8]] product code with a small ensemble of serial min-sum decoders with cumulative memory, which needs no OSD; one core on an AMD VU19P takes 3.264 µs per iteration, 5.1 µs on average and 97.9 µs at its cap of 30 iterations at p = 10⁻⁴, for one syndrome round timed on the chip, and the accuracy the authors set beside Relay-BP's needs three cores on three devices that are not yet joined [P][1106]. Relay-BP's own tail now has a number, from another group's model and not from the FPGA: in the real-time configuration, windows of 12 rounds of which 8 are committed, the median is 6 iterations per window at p = 0.1% but the 99th and 99.9th percentiles are 157 and 383, more than 0.47 and 1.15 µs per round at 24 ns per iteration (simulation) [S][1103].
 
 ## Manufacturing, materials & supply chain
 No fabrication process: the deliverable is a bitstream and the supply chain is merchant FPGA silicon, a duopoly restructured in 2025, when Intel's sale of 51% of Altera to Silver Lake at an $8.75 B valuation — ~$4.46 B to Intel, which keeps 49% — closed on 2025-09-15 [G][735][G:ALTERA-SILVERLAKE-2025]. Every named real-time decoder here runs on AMD parts: Riverlane's LCD on a VU19P [D][238], IBM's Relay-BP on an XCVU19P, over half of whose LUTs one X decoder takes [D][48], as trade press had reported [P][736][G:IBM-AMD-RELAYBP-FPGA-2025]. No decoder-specific export-control category exists as of 2026-09-04.
@@ -40,7 +44,7 @@ It requires the bivariate bicycle/gross qLDPC family and replaces minimum-weight
 ## Evidence — how the numbers were measured
 Every headline is from simulated syndromes under a uniform circuit-noise model of strength p, with neither leakage nor correlated bursts — the dominant real-device terms [D][48], [734]. No independent group has reproduced either number, and Riverlane's LCD uses a different code and FPGA, so the two are not commensurable [D][238].
 
-The FPGA part and its use are in the paper: an AMD XCVU19P, 2,106,738 lookup tables (LUTs, 51.56%) and 1.37% of the block RAM for the X decoder of one [[144,12,12]] block after synthesis and place-and-route, 58.0 W total power from the tool report, messages at 4-bit integer plus sign [D][48]. Not published: any latency distribution or tail percentile — only averages are given (24 ns per iteration, 480 ns per 12-cycle window).
+The FPGA part and its use are in the paper: an AMD XCVU19P, 2,106,738 lookup tables (LUTs, 51.56%) and 1.37% of the block RAM for the X decoder of one [[144,12,12]] block after synthesis and place-and-route, 58.0 W total power from the tool report, messages at 4-bit integer plus sign [D][48]. Not published by the decoder's authors: any latency distribution or tail percentile — only averages are given (24 ns per iteration, 480 ns per 12-cycle window); the one tail figure in print is another group's software model of the real-time configuration [S][1103].
 
 ## Actors & economics
 **Who.**
@@ -77,3 +81,5 @@ Falsifiable (12–24 months): confirm if Kookaburra ships and a gross-code memor
 [734] T. Müller *et al.*, “Improved belief propagation is sufficient for real-time decoding of quantum memory,” [arXiv:2506.01779](https://arxiv.org/abs/2506.01779), Jun. 2025. [D]
 [735] Altera, “Altera Closes Silver Lake Investment to Become World's Largest Pure-play FPGA Solutions Provider,” Sep. 15, 2025. [Online]. Available: https://www.altera.com/newsroom/news/press-release/altera-silver-lake [G]
 [736] A. Woodie, “IBM Touts Affordable Quantum Error Correction on AMD FPGAs,” HPCwire, Oct. 28, 2025. [Online]. Available: https://www.hpcwire.com/2025/10/28/ibm-touts-affordable-quantum-error-correction-on-amd-fpgas/ [P]
+[1103] C. Jin, S. F. Yelin, and A. Gu, “Scaling classical hardware for accurate real-time quantum error correction,” [arXiv:2611.26447](https://arxiv.org/abs/2611.26447), Nov. 2026. [S]
+[1106] A. Kell *et al.*, “Real-time BP decoding of a high-rate QEC code,” [arXiv:2610.41413](https://arxiv.org/abs/2610.41413), Oct. 2026. [P]

@@ -6,7 +6,7 @@ status: demonstrated
 since: 2012
 one_line: "Electron or hole spin in a lithographically gated dot; exchange gives deterministic ns-scale two-qubit gates on a CMOS die."
 verdict: "Only carrier fabricated on a 300 mm line at scale, but two-qubit fidelity has sat at 99.0–99.6% on foundry devices for a year and no array above 12 qubits has published all-pairs numbers."
-updated: 2026-12-13
+updated: 2026-12-29
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -32,7 +32,7 @@ Two baths set the coherence floor. Nuclear spins are suppressible: ²⁸Si enric
 
 ## Engineering state of the art
 
-Best demonstrated as of 3 Sep 2026: two-qubit fidelity 99.04–99.56% on a 300 mm foundry SiMOS device [D][189]; 18 qubits in one array, twice, on different materials [D][190][D][195]. Typical at scale is worse, and the gap is the story — imec's eight-qubit 300 mm device validated a two-qubit gate on **one of four** double-dot pairs [D][197]. No device above 12 qubits has published all-pairs two-qubit fidelities on this platform.
+Best demonstrated as of 3 Sep 2026: two-qubit fidelity 99.04–99.56% on a 300 mm foundry SiMOS device [D][189]; 18 qubits in one array, twice, on different materials [D][190][D][195]. Typical at scale is worse, and the gap is the story — imec's eight-qubit 300 mm device validated a two-qubit gate on **one of four** double-dot pairs [D][197]. No device above 12 qubits has published all-pairs two-qubit fidelities on this platform. A second cohort of foundry devices, patterned by EUV lithography, lands lower and is kept apart from the first: four double dots in two triple-dot devices give 98.20–99.12%, two of the four above 99%, with no three-qubit operation, while the wafer-level number of that paper, 89 of 89 dies, is a room-temperature leakage screen of another design [P][1108].
 
 | Year | Figure | Who | Tag+key |
 |---|---|---|---|
@@ -43,6 +43,7 @@ Best demonstrated as of 3 Sep 2026: two-qubit fidelity 99.04–99.56% on a 300 m
 | 2026-05 | CZ between two *moving* spins, 98.86 ± 0.29%, 58 ns | QuTech/TU Delft | [D][193] |
 | 2026-07 | 8-qubit 300 mm device; Hahn-echo T2 1.31 ms; 2Q on 1 of 4 pairs | imec + Diraq | [D][197] |
 | 2026-07 | 18 exchange-only qubits from 54 dots; 1Q 2×10⁻⁴, CNOT 3×10⁻³; d=5 repetition code, 200 rounds, Λ₅/₃ = 4.7 | HRL Laboratories | [D][190] |
+| 2026-07 | EUV-patterned SiMOS on 300 mm, 400 ppm ²⁹Si: four double dots in two devices, 2Q 98.20–99.12% by gate-set tomography (median 98.94%), SPAM to 99.8%, 1Q to 99.9% | imec + Diraq | [P][1108] |
 
 The dominant error term today is not decoherence but calibration drift: 54 dots need hundreds of interdependent voltages, and the tune-up surface limits array size, not T2.
 
@@ -160,3 +161,4 @@ Open questions. (1) Is 99.5%-class two-qubit fidelity reproducible across all pa
 [898] A. S. Ivlev *et al.*, “Sparse qubit operation in a 6×6 quantum dot array,” [arXiv:2610.07683](https://arxiv.org/abs/2610.07683), Oct. 2026. [P]
 [1033] Y.-H. Wu *et al.*, “Simultaneous high-fidelity single-qubit gates in a spin qubit array,” *Nat. Phys.*, 2026, doi: [10.1038/s41567-026-03466-2](https://doi.org/10.1038/s41567-026-03466-2). [arXiv:2507.11918](https://arxiv.org/abs/2507.11918). [D]
 [1036] D. Denora *et al.*, “A Vertically Stacked Semiconductor Spin Qubit Array,” [arXiv:2612.15143](https://arxiv.org/abs/2612.15143), Dec. 2026. [P]
+[1108] T. Van Caekenberghe *et al.*, “SiMOS quantum-dot spin qubits enabled by extreme-ultraviolet lithography,” [arXiv:2607.13121](https://arxiv.org/abs/2607.13121), Jul. 2026. [P]

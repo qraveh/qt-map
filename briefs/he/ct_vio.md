@@ -6,7 +6,7 @@ status: demonstrated
 since: 2016
 one_line: "קווי בקרה וקריאה מאלקטרוניקה בטמפרטורת החדר מגיעים לכל קיוביט מוליך-על דרך פני השבב — פינים קואקסיאליים, גששי מגע, מעברים (vias) מוליכי-על או פיסת אותות מוערמת — במקום להיות מנותבים במישור השבב אל שוליו."
 verdict: "נושאת מעבד של 256 קיוביטים (RIKEN/Fujitsu) ומארז בקנה מידה של פרוסה עם >500 קיוביטים (OQC); היא מסירה את חומת הניתוב לשוליים, אך לא את מספר הקווים, ונכון ל-2026-09-26 פורסמה הפרעה הדדית בין קווים רק להתקן של ארבעה קיוביטים."
-updated: 2026-09-30
+updated: 2026-12-29
 ---
 
 TSV = מעבר דרך הצורן (through-silicon via); MXC = תא הערבוב, השלב הקר ביותר של המקרר; T1, T2e = זמן הרלקסציה וזמן הדה-פאזה בהד; G1–G7 = מחלקות היעדים של הדוח (ראו "שחקנים וכלכלה").
@@ -34,6 +34,8 @@ TSV = מעבר דרך הצורן (through-silicon via); MXC = תא הערבוב,
 | 2026-02 | >500 קיוביטים על פיסה של 3 אינץ'; חציון T1 97 µs, T2e 129 µs | OQC | [D][311] |
 
 בין המכונות במרשם הנושאות את הטכנולוגיה, מעבר ל-256 קיוביטים המצומדים בשערים קיימות רק טענות: VIO-40K, 40,000 קווים ל-10,000 קיוביטים במודולים של שבבונים, במשלוח ב-2028 [C][536]. לאף מכונה יפנית אין שגיאה דו-קיוביטית במרשם, והמארז של OQC מדווח על קוהרנטיות ועל קריאה, לא על שערים [D][311].
+
+קו דרך שבב אינו מצמד דרך שבב. בהתקן של Nanjing University ו-Tencent ממאי 2026, מצמדים ברי-כוונון בתוך שבב נושא מספיר מחברים קיוביטים שעל שני השבבים המחוברים לצדדיו; מה שחוצה את השבב הנושא הוא אינטראקציה דו-קיוביטית, לא קו בקרה או קריאה, ולכן התוצאה מתויקת ב-ic_mcm ואינה מוסיפה למשפחה זו אף מכונה [P][1109].
 
 ## ייצור, חומרים ושרשרת האספקה
 מעברים: MIT Lincoln Laboratory מייצרת קיוביטים על משטח הנושא TSV [D][540]; הדפנות המשופעות של Rigetti מאפשרות לשכבות מאודות או מרוססות (sputtered) לצפות את המעבר [D][539]. פינים: המארז של OQC מתמודד עם התכווצות תרמית דיפרנציאלית על פני 3 אינץ' באמצעות מרווחים של 0.5 mm בין הפינים [D][311]. ערימות: QuantWare משלבת את "כל רכיבי התניית האותות" [C][537] ופותחת ב-2026 את KiloFab ב-Delft, בקיבולת של 20× מזו שהייתה לה ב-2025 [C][536]. שיעורי התקינות של פינים, מעברים ובליטות ב-10³–10⁴ מגעים לא פורסמו נכון ל-2026-09-26.
@@ -100,3 +102,4 @@ TSV = מעבר דרך הצורן (through-silicon via); MXC = תא הערבוב,
 [545] QuantWare, “D-line QPUs — Build bigger, scale faster.” [Online]. Available: https://quantware.com/product/processors/d-line [C]
 [546] M. Swayne, “How Fujitsu Is Tackling a 10,000-Qubit Quantum Computer for Practical Applications,” The Quantum Insider, Dec. 8, 2025. [Online]. Available: https://thequantuminsider.com/2025/12/08/how-fujitsu-is-tackling-a-10000-qubit-quantum-computer-for-practical-applications/ [P]
 [547] QuantWare, “QuantWare Raises $178 Million to Build World’s Most Powerful Quantum Processors at an Industrial Scale,” May 5, 2026. [Online]. Available: https://quantware.com/news/quantware-raises-178-million [C]
+[1109] X. Liao *et al.*, “Breaking the scalability barrier via a vertical tunable coupler in 3D integrated transmon system,” [arXiv:2605.11488](https://arxiv.org/abs/2605.11488), May 2026. [P]
