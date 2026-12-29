@@ -5146,6 +5146,23 @@
    "url": "https://arxiv.org/abs/2605.00611",
    "verified": true
   },
+  "arxiv:2605.04162": {
+   "authors": [
+    "S. Di Micco",
+    "F. Hoch",
+    "A. Ciorra",
+    "D. Carvalho de Salles",
+    "N. Spagnolo",
+    "T. Giordani"
+   ],
+   "n_authors": 13,
+   "title": "Boson Sampling with a reconfigurable 128 modes 3D integrated photonic circuit",
+   "date": "2026-05-05",
+   "arxiv": "2605.04162",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2605.04162",
+   "verified": true
+  },
   "arxiv:2605.04892": {
    "authors": [
     "Xiaohan Yang"
@@ -5750,6 +5767,21 @@
    "arxiv": "2609.11730",
    "kind": "preprint",
    "url": "https://arxiv.org/abs/2609.11730",
+   "verified": true
+  },
+  "arxiv:2609.11922": {
+   "authors": [
+    "Yu-Xuan Fu",
+    "He-Yu Shen",
+    "Ke-Ming Hu"
+   ],
+   "etal": true,
+   "n_authors": 36,
+   "title": "A Chip-scale Space-time Multiplexed Gaussian Boson Sampling Processor Beyond 10,000 Photons",
+   "date": "2026-09-10",
+   "arxiv": "2609.11922",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2609.11922",
    "verified": true
   },
   "arxiv:2609.13744": {
@@ -18184,6 +18216,14 @@
    {
     "work": "arxiv:2611.01434",
     "grade": "P"
+   },
+   {
+    "work": "arxiv:2609.11922",
+    "grade": "D"
+   },
+   {
+    "work": "arxiv:2605.04162",
+    "grade": "D"
    }
   ],
   "g_mbq": [

@@ -5798,6 +5798,18 @@
    "verified": true
   }
  ],
+ "A18": [
+  {
+   "org": "NEC Corporation; Tohoku University",
+   "title": "Tohoku University and NEC start joint research on computer systems using a newly developed 8-qubit quantum annealing machine",
+   "date": "2023-06-28",
+   "kind": "web",
+   "site": "NEC Press Releases",
+   "url": "https://www.nec.com/en/press/202306/global_20230628_01.html",
+   "hint": "NEC and Tohoku University, joint research on an 8-qubit annealer on superconducting parametrons installed at AIST (28 Jun 2023)",
+   "verified": true
+  }
+ ],
  "N46": [
   {
    "org": "Pasqal",
@@ -6072,6 +6084,37 @@
    "verified": true
   }
  ],
+ "Q47": [
+  {
+   "authors": [
+    "Brennan Undseth"
+   ],
+   "etal": true,
+   "title": "Weight-four parity checks in a spin-shuttling architecture",
+   "journal": "Nature",
+   "volume": "655",
+   "issue": "8125",
+   "pages": "1160–1166",
+   "date": "2026-07-29",
+   "doi": "10.1038/s41586-026-10766-3",
+   "kind": "journal",
+   "url": "https://www.nature.com/articles/s41586-026-10766-3",
+   "hint": "QuTech, weight-four parity checks with a shuttled ancilla on a five-qubit silicon processor (Nature, Jul 2026)",
+   "verified": true
+  }
+ ],
+ "Q48": [
+  {
+   "org": "Forschungszentrum Jülich",
+   "title": "35 Million Euros for Next-Generation Scalable Quantum Computer",
+   "date": "2026-11-24",
+   "kind": "web",
+   "site": "fz-juelich.de",
+   "url": "https://www.fz-juelich.de/en/news/archive/press-release/2026/35-million-euros-for-next-generation-scalable-quantum-computer",
+   "hint": "Forschungszentrum Jülich, project Q-STAR.NRW with ARQUE Systems; ARQUE's five-qubit computer reported as integrated into JUNIQ (24 Nov 2026)",
+   "verified": true
+  }
+ ],
  "P46": [
   {
    "org": "ORCA Computing",
@@ -6261,6 +6304,44 @@
    "kind": "journal",
    "url": "https://doi.org/10.1038/s41377-022-00891-9",
    "hint": "USTC, two logical qubits of an error-detecting code on the spatial modes of two photons (Light: Science & Applications, Jul 2022)",
+   "verified": true
+  }
+ ],
+ "P51": [
+  {
+   "authors": [
+    "Yu-Xuan Fu",
+    "He-Yu Shen",
+    "Ke-Ming Hu"
+   ],
+   "etal": true,
+   "n_authors": 36,
+   "title": "A Chip-scale Space-time Multiplexed Gaussian Boson Sampling Processor Beyond 10,000 Photons",
+   "date": "2026-09-10",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2609.11922",
+   "arxiv": "2609.11922",
+   "hint": "Zhiyuan 3.0",
+   "verified": true
+  }
+ ],
+ "P52": [
+  {
+   "authors": [
+    "S. Di Micco",
+    "F. Hoch",
+    "A. Ciorra",
+    "D. Carvalho de Salles",
+    "N. Spagnolo",
+    "T. Giordani"
+   ],
+   "n_authors": 13,
+   "title": "Boson Sampling with a reconfigurable 128 modes 3D integrated photonic circuit",
+   "date": "2026-05-05",
+   "kind": "preprint",
+   "url": "https://arxiv.org/abs/2605.04162",
+   "arxiv": "2605.04162",
+   "hint": "Qolossus 3D",
    "verified": true
   }
  ]

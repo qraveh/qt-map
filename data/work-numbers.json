@@ -1,5 +1,5 @@
 {
- "next": 1113,
+ "next": 1115,
  "works": [
   {
    "n": 1,
@@ -9519,6 +9519,24 @@
     "t:remote adiabatic controlled z gate between distant supercond"
    ],
    "label": "XJZY26"
+  },
+  {
+   "n": 1113,
+   "ids": [
+    "arxiv:2609.11922",
+    "u:arxiv:2609.11922",
+    "t:a chip scale space time multiplexed gaussian boson sampling "
+   ],
+   "label": "FSH+26"
+  },
+  {
+   "n": 1114,
+   "ids": [
+    "arxiv:2605.04162",
+    "u:arxiv:2605.04162",
+    "t:boson sampling with a reconfigurable 128 modes 3d integrated"
+   ],
+   "label": "MHC+26"
   }
  ]
 }

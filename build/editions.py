@@ -180,6 +180,22 @@ def changelog_missing():
 
 ERRATA = {
  '2026.09': [
+  ('2026-12-29', "the editor's word of 29 Dec 2026 on the rows that review R4 proposed: the five machines and the gap of the map that its third pass had filed as doubt items, each entered as its item recommends (data/reviews/R4-2026-12-18.json; data/changes/2026-12-29.json)",
+   "Register: five machines enter it, each as its doubt item recommends. ARQUE Systems' five-qubit quantum computer at JUNIQ: deployed by the report of Forschungszentrum Jülich of 24 Nov 2026; the date of "
+   "the integration, any gate or readout figure and the terms of access are unpublished; ten cells, none verified; gate, readout and fabrication undisclosed. QuTech's five-qubit spin-shuttling processor: "
+   "demonstrated (Nature 655, 1160–1166); its two-qubit figure is the article's range of 90–95% for the exchange between the shuttled ancilla and each of four data spins, kept in the text and not ranked. "
+   "Zhiyuan 3.0: demonstrated (arXiv:2609.11922), a Gaussian boson sampler with no qubit count; 11,059 is the largest click number in one 1 ms sample, at a 4 GHz clock and the highest of five pump powers. "
+   "Qolossus 3D: demonstrated (arXiv:2605.04162); 128 waveguide modes, 20 inputs, 24 thermo-optic phase shifters, up to four photons; its control and fabrication cells hold the gaps G-thermo and G-twofab, "
+   "which now name it. The 8-qubit parametron annealer of NEC and AIST: deployed by NEC's release of 28 Jun 2023, its state after 2023 not known from the pages read; its carrier cell holds the new gap "
+   "G-parametron. The gaps register also gains G-molecule, polar molecules in optical tweezers: two experiments that entangled a pair of molecules, each with its condition. No technology enters the map. "
+   "Texts: the descriptions of the architectures of spins in quantum dots, of annealers and of photonic samplers and the briefs g_anneal and g_lointer name the new rows (report sources Q47, Q48, A18, P51 "
+   "and P52; works 1113 and 1114). Corrected on the way, where these texts had fallen behind the register: the annealers' description said that no cell falls off the slots and called two of Qilimanjaro's "
+   "cells inferred (its carrier is fluxonium, the planned Advantage3 holds multi-chip modules, both Advantage machines hold the gap G-qac, and Qilimanjaro's connectivity, control and readout are "
+   "undisclosed); the samplers' description rested the time-bin encoding on PT-2 and said that no machine uses the single-photon carrier (the encoding layer is none on every row, and PT-1 holds single "
+   "photons); the brief g_lointer called PT-2's cell unverified and its carrier single photons (the cell is verified on the one description found, and the carrier is squeezed light) and listed three "
+   "machines as all that hold the technology; the brief g_anneal said that annealing runs on the flux-qubit carrier only (Qilimanjaro's machine is on fluxonium). Organisations: four entries are added to "
+   "the snapshot by hand (ARQUE Systems, NEC Corporation, Sapienza University of Rome, TuringQ) and QuTech's gains its first machine; ARQUE's seat is left empty until a source of the company's own is read. "
+   "No hypothesis changed its verdict and no forecast range moved."),
   ('2026-12-29', "the same review R4, third pass: its proposals that add no machine and no technology, each read at its primary source (data/reviews/R4-2026-12-18.json; data/changes/2026-12-29.json)",
    "Spin shuttling (cx_shuttle): the brief gave 97.7% as the result of the weight-four parity check of QuTech's five-qubit processor and named «a "
    "shuttled-ancilla parity check above 99%» as «the target the Delft authors set themselves». In the article (Nature 655, 1160–1166) 97.7(1)% is the "

@@ -2,7 +2,7 @@
  "source": {
   "register": "quantum-register (SP04)",
   "imported": "2026-11-28",
-  "organisations": 91
+  "organisations": 95
  },
  "organisations": [
   {
@@ -413,6 +413,59 @@
    "mentions": {
     "briefs": [],
     "count": 0
+   }
+  },
+  {
+   "slug": "arque-systems",
+   "name": "ARQUE Systems",
+   "aliases": [
+    "ARQUE Systems with Forschungszentrum Jülich"
+   ],
+   "tier": "quantum-vendor",
+   "segment": "computing-hardware",
+   "country": "Germany",
+   "city": "",
+   "url": "",
+   "note": "",
+   "machines": [
+    "arque-juniq-5q"
+   ],
+   "co_machines": [],
+   "families": [
+    "SPIN"
+   ],
+   "architectures": [
+    "spin_qd"
+   ],
+   "stations": [
+    {
+     "id": "qd_spin",
+     "machines": 1
+    },
+    {
+     "id": "enc_spin_ld",
+     "machines": 1
+    },
+    {
+     "id": "cx_shuttle",
+     "machines": 1
+    },
+    {
+     "id": "ct_base",
+     "machines": 1
+    }
+   ],
+   "hosts": [
+    {
+     "machine": "arque-juniq-5q",
+     "host_org": "Forschungszentrum Jülich"
+    }
+   ],
+   "mentions": {
+    "briefs": [
+     "cx_shuttle"
+    ],
+    "count": 6
    }
   },
   {
@@ -3086,6 +3139,51 @@
    }
   },
   {
+   "slug": "nec-corporation",
+   "name": "NEC Corporation",
+   "aliases": [
+    "NEC Corporation with AIST"
+   ],
+   "tier": "quantum-vendor",
+   "segment": "computing-hardware",
+   "country": "Japan",
+   "city": "Tokyo",
+   "url": "nec.com",
+   "note": "",
+   "machines": [
+    "nec-aist-parametron-8q"
+   ],
+   "co_machines": [],
+   "families": [
+    "ANNEAL"
+   ],
+   "architectures": [
+    "anneal"
+   ],
+   "stations": [
+    {
+     "id": "g_anneal",
+     "machines": 1
+    },
+    {
+     "id": "fab_sc",
+     "machines": 1
+    }
+   ],
+   "hosts": [
+    {
+     "machine": "nec-aist-parametron-8q",
+     "host_org": "AIST"
+    }
+   ],
+   "mentions": {
+    "briefs": [
+     "g_anneal"
+    ],
+    "count": 1
+   }
+  },
+  {
    "slug": "nord-quantique",
    "name": "Nord Quantique",
    "aliases": [
@@ -5306,14 +5404,18 @@
   {
    "slug": "qutech",
    "name": "QuTech",
-   "aliases": [],
+   "aliases": [
+    "QuTech"
+   ],
    "tier": "research",
    "segment": "research-org",
    "country": "Netherlands",
    "city": "Delft",
    "url": "qutech.nl",
    "note": "",
-   "machines": [],
+   "machines": [
+    "qutech-shuttle-5q"
+   ],
    "co_machines": [
     "fujitsu-snv-prototype"
    ],
@@ -5325,7 +5427,36 @@
     "spin_qd",
     "defect"
    ],
-   "stations": [],
+   "stations": [
+    {
+     "id": "qd_spin",
+     "machines": 1
+    },
+    {
+     "id": "enc_spin_ld",
+     "machines": 1
+    },
+    {
+     "id": "g_exch",
+     "machines": 1
+    },
+    {
+     "id": "cx_shuttle",
+     "machines": 1
+    },
+    {
+     "id": "ct_base",
+     "machines": 1
+    },
+    {
+     "id": "ro_s2c",
+     "machines": 1
+    },
+    {
+     "id": "fab_cmos",
+     "machines": 1
+    }
+   ],
    "hosts": [],
    "mentions": {
     "briefs": [
@@ -5335,9 +5466,9 @@
      "g_mwspin",
      "ic_spinphoton",
      "fab_diamond",
+     "qd_spin",
      "cx_crossbar",
      "ct_cryocmos",
-     "qd_spin",
      "majorana",
      "ct_base",
      "ro_qcap",
@@ -5352,7 +5483,7 @@
      "code_detect",
      "fab_mbe"
     ],
-    "count": 101
+    "count": 103
    }
   },
   {
@@ -5660,6 +5791,52 @@
      "fab_trap"
     ],
     "count": 3
+   }
+  },
+  {
+   "slug": "sapienza-university-of-rome",
+   "name": "Sapienza University of Rome",
+   "aliases": [
+    "Sapienza University of Rome with Politecnico di Milano, IFN-CNR and Ephos"
+   ],
+   "tier": "research",
+   "segment": "research-org",
+   "country": "Italy",
+   "city": "Rome",
+   "url": "quantumlab.it",
+   "note": "",
+   "machines": [
+    "sapienza-qolossus3d"
+   ],
+   "co_machines": [],
+   "families": [
+    "PHOTON"
+   ],
+   "architectures": [
+    "ph_sampler"
+   ],
+   "stations": [
+    {
+     "id": "photon",
+     "machines": 1
+    },
+    {
+     "id": "g_lointer",
+     "machines": 1
+    },
+    {
+     "id": "cx_switch",
+     "machines": 1
+    },
+    {
+     "id": "ro_spd",
+     "machines": 1
+    }
+   ],
+   "hosts": [],
+   "mentions": {
+    "briefs": [],
+    "count": 0
    }
   },
   {
@@ -6190,6 +6367,62 @@
      "code_nonabelian"
     ],
     "count": 5
+   }
+  },
+  {
+   "slug": "turingq",
+   "name": "TuringQ",
+   "aliases": [
+    "Shanghai Jiao Tong University / TuringQ / CHIPX / Atomology / Hefei National Laboratory"
+   ],
+   "tier": "quantum-vendor",
+   "segment": "computing-hardware",
+   "country": "China",
+   "city": "Shanghai",
+   "url": "turingq.com",
+   "note": "",
+   "machines": [
+    "sjtu-zhiyuan3"
+   ],
+   "co_machines": [],
+   "families": [
+    "PHOTON"
+   ],
+   "architectures": [
+    "ph_sampler"
+   ],
+   "stations": [
+    {
+     "id": "squeezed",
+     "machines": 1
+    },
+    {
+     "id": "g_lointer",
+     "machines": 1
+    },
+    {
+     "id": "cx_switch",
+     "machines": 1
+    },
+    {
+     "id": "ct_eo",
+     "machines": 1
+    },
+    {
+     "id": "ro_spd",
+     "machines": 1
+    },
+    {
+     "id": "fab_pic",
+     "machines": 1
+    }
+   ],
+   "hosts": [],
+   "mentions": {
+    "briefs": [
+     "g_lointer"
+    ],
+    "count": 1
    }
   },
   {

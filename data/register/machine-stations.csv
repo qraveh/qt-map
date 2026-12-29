@@ -2180,3 +2180,53 @@ quandela-ascella,interconnect,none,primary,"monolithic, single module"
 quandela-ascella,fab,∅G-twofab,primary,
 quandela-ascella,fab,fab_pic,alternate,
 quandela-ascella,fab,fab_mbe,alternate,
+qutech-shuttle-5q,carrier,qd_spin,primary,
+qutech-shuttle-5q,encoding,enc_spin_ld,primary,
+qutech-shuttle-5q,gate,g_exch,primary,
+qutech-shuttle-5q,connect,cx_shuttle,primary,
+qutech-shuttle-5q,control,ct_base,primary,
+qutech-shuttle-5q,readout,ro_s2c,primary,
+qutech-shuttle-5q,code,none,primary,single parity checks of one surface-code plaquette; no code cycle run
+qutech-shuttle-5q,decoder,none,primary,"no decoder, and no deployment-mode axis"
+qutech-shuttle-5q,interconnect,none,primary,"monolithic, single module"
+qutech-shuttle-5q,fab,fab_cmos,primary,"a research-cleanroom process, not a foundry line"
+arque-juniq-5q,carrier,qd_spin,primary,
+arque-juniq-5q,encoding,enc_spin_ld,primary,
+arque-juniq-5q,gate,undisclosed,primary,gate mechanism not published
+arque-juniq-5q,connect,cx_shuttle,primary,
+arque-juniq-5q,control,ct_base,primary,
+arque-juniq-5q,readout,undisclosed,primary,readout not published
+arque-juniq-5q,code,none,primary,no code (NISQ)
+arque-juniq-5q,decoder,none,primary,"no decoder, and no deployment-mode axis"
+arque-juniq-5q,interconnect,none,primary,"monolithic, single module"
+arque-juniq-5q,fab,undisclosed,primary,manufacturer of the chip not stated
+sjtu-zhiyuan3,carrier,squeezed,primary,
+sjtu-zhiyuan3,encoding,none,primary,no encoding layer (analog and sampling machines)
+sjtu-zhiyuan3,gate,g_lointer,primary,programmable linear-optical interferometer with no entangling primitive
+sjtu-zhiyuan3,connect,cx_switch,primary,
+sjtu-zhiyuan3,control,ct_eo,primary,
+sjtu-zhiyuan3,readout,ro_spd,primary,
+sjtu-zhiyuan3,code,none,primary,no code (NISQ)
+sjtu-zhiyuan3,decoder,none,primary,"no decoder, and no deployment-mode axis"
+sjtu-zhiyuan3,interconnect,none,primary,"monolithic, single module"
+sjtu-zhiyuan3,fab,fab_pic,primary,
+sapienza-qolossus3d,carrier,photon,primary,
+sapienza-qolossus3d,encoding,none,primary,no encoding layer (analog and sampling machines)
+sapienza-qolossus3d,gate,g_lointer,primary,programmable linear-optical interferometer with no entangling primitive
+sapienza-qolossus3d,connect,cx_switch,primary,
+sapienza-qolossus3d,control,∅G-thermo,primary,thermo-optic programming of the circuit; the electro-optic technology of the map does not describe it
+sapienza-qolossus3d,readout,ro_spd,primary,
+sapienza-qolossus3d,code,none,primary,no code (NISQ)
+sapienza-qolossus3d,decoder,none,primary,"no decoder, and no deployment-mode axis"
+sapienza-qolossus3d,interconnect,none,primary,"monolithic, single module"
+sapienza-qolossus3d,fab,∅G-twofab,primary,a laser-written glass circuit and a quantum-dot source: two fabrication technologies
+nec-aist-parametron-8q,carrier,∅G-parametron,primary,superconducting parametron; the map has no carrier for a parametric oscillator
+nec-aist-parametron-8q,encoding,none,primary,no encoding layer (analog and sampling machines)
+nec-aist-parametron-8q,gate,g_anneal,primary,
+nec-aist-parametron-8q,connect,undisclosed,primary,couplings realised on the eight qubits not published (ParityQC architecture named)
+nec-aist-parametron-8q,control,undisclosed,primary,control stack not published
+nec-aist-parametron-8q,readout,undisclosed,primary,readout not published
+nec-aist-parametron-8q,code,none,primary,no code (NISQ)
+nec-aist-parametron-8q,decoder,none,primary,"no decoder, and no deployment-mode axis"
+nec-aist-parametron-8q,interconnect,none,primary,"monolithic, single module"
+nec-aist-parametron-8q,fab,fab_sc,primary,

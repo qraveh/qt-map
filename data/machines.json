@@ -42235,6 +42235,434 @@
    }
   },
   {
+   "id": "sapienza-qolossus3d",
+   "name": "Qolossus 3D",
+   "org": "Sapienza University of Rome with Politecnico di Milano, IFN-CNR and Ephos",
+   "org_id": "Sapienza University of Rome",
+   "country": "Italy",
+   "family": "PHOTON",
+   "map_path": "ph_sampler",
+   "status": "DEMONSTRATED",
+   "status_date": "5 May 2026 (arXiv)",
+   "physical_qubits_num": null,
+   "access": "lab-only",
+   "units": {
+    "built": "1",
+    "in_service": "1",
+    "evidence": "the register's row: one machine"
+   },
+   "layers": {
+    "1": [
+     {
+      "node": "photon",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "single photons from a quantum-dot source: «Exploiting indistinguishable single photons demultiplexed from a quantum dot source, we perform Boson Sampling across the large-dimensional chip»; single-photon purity g(2)(0) of about 4% and Hong-Ou-Mandel visibility of about 83%",
+      "evidence": {
+       "type": "architecture-paper",
+       "url": "https://arxiv.org/abs/2605.04162",
+       "locator": "abstract; p. 2",
+       "verified": true
+      }
+     }
+    ],
+    "2": [
+     {
+      "node": "none",
+      "role": "primary",
+      "gap": false,
+      "state": "none",
+      "summary": "no encoding: a boson sampler has no qubit layer",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://arxiv.org/abs/2605.04162",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "3": [
+     {
+      "node": "g_lointer",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "«m = 128 continuously coupled single-mode waveguides, arranged in an 8 × 16 triangular-lattice geometry», reconfigured thermo-optically; no entangling primitive; by the authors «the 128-mode processor is not completely universal»",
+      "evidence": {
+       "type": "architecture-paper",
+       "url": "https://arxiv.org/abs/2605.04162",
+       "locator": "p. 2; p. 4",
+       "verified": true
+      }
+     }
+    ],
+    "4": [
+     {
+      "node": "cx_switch",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "«a time-to-space demultiplexing system working through acousto-optic modulation» routes the photons of the source into «20 fan-in waveguides connected to specific modes of the 128 available in the 3D array»; inside the lattice the coupling is continuous (recorded under the gate layer)",
+      "evidence": {
+       "type": "architecture-paper",
+       "url": "https://arxiv.org/abs/2605.04162",
+       "locator": "p. 2",
+       "verified": true
+      }
+     }
+    ],
+    "5": [
+     {
+      "node": "∅G-thermo",
+      "role": "primary",
+      "gap": true,
+      "state": "gap",
+      "summary": "the circuit is programmed through thermo-optic phase shifters: «the circuit is equipped with 24 resistive micro-heaters»; «we exploit up to 17 phase shifters, actuated simultaneously»; no electro-optic element and no feed-forward in the pages read; the Atlas has no technology for it (ct_eo is the electro-optic drive with feed-forward)",
+      "evidence": {
+       "type": "architecture-paper",
+       "url": "https://arxiv.org/abs/2605.04162",
+       "locator": "p. 2",
+       "verified": true
+      }
+     }
+    ],
+    "6": [
+     {
+      "node": "ro_spd",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "single-photon detection by avalanche photodiodes, which the technology's name (SNSPD / TES) does not cover: «Experimentally 54 detectors have been exploited, leading to measurements carried out over 108 modes. Photon detection is carried out using avalanche photodiodes»",
+      "evidence": {
+       "type": "architecture-paper",
+       "url": "https://arxiv.org/abs/2605.04162",
+       "locator": "p. 3",
+       "verified": false
+      }
+     }
+    ],
+    "7": [
+     {
+      "node": "none",
+      "role": "primary",
+      "gap": false,
+      "state": "none",
+      "summary": "no QEC code; not applicable to a boson sampler",
+      "evidence": {
+       "type": "architecture-paper",
+       "url": "https://arxiv.org/abs/2605.04162",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "8": [
+     {
+      "node": "none",
+      "role": "primary",
+      "gap": false,
+      "state": "none",
+      "summary": "no decoder; not applicable",
+      "evidence": {
+       "type": "architecture-paper",
+       "url": "https://arxiv.org/abs/2605.04162",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "9": [
+     {
+      "node": "none",
+      "role": "primary",
+      "gap": false,
+      "state": "none",
+      "summary": "one source and one chip; no link between modules",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://arxiv.org/abs/2605.04162",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "10": [
+     {
+      "node": "∅G-twofab",
+      "role": "primary",
+      "gap": true,
+      "state": "gap",
+      "summary": "needs two fabrication technologies where the Atlas allows one: the circuit is «Fabricated in borosilicate glass by femtosecond-laser writing», for which the Atlas has no technology of its own (fab_pic is a foundry line), and the photons come from a quantum-dot source",
+      "evidence": {
+       "type": "architecture-paper",
+       "url": "https://arxiv.org/abs/2605.04162",
+       "locator": "p. 2",
+       "verified": true
+      }
+     }
+    ]
+   },
+   "records": [],
+   "codes": [],
+   "codes_run": [],
+   "evidence_counts": {
+    "verified": 5,
+    "total": 10
+   },
+   "refs": [
+    {
+     "url": "https://arxiv.org/abs/2605.04162",
+     "title": "Boson Sampling with a reconfigurable 128 modes 3D integrated photonic circuit",
+     "kind": "paper"
+    }
+   ],
+   "profile": {
+    "qubit_type": "single photons from a quantum-dot source (boson sampling); no qubit encoding",
+    "gate_mechanism": "reconfigurable linear optics: 128 continuously coupled waveguides in a three-dimensional lattice, programmed by thermo-optic phase shifters; no entangling gate; the authors call the processor «not completely universal»",
+    "connectivity": "continuous coupling among 128 waveguides in an 8 x 16 triangular lattice; 20 fan-in waveguides fed through a time-to-space demultiplexer",
+    "degree": "",
+    "control": "24 resistive micro-heaters (thermo-optic phase shifters), up to 17 actuated at once; an acousto-optic demultiplexer separates the photons of the source",
+    "control_placement": "room temperature (thermo-optic phase shifters on the chip)",
+    "readout": "avalanche photodiodes: 54 detectors over 108 of the 128 output modes; three- and fourfold coincidences",
+    "err_2q_median": "n/a",
+    "err_2q_best": "",
+    "readout_error": "",
+    "t1": "",
+    "t2": "",
+    "t_2q": "",
+    "t_meas": "",
+    "best_logical": "none, not applicable",
+    "decoder": "none",
+    "realtime": "none",
+    "roadmap": "academic",
+    "role": "",
+    "gate_evidence": "none",
+    "decoder_mode": "none",
+    "err_2q_median_num": null,
+    "flags": [],
+    "qubits_accessible": null,
+    "gate_evidence_derived": true,
+    "decoder_mode_derived": true,
+    "benchmarked": false
+   }
+  },
+  {
+   "id": "sjtu-zhiyuan3",
+   "name": "Zhiyuan 3.0",
+   "org": "Shanghai Jiao Tong University / TuringQ / CHIPX / Atomology / Hefei National Laboratory",
+   "org_id": "unmatched",
+   "country": "China",
+   "family": "PHOTON",
+   "map_path": "ph_sampler",
+   "status": "DEMONSTRATED",
+   "status_date": "10 Sep 2026 (arXiv)",
+   "physical_qubits_num": null,
+   "access": "lab-only",
+   "units": {
+    "built": "1",
+    "in_service": "1",
+    "evidence": "the register's row: one machine"
+   },
+   "layers": {
+    "1": [
+     {
+      "node": "squeezed",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "squeezed light for Gaussian boson sampling; the sources are not on the chip: «it will be necessary to integrate squeezed light sources and detectors on chip to eliminate the remaining free-space components»",
+      "evidence": {
+       "type": "architecture-paper",
+       "url": "https://arxiv.org/abs/2609.11922",
+       "locator": "p. 10; p. 2 (abstract)",
+       "verified": true
+      }
+     }
+    ],
+    "2": [
+     {
+      "node": "none",
+      "role": "primary",
+      "gap": false,
+      "state": "none",
+      "summary": "no encoding: a Gaussian boson sampler has no qubit layer",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://arxiv.org/abs/2609.11922",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "3": [
+     {
+      "node": "g_lointer",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "«the first chip-scale space-time multiplexed GBS system, monolithically integrating high-speed electro-optic modulators, on-chip delay lines, and a time-space multiplexed interferometric network on a thin-film lithium niobate chip»; no entangling primitive",
+      "evidence": {
+       "type": "architecture-paper",
+       "url": "https://arxiv.org/abs/2609.11922",
+       "locator": "p. 2 (abstract); p. 4",
+       "verified": true
+      }
+     }
+    ],
+    "4": [
+     {
+      "node": "cx_switch",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "time-space multiplexing: four spatial modes coupled across time steps by the modulators and the delay lines («the mode index is defined as i = 4×t+s, where t denotes the time step and s ∈ {1, 2, 3, 4} represents the spatial mode index»)",
+      "evidence": {
+       "type": "architecture-paper",
+       "url": "https://arxiv.org/abs/2609.11922",
+       "locator": "p. 11–12 (Methods); p. 2 (abstract)",
+       "verified": true
+      }
+     }
+    ],
+    "5": [
+     {
+      "node": "ct_eo",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "high-speed electro-optic modulators on the thin-film lithium niobate chip: «The system operates at a 4-GHz clock rate, the highest reported to date in quantum systems, with 250-ps time-bin windows.»; a sampler, with no feed-forward on detector outcomes described in the pages read",
+      "evidence": {
+       "type": "architecture-paper",
+       "url": "https://arxiv.org/abs/2609.11922",
+       "locator": "p. 6; p. 2 (abstract)",
+       "verified": true
+      }
+     }
+    ],
+    "6": [
+     {
+      "node": "ro_spd",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "«all spatial modes are detected via pseudo-photon-number-resolving detection … using a total of 16 channels»; the detectors are not on the chip",
+      "evidence": {
+       "type": "architecture-paper-figure",
+       "url": "https://arxiv.org/abs/2609.11922",
+       "locator": "Fig. 1 (caption, p. 21); p. 10",
+       "verified": true
+      }
+     }
+    ],
+    "7": [
+     {
+      "node": "none",
+      "role": "primary",
+      "gap": false,
+      "state": "none",
+      "summary": "no QEC code; not applicable to a GBS sampler",
+      "evidence": {
+       "type": "architecture-paper",
+       "url": "https://arxiv.org/abs/2609.11922",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "8": [
+     {
+      "node": "none",
+      "role": "primary",
+      "gap": false,
+      "state": "none",
+      "summary": "no decoder; not applicable",
+      "evidence": {
+       "type": "architecture-paper",
+       "url": "https://arxiv.org/abs/2609.11922",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "9": [
+     {
+      "node": "none",
+      "role": "primary",
+      "gap": false,
+      "state": "none",
+      "summary": "no link between modules described: «The entire GBS system is housed in a single rack (Fig. 1a)»",
+      "evidence": {
+       "type": "architecture-paper",
+       "url": "https://arxiv.org/abs/2609.11922",
+       "locator": "p. 4",
+       "verified": false
+      }
+     }
+    ],
+    "10": [
+     {
+      "node": "fab_pic",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "a thin-film lithium niobate photonic chip carrying the modulators, the delay lines and the interferometric network; the squeezed-light sources and the detectors are off the chip; where the chip was made is not recorded from the pages read (CHIPX, Wuxi, is among the authors' affiliations)",
+      "evidence": {
+       "type": "architecture-paper",
+       "url": "https://arxiv.org/abs/2609.11922",
+       "locator": "p. 2 (abstract); p. 10",
+       "verified": false
+      }
+     }
+    ]
+   },
+   "records": [],
+   "codes": [],
+   "codes_run": [],
+   "evidence_counts": {
+    "verified": 5,
+    "total": 10
+   },
+   "refs": [
+    {
+     "url": "https://arxiv.org/abs/2609.11922",
+     "title": "A Chip-scale Space-time Multiplexed Gaussian Boson Sampling Processor Beyond 10,000 Photons",
+     "kind": "paper"
+    }
+   ],
+   "profile": {
+    "qubit_type": "squeezed light (Gaussian boson sampling); no qubit encoding",
+    "gate_mechanism": "time-space multiplexed interferometric network with high-speed electro-optic modulators and delay lines on a thin-film lithium niobate chip; linear optics with no entangling gate",
+    "connectivity": "four spatial modes coupled across time bins by the modulators and the delay lines",
+    "degree": "",
+    "control": "high-speed electro-optic modulators on the chip, at a 4-GHz clock rate",
+    "control_placement": "room-temp electro-optic",
+    "readout": "pseudo-photon-number-resolving detection of all spatial modes over 16 channels; destructive; the detectors and the squeezed-light sources are not on the chip",
+    "err_2q_median": "n/a",
+    "err_2q_best": "",
+    "readout_error": "",
+    "t1": "",
+    "t2": "",
+    "t_2q": "",
+    "t_meas": "",
+    "best_logical": "none, not applicable",
+    "decoder": "none",
+    "realtime": "none",
+    "roadmap": "the paper: the squeezed-light sources and the detectors remain to be integrated on the chip",
+    "role": "",
+    "gate_evidence": "none",
+    "decoder_mode": "none",
+    "err_2q_median_num": null,
+    "flags": [
+     "estimated-baseline"
+    ],
+    "qubits_accessible": null,
+    "gate_evidence_derived": true,
+    "decoder_mode_derived": true,
+    "benchmarked": false
+   }
+  },
+  {
    "id": "ustc-jiuzhang1",
    "name": "Jiuzhang (1.0)",
    "org": "USTC (Pan Jianwei group)",
@@ -43664,6 +44092,232 @@
     "err_2q_median_num": null,
     "flags": [
      "eroded-claim"
+    ],
+    "qubits_accessible": null,
+    "gate_evidence_derived": true,
+    "decoder_mode_derived": true,
+    "benchmarked": false
+   }
+  },
+  {
+   "id": "arque-juniq-5q",
+   "name": "ARQUE Systems five-qubit quantum computer at JUNIQ",
+   "org": "ARQUE Systems with Forschungszentrum Jülich",
+   "org_id": "unmatched",
+   "country": "Germany",
+   "family": "SPIN",
+   "map_path": "spin_qd",
+   "status": "DEPLOYED (integrated into JUNIQ by the report of Forschungszentrum Jülich of 24 Nov 2026; the date of the integration is not published)",
+   "status_date": "24 Nov 2026 (the report of the host; the date of the integration is not published)",
+   "physical_qubits_num": 5,
+   "access": "not disclosed",
+   "units": {
+    "built": "1",
+    "in_service": "1",
+    "evidence": "the register's row: one machine"
+   },
+   "layers": {
+    "1": [
+     {
+      "node": "qd_spin",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "the builder's qubits by the host's account: the spins of individual electrons in silicon and silicon–germanium structures; the five-qubit system as built is not described",
+      "evidence": {
+       "type": "press-technical",
+       "url": "https://www.fz-juelich.de/en/news/archive/press-release/2026/35-million-euros-for-next-generation-scalable-quantum-computer",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "2": [
+     {
+      "node": "enc_spin_ld",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "one electron spin per qubit, by the host's description of the builder's qubits; the encoding of the five-qubit system is not described",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://www.fz-juelich.de/en/news/archive/press-release/2026/35-million-euros-for-next-generation-scalable-quantum-computer",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "3": [
+     {
+      "node": "undisclosed",
+      "role": "primary",
+      "gap": false,
+      "state": "undisclosed",
+      "summary": "the entangling gate of the five-qubit system is not described in the pages read",
+      "evidence": {
+       "type": "press-technical",
+       "url": "https://www.fz-juelich.de/en/news/archive/press-release/2026/35-million-euros-for-next-generation-scalable-quantum-computer",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "4": [
+     {
+      "node": "cx_shuttle",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "qubits coupled by electron shuttling: «Arque Systems’ 5-qubit quantum processor, which uses electron shuttling to couple qubits» (Quantum Machines, 18 Sep 2025); the host describes the builder's patented shuttling process; no figure of the shuttling is published",
+      "evidence": {
+       "type": "press-technical",
+       "url": "https://www.quantum-machines.co/press-release/julich-supercomputing-centre-home-to-europes-fastest-supercomputer-becomes-worlds-first-hpc-center-to-deploy-nvidia-dgx-quantum-system-with-arque-systems-and-quantum-machines/",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "5": [
+     {
+      "node": "ct_base",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "Quantum Machines' OPX1000 controller with an NVIDIA DGX Quantum system, by the release of 18 Sep 2025 on their deployment at the Jülich Supercomputing Centre with the builder's five-qubit processor; that this is the system reported as integrated into JUNIQ on 24 Nov 2026 is this register's reading, and whether the drive is baseband is not stated",
+      "evidence": {
+       "type": "press-technical",
+       "url": "https://www.quantum-machines.co/press-release/julich-supercomputing-centre-home-to-europes-fastest-supercomputer-becomes-worlds-first-hpc-center-to-deploy-nvidia-dgx-quantum-system-with-arque-systems-and-quantum-machines/",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "6": [
+     {
+      "node": "undisclosed",
+      "role": "primary",
+      "gap": false,
+      "state": "undisclosed",
+      "summary": "the readout of the five-qubit system is not described in the pages read",
+      "evidence": {
+       "type": "press-technical",
+       "url": "https://www.fz-juelich.de/en/news/archive/press-release/2026/35-million-euros-for-next-generation-scalable-quantum-computer",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "7": [
+     {
+      "node": "none",
+      "role": "primary",
+      "gap": false,
+      "state": "none",
+      "summary": "no code announced for the five-qubit system",
+      "evidence": {
+       "type": "press-technical",
+       "url": "https://www.fz-juelich.de/en/news/archive/press-release/2026/35-million-euros-for-next-generation-scalable-quantum-computer",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "8": [
+     {
+      "node": "none",
+      "role": "primary",
+      "gap": false,
+      "state": "none",
+      "summary": "no decoder; no error correction announced",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://www.fz-juelich.de/en/news/archive/press-release/2026/35-million-euros-for-next-generation-scalable-quantum-computer",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "9": [
+     {
+      "node": "none",
+      "role": "primary",
+      "gap": false,
+      "state": "none",
+      "summary": "one five-qubit processor; no link between modules described",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://www.fz-juelich.de/en/news/archive/press-release/2026/35-million-euros-for-next-generation-scalable-quantum-computer",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "10": [
+     {
+      "node": "undisclosed",
+      "role": "primary",
+      "gap": false,
+      "state": "undisclosed",
+      "summary": "who manufactured the chip of the five-qubit system is not stated; by the host's page of 8 Apr 2026 the first prototypes of the processor chip were made at the Helmholtz Nano Facility of Forschungszentrum Jülich and the current version was developed with Infineon",
+      "evidence": {
+       "type": "press-technical",
+       "url": "https://www.fz-juelich.de/en/news/archive/press-release/2026/julich-aachen-start-up-arque-systems",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ]
+   },
+   "records": [],
+   "codes": [],
+   "codes_run": [],
+   "evidence_counts": {
+    "verified": 0,
+    "total": 10
+   },
+   "refs": [
+    {
+     "url": "https://www.fz-juelich.de/en/news/archive/press-release/2026/35-million-euros-for-next-generation-scalable-quantum-computer",
+     "title": "35 Million Euros for Next-Generation Scalable Quantum Computer",
+     "kind": "press"
+    },
+    {
+     "url": "https://www.quantum-machines.co/press-release/julich-supercomputing-centre-home-to-europes-fastest-supercomputer-becomes-worlds-first-hpc-center-to-deploy-nvidia-dgx-quantum-system-with-arque-systems-and-quantum-machines/",
+     "title": "Jülich Deploys NVIDIA DGX Quantum System",
+     "kind": "press"
+    },
+    {
+     "url": "https://www.fz-juelich.de/en/news/archive/press-release/2026/julich-aachen-start-up-arque-systems",
+     "title": "Jülich-Aachen Start-up Paves the Way for Scalable Quantum Computers",
+     "kind": "press"
+    }
+   ],
+   "profile": {
+    "qubit_type": "electron spins in silicon and silicon-germanium structures, by the host's description of the builder's qubits",
+    "gate_mechanism": "not published; the processor «uses electron shuttling to couple qubits» (Quantum Machines, 18 Sep 2025)",
+    "connectivity": "electron shuttling between qubits, the builder's patented process; the layout is not published",
+    "degree": "",
+    "control": "Quantum Machines OPX1000 controller in an NVIDIA DGX Quantum system (Grace Hopper), by the release of 18 Sep 2025; the host's reports do not describe the control of the five-qubit system",
+    "control_placement": "room-temp rack controller (OPX1000, by a release of 18 Sep 2025)",
+    "readout": "not published",
+    "err_2q_median": "not published",
+    "err_2q_best": "",
+    "readout_error": "",
+    "t1": "",
+    "t2": "",
+    "t_2q": "",
+    "t_meas": "",
+    "best_logical": "none",
+    "decoder": "none",
+    "realtime": "none",
+    "roadmap": "project Q-STAR.NRW with Forschungszentrum Jülich: a quantum computer of up to 200 qubits, the project running to the end of 2029 with about EUR 35 million (announced 24 Nov 2026)",
+    "role": "",
+    "gate_evidence": "none",
+    "decoder_mode": "none",
+    "err_2q_median_num": null,
+    "flags": [
+     "no-published-error-rates",
+     "press-only"
     ],
     "qubits_accessible": null,
     "gate_evidence_derived": true,
@@ -45877,6 +46531,224 @@
     "gate_evidence_derived": true,
     "decoder_mode_derived": true,
     "benchmarked": false
+   }
+  },
+  {
+   "id": "qutech-shuttle-5q",
+   "name": "QuTech five-qubit spin-shuttling processor",
+   "org": "QuTech",
+   "org_id": "QuTech",
+   "country": "Netherlands",
+   "family": "SPIN",
+   "map_path": "spin_qd",
+   "status": "DEMONSTRATED",
+   "status_date": "29 Jul 2026 (Nature 655, 1160; arXiv 30 Jan 2026)",
+   "physical_qubits_num": 5,
+   "access": "lab-only",
+   "units": {
+    "built": "1",
+    "in_service": "1",
+    "evidence": "the register's row: one machine"
+   },
+   "layers": {
+    "1": [
+     {
+      "node": "qd_spin",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "electron spins in gate-defined quantum dots in the isotopically purified quantum well of a 28Si/SiGe heterostructure: four data spins, a mobile ancilla and a readout spin",
+      "evidence": {
+       "type": "architecture-paper-figure",
+       "url": "https://arxiv.org/abs/2601.23267",
+       "locator": "p. 2 and Fig. 1 (readout zone, shuttling bus, bus stops); App. A (heterostructure)",
+       "verified": true
+      }
+     }
+    ],
+    "2": [
+     {
+      "node": "enc_spin_ld",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "one electron spin per qubit (Loss–DiVincenzo), driven resonantly: «driving resonant single-qubit gates and conditional rotations (CROT) via electric-dipole spin resonance (EDSR)»",
+      "evidence": {
+       "type": "architecture-paper",
+       "url": "https://arxiv.org/abs/2601.23267",
+       "locator": "p. 2; Fig. 3g (single-qubit fidelities by qubit)",
+       "verified": true
+      }
+     }
+    ],
+    "3": [
+     {
+      "node": "g_exch",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "exchange between the shuttled ancilla and a data spin at its bus stop, as a decoupled CZ: «The pairs of native conditional-S gates are implemented by adiabatically modulating the exchange interactions»; the exchange step at 90.1(1.3)–95.4(1.0)% by pair and the decoupled CZ as benchmarked at 82.8(1.3)–89.3(5)%, by interleaved character randomized benchmarking",
+      "evidence": {
+       "type": "architecture-paper",
+       "url": "https://arxiv.org/abs/2601.23267",
+       "locator": "p. 5; Fig. 3g; App. J, Table I; App. K",
+       "verified": true
+      }
+     }
+    ],
+    "4": [
+     {
+      "node": "cx_shuttle",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "conveyor-mode shuttling bus: «the shuttled ancilla qubit (A1) may interact with the four data qubits (D1-D4) as well as the readout ancilla (R1)»; a four-phase travelling-wave potential at 1.8 m/s; the 1.2 µm round trip at 97.7(1)% fidelity to the identity",
+      "evidence": {
+       "type": "architecture-paper-figure",
+       "url": "https://arxiv.org/abs/2601.23267",
+       "locator": "Fig. 1b and p. 2; p. 4 (shuttling fidelity)",
+       "verified": true
+      }
+     }
+    ],
+    "5": [
+     {
+      "node": "ct_base",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "baseband control: «Each effective CS operation is actuated by a series of baseband pulse segments»; the pulses and the readout signals come from a Qblox Cluster (eight four-channel QCM modules and a QRM module), the EDSR drive from an IQ-modulated vector source, commercial rack instruments whose place the paper does not state in words; «Each labeled finger gate is controlled individually»; mixing chamber held at 200 mK",
+      "evidence": {
+       "type": "architecture-paper",
+       "url": "https://arxiv.org/abs/2601.23267",
+       "locator": "App. I (p. 17); App. B (experimental setup); p. 2",
+       "verified": true
+      }
+     }
+    ],
+    "6": [
+     {
+      "node": "ro_s2c",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "«a qubit readout pair using parity-mode Pauli spin blockade (PSB) for spin-to-charge conversion», sensed by a single-electron transistor connected to an off-chip tank circuit (rf reflectometry); the data spins are read through the ancilla",
+      "evidence": {
+       "type": "architecture-paper",
+       "url": "https://arxiv.org/abs/2601.23267",
+       "locator": "p. 2; App. C",
+       "verified": true
+      }
+     }
+    ],
+    "7": [
+     {
+      "node": "none",
+      "role": "primary",
+      "gap": false,
+      "state": "none",
+      "summary": "no code run: single X- and Z-type parity checks of one surface-code plaquette, up to weight four; no repeated cycle and no logical memory in the pages read",
+      "evidence": {
+       "type": "architecture-paper",
+       "url": "https://arxiv.org/abs/2601.23267",
+       "locator": "p. 1 (abstract); p. 5–6 (Fig. 4)",
+       "verified": false
+      }
+     }
+    ],
+    "8": [
+     {
+      "node": "none",
+      "role": "primary",
+      "gap": false,
+      "state": "none",
+      "summary": "no decoder; the parity checks are scored by post-selection",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://arxiv.org/abs/2601.23267",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "9": [
+     {
+      "node": "none",
+      "role": "primary",
+      "gap": false,
+      "state": "none",
+      "summary": "one device; no link between modules",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://arxiv.org/abs/2601.23267",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "10": [
+     {
+      "node": "fab_cmos",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "a research-cleanroom process, not a foundry line: a 28Si/SiGe heterostructure with a 7 nm strained quantum well, 10 nm of Al2O3 by atomic layer deposition, Ti:Pd gate layers and a Ti:Co micromagnet; the cell holds the fabrication slot of the architecture and stays unverified, since the technology it names is a 300 mm foundry",
+      "evidence": {
+       "type": "architecture-paper",
+       "url": "https://arxiv.org/abs/2601.23267",
+       "locator": "App. A (device fabrication)",
+       "verified": false
+      }
+     }
+    ]
+   },
+   "records": [],
+   "codes": [],
+   "codes_run": [],
+   "evidence_counts": {
+    "verified": 6,
+    "total": 10
+   },
+   "refs": [
+    {
+     "url": "https://doi.org/10.1038/s41586-026-10766-3",
+     "title": "Weight-four parity checks in a spin-shuttling architecture",
+     "kind": "paper"
+    },
+    {
+     "url": "https://arxiv.org/abs/2601.23267",
+     "title": "Weight-four parity checks with silicon spin qubits",
+     "kind": "paper"
+    }
+   ],
+   "profile": {
+    "qubit_type": "electron spin in a 28Si/SiGe quantum dot, Loss-DiVincenzo",
+    "gate_mechanism": "EDSR 1Q through a screening gate used as a microwave antenna, in the field gradient of a cobalt micromagnet; exchange 2Q between the shuttled ancilla and a data spin at its bus stop: a decoupled CZ built from pairs of conditional-S gates (adiabatic exchange pulses)",
+    "connectivity": "sparse array joined by a shuttling bus: the ancilla is carried to four bus stops, one beside each data spin, and back to the readout zone; only ancilla-data pairs are coupled (the data spins could be shuttled too, which the paper does not use)",
+    "degree": "4",
+    "control": "baseband pulses and readout signals from a Qblox Cluster (eight four-channel QCM modules and a QRM module) and an IQ-modulated vector source for the EDSR drive, commercial rack instruments; each finger gate controlled individually; mixing chamber held at 200 mK",
+    "control_placement": "room-temp baseband",
+    "readout": "parity-mode Pauli spin blockade on a readout pair, sensed by a single-electron transistor through rf reflectometry; the data spins are read through the ancilla",
+    "err_2q_median": "not ranked: the paper's range, «benchmarked fidelities of 90%-95% that are obtained from interleaved CRB», for the exchange interaction between the shuttled ancilla and each of the four data spins (Fig. 3g: 90.1(1.3)%, 92.4(1.0)%, 94.9(7)% and 95.4(1.0)%), each derived from two interleaved character-randomized-benchmarking runs as F2Q = 1 - (r_DCZ - r_Dsh), the decoupled CZ less the decoupled shuttle; the decoupled CZ as benchmarked, F_DCZ, 82.8(1.3)-89.3(5)% (Table I; arXiv:2601.23267)",
+    "err_2q_best": "",
+    "readout_error": "",
+    "t1": "",
+    "t2": "3.26e-5 to 6.51e-5 (Hahn echo over the five qubits: 32.6(8)-65.1(16) us); 1.96e-6 to 6.08e-6 (Ramsey T2*)",
+    "t_2q": "2.2e-7 to 4.4e-7 (exchange duration by pair: 440, 220, 360 and 360 ns for D1-D4; Table II)",
+    "t_meas": "1e-5 (ancilla measurement; Table II)",
+    "best_logical": "none: single X- and Z-type parity checks of one surface-code plaquette, up to weight four, with no repeated cycle and no logical memory; after a weight-four check one of the two post-selected states is the logical state of a [[4,1,2]] surface code",
+    "decoder": "none",
+    "realtime": "none",
+    "roadmap": "academic",
+    "role": "",
+    "gate_evidence": "device-benchmark",
+    "decoder_mode": "none",
+    "err_2q_median_num": null,
+    "flags": [],
+    "qubits_accessible": null,
+    "gate_evidence_derived": false,
+    "decoder_mode_derived": true,
+    "benchmarked": true
    }
   },
   {
@@ -48488,6 +49360,222 @@
    }
   },
   {
+   "id": "nec-aist-parametron-8q",
+   "name": "NEC–AIST 8-qubit parametron annealer",
+   "org": "NEC Corporation with AIST",
+   "org_id": "unmatched",
+   "country": "Japan",
+   "family": "ANNEAL",
+   "map_path": "anneal",
+   "status": "DEPLOYED (installed at AIST and opened to Tohoku University over the Internet for joint research, by NEC's release of 28 Jun 2023; its state after 2023 is not known from the pages read)",
+   "status_date": "28 Jun 2023 (NEC release)",
+   "physical_qubits_num": 8,
+   "access": "partners only",
+   "units": {
+    "built": "1",
+    "in_service": "?",
+    "evidence": "https://www.nec.com/en/press/202306/global_20230628_01.html — one machine, «installed at AIST» (28 Jun 2023); whether it operates at the date of this row is not known from the pages read"
+   },
+   "layers": {
+    "1": [
+     {
+      "node": "∅G-parametron",
+      "role": "primary",
+      "gap": true,
+      "state": "gap",
+      "summary": "superconducting parametrons as the qubits: «the 8-qubit quantum annealing machine based on superconducting parametrons developed by NEC and AIST»; by the release's note a parametron is a resonant circuit of a superconducting coil and a capacitor; the Atlas has no carrier for a parametric oscillator (the annealing architecture assigns the rf-SQUID flux qubit)",
+      "evidence": {
+       "type": "press-technical",
+       "url": "https://www.nec.com/en/press/202306/global_20230628_01.html",
+       "locator": "the body of the release and its note 3",
+       "verified": true
+      }
+     }
+    ],
+    "2": [
+     {
+      "node": "none",
+      "role": "primary",
+      "gap": false,
+      "state": "none",
+      "summary": "no encoding layer: an annealer",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://www.nec.com/en/press/202306/global_20230628_01.html",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "3": [
+     {
+      "node": "g_anneal",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "quantum annealing: «a newly developed 8-qubit quantum annealing machine»; no annealing time or schedule is published",
+      "evidence": {
+       "type": "press-technical",
+       "url": "https://www.nec.com/en/press/202306/global_20230628_01.html",
+       "locator": "title of the release",
+       "verified": true
+      }
+     }
+    ],
+    "4": [
+     {
+      "node": "undisclosed",
+      "role": "primary",
+      "gap": false,
+      "state": "undisclosed",
+      "summary": "the couplings realised on the eight qubits are not published; the release names the ParityQC architecture, built from four-qubit unit cells and described as scalable to a «fully-connected quantum annealing architecture»",
+      "evidence": {
+       "type": "press-technical",
+       "url": "https://www.nec.com/en/press/202306/global_20230628_01.html",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "5": [
+     {
+      "node": "undisclosed",
+      "role": "primary",
+      "gap": false,
+      "state": "undisclosed",
+      "summary": "the control electronics are not described in the release",
+      "evidence": {
+       "type": "press-technical",
+       "url": "https://www.nec.com/en/press/202306/global_20230628_01.html",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "6": [
+     {
+      "node": "undisclosed",
+      "role": "primary",
+      "gap": false,
+      "state": "undisclosed",
+      "summary": "the readout is not described in the release",
+      "evidence": {
+       "type": "press-technical",
+       "url": "https://www.nec.com/en/press/202306/global_20230628_01.html",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "7": [
+     {
+      "node": "none",
+      "role": "primary",
+      "gap": false,
+      "state": "none",
+      "summary": "no code; not applicable to an annealer",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://www.nec.com/en/press/202306/global_20230628_01.html",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "8": [
+     {
+      "node": "none",
+      "role": "primary",
+      "gap": false,
+      "state": "none",
+      "summary": "no decoder; not applicable",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://www.nec.com/en/press/202306/global_20230628_01.html",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "9": [
+     {
+      "node": "none",
+      "role": "primary",
+      "gap": false,
+      "state": "none",
+      "summary": "one eight-qubit machine; no link between modules described",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://www.nec.com/en/press/202306/global_20230628_01.html",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "10": [
+     {
+      "node": "fab_sc",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "superconducting-circuit fabrication («superconducting technology paired with ParityQC Architecture»); who made the chip is not stated in the release",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://www.nec.com/en/press/202306/global_20230628_01.html",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ]
+   },
+   "records": [],
+   "codes": [],
+   "codes_run": [],
+   "evidence_counts": {
+    "verified": 2,
+    "total": 10
+   },
+   "refs": [
+    {
+     "url": "https://www.nec.com/en/press/202306/global_20230628_01.html",
+     "title": "Tohoku University and NEC start joint research on computer systems using a newly developed 8-qubit quantum annealing machine",
+     "kind": "press"
+    }
+   ],
+   "profile": {
+    "qubit_type": "superconducting parametron: a resonant circuit of a superconducting coil and a capacitor, by the release",
+    "gate_mechanism": "quantum annealing (analogue evolution); no gate set",
+    "connectivity": "ParityQC architecture, which the release calls scalable to a fully connected annealing architecture; the couplings realised on the eight qubits are not published",
+    "degree": "",
+    "control": "not published",
+    "control_placement": "not published",
+    "readout": "not published",
+    "err_2q_median": "n/a - no gate set",
+    "err_2q_best": "",
+    "readout_error": "",
+    "t1": "",
+    "t2": "",
+    "t_2q": "",
+    "t_meas": "",
+    "best_logical": "not applicable",
+    "decoder": "none",
+    "realtime": "none",
+    "roadmap": "the release calls the architecture scalable to a fully connected annealer; no dated milestone in the pages read",
+    "role": "",
+    "gate_evidence": "none",
+    "decoder_mode": "none",
+    "err_2q_median_num": null,
+    "flags": [
+     "no-numbers-published",
+     "press-only"
+    ],
+    "qubits_accessible": null,
+    "gate_evidence_derived": true,
+    "decoder_mode_derived": true,
+    "benchmarked": false
+   }
+  },
+  {
    "id": "qilimanjaro",
    "name": "Qilimanjaro AQPU (Adiabatic Quantum Processing Unit) at BSC",
    "org": "Qilimanjaro Quantum Tech",
@@ -48930,12 +50018,14 @@
   },
   "ct_base": {
    "primary": [
+    "arque-juniq-5q",
     "diraq-imec-8q",
     "groove-quantum",
     "microsoft-majorana-1",
     "microsoft-majorana-2",
     "photonic-inc",
     "quobly",
+    "qutech-shuttle-5q",
     "sqc-11q"
    ],
    "alternate": [
@@ -48968,6 +50058,7 @@
     "psiquantum-omega",
     "quix-carina",
     "riken-optical-qc",
+    "sjtu-zhiyuan3",
     "ustc-jiuzhang2",
     "ustc-jiuzhang3",
     "ustc-jiuzhang4",
@@ -49400,7 +50491,10 @@
    ]
   },
   "cx_shuttle": {
-   "primary": [],
+   "primary": [
+    "arque-juniq-5q",
+    "qutech-shuttle-5q"
+   ],
    "alternate": [
     "diraq-imec-8q"
    ]
@@ -49417,6 +50511,8 @@
     "quandela-canopus-24",
     "quandela-lucy",
     "quix-carina",
+    "sapienza-qolossus3d",
+    "sjtu-zhiyuan3",
     "ustc-jiuzhang4",
     "xanadu-aurora",
     "xanadu-borealis"
@@ -49759,6 +50855,7 @@
   },
   "enc_spin_ld": {
    "primary": [
+    "arque-juniq-5q",
     "diraq-equinix-sydney",
     "diraq-imec-8q",
     "equal1-racq",
@@ -49770,6 +50867,7 @@
     "quantum-brilliance-quoll",
     "quantum-motion-qm-one",
     "quobly",
+    "qutech-shuttle-5q",
     "saxonq-qc2026-dualcore-10",
     "saxonq-sxq4-4",
     "sqc-11q"
@@ -49832,7 +50930,8 @@
     "quantinuum-apollo",
     "quantum-motion-qm-one",
     "qudora-nfqc-1k",
-    "quobly"
+    "quobly",
+    "qutech-shuttle-5q"
    ],
    "alternate": [
     "ibm-bluejay",
@@ -49909,6 +51008,7 @@
     "etri-8photon",
     "psiquantum-omega",
     "quix-carina",
+    "sjtu-zhiyuan3",
     "xanadu-aurora"
    ],
    "alternate": [
@@ -49984,6 +51084,7 @@
     "kriss-20q",
     "kriss-50q",
     "lbnl-aqt",
+    "nec-aist-parametron-8q",
     "oqc-athena-75000",
     "oqc-atlas-1000000",
     "oqc-genesis-16",
@@ -50094,6 +51195,7 @@
     "dwave-advantage",
     "dwave-advantage2",
     "dwave-advantage3-20000",
+    "nec-aist-parametron-8q",
     "qilimanjaro"
    ],
    "alternate": []
@@ -50167,6 +51269,7 @@
     "intel-tunnel-falls",
     "quantum-motion-qm-one",
     "quobly",
+    "qutech-shuttle-5q",
     "sqc-11q"
    ],
    "alternate": []
@@ -50188,6 +51291,8 @@
     "orca-pt1",
     "orca-pt2",
     "orca-pt3",
+    "sapienza-qolossus3d",
+    "sjtu-zhiyuan3",
     "ustc-jiuzhang1",
     "ustc-jiuzhang2",
     "ustc-jiuzhang3",
@@ -50478,12 +51583,14 @@
     "quandela-belenos",
     "quandela-canopus-24",
     "quandela-lucy",
-    "quix-carina"
+    "quix-carina",
+    "sapienza-qolossus3d"
    ],
    "alternate": []
   },
   "qd_spin": {
    "primary": [
+    "arque-juniq-5q",
     "diraq-equinix-sydney",
     "diraq-imec-8q",
     "equal1-racq",
@@ -50492,7 +51599,8 @@
     "hrl-eo-18q",
     "intel-tunnel-falls",
     "quantum-motion-qm-one",
-    "quobly"
+    "quobly",
+    "qutech-shuttle-5q"
    ],
    "alternate": []
   },
@@ -50745,6 +51853,7 @@
     "intel-tunnel-falls",
     "quantum-motion-qm-one",
     "quobly",
+    "qutech-shuttle-5q",
     "sqc-11q"
    ],
    "alternate": []
@@ -50761,6 +51870,8 @@
     "quandela-canopus-24",
     "quandela-lucy",
     "quix-carina",
+    "sapienza-qolossus3d",
+    "sjtu-zhiyuan3",
     "ustc-jiuzhang1",
     "ustc-jiuzhang2",
     "ustc-jiuzhang3",
@@ -50777,6 +51888,7 @@
     "orca-pt2",
     "orca-pt3",
     "riken-optical-qc",
+    "sjtu-zhiyuan3",
     "ustc-jiuzhang1",
     "ustc-jiuzhang2",
     "ustc-jiuzhang3",

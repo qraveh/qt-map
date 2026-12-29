@@ -1,10 +1,10 @@
 {
  "date": "2026-12-29",
- "source": "external review R4 of 18 Dec 2026 (Codex, package AR-20261218; data/reviews/R4-2026-12-18.json), second pass on the editor's word of 28 Dec 2026: the ten records the review marks INVESTIGATE and the six it marks KEEP, each checked against the data and the primary source by the project thread on 28 and 29 Dec 2026; what held up and needs no decision is applied, what is a rule, a score, a status or a new row is filed as a doubt item for the editor; one finding of the thread itself (the two-trap entanglement rate of 2020) is marked in its item as not the review's; third pass, 29 Dec 2026: those of the review's 28 proposals that add no machine and no technology, each read at its primary source by the same thread and entered as a change of text, of a record or as a statement; a proposed machine row or map node is filed as a doubt item for the editor; what the thread found on the way is marked in its item as not the review's",
+ "source": "external review R4 of 18 Dec 2026 (Codex, package AR-20261218; data/reviews/R4-2026-12-18.json), second pass on the editor's word of 28 Dec 2026: the ten records the review marks INVESTIGATE and the six it marks KEEP, each checked against the data and the primary source by the project thread on 28 and 29 Dec 2026; what held up and needs no decision is applied, what is a rule, a score, a status or a new row is filed as a doubt item for the editor; one finding of the thread itself (the two-trap entanglement rate of 2020) is marked in its item as not the review's; third pass, 29 Dec 2026: those of the review's 28 proposals that add no machine and no technology, each read at its primary source by the same thread and entered as a change of text, of a record or as a statement; a proposed machine row or map node is filed as a doubt item for the editor; what the thread found on the way is marked in its item as not the review's; the proposed rows, 29 Dec 2026, on the editor's word of that day: the five machines and the gap of the map that the third pass had filed as doubt items (ARQUE's computer at JUNIQ, the parametron annealer of NEC and AIST, QuTech's five-qubit processor, Zhiyuan 3.0, Qolossus 3D; polar molecules) are entered, each as its item recommends; a choice of the thread beyond an item's recommendation, and what it corrected on the way in the texts that name the new rows, is marked in its item as not the review's",
  "changelog": {
-  "en": "The second part of the outside review was checked against the sources. Ion–photon links: the Atlas gave 9.7 pairs per second as the rate between two ion traps; the same Oxford link had reached 182 per second in 2020, before each trap held a second ion and cooling was inserted between the attempts, and the 250 per second that the Atlas gives as the record was measured between two ions in one trap. All three now stand with what they measure, and the gap to what error correction would consume is about 55 times between separate traps. The table behind the quality scores of the index gives each two-qubit error with the number of qubits it was measured on: Willow's with the whole chip running, Helios's on 16 of its 98 qubits, H2's on 8 of 56 (1.57×10⁻³, where «below 10⁻³» stood), Heron r2's pair by pair (2.85×10⁻³, where 2.0×10⁻³ stood); no score changes. The definition of the QUOPS rate follows its equation: discarded shots cost the square root of the kept fraction. On Quantum Circuits' Seeker, the carrier, encoding and connectivity cells are verified on the builder's page, and its two-qubit figures stand each with its own erasure probability. Pasqal's six named targets and GENCI's order of an Alice & Bob system for 2027 are recorded without being counted as installed machines. §8.4 says how many of the devices with a link between modules have that cell verified (5 of 6). The third part, the review's proposals that add no machine and no technology, was read at the sources too. Spin shuttling: the Delft processor's 97.7% is how well one electron survives a round trip; its four-qubit parity checks succeed 72.2% and 67.0% of the time, and the brief had given the first figure as the result of the second. ARQUE's five-qubit computer is now reported as integrated at Jülich, with no performance data, and a €35 million public project aims at a machine of up to 200 qubits by the end of 2029. NEC and AIST's 8-qubit annealer of 2023, built on superconducting parametrons, is described where the Atlas said that annealing runs on flux qubits only. In §4, three statements about the goals gained their evidence: Helios's 98 qubits fall just below the 100–150 the second goal names, two atoms 400 m apart were entangled through 33 km of fibre in 2022, and an annealer has stood at Jülich since January 2022. Donor spins: beside SQC's atom-by-atom line the brief now names a second one, donors implanted with an ion beam in Andrea Morello's group at UNSW, with its two results, a 99.37% gate between two nuclei that share an electron (2022) and a 76% Bell state between two donors up to 20 nm apart (2025). Five briefs gained recent laboratory results, each with what it does not show: a room-temperature nuclear memory in silicon carbide, a camera that reads 60 modes of light at once, a Kerr-cat qubit whose bit flips once in minutes, single-qubit gates on an ion moved between trap zones, and cluster states at telecom wavelength with a delay line for photons. A simulated gate between two cat qubits is entered as a simulation and fills no empty slot. Majorana tetron: by its authors' account the short lifetime of the X loop comes from parity switches inside a wire, not from the capture of quasiparticles, as three briefs said; a 2026 model warns that a time seen under continuous readout need not be the idle qubit's. Decoders: the briefs on neural and on FPGA decoders gained four results of 2026 that have no qubit in the loop, each named for what it is: a neural decoder designed together with its FPGA, which keeps pace with a 1 µs cycle at distance 19 as a placed-and-routed design while its decision follows the readout by 20 µs; two control-and-decoding systems timed on replayed records and on looped-back signals; and a belief-propagation decoder for a high-rate code that is not relay BP, timed at 5.1 µs on average and 97.9 µs at its cap. Relay-BP's tail has a first number, from another group's model. Fabrication: Rigetti's wafer-scale junction tuning is entered as a chain (136 chiplets on the wafer, 83 through the screen, 74 through tuning without a short) and as a prediction beside a cold measurement (9 ± 12 MHz predicted, 132 ± 30 MHz measured); a second cohort of foundry silicon qubits, patterned by EUV lithography, is kept apart from the first (two of four gates above 99%). Interconnects: a two-qubit gate through the 30 m cryogenic link at a state fidelity of 67–71%, a CNOT of 99.15% between two separately packaged chips over 30 cm, and vertical couplers through a carrier chip between two stacked qubit chips; a proposed gate through a cable is entered as a simulation. The machines chapter: the result of hypothesis H3 now says what its count of integrated control counts, the values of a register field over all rows, and gives beside it how many of those values stand on devices, how many of these name a demonstration or a plan, and how many describe microwave electrodes on an ion-trap chip; the verdict is unchanged. Two results of December 2026 are recorded in the change ledger and change no cell of the register: a logical qutrit on ten ions at Innsbruck, with the share of runs it keeps, and circuits compiled with spare qubits on Helios, the measured error kept apart from the estimated runtime. No hypothesis changed its verdict and no forecast range moved.",
-  "ru": "Вторая часть внешней рецензии проверена по первоисточникам. Связь ионов через фотоны: Атлас называл 9.7 пары в секунду скоростью между двумя ионными ловушками; та же оксфордская линия в 2020 году давала 182 пары в секунду, пока в каждой ловушке не появился второй ион и между попытками не вставили охлаждение, а 250 пар в секунду, которые Атлас называет рекордом, измерены между двумя ионами в одной ловушке. Теперь каждая из трёх цифр стоит рядом с тем, что она измеряет, а разрыв с тем, что потреблял бы цикл коррекции ошибок, между отдельными ловушками составляет около 55 раз. Таблица, на которую опираются оценки качества в индексе, даёт каждую двухкубитную ошибку с числом кубитов, на которых она измерена: у Willow при работе всего чипа, у Helios на 16 из 98 кубитов, у H2 на 8 из 56 (1.57×10⁻³ вместо «меньше 10⁻³»), у Heron r2 пара за парой (2.85×10⁻³ вместо 2.0×10⁻³); ни одна оценка не изменилась. Определение скорости QUOPS следует своей формуле: отброшенные прогоны стоят квадратного корня из сохранённой доли. У Seeker (Quantum Circuits) ячейки носителя, кодирования и связности проверены по странице создателя, а его двухкубитные цифры стоят каждая со своей вероятностью стирания. Шесть названных систем Pasqal и заказ GENCI на систему Alice & Bob к 2027 году записаны, но не сосчитаны как установленные машины. В §8.4 сказано, у скольких устройств со связью между модулями эта ячейка проверена (у 5 из 6). Третья часть, те предложения рецензии, которые не добавляют ни машин, ни технологий, тоже прочитана по первоисточникам. Перемещение спинов: 97.7% делфтского процессора показывают, насколько хорошо один электрон переносит путь туда и обратно; проверки чётности на четырёх кубитах удаются в 72.2% и 67.0% случаев, а бриф выдавал первую цифру за результат вторых. Пятикубитный компьютер ARQUE теперь назван встроенным в инфраструктуру Юлиха, данных о его работе нет, а государственный проект на 35 миллионов евро ведёт к машине до 200 кубитов к концу 2029 года. Восьмикубитный отжигатель NEC и AIST 2023 года на сверхпроводящих параметронах описан там, где Атлас говорил, что отжиг работает только на потоковых кубитах. В §4 три утверждения о целях получили свои свидетельства: 98 кубитов Helios чуть не дотягивают до 100–150, названных второй целью, два атома в 400 м друг от друга запутаны через 33 км волокна в 2022 году, а отжигатель стоит в Юлихе с января 2022 года. Донорные спины: рядом с линией SQC, где доноры размещают по одному атому, бриф теперь называет вторую, с донорами, имплантированными ионным пучком, в группе Андреа Морелло в UNSW, и два её результата: вентиль 99.37% между двумя ядрами с общим электроном (2022) и состояние Белла 76% между двумя донорами на расстоянии до 20 нм (2025). Пять брифов получили свежие лабораторные результаты, каждый с оговоркой о том, чего он не показывает: ядерная память при комнатной температуре в карбиде кремния, камера, считывающая 60 мод света разом, керровский кошачий кубит, бит которого переворачивается раз в несколько минут, однокубитные вентили на ионе, перевозимом между зонами ловушки, и кластерные состояния на телекоммуникационной длине волны с линией задержки для фотонов. Смоделированный вентиль между двумя кошачьими кубитами внесён как моделирование и пустого слота не заполняет. Майорановский тетрон: короткое время жизни X-петли, по словам самих авторов, вызвано переключениями чётности внутри провода, а не захватом квазичастиц, как говорили три брифа; модель 2026 года предупреждает, что время, увиденное при непрерывном считывании, не обязательно равно времени кубита в простое. Декодеры: брифы о нейросетевых декодерах и о декодерах на ПЛИС получили четыре результата 2026 года, в контуре которых нет ни одного кубита, и каждый назван тем, что он есть: нейросетевой декодер, спроектированный вместе со своей ПЛИС, держит цикл 1 µs на расстоянии 19 как проект после размещения и трассировки, а его решение отстаёт от считывания на 20 µs; две системы управления и декодирования замерены на воспроизведённых записях и на сигналах, замкнутых петлёй; декодер на распространении доверия для кода с высокой скоростью, не являющийся relay BP, даёт в среднем 5.1 µs и 97.9 µs на пределе. У хвоста Relay-BP появилось первое число, из модели другой группы. Производство: подгонка переходов Rigetti в масштабе пластины внесена как цепочка (136 чиплетов на пластине, 83 прошли отбраковку, 74 прошли подгонку без короткого замыкания) и как предсказание рядом с холодным измерением (предсказано 9 ± 12 MHz, измерено 132 ± 30 MHz); вторая группа фабричных кремниевых кубитов, сформированная EUV-литографией, держится отдельно от первой (два вентиля из четырёх выше 99%). Межсоединения: двухкубитный вентиль через криогенную линию 30 m с точностью состояния 67–71%, CNOT 99.15% между двумя раздельно корпусированными чипами на расстоянии 30 см и вертикальные элементы связи сквозь кристалл-носитель между двумя кубитными чипами в стеке; предложенный вентиль через кабель внесён как моделирование. Глава о машинах: результат гипотезы H3 теперь говорит, что именно считает его число интегрированного управления, а считает оно значения поля реестра по всем строкам, и приводит рядом, сколько из этих значений стоит на устройствах, сколько из них называют демонстрацию или план и сколько описывают микроволновые электроды на чипе ионной ловушки; вердикт не изменился. Два результата декабря 2026 года записаны в журнал изменений и не меняют ни одной ячейки реестра: логический кутрит на десяти ионах в Инсбруке, с долей принятых запусков, и схемы, скомпилированные с запасными кубитами на Helios, где измеренная ошибка отделена от оценённого времени выполнения. Ни один вердикт гипотез не изменился, и ни один диапазон прогнозов не сдвинулся.",
-  "he": "החלק השני של הסקירה החיצונית נבדק מול המקורות. קישורי יון–פוטון: האטלס נתן 9.7 זוגות בשנייה כקצב בין שתי מלכודות יונים; אותו קישור של Oxford הגיע ב-2020 ל-182 זוגות בשנייה, לפני שנוסף לכל מלכודת יון שני ושולב קירור בין הניסיונות, ו-250 הזוגות בשנייה שהאטלס מציין כשיא נמדדו בין שני יונים במלכודת אחת. כעת כל אחד משלושת הנתונים מופיע לצד מה שהוא מודד, והפער ממה שתיקון שגיאות היה צורך הוא כפי 55 בין מלכודות נפרדות. הטבלה שמאחורי ציוני האיכות במדד נותנת כל שגיאה דו-קיוביטית עם מספר הקיוביטים שעליהם נמדדה: של Willow כשכל השבב פועל, של Helios על 16 מתוך 98 הקיוביטים שלו, של H2 על 8 מתוך 56 (‎1.57×10⁻³ במקום «מתחת ל-10⁻³»), ושל Heron r2 זוג אחר זוג (‎2.85×10⁻³ במקום ‎2.0×10⁻³); אף ציון לא השתנה. הגדרת קצב ה-QUOPS תואמת את המשוואה שלו: ריצות שהושלכו עולות בשורש הריבועי של השבר שנשמר. ב-Seeker של Quantum Circuits, תאי הנשא, הקידוד והקישוריות אומתו מול הדף של הבונה, והנתונים הדו-קיוביטיים שלו מופיעים כל אחד עם הסתברות המחיקה שלו. שש המערכות ש-Pasqal מונה בשמן וההזמנה של GENCI למערכת של Alice & Bob לשנת 2027 נרשמו בלי להיספר כמכונות מותקנות. ב-§8.4 נאמר לכמה מההתקנים שיש להם קישור בין מודולים התא הזה מאומת (5 מתוך 6). גם החלק השלישי, הצעות הסקירה שאינן מוסיפות מכונה או טכנולוגיה, נקרא מול המקורות. הסעת ספינים: 97.7% של המעבד מ-Delft מודדים עד כמה אלקטרון אחד שורד הסעה הלוך ושוב; בדיקות הזוגיות שלו על ארבעה קיוביטים מצליחות ב-72.2% וב-67.0% מהמקרים, והתקציר הציג את הנתון הראשון כתוצאת האחרונות. המחשב בן חמשת הקיוביטים של ARQUE מדווח כעת כמשולב בתשתית של Jülich, בלי נתוני ביצועים, ופרויקט ציבורי של 35 מיליון אירו מכוון למכונה של עד 200 קיוביטים עד סוף 2029. מחשב ההרפיה הקוונטית של NEC ו-AIST משנת 2023, בן 8 קיוביטים ובנוי על פרמטרונים מוליכי-על, מתואר במקום שבו האטלס אמר שהרפיה רצה על קיוביטי שטף בלבד. ב-§4 קיבלו שלוש קביעות על היעדים את הראיות שלהן: 98 הקיוביטים של Helios נופלים מעט מתחת ל-100–150 שהיעד השני נוקב בהם, שני אטומים במרחק 400 מ' זה מזה נשזרו דרך 33 ק\"מ של סיב ב-2022, ומחשב הרפיה ניצב ב-Jülich מאז ינואר 2022. ספיני אטומים תורמים: לצד הקו של SQC, שבו התורמים ממוקמים אטום אחר אטום, התקציר מציין כעת קו שני, תורמים המושתלים באלומת יונים בקבוצתו של Andrea Morello ב-UNSW, ושתי תוצאותיו: שער של 99.37% בין שני גרעינים החולקים אלקטרון (2022) ומצב בל של 76% בין שני תורמים במרחק עד 20 ננומטר (2025). חמישה תקצירים קיבלו תוצאות מעבדה עדכניות, כל אחת עם מה שאינה מראה: זיכרון גרעיני בטמפרטורת החדר ב-SiC, מצלמה הקוראת 60 אופני אור בבת אחת, קיוביט חתול מסוג Kerr שהביט שלו מתהפך פעם בכמה דקות, שערים חד-קיוביטיים על יון המובל בין אזורי מלכודת, ומצבי אשכול באורך גל של טלקום עם קו השהיה לפוטונים. שער מדומה בין שני קיוביטי חתול הוזן כסימולציה ואינו ממלא משבצת ריקה. טטרון מיורנה: לפי המחברים עצמם, זמן החיים הקצר של לולאת X נובע ממיתוגי זוגיות בתוך תיל ולא מלכידת קוואזי-חלקיקים, כפי שאמרו שלושה תקצירים; מודל מ-2026 מזהיר שזמן שנצפה בקריאה רציפה אינו בהכרח זמנו של הקיוביט במנוחה. מפענחים: התקצירים על מפענחי רשת עצבית ועל מפענחי FPGA קיבלו ארבע תוצאות מ-2026 שאין בלולאה שלהן אף קיוביט, וכל אחת נקראת בשמה: מפענח מבוסס רשת עצבית שתוכנן יחד עם ה-FPGA שלו עומד בקצב של מחזור 1 µs במרחק 19 כתכנון לאחר הנחה וניתוב, וההחלטה שלו מפגרת אחרי הקריאה ב-20 µs; שתי מערכות בקרה ופענוח נמדדו על רשומות מוקלטות המוזנות מחדש ועל אותות המוזנים בלולאה; ומפענח התפשטות אמונה לקוד בעל קצב גבוה, שאינו relay BP, נמדד ב-5.1 µs בממוצע וב-97.9 µs בתקרה. לזנב של Relay-BP יש מספר ראשון, ממודל של קבוצה אחרת. ייצור: גיזום הצמתים של Rigetti בקנה מידה של פרוסה הוזן כשרשרת (136 שבבונים בפרוסה, 83 עברו את הסינון, 74 עברו את הגיזום בלי קצר) וכחיזוי לצד מדידה בקור (9 ± 12 MHz חזויים, 132 ± 30 MHz נמדדו); קבוצה שנייה של קיוביטי סיליקון ממפעל ייצור, שעוצבה בליתוגרפיית EUV, נשמרת בנפרד מהראשונה (שני שערים מתוך ארבעה מעל 99%). חיבורים: שער דו-קיוביטי דרך הקישור הקריוגני של 30 m בנאמנות מצב של 67–71%, CNOT של 99.15% בין שני שבבים במארזים נפרדים על פני 30 cm, ומצמדים אנכיים דרך שבב נושא בין שני שבבי קיוביטים בערימה; שער מוצע דרך כבל הוזן כסימולציה. פרק המכונות: תוצאת ההשערה H3 אומרת כעת מה סופר המספר של הבקרה המשולבת, את ערכי השדה במרשם בכל השורות, ומציגה לצדו כמה מן הערכים עומדים על התקנים, כמה מהם נוקבים בהדגמה או בתוכנית, וכמה מתארים אלקטרודות מיקרוגל על שבב של מלכודת יונים; הפסק לא השתנה. שתי תוצאות מדצמבר 2026 נרשמו ביומן השינויים ואינן משנות אף תא במרשם: קוטריט לוגי על עשרה יונים באינסברוק, עם שיעור ההרצות שהתקבלו, ומעגלים שהודרו עם קיוביטים רזרביים ב-Helios, כשהשגיאה הנמדדת מופרדת מזמן הריצה המוערך. אף אחד מפסקי ההשערות לא השתנה ואף טווח תחזית לא זז."
+  "en": "The second part of the outside review was checked against the sources. Ion–photon links: the Atlas gave 9.7 pairs per second as the rate between two ion traps; the same Oxford link had reached 182 per second in 2020, before each trap held a second ion and cooling was inserted between the attempts, and the 250 per second that the Atlas gives as the record was measured between two ions in one trap. All three now stand with what they measure, and the gap to what error correction would consume is about 55 times between separate traps. The table behind the quality scores of the index gives each two-qubit error with the number of qubits it was measured on: Willow's with the whole chip running, Helios's on 16 of its 98 qubits, H2's on 8 of 56 (1.57×10⁻³, where «below 10⁻³» stood), Heron r2's pair by pair (2.85×10⁻³, where 2.0×10⁻³ stood); no score changes. The definition of the QUOPS rate follows its equation: discarded shots cost the square root of the kept fraction. On Quantum Circuits' Seeker, the carrier, encoding and connectivity cells are verified on the builder's page, and its two-qubit figures stand each with its own erasure probability. Pasqal's six named targets and GENCI's order of an Alice & Bob system for 2027 are recorded without being counted as installed machines. §8.4 says how many of the devices with a link between modules have that cell verified (5 of 6). The third part, the review's proposals that add no machine and no technology, was read at the sources too. Spin shuttling: the Delft processor's 97.7% is how well one electron survives a round trip; its four-qubit parity checks succeed 72.2% and 67.0% of the time, and the brief had given the first figure as the result of the second. ARQUE's five-qubit computer is now reported as integrated at Jülich, with no performance data, and a €35 million public project aims at a machine of up to 200 qubits by the end of 2029. NEC and AIST's 8-qubit annealer of 2023, built on superconducting parametrons, is described where the Atlas said that annealing runs on flux qubits only. In §4, three statements about the goals gained their evidence: Helios's 98 qubits fall just below the 100–150 the second goal names, two atoms 400 m apart were entangled through 33 km of fibre in 2022, and an annealer has stood at Jülich since January 2022. Donor spins: beside SQC's atom-by-atom line the brief now names a second one, donors implanted with an ion beam in Andrea Morello's group at UNSW, with its two results, a 99.37% gate between two nuclei that share an electron (2022) and a 76% Bell state between two donors up to 20 nm apart (2025). Five briefs gained recent laboratory results, each with what it does not show: a room-temperature nuclear memory in silicon carbide, a camera that reads 60 modes of light at once, a Kerr-cat qubit whose bit flips once in minutes, single-qubit gates on an ion moved between trap zones, and cluster states at telecom wavelength with a delay line for photons. A simulated gate between two cat qubits is entered as a simulation and fills no empty slot. Majorana tetron: by its authors' account the short lifetime of the X loop comes from parity switches inside a wire, not from the capture of quasiparticles, as three briefs said; a 2026 model warns that a time seen under continuous readout need not be the idle qubit's. Decoders: the briefs on neural and on FPGA decoders gained four results of 2026 that have no qubit in the loop, each named for what it is: a neural decoder designed together with its FPGA, which keeps pace with a 1 µs cycle at distance 19 as a placed-and-routed design while its decision follows the readout by 20 µs; two control-and-decoding systems timed on replayed records and on looped-back signals; and a belief-propagation decoder for a high-rate code that is not relay BP, timed at 5.1 µs on average and 97.9 µs at its cap. Relay-BP's tail has a first number, from another group's model. Fabrication: Rigetti's wafer-scale junction tuning is entered as a chain (136 chiplets on the wafer, 83 through the screen, 74 through tuning without a short) and as a prediction beside a cold measurement (9 ± 12 MHz predicted, 132 ± 30 MHz measured); a second cohort of foundry silicon qubits, patterned by EUV lithography, is kept apart from the first (two of four gates above 99%). Interconnects: a two-qubit gate through the 30 m cryogenic link at a state fidelity of 67–71%, a CNOT of 99.15% between two separately packaged chips over 30 cm, and vertical couplers through a carrier chip between two stacked qubit chips; a proposed gate through a cable is entered as a simulation. The machines chapter: the result of hypothesis H3 now says what its count of integrated control counts, the values of a register field over all rows, and gives beside it how many of those values stand on devices, how many of these name a demonstration or a plan, and how many describe microwave electrodes on an ion-trap chip; the verdict is unchanged. Two results of December 2026 are recorded in the change ledger and change no cell of the register: a logical qutrit on ten ions at Innsbruck, with the share of runs it keeps, and circuits compiled with spare qubits on Helios, the measured error kept apart from the estimated runtime. On the editor's word of the same day the five machines that the review proposed entered the register, each read at its source. ARQUE's five-qubit computer at Jülich is entered as deployed on the host's report of 24 November 2026: none of its cells is verified, and its gate, readout and fabrication are undisclosed. QuTech's five-qubit spin-shuttling processor is a laboratory device; the 90–95% of the interaction between its shuttled ancilla and each data spin stays in the text and is not ranked. Zhiyuan 3.0, a Gaussian boson sampler on a thin-film lithium niobate chip, has no qubit count: its 11,059 is the largest number of clicks in one 1 ms sample, at a 4 GHz clock and the highest pump power. Qolossus 3D runs boson sampling with up to four photons from a quantum dot in 128 waveguide modes written in glass; its thermo-optic control and its pairing of two fabrication processes are technologies the map lacks, filed under gaps already recorded. NEC and AIST's 8-qubit annealer stands on a carrier the map lacks, the superconducting parametron, filed as a new gap; a second new gap records polar molecules in optical tweezers, of which two laboratories have entangled a pair, each result behind a filter of its own. No technology was added to the map. The descriptions of three architectures (spins in quantum dots, annealers, photonic samplers) and the briefs on quantum annealing and on linear-optical interferometers name the new machines. Four statements found out of date on the way were corrected: the register's annealers do not all run on flux qubits (Qilimanjaro's carrier is fluxonium, the new machine's a parametron); in the samplers' description no machine uses the time-bin encoding and two use single photons; the linear-optics cell of ORCA's PT-2 is verified, on squeezed light; and in the annealers' description some cells do fall outside the architecture's slots. No hypothesis changed its verdict and no forecast range moved.",
+  "ru": "Вторая часть внешней рецензии проверена по первоисточникам. Связь ионов через фотоны: Атлас называл 9.7 пары в секунду скоростью между двумя ионными ловушками; та же оксфордская линия в 2020 году давала 182 пары в секунду, пока в каждой ловушке не появился второй ион и между попытками не вставили охлаждение, а 250 пар в секунду, которые Атлас называет рекордом, измерены между двумя ионами в одной ловушке. Теперь каждая из трёх цифр стоит рядом с тем, что она измеряет, а разрыв с тем, что потреблял бы цикл коррекции ошибок, между отдельными ловушками составляет около 55 раз. Таблица, на которую опираются оценки качества в индексе, даёт каждую двухкубитную ошибку с числом кубитов, на которых она измерена: у Willow при работе всего чипа, у Helios на 16 из 98 кубитов, у H2 на 8 из 56 (1.57×10⁻³ вместо «меньше 10⁻³»), у Heron r2 пара за парой (2.85×10⁻³ вместо 2.0×10⁻³); ни одна оценка не изменилась. Определение скорости QUOPS следует своей формуле: отброшенные прогоны стоят квадратного корня из сохранённой доли. У Seeker (Quantum Circuits) ячейки носителя, кодирования и связности проверены по странице создателя, а его двухкубитные цифры стоят каждая со своей вероятностью стирания. Шесть названных систем Pasqal и заказ GENCI на систему Alice & Bob к 2027 году записаны, но не сосчитаны как установленные машины. В §8.4 сказано, у скольких устройств со связью между модулями эта ячейка проверена (у 5 из 6). Третья часть, те предложения рецензии, которые не добавляют ни машин, ни технологий, тоже прочитана по первоисточникам. Перемещение спинов: 97.7% делфтского процессора показывают, насколько хорошо один электрон переносит путь туда и обратно; проверки чётности на четырёх кубитах удаются в 72.2% и 67.0% случаев, а бриф выдавал первую цифру за результат вторых. Пятикубитный компьютер ARQUE теперь назван встроенным в инфраструктуру Юлиха, данных о его работе нет, а государственный проект на 35 миллионов евро ведёт к машине до 200 кубитов к концу 2029 года. Восьмикубитный отжигатель NEC и AIST 2023 года на сверхпроводящих параметронах описан там, где Атлас говорил, что отжиг работает только на потоковых кубитах. В §4 три утверждения о целях получили свои свидетельства: 98 кубитов Helios чуть не дотягивают до 100–150, названных второй целью, два атома в 400 м друг от друга запутаны через 33 км волокна в 2022 году, а отжигатель стоит в Юлихе с января 2022 года. Донорные спины: рядом с линией SQC, где доноры размещают по одному атому, бриф теперь называет вторую, с донорами, имплантированными ионным пучком, в группе Андреа Морелло в UNSW, и два её результата: вентиль 99.37% между двумя ядрами с общим электроном (2022) и состояние Белла 76% между двумя донорами на расстоянии до 20 нм (2025). Пять брифов получили свежие лабораторные результаты, каждый с оговоркой о том, чего он не показывает: ядерная память при комнатной температуре в карбиде кремния, камера, считывающая 60 мод света разом, керровский кошачий кубит, бит которого переворачивается раз в несколько минут, однокубитные вентили на ионе, перевозимом между зонами ловушки, и кластерные состояния на телекоммуникационной длине волны с линией задержки для фотонов. Смоделированный вентиль между двумя кошачьими кубитами внесён как моделирование и пустого слота не заполняет. Майорановский тетрон: короткое время жизни X-петли, по словам самих авторов, вызвано переключениями чётности внутри провода, а не захватом квазичастиц, как говорили три брифа; модель 2026 года предупреждает, что время, увиденное при непрерывном считывании, не обязательно равно времени кубита в простое. Декодеры: брифы о нейросетевых декодерах и о декодерах на ПЛИС получили четыре результата 2026 года, в контуре которых нет ни одного кубита, и каждый назван тем, что он есть: нейросетевой декодер, спроектированный вместе со своей ПЛИС, держит цикл 1 µs на расстоянии 19 как проект после размещения и трассировки, а его решение отстаёт от считывания на 20 µs; две системы управления и декодирования замерены на воспроизведённых записях и на сигналах, замкнутых петлёй; декодер на распространении доверия для кода с высокой скоростью, не являющийся relay BP, даёт в среднем 5.1 µs и 97.9 µs на пределе. У хвоста Relay-BP появилось первое число, из модели другой группы. Производство: подгонка переходов Rigetti в масштабе пластины внесена как цепочка (136 чиплетов на пластине, 83 прошли отбраковку, 74 прошли подгонку без короткого замыкания) и как предсказание рядом с холодным измерением (предсказано 9 ± 12 MHz, измерено 132 ± 30 MHz); вторая группа фабричных кремниевых кубитов, сформированная EUV-литографией, держится отдельно от первой (два вентиля из четырёх выше 99%). Межсоединения: двухкубитный вентиль через криогенную линию 30 m с точностью состояния 67–71%, CNOT 99.15% между двумя раздельно корпусированными чипами на расстоянии 30 см и вертикальные элементы связи сквозь кристалл-носитель между двумя кубитными чипами в стеке; предложенный вентиль через кабель внесён как моделирование. Глава о машинах: результат гипотезы H3 теперь говорит, что именно считает его число интегрированного управления, а считает оно значения поля реестра по всем строкам, и приводит рядом, сколько из этих значений стоит на устройствах, сколько из них называют демонстрацию или план и сколько описывают микроволновые электроды на чипе ионной ловушки; вердикт не изменился. Два результата декабря 2026 года записаны в журнал изменений и не меняют ни одной ячейки реестра: логический кутрит на десяти ионах в Инсбруке, с долей принятых запусков, и схемы, скомпилированные с запасными кубитами на Helios, где измеренная ошибка отделена от оценённого времени выполнения. По слову редактора того же дня в реестр вошли пять машин, предложенных рецензией, и каждая сверена с источником. Пятикубитный компьютер ARQUE в Юлихе внесён как развёрнутый по сообщению принимающего центра от 24 ноября 2026 года: ни одна его ячейка не проверена, а вентиль, считывание и производство не раскрыты. Пятикубитный процессор QuTech с перемещением спинов — лабораторное устройство; 90–95% для взаимодействия перемещаемого вспомогательного кубита с каждым кубитом данных остаются в тексте и в рейтинг не входят. У Zhiyuan 3.0, гауссова бозонного сэмплера на чипе из тонкоплёночного ниобата лития, нет числа кубитов: его 11 059 — наибольшее число срабатываний детекторов в одной выборке длиной 1 ms, при такте 4 GHz и наибольшей мощности накачки. Qolossus 3D выполняет бозонный сэмплинг с числом фотонов до четырёх от квантовой точки в 128 волноводных модах, записанных в стекле; его термооптическое управление и сочетание двух производственных процессов — технологии, которых на карте нет, и они отнесены к уже записанным пробелам. Восьмикубитный отжигатель NEC и AIST стоит на носителе, которого на карте нет, сверхпроводящем параметроне, и этот носитель внесён как новый пробел; второй новый пробел записывает полярные молекулы в оптических пинцетах: две лаборатории запутали пару таких молекул, и каждый результат получен за собственным фильтром. Ни одна технология на карту не добавлена. Описания трёх архитектур (спины в квантовых точках, отжигатели, фотонные сэмплеры) и брифы о квантовом отжиге и о линейно-оптических интерферометрах называют новые машины. Попутно исправлены четыре устаревших утверждения: не все отжигатели реестра работают на потоковых кубитах (носитель машины Qilimanjaro — флаксониум, новой машины — параметрон); в описании сэмплеров ни одна машина не использует кодирование во временных бинах, а одиночные фотоны используют две; ячейка линейной оптики у PT-2 компании ORCA проверена и стоит на сжатом свете; в описании отжигателей часть ячеек всё же выходит за слоты архитектуры. Ни один вердикт гипотез не изменился, и ни один диапазон прогнозов не сдвинулся.",
+  "he": "החלק השני של הסקירה החיצונית נבדק מול המקורות. קישורי יון–פוטון: האטלס נתן 9.7 זוגות בשנייה כקצב בין שתי מלכודות יונים; אותו קישור של Oxford הגיע ב-2020 ל-182 זוגות בשנייה, לפני שנוסף לכל מלכודת יון שני ושולב קירור בין הניסיונות, ו-250 הזוגות בשנייה שהאטלס מציין כשיא נמדדו בין שני יונים במלכודת אחת. כעת כל אחד משלושת הנתונים מופיע לצד מה שהוא מודד, והפער ממה שתיקון שגיאות היה צורך הוא כפי 55 בין מלכודות נפרדות. הטבלה שמאחורי ציוני האיכות במדד נותנת כל שגיאה דו-קיוביטית עם מספר הקיוביטים שעליהם נמדדה: של Willow כשכל השבב פועל, של Helios על 16 מתוך 98 הקיוביטים שלו, של H2 על 8 מתוך 56 (‎1.57×10⁻³ במקום «מתחת ל-10⁻³»), ושל Heron r2 זוג אחר זוג (‎2.85×10⁻³ במקום ‎2.0×10⁻³); אף ציון לא השתנה. הגדרת קצב ה-QUOPS תואמת את המשוואה שלו: ריצות שהושלכו עולות בשורש הריבועי של השבר שנשמר. ב-Seeker של Quantum Circuits, תאי הנשא, הקידוד והקישוריות אומתו מול הדף של הבונה, והנתונים הדו-קיוביטיים שלו מופיעים כל אחד עם הסתברות המחיקה שלו. שש המערכות ש-Pasqal מונה בשמן וההזמנה של GENCI למערכת של Alice & Bob לשנת 2027 נרשמו בלי להיספר כמכונות מותקנות. ב-§8.4 נאמר לכמה מההתקנים שיש להם קישור בין מודולים התא הזה מאומת (5 מתוך 6). גם החלק השלישי, הצעות הסקירה שאינן מוסיפות מכונה או טכנולוגיה, נקרא מול המקורות. הסעת ספינים: 97.7% של המעבד מ-Delft מודדים עד כמה אלקטרון אחד שורד הסעה הלוך ושוב; בדיקות הזוגיות שלו על ארבעה קיוביטים מצליחות ב-72.2% וב-67.0% מהמקרים, והתקציר הציג את הנתון הראשון כתוצאת האחרונות. המחשב בן חמשת הקיוביטים של ARQUE מדווח כעת כמשולב בתשתית של Jülich, בלי נתוני ביצועים, ופרויקט ציבורי של 35 מיליון אירו מכוון למכונה של עד 200 קיוביטים עד סוף 2029. מחשב ההרפיה הקוונטית של NEC ו-AIST משנת 2023, בן 8 קיוביטים ובנוי על פרמטרונים מוליכי-על, מתואר במקום שבו האטלס אמר שהרפיה רצה על קיוביטי שטף בלבד. ב-§4 קיבלו שלוש קביעות על היעדים את הראיות שלהן: 98 הקיוביטים של Helios נופלים מעט מתחת ל-100–150 שהיעד השני נוקב בהם, שני אטומים במרחק 400 מ' זה מזה נשזרו דרך 33 ק\"מ של סיב ב-2022, ומחשב הרפיה ניצב ב-Jülich מאז ינואר 2022. ספיני אטומים תורמים: לצד הקו של SQC, שבו התורמים ממוקמים אטום אחר אטום, התקציר מציין כעת קו שני, תורמים המושתלים באלומת יונים בקבוצתו של Andrea Morello ב-UNSW, ושתי תוצאותיו: שער של 99.37% בין שני גרעינים החולקים אלקטרון (2022) ומצב בל של 76% בין שני תורמים במרחק עד 20 ננומטר (2025). חמישה תקצירים קיבלו תוצאות מעבדה עדכניות, כל אחת עם מה שאינה מראה: זיכרון גרעיני בטמפרטורת החדר ב-SiC, מצלמה הקוראת 60 אופני אור בבת אחת, קיוביט חתול מסוג Kerr שהביט שלו מתהפך פעם בכמה דקות, שערים חד-קיוביטיים על יון המובל בין אזורי מלכודת, ומצבי אשכול באורך גל של טלקום עם קו השהיה לפוטונים. שער מדומה בין שני קיוביטי חתול הוזן כסימולציה ואינו ממלא משבצת ריקה. טטרון מיורנה: לפי המחברים עצמם, זמן החיים הקצר של לולאת X נובע ממיתוגי זוגיות בתוך תיל ולא מלכידת קוואזי-חלקיקים, כפי שאמרו שלושה תקצירים; מודל מ-2026 מזהיר שזמן שנצפה בקריאה רציפה אינו בהכרח זמנו של הקיוביט במנוחה. מפענחים: התקצירים על מפענחי רשת עצבית ועל מפענחי FPGA קיבלו ארבע תוצאות מ-2026 שאין בלולאה שלהן אף קיוביט, וכל אחת נקראת בשמה: מפענח מבוסס רשת עצבית שתוכנן יחד עם ה-FPGA שלו עומד בקצב של מחזור 1 µs במרחק 19 כתכנון לאחר הנחה וניתוב, וההחלטה שלו מפגרת אחרי הקריאה ב-20 µs; שתי מערכות בקרה ופענוח נמדדו על רשומות מוקלטות המוזנות מחדש ועל אותות המוזנים בלולאה; ומפענח התפשטות אמונה לקוד בעל קצב גבוה, שאינו relay BP, נמדד ב-5.1 µs בממוצע וב-97.9 µs בתקרה. לזנב של Relay-BP יש מספר ראשון, ממודל של קבוצה אחרת. ייצור: גיזום הצמתים של Rigetti בקנה מידה של פרוסה הוזן כשרשרת (136 שבבונים בפרוסה, 83 עברו את הסינון, 74 עברו את הגיזום בלי קצר) וכחיזוי לצד מדידה בקור (9 ± 12 MHz חזויים, 132 ± 30 MHz נמדדו); קבוצה שנייה של קיוביטי סיליקון ממפעל ייצור, שעוצבה בליתוגרפיית EUV, נשמרת בנפרד מהראשונה (שני שערים מתוך ארבעה מעל 99%). חיבורים: שער דו-קיוביטי דרך הקישור הקריוגני של 30 m בנאמנות מצב של 67–71%, CNOT של 99.15% בין שני שבבים במארזים נפרדים על פני 30 cm, ומצמדים אנכיים דרך שבב נושא בין שני שבבי קיוביטים בערימה; שער מוצע דרך כבל הוזן כסימולציה. פרק המכונות: תוצאת ההשערה H3 אומרת כעת מה סופר המספר של הבקרה המשולבת, את ערכי השדה במרשם בכל השורות, ומציגה לצדו כמה מן הערכים עומדים על התקנים, כמה מהם נוקבים בהדגמה או בתוכנית, וכמה מתארים אלקטרודות מיקרוגל על שבב של מלכודת יונים; הפסק לא השתנה. שתי תוצאות מדצמבר 2026 נרשמו ביומן השינויים ואינן משנות אף תא במרשם: קוטריט לוגי על עשרה יונים באינסברוק, עם שיעור ההרצות שהתקבלו, ומעגלים שהודרו עם קיוביטים רזרביים ב-Helios, כשהשגיאה הנמדדת מופרדת מזמן הריצה המוערך. על פי דבר העורך מאותו יום נכנסו למרשם חמש המכונות שהסקירה הציעה, וכל אחת נקראה מול המקור שלה. המחשב בן חמשת הקיוביטים של ARQUE ב-Jülich הוזן כמכונה פרוסה לפי דיווח המרכז המארח מ-24 בנובמבר 2026: אף תא שלו אינו מאומת, והשער, הקריאה והייצור שלו לא נחשפו. מעבד הסעת הספינים בן חמשת הקיוביטים של QuTech הוא התקן מעבדה; ה-90–95% של האינטראקציה בין קיוביט העזר המוסע לכל אחד מקיוביטי הנתונים נשארים בטקסט ואינם מדורגים. ל-Zhiyuan 3.0, דוגם בוזונים גאוסי על שבב ליתיום ניובט בשכבה דקה, אין מספר קיוביטים: ה-11,059 שלו הוא מספר הקליקים הגדול ביותר בדגימה אחת של 1 ms, בשעון של 4 GHz ובהספק השאיבה הגבוה ביותר. Qolossus 3D מריץ דגימת בוזונים עם עד ארבעה פוטונים מנקודה קוונטית ב-128 אופני מוליך גל הכתובים בזכוכית; הבקרה התרמו-אופטית שלו והצירוף של שני תהליכי ייצור הם טכנולוגיות שחסרות במפה, והם שויכו לפערים שכבר נרשמו. מחשב ההרפיה בן שמונת הקיוביטים של NEC ו-AIST עומד על נושא קיוביט שחסר במפה, הפרמטרון המוליך-על, והוא נרשם כפער חדש; פער חדש שני מתעד מולקולות קוטביות במלקחיים אופטיים: שתי מעבדות שזרו זוג מולקולות כאלה, וכל תוצאה התקבלה מאחורי מסנן משלה. אף טכנולוגיה לא נוספה למפה. תיאורי שלוש ארכיטקטורות (ספינים בנקודות קוונטיות, מחשבי הרפיה, דוגמי בוזונים) והתקצירים על הרפיה קוונטית ועל אינטרפרומטרים אופטיים-ליניאריים מזכירים את המכונות החדשות. בדרך תוקנו ארבע קביעות שהתיישנו: לא כל מחשבי ההרפיה שבמרשם פועלים על קיוביטי שטף (נושא הקיוביט של Qilimanjaro הוא פלוקסוניום, ושל המכונה החדשה פרמטרון); בתיאור הדוגמים אף מכונה אינה משתמשת בקידוד במשבצות זמן, ושתיים משתמשות בפוטונים בודדים; תא האופטיקה הליניארית של PT-2 של ORCA מאומת, והוא עומד על אור סחוט; ובתיאור מחשבי ההרפיה חלק מהתאים כן נופלים מחוץ למשבצות של הארכיטקטורה. אף אחד מפסקי ההשערות לא השתנה ואף טווח תחזית לא זז."
  },
  "items": [
   {
@@ -1000,6 +1000,387 @@
    "note": "Second-party retest of the edits of review R4 (29 Dec 2026, by the project thread that had confirmed the records before the edit and made none of the edits; data/reviews/R4-2026-12-18.json, key retest), a remark on finding REG-002, not from the review itself. The row of the decoder cell in the cell table kept the table's general note «no decoder, and no deployment-mode axis». Beside the decoders that the neighbouring cells name since 28 Dec 2026 it could be read as «the machine has no decoder». It means that no decoder technology of the map is assigned. The note now says so, names the decoders and their offline run, and points to the evidence row and to the doubt item of 28 Dec 2026 that asks the editor whether the cell becomes Relay-BP run offline. The technology stays «none» and no page changes: the build does not read this note. The other machines whose row names a decoder algorithm beside this general note (ibm-falcon, google-sycamore-72, zju-125q, aws-ocelot) carry a decoder technology as their primary cell, and the row with the general note is their alternate.",
    "sources": [
     "https://arxiv.org/abs/2612.22522"
+   ]
+  },
+  {
+   "kind": "add",
+   "subject": {
+    "type": "machine",
+    "id": "arque-juniq-5q"
+   },
+   "fields": {
+    "status": "DEPLOYED (integrated into JUNIQ by the report of Forschungszentrum Jülich of 24 Nov 2026; the date of the integration is not published)",
+    "status_date": "24 Nov 2026 (the report of the host; the date of the integration is not published)",
+    "physical_qubits_num": "5",
+    "stations": [
+     "carrier / qd_spin (primary)",
+     "encoding / enc_spin_ld (primary)",
+     "gate / undisclosed (primary)",
+     "connect / cx_shuttle (primary)",
+     "control / ct_base (primary)",
+     "readout / undisclosed (primary)",
+     "code / none (primary)",
+     "decoder / none (primary)",
+     "interconnect / none (primary)",
+     "fab / undisclosed (primary)"
+    ]
+   },
+   "note": "Doubt item 10 of 29 Dec 2026, decided on the editor's word of that day (the machines that review R4 proposed enter the register, each as its doubt item recommends): the row is entered. Review R4, finding D02. Forschungszentrum Jülich reports on 24 Nov 2026 that ARQUE Systems integrated «a five-qubit quantum computer» into JUNIQ. The status is DEPLOYED by that report and the cohort date is the report's, because the date of the integration is not published. Five physical qubits; the 200 qubits of the project Q-STAR.NRW stand in the roadmap cell only. No error, time or code cell is filled: nothing about the system's performance is published, and its access is entered as not disclosed. The cells of the stack rest on descriptions of the builder's technology and of the project, not of the system as built, and none of the ten is marked verified: electron spins in silicon and silicon–germanium structures, one spin per qubit (the host's page); coupling by electron shuttling (the release of Quantum Machines of 18 Sep 2025 on the deployment of its controller at the Jülich Supercomputing Centre with ARQUE's five-qubit processor). The gate, the readout and the fabrication are undisclosed: the host's page of 8 Apr 2026 says where the first prototypes of the chip were made and with whom the current version was developed, not who made this chip. The thread's choice, beyond the item's recommendation: the control cell holds the architecture's primary control technology on the rack controller that the release of 2025 names, as an unverified reading. That the processor of that release is the system reported in 2026 is the register's reading, and whether its drive is baseband is not stated; the evidence row says both. Not merged with QuTech's processor of the same width, entered beside it: different devices of different builders. With this row the machines that have no verified cell number 41 (40 before it), which bears on the review's record REG-023, still pending. Cells per layer with their evidence rows and verified references; the organisation is in the snapshot of data/orgs.",
+   "sources": [
+    "https://www.fz-juelich.de/en/news/archive/press-release/2026/35-million-euros-for-next-generation-scalable-quantum-computer",
+    "https://www.fz-juelich.de/en/news/archive/press-release/2026/julich-aachen-start-up-arque-systems",
+    "https://www.quantum-machines.co/press-release/julich-supercomputing-centre-home-to-europes-fastest-supercomputer-becomes-worlds-first-hpc-center-to-deploy-nvidia-dgx-quantum-system-with-arque-systems-and-quantum-machines/"
+   ]
+  },
+  {
+   "kind": "add",
+   "subject": {
+    "type": "machine",
+    "id": "nec-aist-parametron-8q"
+   },
+   "fields": {
+    "status": "DEPLOYED (installed at AIST and opened to Tohoku University over the Internet for joint research, by NEC's release of 28 Jun 2023; its state after 2023 is not known from the pages read)",
+    "status_date": "28 Jun 2023 (NEC release)",
+    "physical_qubits_num": "8",
+    "stations": [
+     "carrier / ∅G-parametron (primary)",
+     "encoding / none (primary)",
+     "gate / g_anneal (primary)",
+     "connect / undisclosed (primary)",
+     "control / undisclosed (primary)",
+     "readout / undisclosed (primary)",
+     "code / none (primary)",
+     "decoder / none (primary)",
+     "interconnect / none (primary)",
+     "fab / fab_sc (primary)"
+    ]
+   },
+   "note": "Doubt item 11 of 29 Dec 2026, decided on the editor's word of that day: the row is entered. Review R4, finding D05. The 8-qubit quantum annealing machine that NEC and AIST built on superconducting parametrons, by NEC's release of 28 Jun 2023: «installed at AIST» and opened to Tohoku University over the Internet for joint research. The status is DEPLOYED by that release, with the release's date as the cohort date; the machine's state after 2023 is not known from the pages read, and the number of units in service is left open. Eight physical qubits, on the annealing path. The carrier cell holds no technology of the map. The item recommended an empty cell with a note that the map has no node for it; the register's form of such a cell is a gap of the map held in the cell, so the row carries the new gap G-parametron (the next item). That cell and the annealing cell are verified at the release. The couplings realised on the eight qubits, the control and the readout are undisclosed: the release names the ParityQC architecture and calls it scalable to full connectivity, which is no measured graph. The fabrication cell is superconducting-circuit fabrication, unverified. No figure of coherence or of annealing is published, and no second row is entered for the four-qubit unit cell of 2022. Filed under NEC Corporation, with AIST as host. Cells per layer with their evidence rows and verified references; the organisation is in the snapshot of data/orgs.",
+   "sources": [
+    "https://www.nec.com/en/press/202306/global_20230628_01.html"
+   ]
+  },
+  {
+   "kind": "add",
+   "subject": {
+    "type": "gap",
+    "id": "G-parametron"
+   },
+   "fields": {
+    "layer": "L1 carrier",
+    "kind": "technology",
+    "machines": "nec-aist-parametron-8q",
+    "description": "superconducting parametron as the qubit of an annealer — The annealing architecture assigns fluxq (the rf-SQUID flux qubit). The 8-qubit annealing machine of NEC and AIST (installed at AIST, 2023) is built on superconducting parametrons, resonant circuits of a superconducting coil and a capacitor by NEC's release of 28 Jun 2023. The map has no carrier for a parametric oscillator; the comparison with the definitions of the flux-qubit and cavity carriers, which review R4 asks for, is not made here.",
+    "proposal": "Decide at the next review of the map whether a superconducting parametric oscillator becomes a carrier of the annealing architecture: a new technology needs hardware evidence of its own and a brief in three languages."
+   },
+   "note": "Doubt item 11 of 29 Dec 2026, decided on the editor's word of that day: the carrier cell of the annealer of NEC and AIST stays without a technology of the map, and the gaps register records why. The item recommended an empty cell with a note; in the register an empty cell of that kind is a gap held in the cell, as G-thermo and G-twofab are, so this row is the form of the recommendation and adds no technology to the map. Whether a superconducting parametric oscillator becomes a carrier of the annealing architecture is left to the next review of the map; the comparison with the definitions of the flux-qubit and cavity carriers that the review asks for is not made here.",
+   "sources": [
+    "https://www.nec.com/en/press/202306/global_20230628_01.html"
+   ]
+  },
+  {
+   "kind": "add",
+   "subject": {
+    "type": "machine",
+    "id": "qutech-shuttle-5q"
+   },
+   "fields": {
+    "status": "DEMONSTRATED",
+    "status_date": "29 Jul 2026 (Nature 655, 1160; arXiv 30 Jan 2026)",
+    "physical_qubits_num": "5",
+    "stations": [
+     "carrier / qd_spin (primary)",
+     "encoding / enc_spin_ld (primary)",
+     "gate / g_exch (primary)",
+     "connect / cx_shuttle (primary)",
+     "control / ct_base (primary)",
+     "readout / ro_s2c (primary)",
+     "code / none (primary)",
+     "decoder / none (primary)",
+     "interconnect / none (primary)",
+     "fab / fab_cmos (primary)"
+    ]
+   },
+   "note": "Doubt item 12 of 29 Dec 2026, decided on the editor's word of that day: the row is entered. Review R4, finding D06. The laboratory processor of Undseth et al. (QuTech; Nature 655, 1160–1166, 29 Jul 2026; arXiv:2601.23267): four data spins and one mobile ancilla in a ²⁸Si/SiGe device, with a sixth spin as the readout ancilla. Status DEMONSTRATED, dated by the article; five physical qubits. The two-qubit cell is text and is not ranked: the article's range of 90–95% for the exchange interaction between the shuttled ancilla and each of the four data spins, «obtained from interleaved CRB», with the four values and the decoupled CZ as benchmarked beside it. Its row in machine-2q-classes.csv enters in the same change: an average-fidelity protocol on isolated pairs, four values, no statistic over the pairs in the paper, hence no number cell. The parity accuracies (72.2(6)% and 67.0(7)%), the five-qubit GHZ state and the transport figure (97.7(1)% over a round trip of 1.2 µm) stand in the text of the row, each under its own name; the coherence times, the exchange duration and the measurement time are entered as text from the paper's tables. Six cells are verified at the preprint's pages (carrier, encoding, gate, connectivity, control, readout); the fabrication cell is not: a research-cleanroom process stands under the technology of the foundry line. Not merged with ARQUE's system at Jülich: different devices of different builders. Cells per layer with their evidence rows and verified references; the organisation is in the snapshot of data/orgs.",
+   "sources": [
+    "https://doi.org/10.1038/s41586-026-10766-3",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13421349/",
+    "https://arxiv.org/abs/2601.23267"
+   ]
+  },
+  {
+   "kind": "add",
+   "subject": {
+    "type": "machine",
+    "id": "sjtu-zhiyuan3"
+   },
+   "fields": {
+    "status": "DEMONSTRATED",
+    "status_date": "10 Sep 2026 (arXiv)",
+    "physical_qubits_num": "",
+    "stations": [
+     "carrier / squeezed (primary)",
+     "encoding / none (primary)",
+     "gate / g_lointer (primary)",
+     "connect / cx_switch (primary)",
+     "control / ct_eo (primary)",
+     "readout / ro_spd (primary)",
+     "code / none (primary)",
+     "decoder / none (primary)",
+     "interconnect / none (primary)",
+     "fab / fab_pic (primary)"
+    ]
+   },
+   "note": "Doubt item 19 of 29 Dec 2026, decided on the editor's word of that day: the row is entered. Review R4, finding D03. Zhiyuan 3.0 of Fu and co-authors (Shanghai Jiao Tong University with TuringQ, CHIPX, Atomology and Hefei National Laboratory; arXiv:2609.11922v1 of 10 Sep 2026), a Gaussian boson sampler on a thin-film lithium niobate chip. Status DEMONSTRATED, dated by the preprint, on the path of the photonic samplers. No qubit count is entered. The counting basis is written out in the qubit cell, each part by name: the largest click number in one sample, 11,059; the sample, everything detected within 1 ms; the pump power, the highest of five, 300 mW; the clock rate, 4 GHz with time bins of 250 ps; four spatial modes read through 16 detection channels. The validation is cited as what it is, checks at low photon number (one- and two-photon statistics over 32 time steps, a Bayesian test on a subsystem of 30 photons), and the statement on classical hardness as a numerical estimate under assumed losses. Five cells are verified at the preprint's pages (carrier, gate, connectivity, control, readout). The control cell is the electro-optic technology, on the chip's modulators; the pages read describe no feed-forward on detector outcomes, and the evidence row says so. The fabrication cell is not verified: where the chip was made is not recorded from the pages read. The sources of squeezed light and the detectors are off the chip. The record page of a machine does not print the qubit cell: for a row without a count it reads «qubits not published», as it does for every sampler of the register, so the counting basis reaches the reader through the description of the architecture; the fields that the review proposes for samplers are held for the next edition. No alias of the Jiuzhang series, which is USTC's and has its own rows. The row names the five institutions of the paper; in the organisation snapshot it is filed under TuringQ, the first of them that the organisation register knows (Shanghai Jiao Tong University has no entry there). The picture already in the media register (asset ax-56715701be) keeps its attribution. Cells per layer with their evidence rows and verified references; the organisation is in the snapshot of data/orgs.",
+   "sources": [
+    "https://arxiv.org/abs/2609.11922"
+   ]
+  },
+  {
+   "kind": "add",
+   "subject": {
+    "type": "machine",
+    "id": "sapienza-qolossus3d"
+   },
+   "fields": {
+    "status": "DEMONSTRATED",
+    "status_date": "5 May 2026 (arXiv)",
+    "physical_qubits_num": "",
+    "stations": [
+     "carrier / photon (primary)",
+     "encoding / none (primary)",
+     "gate / g_lointer (primary)",
+     "connect / cx_switch (primary)",
+     "control / ∅G-thermo (primary)",
+     "readout / ro_spd (primary)",
+     "code / none (primary)",
+     "decoder / none (primary)",
+     "interconnect / none (primary)",
+     "fab / ∅G-twofab (primary)"
+    ]
+   },
+   "note": "Doubt item 20 of 29 Dec 2026, decided on the editor's word of that day: the row is entered, and the gap row G-thermo gains it (the next item). Review R4, finding D04. Qolossus 3D of Di Micco and co-authors (Sapienza Università di Roma with Politecnico di Milano, IFN-CNR and Ephos; arXiv:2605.04162v1 of 5 May 2026). Status DEMONSTRATED, dated by the preprint, on the path of the photonic samplers. No qubit count is entered; its four numbers stand by name in the qubit cell: 128 waveguide modes, 20 input waveguides, 24 thermo-optic phase shifters of which up to 17 are driven at once, and up to four photons; 54 detectors read 108 of the 128 outputs. On the record page the row reads «qubits not published», as every sampler of the register does (see the item on Zhiyuan 3.0). The control cell holds the gap G-thermo and not the electro-optic technology: the pages name no electro-optic element and no feed-forward within a shot. The thread's choices, beyond the item's recommendation: the fabrication cell holds the gap G-twofab, as the cell of Quandela's Belenos does (a quantum-dot source beside a circuit written by femtosecond laser in glass; see the item on that gap); the connectivity cell is the switching technology, on the time-to-space demultiplexer that routes the source's photons into the 20 inputs, the continuous coupling inside the lattice being recorded under the gate; the readout cell is single-photon detection, unverified, because the detectors are avalanche photodiodes, which the technology's name (SNSPD / TES) does not cover. Verified at the preprint's pages: the carrier, the gate, the connectivity and the two gap cells. The two Quandela rows are untouched and neither is moved to the samplers. Filed under Sapienza University of Rome. Cells per layer with their evidence rows and verified references; the organisation is in the snapshot of data/orgs.",
+   "sources": [
+    "https://arxiv.org/abs/2605.04162"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "gap",
+    "id": "G-thermo"
+   },
+   "fields": {
+    "description": "thermo-optic phase-shifter control of a photonic mesh — The photonic architectures assign ct_eo (electro-optic drive + feed-forward electronics). Ascella's chip is programmed through 126 voltage-controlled thermo-optic phase shifters, which is neither electro-optic nor a feed-forward path. Belenos's 24-mode silica glass circuit has 676 thermo-optic phase shifters (arXiv:2510.07240). Qolossus 3D, a circuit of 128 coupled waveguides written by femtosecond laser in borosilicate glass, carries 24 resistive micro-heaters, of which up to 17 are driven at once (arXiv:2605.04162): the first case on a sampler.",
+    "machines": "quandela-ascella;quandela-belenos;sapienza-qolossus3d"
+   },
+   "old": {
+    "description": "thermo-optic phase-shifter control of a photonic mesh — The photonic architectures assign ct_eo (electro-optic drive + feed-forward electronics). Ascella's chip is programmed through 126 voltage-controlled thermo-optic phase shifters, which is neither electro-optic nor a feed-forward path. Belenos's 24-mode silica glass circuit has 676 thermo-optic phase shifters (arXiv:2510.07240).",
+    "machines": "quandela-ascella;quandela-belenos"
+   },
+   "note": "Doubt item 20 of 29 Dec 2026, decided on the editor's word of that day: Qolossus 3D is named in the gap as its third case and the first on a sampler (24 resistive micro-heaters, of which up to 17 are driven at once). Whether the gap becomes a technology of its own, thermo-optic programming of a mesh kept apart from feed-forward within a shot, is left to the next review of the map: the comparison the review asks for needs figures of timing, thermal crosstalk and loss.",
+   "sources": [
+    "https://arxiv.org/abs/2605.04162"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "gap",
+    "id": "G-twofab"
+   },
+   "fields": {
+    "description": "one machine needs two L10 nodes — A quantum-dot single-photon source is an MBE III-V product and its interferometer mesh is a SiN PIC (Ascella) or a laser-written silica glass circuit (Belenos). Qolossus 3D pairs a quantum-dot source with a circuit written by femtosecond laser in borosilicate glass (arXiv:2605.04162). The schema allows one primary per layer.",
+    "machines": "quandela-belenos;quandela-lucy;quandela-ascella;quandela-canopus-24;sapienza-qolossus3d"
+   },
+   "old": {
+    "description": "one machine needs two L10 nodes — A quantum-dot single-photon source is an MBE III-V product and its interferometer mesh is a SiN PIC (Ascella) or a laser-written silica glass circuit (Belenos). The schema allows one primary per layer.",
+    "machines": "quandela-belenos;quandela-lucy;quandela-ascella;quandela-canopus-24"
+   },
+   "note": "Not the review's and beyond the recommendation of doubt item 20 of 29 Dec 2026: the thread's choice when it entered Qolossus 3D on the editor's word of that day. The processor pairs a quantum-dot single-photon source with a circuit written by femtosecond laser in borosilicate glass. The map has no fabrication technology for a laser-written glass circuit (its photonic-circuit technology is a foundry line), and one cell cannot hold two processes. The register met the same case in Quandela's Belenos and filed it under this gap, so the fabrication cell of the new row holds the gap and the gap names the row. The alternative, the photonic-circuit technology marked unverified, would have called a laser-written glass chip a foundry product.",
+   "sources": [
+    "https://arxiv.org/abs/2605.04162"
+   ]
+  },
+  {
+   "kind": "add",
+   "subject": {
+    "type": "gap",
+    "id": "G-molecule"
+   },
+   "fields": {
+    "layer": "L1 carrier / L2 encoding / L3 gate",
+    "kind": "technology",
+    "machines": "",
+    "description": "polar molecules in optical tweezers — a molecule as the carrier, two rotational states as the qubit and dipolar spin exchange as the entangling interaction; the Atlas has no technology for any of the three. Hardware with two molecules exists, each result behind its own filter. CaF (Harvard and co-authors, arXiv:2607.13008): a Bell state of two rotational qubits at 1.9 µm after 11.2 ms of exchange, fidelity 0.976 (+0.008, −0.011) conditioned on the molecules surviving state preparation and partial sideband cooling, all data conditioned on retaining both molecules of a pair; the probability of that survival is not given in the pages read, and no gate is characterised. NaCs (Harvard with JILA, arXiv:2406.15345): a Bell state at 94(3)% after 664 µs at 1.9 µm, after post-selection that removes trials with empty traps; an iSWAP gate of 960 µs with a truth-table fidelity of 0.92 (+0.05, −0.09) on trials where two molecules are detected in the qubit subspace and of 0.39 (+0.1, −0.09) when leakage is counted; a pair of molecules in about 3% of the runs. Neither Bell figure is a gate fidelity or an unconditioned figure of a device, and the two experiments are different molecules behind different filters.",
+    "proposal": "Decide at the next review of the map whether a carrier, an encoding and a gate for polar molecules enter it, after a comparison with Rydberg atoms at equal delivered yield of entangled pairs, with the preparation yield, the spacing, the interaction time, the estimator and the survival recorded apart; a new technology needs a brief in three languages."
+   },
+   "note": "Doubt item 21 of 29 Dec 2026, decided on the editor's word of that day: the row is entered. Review R4, finding D07. Polar molecules in optical tweezers as a carrier, with a rotational encoding and a gate by dipolar spin exchange: the row records the two experiments as its cases, each with its condition and, where it is published, the yield of pairs. No machine holds the gap, since neither experiment is a row of the register, so no page shows it: it is a record of the gaps register. No technology enters the map; nodes are decided at the next review of the map, after the comparison the review asks for. The intake's decision of 8 Dec 2026, which declined a simulated gate between molecules, stands, and no ranking of the platforms of Rydberg atoms changes. The third preprint was read at its abstract page only and no figure is taken from it.",
+   "sources": [
+    "https://arxiv.org/abs/2607.13008",
+    "https://arxiv.org/abs/2406.15345",
+    "https://arxiv.org/abs/2211.09780"
+   ]
+  },
+  {
+   "kind": "add",
+   "subject": {
+    "type": "organisation",
+    "id": "arque-systems"
+   },
+   "fields": {
+    "entry (data/orgs/organisations.json)": "ARQUE Systems, a quantum-hardware vendor, Germany; machine arque-juniq-5q, hosted by Forschungszentrum Jülich; city left empty"
+   },
+   "note": "Entered with the machine row of the same day. The organisation snapshot is written by orgs.py --import from the organisation register, which the cloud holds only as a read-only copy of 29 Dec 2026. A full import on that copy was run aside and not committed: it would also bring into the snapshot the register's notes of 24 Dec 2026 on other organisations, which is the editor's to release. Only the entries that the new rows touch are written, each as that import writes it (as the snapshot was extended by hand on 14 and 16 Dec 2026); the snapshot's count of organisations goes from 91 to 95 and its import date stays 28 Nov 2026. One field departs from the import: the organisation register gives ARQUE's seat as Munich, from two directories; the pages read for the row describe the company as a Jülich–Aachen start-up and name no seat, so the city is left empty until a source of the company's own is read.",
+   "sources": [
+    "https://www.fz-juelich.de/en/news/archive/press-release/2026/35-million-euros-for-next-generation-scalable-quantum-computer",
+    "https://www.fz-juelich.de/en/news/archive/press-release/2026/julich-aachen-start-up-arque-systems"
+   ]
+  },
+  {
+   "kind": "add",
+   "subject": {
+    "type": "organisation",
+    "id": "nec-corporation"
+   },
+   "fields": {
+    "entry (data/orgs/organisations.json)": "NEC Corporation, Japan, Tokyo; machine nec-aist-parametron-8q, hosted by AIST"
+   },
+   "note": "Entered with the machine row of the same day, as the import writes it (see the item on ARQUE Systems for the route).",
+   "sources": [
+    "https://www.nec.com/en/press/202306/global_20230628_01.html"
+   ]
+  },
+  {
+   "kind": "add",
+   "subject": {
+    "type": "organisation",
+    "id": "sapienza-university-of-rome"
+   },
+   "fields": {
+    "entry (data/orgs/organisations.json)": "Sapienza University of Rome, a research organisation, Italy, Rome; machine sapienza-qolossus3d"
+   },
+   "note": "Entered with the machine row of the same day, as the import writes it (see the item on ARQUE Systems for the route). The row's other institutions (Politecnico di Milano, IFN-CNR, Ephos) stand in the name of the row and get no entry of their own.",
+   "sources": [
+    "https://arxiv.org/abs/2605.04162"
+   ]
+  },
+  {
+   "kind": "add",
+   "subject": {
+    "type": "organisation",
+    "id": "turingq"
+   },
+   "fields": {
+    "entry (data/orgs/organisations.json)": "TuringQ, a quantum-hardware vendor, China, Shanghai; machine sjtu-zhiyuan3; named in the brief g_lointer"
+   },
+   "note": "Entered with the machine row of the same day, as the import writes it (see the item on ARQUE Systems for the route). Zhiyuan 3.0 is a result of Shanghai Jiao Tong University with four partners; the importer files a row under the first institution of its name that the organisation register knows, and that is TuringQ. The page of the machine names all five. Whether the university gets an entry of its own is a question for the side that holds the organisation register.",
+   "sources": [
+    "https://arxiv.org/abs/2609.11922"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "organisation",
+    "id": "qutech"
+   },
+   "fields": {
+    "machines, technologies, mentions (data/orgs/organisations.json)": "qutech-shuttle-5q as its first machine of its own, beside the co-built fujitsu-snv-prototype; the seven technologies of the new row; the alias «QuTech»; the briefs that name QuTech as the import counts them on 29 Dec 2026 (103 mentions)"
+   },
+   "old": {
+    "machines, technologies, mentions (data/orgs/organisations.json)": "no machine of its own and no technology; the co-built fujitsu-snv-prototype; 101 mentions in the briefs"
+   },
+   "note": "The entry is replaced by the one the import writes with the new row (see the item on ARQUE Systems for the route).",
+   "sources": [
+    "https://doi.org/10.1038/s41586-026-10766-3"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "text",
+    "id": "report/paths/spin_qd.{en,ru,he}.md (§8.3, spins in quantum dots)"
+   },
+   "fields": {
+    "demonstrated machines": "the list gains QuTech's five-qubit spin-shuttling processor: a mobile ancilla shuttled to four data spins, weight-four parity checks, July 2026 [D][Q47]",
+    "deployed machines": "the list gains ARQUE's five-qubit computer at JUNIQ: integrated at Jülich by the host's report of November 2026, the date of that step and any performance figure unpublished [C][Q48]",
+    "two-qubit figures": "before «no other machine publishes one»: QuTech's processor publishes 90–95% for the exchange between its ancilla and each of four data spins, a range the register keeps in the text of the row and does not rank [D][Q47]",
+    "connectivity": "a sentence: spin shuttling is the primary connectivity of QuTech's processor (verified at its paper) and of ARQUE's computer (from the project's description), and an alternate of the foundry 8-qubit array",
+    "verification": "a sentence: the ten cells of ARQUE's computer rest on the project's description, none of them verified; its gate, readout and fabrication are undisclosed",
+    "single-spin drive": "«Five» machines drive single spins by ESR or EDSR where «Four» stood: QuTech's processor is the fifth",
+    "sources (§9, data/sources.json)": "[Q47] Undseth et al., Nature 655, 1160–1166 (2026), work 349; [Q48] Forschungszentrum Jülich, page of 24 Nov 2026, work 1088"
+   },
+   "note": "The description of the architecture names the two rows entered on the editor's word of 29 Dec 2026 (doubt items 10 and 12), in three languages; the counts of the paragraph are computed from the register as before. Found on the way and not the review's: a doubled comma after a citation in the English and Hebrew texts is removed. Read and left as it stands, for the editor: the paragraph on exceptions says that the error-detection code of HRL's processor sits off the architecture's slots, while the architecture's list of slots contains that code.",
+   "sources": [
+    "https://doi.org/10.1038/s41586-026-10766-3",
+    "https://www.fz-juelich.de/en/news/archive/press-release/2026/35-million-euros-for-next-generation-scalable-quantum-computer"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "text",
+    "id": "report/paths/anneal.{en,ru,he}.md (§8.3, annealers)"
+   },
+   "fields": {
+    "machines": "a sentence on the 8-qubit parametron annealer of NEC and AIST: built on superconducting parametrons, installed at AIST, announced in June 2023 for joint research with Tohoku University over the Internet; no performance figure in its release [C][A18]",
+    "exceptions": "«No cell falls off the slots; all fit here best.» is replaced: all rows fit here best, but Qilimanjaro's carrier is fluxonium, the planned Advantage3 holds multi-chip modules in a layer the architecture leaves empty, and the annealing correction run on both Advantage machines and the parametron carrier of the new row are gaps of the map",
+    "data gap": "«Qilimanjaro and the NEC–AIST annealer disclose no connectivity, control or readout technology» where «Qilimanjaro's coupler and DAC cells are inferred, its readout undisclosed» stood",
+    "sources (§9, data/sources.json)": "[A18] NEC, release of 28 Jun 2023, work 1089"
+   },
+   "note": "The description of the architecture names the row entered on the editor's word of 29 Dec 2026 (doubt item 11), in three languages. Found on the way and not the review's: two sentences of the description did not match the register before the new row came. «No cell falls off the slots» was false: Qilimanjaro's carrier cell is fluxonium, the planned Advantage3 holds multi-chip modules, and both Advantage machines hold the gap G-qac in the code layer. And Qilimanjaro's connectivity, control and readout cells are undisclosed in the register, not inferred. Both sentences now say what the register holds.",
+   "sources": [
+    "https://www.nec.com/en/press/202306/global_20230628_01.html"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "text",
+    "id": "report/paths/ph_sampler.{en,ru,he}.md (§8.3, photonic samplers)"
+   },
+   "fields": {
+    "machines": "two sentences after Borealis. Zhiyuan 3.0: a thin-film lithium niobate chip that integrates electro-optic modulators, delay lines and the interferometer, clocked at 4 GHz, with up to 11,059 clicks in one 1 ms sample at the highest pump power; validation on few-photon statistics over 32 time steps (128 modes) and a Bayesian check on a 30-photon subsystem [D][P51]. Qolossus 3D: 128 coupled waveguides written by femtosecond laser in borosilicate glass, 20 inputs, 24 thermo-optic phase shifters of which up to 17 are driven at once, up to four photons from a quantum-dot source [D][P52]",
+    "exceptions and borrowings": "layer 2 is none on every row of the architecture; the single-photon carrier, layer 1's alternate, is held by PT-1 and Qolossus 3D; the thermo-optic phase shifters of Qolossus 3D and its pairing of a quantum-dot source with a laser-written glass circuit are gaps of the map, as is the phase lock of the retired Jiuzhang 1.0",
+    "removed": "«The encoding technology, Time-bin / path photonic encoding, rests on PT-2 alone and fits badly» and «No machine uses the single-photon or homodyne alternates either: in layers 1, 2 and 6 the architecture is drawn wider than its register»",
+    "sources (§9, data/sources.json)": "[P51] Fu et al., arXiv:2609.11922, work 1113; [P52] Di Micco et al., arXiv:2605.04162, work 1114"
+   },
+   "note": "The description of the architecture names the two rows entered on the editor's word of 29 Dec 2026 (doubt items 19 and 20), in three languages. Neither machine is given a qubit count, and the 11,059 stands with its window and its pump power. Found on the way and not the review's: the paragraph on exceptions did not match the register before the new rows came. No row of the architecture holds the time-bin encoding (PT-2's encoding cell is none), PT-1 holds the single-photon carrier, and the architecture's slots no longer list an encoding or a homodyne readout. The paragraph keeps its argument about PT-2's time bins and now states what the cells hold.",
+   "sources": [
+    "https://arxiv.org/abs/2609.11922",
+    "https://arxiv.org/abs/2605.04162"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "map",
+    "id": "g_lointer"
+   },
+   "fields": {
+    "brief g_lointer (EN, RU, HE)": "the machines sentence names Zhiyuan 3.0 and Qolossus 3D with their preprints and reads «among them» (it read as a full list of three); the paragraph on verified cells says that the two new cells were read at their preprints when the rows entered, and that PT-2's cell is verified on the one description found, a third-party one, on squeezed light; the market paragraph calls the two new machines laboratory demonstrations known from preprints, with companies among their authors' affiliations; updated 2026-12-29",
+    "bibliography": "works 1113 (Fu et al., arXiv:2609.11922) and 1114 (Di Micco et al., arXiv:2605.04162), grade D"
+   },
+   "note": "The brief follows the two rows entered on the editor's word of 29 Dec 2026 (doubt items 19 and 20). Found on the way and not the review's: the brief said that PT-2's cell «stays 🔎» and that the one description found is «not the single photons the register records». In the register the cell is verified on that description and PT-2's carrier is squeezed light; the paragraph now says so. Its list of machines named three as all that hold the technology, while ten rows do; it now reads as examples. Read and left as it stands, for the editor: the market paragraph says that only ORCA's PT-1 and PT-2 are sold as systems and does not mention PT-3, a row of the register since October 2026; and the brief's table of milestones has no row for the two new machines.",
+   "sources": [
+    "https://arxiv.org/abs/2609.11922",
+    "https://arxiv.org/abs/2605.04162"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "map",
+    "id": "g_anneal"
+   },
+   "fields": {
+    "brief g_anneal (EN, RU, HE)": "the sentence on carriers: in the register annealing runs on rf-SQUID flux qubits (D-Wave's machines), on fluxonium (Qilimanjaro's) and, in one row, on a carrier the map does not have, the superconducting parametrons of the annealer of NEC and AIST, recorded as the gap G-parametron; the machine is no longer described as outside the register",
+    "brief g_anneal (RU)": "the noun after the count of machines agrees with it: the count passed from four to five, and the Russian phrase changes its case with the number"
+   },
+   "note": "The brief follows the row entered on the editor's word of 29 Dec 2026 (doubt item 11): the third pass of the review had described the machine as one outside the register. Found on the way and not the review's: «it runs on the flux-qubit carrier only» was already false of the register, where Qilimanjaro's carrier cell is fluxonium. The count of machines in the sentence is a computed placeholder; in Russian the typed noun beside it is set for five. The brief's date of update is unchanged from the third pass (29 Dec 2026).",
+   "sources": [
+    "https://www.nec.com/en/press/202306/global_20230628_01.html"
    ]
   }
  ]
