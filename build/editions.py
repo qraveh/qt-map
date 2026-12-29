@@ -241,7 +241,18 @@ ERRATA = {
    "(ic_cryolink): a two-qubit gate through the 30 m link, state fidelities of 68%, 71% and 67% at 0.57π, 0.79π and 0.95π, and a remote readout at 82.75% "
    "(work 1110); the Bell test of 2023 remains the family's entanglement record. No register cell, node or record changed in this group. Left to the "
    "editor as doubt items: the comparability class of the two-qubit figure of Cepheus-1-36Q, a register row for the vertical-coupler device, and the "
-   "fields the review proposes for the next edition with the map gaps G-lut and G-calib. No hypothesis changed its verdict and no forecast range moved."),
+   "fields the review proposes for the next edition with the map gaps G-lut and G-calib. Machines chapter (§8.4): the result of H3 says that its "
+   "integrated count is taken over the values of the field control_placement in all rows of the register, and prints how many of the values stand on "
+   "devices, how many of those name a demonstration or a plan in the value itself, with the machines' names, and how many are the «on-chip microwave» of "
+   "ion traps, a value that places the electrodes and does not say where the drive is generated; the test, the rule and the verdict of H3 and forecast F5 "
+   "are untouched (finding REG-011). Recorded in the change ledger as statements, with no cell changed: a logical qutrit on ten calcium ions at "
+   "Innsbruck, seven data qutrits and three ancillas, prepared at 0.947(7) and run through up to 81 logical Clifford gates at a fitted 0.9923(4), with "
+   "about 25% of runs kept at 3 gates and about 8% at 81, a laboratory result that enters no table of codes on qubits (D08); and circuits compiled with "
+   "eight ancilla qubits on Helios, an infidelity per Pauli exponential of 0.0332(14) against 0.070(5) measured, a runtime of about half estimated by the "
+   "scheduler and not timed, and a 500-qubit circuit sampled on the 98 qubits at an estimated cross-entropy of 0.36(7) after post-selection on leakage; "
+   "the width of Helios stays 98 (D14). Left to the editor as doubt items: register rows for the sampler Zhiyuan 3.0 and for the photonic processor "
+   "Qolossus 3D, the latter a third case of the gap G-thermo; a gap of the map for polar molecules; the device standing of three rows of component level; "
+   "and the fields the review proposes for the next edition. No hypothesis changed its verdict and no forecast range moved."),
   ('2026-12-29', "the same review R4, second pass: the records it marks INVESTIGATE and KEEP, each checked against the data and the primary source (data/reviews/R4-2026-12-18.json; data/changes/2026-12-29.json)",
    "Ion–photon interconnect (ic_ionphoton): the Atlas gave 9.7 s⁻¹ as the rate of photon-mediated entanglement between two ion traps and 250 s⁻¹ as the best "
    "published rate. The paper of 2025 says of its 9.7 s⁻¹ that the same apparatus had reached 182 s⁻¹ before the extra cooling, and the paper of 2020 reports 182 "
