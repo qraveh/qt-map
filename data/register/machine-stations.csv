@@ -2165,7 +2165,7 @@ zju-bb36,connect,cx_lr,primary,
 zju-bb36,control,ct_rt,primary,
 zju-bb36,readout,ro_disp,primary,
 zju-bb36,code,code_qldpc,primary,
-zju-bb36,decoder,none,primary,"no decoder, and no deployment-mode axis"
+zju-bb36,decoder,none,primary,"no decoder technology of the map is assigned: the paper names its decoders (relay-BP with an exact minimum-weight fallback; an exact maximum-likelihood decoder), all run offline, see the evidence row; whether the cell becomes Relay-BP run offline is asked of the editor (change ledger of 28 Dec 2026)"
 zju-bb36,interconnect,none,primary,"monolithic, single module"
 zju-bb36,fab,fab_sc,primary,
 quandela-ascella,carrier,photon,primary,

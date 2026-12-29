@@ -973,6 +973,34 @@
    },
    "note": "Review R4, third pass, the parts of six findings held for the next edition. Each needs a field or a kind of record that edition 2026.09 does not have: (D03) for a sampler, the largest click number, the window, the pump power and the clock rate as separate fields, and a view of the samplers that shows them; (D04) the numbers of modes, of addressed inputs, of actuators and of photons as four fields, and the programming of a mesh kept apart from feed-forward within a shot; (D07) for an entangled pair of molecules, the preparation yield, the spacing, the interaction time, the estimator and the survival apart; (D08) the local dimension of a code record and its data and ancilla systems apart, so that a run on qutrits enters no count of logical qubits; (D14) a workload as a kind of record, compared against the same compiler without the extra resource, with a measured fidelity and a scheduler's estimate of runtime in separate fields and the extra qubits entered as a cost; (REG-011) the placement of control split into what is deployed, what is planned, what is a demonstration and what is routing on the chip. None of them changes a figure, a verdict or a forecast today. Recommendation: take them with the field dictionary (work package WP1 of the plan of 2 Oct 2026), where every record gains its protocol and its condition; until then the statements of this ledger and the result of H3 carry the distinctions in words.",
    "sources": []
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine-code",
+    "id": "ibm-nighthawk-r2/triangular_color"
+   },
+   "fields": {
+    "note": "preprint arXiv:2611.00404v1 (30 Oct 2026); the paper writes \"honeycomb color code\", never 6.6.6; all figures post-selected | also 2026: Q-CTRL (Liao; Schutzman; Munizzi; Mundada; Hartnett; Baum): magic-state cultivation in the [[7,1,3]] Steane code on ibm_phoenix, kickback-tomography T-state error 2.0e-5 (68% interval 1.2-3.2e-5; 6 errors in 300,462 retained shots) at 25.0(8)% retainment - the error before escape from the cultivation code; then lattice-surgery escape into a [[25,1,5]] rotated surface code, fidelity 0.994(3) after ten rounds at 3.8% retainment (Secs. III A, III B 2; the paper names Nighthawk, no revision) (https://arxiv.org/abs/2611.22035) | the row was entered on 7 Nov 2026; the preprint re-read 28 Dec 2026 names the device («ibm_phoenix, a Nighthawk R2 superconducting processor») and the code (d = 3 colour-code patches, Steane-code stabilisers, seven data qubits); the two acceptance figures of the synthesized state are on p. 11, read 29 Dec 2026: «Acceptance is 4.28% and 0.93%, respectively», for corrections applied in postprocessing and in real time (the pages read on 28 Dec 2026 did not include that page)"
+   },
+   "note": "Second-party retest of the edits of review R4 (29 Dec 2026, by the project thread that had confirmed the records before the edit and made none of the edits; data/reviews/R4-2026-12-18.json, key retest), a remark on finding REG-009, not from the review itself. The row's note said that the two acceptance figures of the synthesized state were not on the pages read on 28 Dec 2026. They are on p. 11 of the preprint, read on 29 Dec 2026: «Tomography gives final state fidelities of 91.33% with corrections applied in postprocessing and 90.98% with corrections applied in real time.» and «Acceptance is 4.28% and 0.93%, respectively.» The note now gives the page and the sentence. The cell's figures do not change, and no page changes: the build does not export this note.",
+   "sources": [
+    "https://arxiv.org/abs/2611.00404"
+   ]
+  },
+  {
+   "kind": "update",
+   "subject": {
+    "type": "machine",
+    "id": "zju-bb36"
+   },
+   "fields": {
+    "decoder cell, note of the row in the cell table": "no decoder technology of the map is assigned: the paper names its decoders (relay-BP with an exact minimum-weight fallback; an exact maximum-likelihood decoder), all run offline, see the evidence row; whether the cell becomes Relay-BP run offline is asked of the editor (change ledger of 28 Dec 2026)"
+   },
+   "note": "Second-party retest of the edits of review R4 (29 Dec 2026, by the project thread that had confirmed the records before the edit and made none of the edits; data/reviews/R4-2026-12-18.json, key retest), a remark on finding REG-002, not from the review itself. The row of the decoder cell in the cell table kept the table's general note «no decoder, and no deployment-mode axis». Beside the decoders that the neighbouring cells name since 28 Dec 2026 it could be read as «the machine has no decoder». It means that no decoder technology of the map is assigned. The note now says so, names the decoders and their offline run, and points to the evidence row and to the doubt item of 28 Dec 2026 that asks the editor whether the cell becomes Relay-BP run offline. The technology stays «none» and no page changes: the build does not read this note. The other machines whose row names a decoder algorithm beside this general note (ibm-falcon, google-sycamore-72, zju-125q, aws-ocelot) carry a decoder technology as their primary cell, and the row with the general note is their alternate.",
+   "sources": [
+    "https://arxiv.org/abs/2612.22522"
+   ]
   }
  ]
 }
