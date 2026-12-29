@@ -118,13 +118,21 @@ def main():
     remn=re.findall(r'\\(?:%|[A-Za-z]{2,})', t)
     item('no TeX remnants in the rendered text', not remn, remn[:6])
     item('no formula span longer than 60 characters (currency signs never open a formula)', 'class="m long"' not in h)
-    tk=set(re.findall(r'data-t="([^"]+)"', h)); i=h.find('window.__TIPS='); j=h.find('</script>', i)
-    tips=_json.loads(h[i+len('window.__TIPS='):j].rstrip(';')) if i>0 else {L:{} for L in _LANGS}
-    for L in _LANGS:   # the keys every main page uses (each language's page carries its own static text)
+    def _page_tips(html):   # window.__TIPS as a main page carries it: its own language's hints (29 Dec 2026; the others travel with dist/lang/<L>.js)
+        i=html.find('window.__TIPS='); j=html.find('</script>', i)
+        return _json.loads(html[i+len('window.__TIPS='):j].rstrip(';')) if i>0 else {}
+    tk=set(re.findall(r'data-t="([^"]+)"', h)); tips={L:{} for L in _LANGS}; frag_ok={}
+    for L in _LANGS:   # the keys every main page uses (each language's page carries its own static text and its own hints)
         pg=os.path.join(os.path.dirname(DIST), *( [L] if L!='en' else [] ), os.path.basename(DIST))
-        if os.path.exists(pg): tk|=set(re.findall(r'data-t="([^"]+)"', open(pg, encoding='utf-8').read()))
+        if os.path.exists(pg):
+            s=open(pg, encoding='utf-8').read(); tk|=set(re.findall(r'data-t="([^"]+)"', s)); tips[L]=_page_tips(s).get(L,{})
+        fj=os.path.join(os.path.dirname(DIST), 'lang', L+'.js')   # the fragment brings the same hints to the other languages' pages
+        if os.path.exists(fj):
+            ft=open(fj, encoding='utf-8').read(); a='window.__TIPS[%s]='%_json.dumps(L); x=ft.find(a); y=ft.find('\n', x)
+            frag_ok[L]=bool(x>=0 and tips[L] and _json.loads(ft[x+len(a):y].rstrip(';'))==tips[L])
     miss={L: sorted(tk-set(tips.get(L,{})))[:5] for L in _LANGS}
     item('every tooltip key has a text in every language (%s)' % ', '.join(_LANGS), not any(miss.values()), {L:m for L,m in miss.items() if m})
+    item("each language's fragment carries the hints of its own page (dist/lang/<L>.js)", bool(frag_ok) and all(frag_ok.values()), frag_ok)
     xr=[x for x in re.findall(r'<a class="xref" href="#([^"]+)"', h) if f' id="{x}"' not in h]
     item('every cross-reference (§, Figure, Table, H, F) resolves', not xr, xr[:6])
     # 6c. 24 Sep 2026: every reference list on the rendered page — numbering, own-list citations, RU = EN, one work = one entry, forms, anchors

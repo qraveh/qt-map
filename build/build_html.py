@@ -352,8 +352,9 @@ def glossary():
                     if '{{' in v.get(L,''): v[L]=report_numbers(v[L],L)
     return GLOSSARY
 def tips_dict():
-    """the hints' texts per language (window.__TIPS); an entry without a language's text is absent there — the page then shows the
-    English text (GTIP_JS), and a Hebrew page carries a hint only where the entry has Hebrew forms (tooltips)"""
+    """the hints' texts per language (window.__TIPS: a main page carries its own language's, tips_page; a record page all of them, assets/tips.js);
+    an entry without a language's text is absent there — the page then shows the English text (GTIP_JS), and a Hebrew page carries a hint
+    only where the entry has Hebrew forms (tooltips)"""
     d={L:{} for L in LANGS}
     for e in glossary():
         for L in LANGS:
@@ -361,6 +362,16 @@ def tips_dict():
             for k,v in enumerate(e.get('variants') or []):
                 if v.get(L): d[L][e['id']+'@'+str(k)]=v[L]
     return d
+def tips_page(pl):
+    """window.__TIPS as the main page of language pl carries it (29 Dec 2026): its own language's hints in full and, of the English ones, only
+    those its own language lacks (GTIP_JS falls back to English). Every other language's hints travel with that language's fragment
+    (dist/lang/<L>.js, written with the fragments in main()): the three languages' hints were 194 KB of the Russian page, which stood 7 KB
+    under the 10,000,000 bytes up to which CloudFront compresses an object. Until a fragment has arrived, LANG_JS lets a hint of its
+    language show this page's text. The record pages keep all languages in one shared file (assets/tips.js, build/pages.py)."""
+    d=tips_dict(); out={pl:d[pl]}
+    miss={k:v for k,v in d['en'].items() if k not in d[pl]} if pl!='en' else {}
+    if miss: out['en']=miss
+    return out
 def _gforms(e,L): return e.get('match' if L=='en' else 'match_'+L) or []   # the words a hint is attached to, in the text's language
 def _grx(e,L): return e.get('re' if L=='en' else 're_'+L)
 def variant_key(e,secnum):
@@ -1101,6 +1112,9 @@ def fragments(blocks_by_lang, briefs_block, fallback):
 LANG_JS=r"""(function(){var app=document.getElementById('app');if(!app)return;var PL=app.getAttribute('data-page-lang')||'en';var OTHERS=[];try{OTHERS=JSON.parse(app.getAttribute('data-other-langs')||'[]');}catch(e){}var BASE=app.getAttribute('data-lang-base')||'lang/';
 var LG=window.__LANGS||{list:['en'],folder:{en:''}};
 var loaded={},loading={};loaded[PL]=true;
+// the hints (window.__TIPS, 29 Dec 2026): this page carries its own language's; another language's come with its fragment (dist/lang/<L>.js
+// sets window.__TIPS[L]), and until then a hint of that language shows this page's text — the entry inherits from this page's hints
+var TP=window.__TIPS=window.__TIPS||{};for(var ti=0;ti<OTHERS.length;ti++){TP[OTHERS[ti]]=Object.assign(Object.create(TP[PL]||null),TP[OTHERS[ti]]||{});}
 function fill(L){var F=(window.__LANGFRAG||{})[L];if(!F)return false;var h=location.hash||'',hid=h.length>1?decodeURIComponent(h.slice(1)):'',had=!!(hid&&document.getElementById(hid));var slots=document.querySelectorAll('[data-lang-slot^="'+L+':"]');for(var i=0;i<slots.length;i++){var ph=slots[i];var html=F[ph.getAttribute('data-lang-slot').slice(L.length+1)];if(html==null)continue;var t=document.createElement('template');t.innerHTML=html;var nodes=[].slice.call(t.content.childNodes);ph.replaceWith.apply(ph,nodes);for(var k=0;k<nodes.length;k++){if(nodes[k].nodeType===1&&window.__hydrate)window.__hydrate(nodes[k]);}}loaded[L]=true;document.documentElement.classList.remove('lang-loading');if(window.__relabelMap)window.__relabelMap();if(hid&&!had&&h.indexOf('#brief-')!==0&&document.getElementById(hid)&&window.__revealHash)window.__revealHash(h);return true;}   // the hash's target only if it came with this fragment: a late fragment never pulls the reader back to a target that was already there (30 Sep 2026)
 function load(L,cb){if(loaded[L]||OTHERS.indexOf(L)<0){if(cb)cb();return;}if(loading[L]){loading[L].push(cb);return;}loading[L]=[cb];var s=document.createElement('script');s.src=BASE+L+'.js';s.async=true;s.onload=function(){fill(L);var q=loading[L]||[];delete loading[L];for(var i=0;i<q.length;i++){if(q[i])q[i]();}};s.onerror=function(){var q=loading[L]||[];delete loading[L];document.documentElement.classList.remove('lang-loading');failed(L);for(var i=0;i<q.length;i++){if(q[i])q[i]();}};document.head.appendChild(s);}
 // the fragment did not arrive (offline copy without lang/, a blocked request): every waiting slot says so once and points at the page
@@ -1195,6 +1209,7 @@ window.__LS=function(){{var a=arguments,G=window.__LANGS;return G.list.map(funct
 <script>window.__PICS={json.dumps(pics_slim(),ensure_ascii=False,separators=(',',':'))};window.__ORGS={json.dumps(orgs_slim(),ensure_ascii=False,separators=(',',':'))}</script>
 <script>window.__SECTITLES={json.dumps(sectitles,ensure_ascii=False,separators=(',',':'))};</script>
 <script>{D3}</script>
+<script>window.__TIPS={json.dumps(tips_page(dl),ensure_ascii=False,separators=(',',':'))};</script>
 <script>{LANG_JS}</script>
 <script>{PLACE_JS}</script>
 <script>
@@ -1214,7 +1229,6 @@ window.__LS=function(){{var a=arguments,G=window.__LANGS;return G.list.map(funct
 <script>{JS}</script>
 <script>{BRIEF_JS}</script>
 <script>{FIND_JS}</script>
-<script>window.__TIPS={json.dumps(tips_dict(),ensure_ascii=False,separators=(',',':'))};</script>
 <script>window.__GTIPS={json.dumps(BR.GTIPS,ensure_ascii=False,separators=(',',':'),sort_keys=True)};</script>
 <script>(function(){{var T=window.__GTIPS||{{}};function run(root){{var as=(root||document).querySelectorAll('a.tag-link[data-g]');for(var i=0;i<as.length;i++){{var c=as[i].getAttribute('data-g');if(T[c])as[i].setAttribute('title',T[c]);as[i].removeAttribute('data-g');}}}}run(document);(window.__hydrators=window.__hydrators||[]).push(run);}})();{GTIP_JS}</script><script>{FOLD_JS}</script><script>{TAG_JS}</script>
 <script>{FEEDBACK_JS}</script>
@@ -1276,8 +1290,11 @@ def build(cfg=PUBLIC):
     briefs_full=BR.expand_clones(briefs_block)   # a page whose own language is not English carries its Sources lists in full
     # the language fragments (dist/lang/<lang>.js): every language's prose and brief halves, fetched by the other languages' pages
     os.makedirs(os.path.join(ROOT,'dist','lang'),exist_ok=True)
+    TIPS=tips_dict()   # the language's hints, first in its file: the other languages' pages carry only their own (tips_page, 29 Dec 2026)
     for L,F in fragments(blocks,briefs_block,fallback).items():
-        open(os.path.join(ROOT,'dist','lang',L+'.js'),'w',encoding='utf-8',newline='\n').write('window.__LANGFRAG=window.__LANGFRAG||{};window.__LANGFRAG[%s]=%s;\n'%(json.dumps(L),json.dumps(F,ensure_ascii=False,separators=(',',':'))))
+        open(os.path.join(ROOT,'dist','lang',L+'.js'),'w',encoding='utf-8',newline='\n').write(
+            'window.__TIPS=window.__TIPS||{};window.__TIPS[%s]=%s;\n'%(json.dumps(L),json.dumps(TIPS[L],ensure_ascii=False,separators=(',',':')))+
+            'window.__LANGFRAG=window.__LANGFRAG||{};window.__LANGFRAG[%s]=%s;\n'%(json.dumps(L),json.dumps(F,ensure_ascii=False,separators=(',',':'))))
     sizes=[]; page_html={}
     for pl in PAGE_LANGS:
         prose,briefs_page=page_blocks(blocks,briefs_full if pl!='en' else briefs_block,pl,fallback)
