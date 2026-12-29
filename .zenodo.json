@@ -2584,6 +2584,10 @@
     {
       "identifier": "10.48550/arXiv.2602.00928",
       "relation": "cites"
+    },
+    {
+      "identifier": "10.1103/physrevlett.124.110501",
+      "relation": "cites"
     }
   ],
   "publication_date": "2026-09-30"

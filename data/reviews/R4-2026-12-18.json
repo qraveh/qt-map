@@ -4,7 +4,7 @@
  "reviewer": "an independent review of the Atlas and of the course by Codex (package AR-20261218 of 18 Dec 2026, received as a folder): an index of 94 records, 72 on the Atlas and 22 on the course, each with a decision word, a locator, a primary source, what must be preserved and an acceptance test. Of the 72, the review marks 26 CORRECT, 28 PROPOSE, 10 INVESTIGATE and 6 KEEP, and two carry two words",
  "edition_reviewed": "the Atlas at f870d88 (edition 2026.09 and its updates, data through 17 Dec 2026)",
  "verdict_quoted": "none quoted: each record of the package carries its own decision word (KEEP, CORRECT, INVESTIGATE, DEFER or PROPOSE)",
- "editor_verdict": "«вноси» (28 Dec 2026), in answer to the question whether to enter the review into the Atlas beginning with its 26 corrections. First pass, 28 Dec 2026: every record marked CORRECT checked against the data and, where it names a figure, against the primary source; what held up is applied in data/changes/2026-12-28.json. The records marked INVESTIGATE and PROPOSE follow in later passes; a proposal of a new machine or technology is shown to the editor before it is entered",
+ "editor_verdict": "«вноси» (28 Dec 2026), in answer to the question whether to enter the review into the Atlas beginning with its 26 corrections. First pass, 28 Dec 2026: every record marked CORRECT checked against the data and, where it names a figure, against the primary source; what held up is applied in data/changes/2026-12-28.json. The records marked INVESTIGATE and PROPOSE follow in later passes; a proposal of a new machine or technology is shown to the editor before it is entered. Second pass, 29 Dec 2026: the ten records marked INVESTIGATE and the six marked KEEP checked the same way; what held up and needs no decision is applied in data/changes/2026-12-29.json, and nine questions that are a rule, a score, a status or a new row are filed there as doubt items for the editor. The 28 proposals remain",
  "findings": [
   {
    "id": "R4-D01",
@@ -339,21 +339,177 @@
    "pages": [
     "§4 G5"
    ]
+  },
+  {
+   "id": "R4-REG-017",
+   "claim": "The two-qubit cell of Quantum Circuits' Seeker joins two experiments of one paper, an estimate by interleaved benchmarking and one by repeated-gate tomography, each with its own erasure probability; «seven two-qubit systems» is the supplement's stability study and not the population of either estimate; the article does not name the product, while the builder's announcement ties the product to dual-rail cavity qubits, so the carrier and encoding cells may be verified there.",
+   "verdict": "confirmed at the journal article (its open-access copy at PubMed Central, read 28 Dec 2026: 0.108(5)% per CZ by interleaved RB with an erasure of «0.69(2)% per gate»; 0.029(6)% per gate with 0.53(2)% by repeated-gate tomography; the stability study on seven systems) and at the builder's post of 14 Nov 2024 (read 28 and 29 Dec 2026)",
+   "class": "B",
+   "disposition": "fixed — each figure stands with its own erasure probability and nothing is ranked; the carrier and encoding cells are verified on the builder's page, each with its sentence as locator, and the page becomes a verified reference while the Nature row stays organisation only. Found on the way, not the review's: the connectivity cell is verified on the same page («nearest-neighbor topology»). Verified cells 755 → 758 of 2,181.",
+   "fix_commit": "r4-2026-12-18, second commit (29 Dec 2026)",
+   "pages": [
+    "record: qci-seeker-8",
+    "§8 counts of verified cells"
+   ]
+  },
+  {
+   "id": "R4-REG-010",
+   "claim": "Of the 17 machines whose primary interconnect cell holds a link technology six are devices, and five of those six cells are verified; the sixth, the Seeker's, describes packaging on an article that does not name it, while F4 calls the six demonstrated links. A label of an architecture does not establish an exchange between modules; and a laboratory ion transfer filed under a gap of the map shows the opposite error is possible.",
+   "verdict": "confirmed with the generator's own rule (17, 6 and 5) and at the builder's page for the Seeker, which says nothing on packaging or an interconnect; the ion transfer is counted in no link figure",
+   "class": "B",
+   "disposition": "fixed for the control — the result of H5 prints how many of the devices' primary interconnect cells are verified (5 of 6) and what the mark means, in three languages; the test, the rule and the verdict of H5 are untouched. Not applied, a doubt item for the editor: the Seeker's cell to «undisclosed» (F4 would read 5 and H5's link count 16; H5 supported either way). F4's indicator is frozen as worded; separate fields for a measured transfer, a remote gate and a module design are recommended for the next edition with the field dictionary.",
+   "fix_commit": "r4-2026-12-18, second commit (29 Dec 2026)",
+   "pages": [
+    "§8.4 H5"
+   ]
+  },
+  {
+   "id": "R4-REG-006",
+   "claim": "The neutral-atom width frontier rests on a row that joins two generations: 1,180 is the occupancy of a 1,225-site array announced in 2023, the gate figure comes from runs in a register zone configured for 128 qubits, and no source shows 1,180 qubits under a benchmark. Without the row the largest benchmarked devices are 448 against 413 and the ratio of the gate-capable medians falls from 2.927 to 2.439; H1 stays supported.",
+   "verdict": "confirmed in the register's own cells and at arXiv:2606.04079; the stress test reproduced with the generator's classification (448 against 413; medians 100 against 41 where 120 against 41 stand)",
+   "class": "A",
+   "disposition": "open — a doubt item for the editor; nothing is changed, because which width a benchmarked frontier counts is a rule of the frozen edition and the 1,180 stays as a dated occupancy. Recommended for the next edition: a witness of the width (the same system revision with a benchmark or a workload at that width) for every point of a benchmarked frontier.",
+   "fix_commit": null,
+   "pages": []
+  },
+  {
+   "id": "R4-REG-013",
+   "claim": "75 verified cells carry no locator, so a mark cannot be told from one whose source later failed; a fresh verification should require a locator. One marked cell, the fan-out cell of Intel's Tunnel Falls, has no reachable host page.",
+   "verdict": "confirmed by count (75 of 755 at f870d88; 75 of 758 after this pass, on 37 machines)",
+   "class": "C",
+   "disposition": "open — a doubt item for the editor recommends the rule and a ratchet in machines_json_check (the number of verified cells without a locator may fall and never rise); a new rule and a new check are not entered without his word. The three cells verified in this pass carry their sentences.",
+   "fix_commit": null,
+   "pages": []
+  },
+  {
+   "id": "R4-REG-016",
+   "claim": "A control for REG-013: the Intel post behind the fan-out cell of Tunnel Falls, which now redirects, survives in a web archive as captured in June 2024 and supports the cell; the mark is to be kept and the archive locator attached.",
+   "verdict": "keeping the mark agrees with the rule decided on 17 Dec 2026; the archived capture is closed to the cloud's tools and is not confirmed by the integrator",
+   "class": "C",
+   "disposition": "no change — the mark stays; the locator waits for someone who has opened the capture (the doubt item of REG-013 says so).",
+   "fix_commit": null,
+   "pages": []
+  },
+  {
+   "id": "R4-REG-018",
+   "claim": "Pasqal's catalogue names six targets in five countries, four of the Orion Beta generation with 100 qubits and two of the Gamma generation (140, and 200 for the second). An endpoint, an installation, a sold system and a demonstrated array are different observations: six units must not be inferred and 140 must not be replaced by 200 for the family.",
+   "verdict": "confirmed at the catalogue (updated 7 Dec 2026, read 28 Dec 2026)",
+   "class": "B",
+   "disposition": "fixed for the record — both Pasqal rows record the six targets with generation, country, width and route of access; no count changes and 140 stays. Open, a doubt item for the editor: where SOL and FRESNEL_SA1 are counted and whether the Orion row becomes reachable through a cloud.",
+   "fix_commit": "r4-2026-12-18, second commit (29 Dec 2026)",
+   "pages": [
+    "record: pasqal-orion",
+    "record: pasqal-fresnel"
+   ]
+  },
+  {
+   "id": "R4-G7-B",
+   "claim": "GENCI's system from Alice & Bob, which it calls Kity and schedules for installation in 2027, is to be recorded as a purchase: no new machine from the name, no commissioning inferred from the purchase, the installed count left empty, and a sentence on it in the report.",
+   "verdict": "confirmed at GENCI's page of 19 Nov 2026 and at the builder's announcement of June 2026; the proposed sentence not inserted",
+   "class": "B",
+   "disposition": "fixed for the record — the order is written into the units evidence as ordered and not counted. Open, a doubt item for the editor: the row's status «DEPLOYED», the word «cloud» in its access, for which no page read gives support, and the report's «deployed June 2026»; the sentence for the report waits for that decision.",
+   "fix_commit": "r4-2026-12-18, second commit (29 Dec 2026)",
+   "pages": [
+    "record: aliceandbob-helium"
+   ]
+  },
+  {
+   "id": "R4-CORE-04",
+   "claim": "The table behind the scores of axis A gives H2 «below 10⁻³» with no protocol, where the linked paper estimates 1.57(5)×10⁻³ over four gate zones on eight of 56 qubits, and Heron r2 2.0×10⁻³, where the paper's table gives a median of 2.848×10⁻³ for ibm_fez; installed, active and simultaneously benchmarked widths should be told apart for the anchor's full-width requirement. For the 448-atom processor, simultaneous execution does not make a figure a mean over pairs: the pooled decay of unequal pairs is not their mean and depends on the depth.",
+   "verdict": "confirmed at the papers and in the register's class table; the counterexample holds",
+   "class": "B",
+   "disposition": "fixed — the table gives each figure with the width it was measured on and the machine's width, with the register's current figures for H2 and Heron r2, in three languages; no score changes. The cell of the 448-atom processor tells what is read from what is inferred. Kept, with the reason: its statistic stays «mean» at medium confidence, because the cited method reports its sites alike and a pooled decay is then their mean; the figure stays ranked unless the editor decides otherwise. Open, a doubt item: what «under full-width parallel operation» demands, and three widths beside every figure in the next edition.",
+   "fix_commit": "r4-2026-12-18, second commit (29 Dec 2026)",
+   "pages": [
+    "§3.1 axis A",
+    "record: harvard-448"
+   ]
+  },
+  {
+   "id": "R4-CORE-02",
+   "claim": "The anchors give score 1 to an undefined logical clock, but the index adds nothing on axis B for photonics and the topological platform; with the anchor applied their demonstrated totals would be 5 and 4 instead of 4 and 3.",
+   "verdict": "confirmed in the table (no rank changes either way)",
+   "class": "B",
+   "disposition": "open — a doubt item for the editor with a recommendation (apply the anchor as written: 5 (8) and 4; or mark axis B «not scored» and print the denominator); a score is his.",
+   "fix_commit": null,
+   "pages": []
+  },
+  {
+   "id": "R4-D13",
+   "claim": "A preprint reports a 256-qubit room-temperature NV-diamond processor with a GHZ fidelity near 99.9 %; it must stay a source-reported claim outside the deployed and frontier counts until the hardware is independently identified.",
+   "verdict": "the control holds: nothing of the claim is in the register. The preprint read (arXiv:2610.18245v1: the figures as the review gives them, and the paper's own statement that its coupling layer and its native entangling pulse are proprietary and not disclosed)",
+   "class": "coverage",
+   "disposition": "not added — a new machine is the editor's word; a doubt item gives the recommendation (no row now; if the claim is to be on record, a row of status «other» flagged as an unverified claim, outside every count).",
+   "fix_commit": null,
+   "pages": []
+  },
+  {
+   "id": "R4-D18",
+   "claim": "IQM's release names two systems bought by TOYO Corporation, a Spark for its own R&D centre and an earlier Radiance for G-QuAT, both to be delivered by the end of 2026; they are orders, distinct from acceptance, and TOYO is not Toyota Tsusho.",
+   "verdict": "confirmed at the release of 15 Sep 2026",
+   "class": "coverage",
+   "disposition": "not added — orders, under the rule applied to R3-M27; a doubt item asks the editor for one rule, since the register holds one row for an ordered system (IQM Spark at Eldorado Research Institute).",
+   "fix_commit": null,
+   "pages": []
+  },
+  {
+   "id": "R4-D20",
+   "claim": "A control: the erasure check of the AWS dual-rail experiment, a per-check error, must not populate a two-qubit statistic, and a gate cell verified on another dual-rail machine must not pass to the AWS row.",
+   "verdict": "the control holds in the register: the AWS row has no two-qubit figure and no gate technology, and the verified tunable-coupler gate is the cell of the SUSTech machine alone",
+   "class": "B",
+   "disposition": "no change.",
+   "fix_commit": null,
+   "pages": []
+  },
+  {
+   "id": "R4-X09",
+   "claim": "The intermodule rate must keep its experimental boundary: 9.7 pairs per second is measured between two traps with the cooling included, 250 per second is a one-trap experiment and 858 per second is a projection; the brief's one-line summary should keep remote throughput and same-trap entanglement apart, as its table does.",
+   "verdict": "confirmed at the journal version of the 2025 paper (its open-access copy at PubMed Central). Found on the way, not the review's: the same apparatus reached 182 s⁻¹ between two traps in 2020, which the 2025 paper states and every mention in the Atlas had left out (the 2020 paper read in its arXiv version, 29 Dec 2026)",
+   "class": "B",
+   "disposition": "fixed — the one-line summary, the verdict, the technology's description and records, the briefs ic_ionphoton and ion, §2.3, §5.1 and the generated gap sentence give the three rates with what each measures, in three languages; the 2020 paper is work 1087; the gap between separate traps reads ×55 and IonQ's status line with it. No projected rate is entered as a measured one.",
+   "fix_commit": "r4-2026-12-18, second commit (29 Dec 2026)",
+   "pages": [
+    "technology card: ic_ionphoton",
+    "brief ic_ionphoton",
+    "brief ion",
+    "§2.3",
+    "§5.1",
+    "§7.6 numeric gaps"
+   ]
+  },
+  {
+   "id": "R4-CORE-05",
+   "claim": "The six published QUOPS rates reproduce from the paper's tables under its Eq. (2), which charges discarded executions by the square root of the kept fraction; the Atlas's definition of the rate should carry that term, and the published rates stay.",
+   "verdict": "confirmed at the paper's Eq. (2) (arXiv:2609.12146v1)",
+   "class": "B",
+   "disposition": "fixed — the definition of the record key gives the rate as the equation does (the factor of two, the geometric mean of the executions run and kept, the squared polarization, the wall-clock time), in three languages; the two records keep their values. Not entered: the proposed application metric, which would be a new key.",
+   "fix_commit": "r4-2026-12-18, second commit (29 Dec 2026)",
+   "pages": [
+    "definition of the record key quops_rate"
+   ]
+  },
+  {
+   "id": "R4-CORE-11",
+   "claim": "Independent counterchecks of two course drafts: a transport-heating estimate and a pair of decision thresholds.",
+   "verdict": "a record on the course, not on this repository",
+   "class": "B",
+   "disposition": "not in this repository — the course is built from its own repository; passed to its thread.",
+   "fix_commit": null,
+   "pages": []
+  },
+  {
+   "id": "R4-REG-021",
+   "claim": "Only two published times close a loop from a measurement to an operation conditioned on it, 9.6 µs on a superconducting processor and 976 ns on a photonic one; a decoder latency (63 µs), a per-round decoding time and a feed-forward wait must not be ranked against them, and the 0.44 µs per round belongs to the five-round configuration.",
+   "verdict": "the control holds in the built data (the two loops; 63 µs listed as a decoder latency; the rubidium experiment's 5 µs as a feed-forward stage); the round counts confirmed at arXiv:2410.05202v1",
+   "class": "B",
+   "disposition": "fixed for the one refinement — the record of the per-round decoding time on Ankaa-2 names its configuration (0.44 µs when decoding 5 rounds, 0.79 µs at 25) and says that the nine-round response is a record of its own; the loops stay as they are.",
+   "fix_commit": "r4-2026-12-18, second commit (29 Dec 2026)",
+   "pages": [
+    "record: rigetti-ankaa-2"
+   ]
   }
  ],
  "pending": {
-  "INVESTIGATE": [
-   "D13",
-   "D18",
-   "REG-006",
-   "REG-010",
-   "REG-013",
-   "REG-017",
-   "REG-018",
-   "CORE-02",
-   "CORE-04",
-   "G7-B"
-  ],
   "PROPOSE": [
    "D02",
    "D03",
@@ -383,16 +539,6 @@
    "G2-I",
    "G6-A",
    "G7-A"
-  ],
-  "KEEP": [
-   "D20",
-   "X09",
-   "REG-016",
-   "CORE-05",
-   "CORE-11"
-  ],
-  "KEEP / INVESTIGATE": [
-   "REG-021"
   ]
  },
  "what_checks_out": [
@@ -403,7 +549,12 @@
   "the two populations of REG-009 (11 of 64 rows, 10 of 41 built devices)",
   "the enumeration of CORE-01 (a tie in 16 of 24 single changes, no reversal)",
   "the failure of the browser suite's random runs and its exit code (CORE-08)",
-  "the encoded qubits in silicon and on photons (G4-S, G4-P) and the hardware runs of QAOA (G5-SC), each at its paper"
+  "the encoded qubits in silicon and on photons (G4-S, G4-P) and the hardware runs of QAOA (G5-SC), each at its paper",
+  "the counts of REG-010 (17 machines with a link, 6 devices, 5 verified cells) and the stress test of REG-006 (448 against 413; ×2.4 for ×2.9), reproduced with the generator's own classification",
+  "the two experiments of REG-017, each with its own erasure probability, at the journal article",
+  "the six targets of REG-018 at Pasqal's catalogue",
+  "the equation behind CORE-05 and the round counts behind REG-021, each at its paper",
+  "the controls of D20, REG-021 and D13 in the register and in the built data"
  ],
- "integrator_note": "Classes as in the earlier ledgers: A changes what a reader concludes, B is a wrong fact, C is presentation or tooling. The key `pending` lists, by the review's decision word, the records not yet filed; each is filed as a finding when it is examined. The 22 course records are handled in the course's repository by its own thread and are not filed here; CORE-09, CORE-11 and CORE-13 of the Atlas part are course records too. The package is private and stays out of the repository: each claim above is the integrator's short wording of the finding. Ten of the records had been confirmed by another project thread before this pass (D01, REG-001, -002, -003, -007, -009, -014, -015, CORE-06, CORE-13); they were applied on that confirmation and on the integrator's own reading of the source. Where the Atlas does otherwise than the review proposes, the disposition says «disagreement» and gives the reason (REG-004, REG-019). What the integrator added beyond the review is marked «found on the way» here and «not the review's» in the change ledger: the count of surrogate figures under H2, the analysis of F3's growth, two figures of the Helios paper, the lower bound on the tweezer architectures' round, the Russian card's attribute list, the table that kept its renderer across the phone width, the note above the list of works, and the reworded trigger of the photon brief. Three faults of Find fixed in the same commit were found by another project thread and are no part of this review. The conclusions guard ran after the build: no hypothesis verdict changed and no forecast range moved; data/forecast-ledger.json and data/hypotheses-history.json are byte-identical to f870d88's."
+ "integrator_note": "Classes as in the earlier ledgers: A changes what a reader concludes, B is a wrong fact, C is presentation or tooling. The key `pending` lists, by the review's decision word, the records not yet filed; each is filed as a finding when it is examined. The 22 course records are handled in the course's repository by its own thread and are not filed here; CORE-09, CORE-11 and CORE-13 of the Atlas part are course records too. The package is private and stays out of the repository: each claim above is the integrator's short wording of the finding. Ten of the records had been confirmed by another project thread before this pass (D01, REG-001, -002, -003, -007, -009, -014, -015, CORE-06, CORE-13); they were applied on that confirmation and on the integrator's own reading of the source. Where the Atlas does otherwise than the review proposes, the disposition says «disagreement» and gives the reason (REG-004, REG-019). What the integrator added beyond the review is marked «found on the way» here and «not the review's» in the change ledger: the count of surrogate figures under H2, the analysis of F3's growth, two figures of the Helios paper, the lower bound on the tweezer architectures' round, the Russian card's attribute list, the table that kept its renderer across the phone width, the note above the list of works, and the reworded trigger of the photon brief. Three faults of Find fixed in the same commit were found by another project thread and are no part of this review. The conclusions guard ran after the build: no hypothesis verdict changed and no forecast range moved; data/forecast-ledger.json and data/hypotheses-history.json are byte-identical to f870d88's. Second pass (29 Dec 2026): sixteen records filed, of which six are controls that hold (D20, REG-016, REG-021, CORE-05's rates, X09's boundaries, D13's quarantine). Where the Atlas does otherwise than the review implies, the disposition says «kept» with the reason (the statistic of the 448-atom processor under CORE-04). Found on the way and marked so: the two-trap entanglement rate of 2020 (182 s⁻¹), which changes how the ion–photon gap is stated, and the Seeker's connectivity cell. Nine doubt items go to the editor: the Seeker's interconnect cell and F4's reading (REG-010), the width of a benchmarked frontier (REG-006), locators for verified marks (REG-013 with REG-016), the full-width wording of axis A (CORE-04), the score of an undefined clock (CORE-02), the status and access of Alice & Bob's Helium (G7-B), the place of two Pasqal targets (REG-018), the Zeus-256 claim (D13) and one rule for ordered systems (D18). The conclusions guard ran after the build: no hypothesis verdict changed and no forecast range moved; data/forecast-ledger.json and data/hypotheses-history.json are byte-identical to f870d88's."
 }

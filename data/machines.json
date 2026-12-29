@@ -726,7 +726,7 @@
    "units": {
     "built": "≥1",
     "in_service": "",
-    "evidence": ""
+    "evidence": "the one built: the system of the builder's announcement of 10 Jun 2026 (https://alice-bob.com/newsroom/alice-bob-unveils-first-quantum-system/: «inviting research partners to conduct experiments on the system»), which names no site and no delivery; ordered, not counted: https://www.genci.fr/en/node/407 — GENCI, 19 Nov 2026: «They will be joined in 2027 by Kity, an 18-cat-qubit system from Alice & Bob.» and «it will be installed at TGCC in 2027» (read 28 Dec 2026); that Kity is a unit of this type rests on the builder and the width, not on a page that carries both names"
    },
    "layers": {
     "1": [
@@ -17553,12 +17553,12 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "dual-rail cavity qubit: 8 qubits = 16 superconducting microwave resonators, photon loss heralded; T1 > 1 ms (2024); the cited paper describes a system of two dual-rail cavity qubits and does not name Seeker",
+      "summary": "dual-rail cavity qubit: eight of them on the builder's page for the Seeker; 16 superconducting microwave resonators and T1 > 1 ms (2024) are the register's own figures and are not on that page; the journal paper (Nature, Aug 2026, Fig. 1a: pairs of 3D λ/4 coaxial cavities) describes a system of two dual-rail cavity qubits and does not name Seeker",
       "evidence": {
-       "type": "architecture-paper-figure",
-       "url": "https://www.nature.com/articles/s41586-026-10822-y",
-       "locator": "Fig. 1a (dual-rail pairs of 3D λ/4 coaxial cavities)",
-       "verified": false
+       "type": "vendor-architecture-page",
+       "url": "https://quantumcircuits.com/introducing-aqumen-seeker/",
+       "locator": "post of 14 Nov 2024: «Comprised of eight Dual-Rail Cavity Qubits (DRQs), the Seeker is a milestone on this timeline.» (read 29 Dec 2026)",
+       "verified": true
       }
      }
     ],
@@ -17568,12 +17568,12 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "one photon shared between two cavities per qubit; loss leaves the codespace as heralded erasure, ~0.5% erasure per CZ (Aug 2026); the cited paper describes a system of two dual-rail cavity qubits and does not name Seeker",
+      "summary": "dual-rail encoding with built-in error detection on the builder's page for the Seeker; one photon shared between two cavities per qubit, with loss leaving the codespace as a heralded erasure (0.53(2)% erasure per CZ), is the journal paper's two-qubit system (Nature, Aug 2026, Fig. 1a,c), which does not name Seeker",
       "evidence": {
-       "type": "architecture-paper-figure",
-       "url": "https://www.nature.com/articles/s41586-026-10822-y",
-       "locator": "Fig. 1a,c (dual-rail cavity pairs; photon population per basis state)",
-       "verified": false
+       "type": "vendor-architecture-page",
+       "url": "https://quantumcircuits.com/introducing-aqumen-seeker/",
+       "locator": "post of 14 Nov 2024: «Built on Dual-Rail Cavity Qubit technology, the Seeker delivers integrated error detection for the first time…» (the sentence goes on; read 29 Dec 2026)",
+       "verified": true
       }
      }
     ],
@@ -17598,12 +17598,12 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "planar nearest-neighbour coupling, degree 4 (register); 8 dual-rail qubits; the cited paper describes a system of two dual-rail cavity qubits and does not name Seeker",
+      "summary": "nearest-neighbour coupling on the builder's page for the Seeker; the planar layout and degree 4 are the register's and are not on that page; the journal paper (Nature, Aug 2026, Fig. 1a) shows one SQUID-transmon coupler between two dual-rail qubits and does not name Seeker",
       "evidence": {
-       "type": "architecture-paper-figure",
-       "url": "https://www.nature.com/articles/s41586-026-10822-y",
-       "locator": "Fig. 1a (middle SQUID transmon coupler between two dual-rail qubits)",
-       "verified": false
+       "type": "vendor-architecture-page",
+       "url": "https://quantumcircuits.com/introducing-aqumen-seeker/",
+       "locator": "post of 14 Nov 2024: «The Seeker is assembled in a nearest-neighbor topology.» (read 29 Dec 2026)",
+       "verified": true
       }
      }
     ],
@@ -17760,10 +17760,15 @@
     "dual_rail"
    ],
    "evidence_counts": {
-    "verified": 0,
+    "verified": 3,
     "total": 12
    },
    "refs": [
+    {
+     "url": "https://quantumcircuits.com/introducing-aqumen-seeker/",
+     "title": "Introducing the Aqumen Seeker, by Quantum Circuits",
+     "kind": "blog"
+    },
     {
      "url": "https://www.businesswire.com/news/home/20260119513563/en/D-Wave-Completes-Acquisition-of-Quantum-Circuits-Inc.-Creating-Worlds-Leading-Quantum-Computing-Company",
      "title": "D-Wave Completes Acquisition of Quantum Circuits Inc., Creating World's Leading Quantum Computing Company",
@@ -17778,8 +17783,8 @@
     "control": "room-temperature control; Real-Time Control Flow (mid-circuit measurement, conditional branching, qubit reuse, fast feedback)",
     "control_placement": "room-temp",
     "readout": "three-outcome readout 0 / 1 / * exposed to the user; erasure detection efficiency >90%",
-    "err_2q_median": "1.08(5)e-3 per CZ by interleaved RB, post-selected on no erasure; erasure probability 0.53(2)% per CZ not included; the register read «IRB on seven two-qubit systems», statistic not stated, in the Nature paper (5 Aug 2026), which the cloud cannot open, while its arXiv version (2503.10935v2, May 2025) reports one interleaved estimate, «error per CZ gate of 0.1%», on one pair, and a post-selected infidelity of 0.03% per gate; a post-selected figure, not ranked",
-    "err_2q_best": "2.9(6)e-4 post-selected CZ infidelity; bit-flip 2.8(4)e-6",
+    "err_2q_median": "1.08(5)e-3 per CZ by interleaved RB on one pair of dual-rail qubits, post-selected on no erasure; the erasure probability in that experiment, «0.69(2)% per gate», is not included; 0.53(2)% per CZ is the erasure probability of another experiment of the same paper, the repeated-gate tomography, whose post-selected infidelity is 2.9(6)e-4 per gate (up to 15 gates; a bound of 1.2(1)e-3 at 103 gates); the seven two-qubit systems that the register had read as the population of this figure are the supplement's stability study («repeated IRB benchmarking for up to 15 h on seven different two-qubit systems, with similar properties to the one characterized here»), not a statistic over a device (Nature 656, 47–53, published 5 Aug 2026, read on 28 Dec 2026 in its open-access copy at PubMed Central, PMC13441885; its arXiv version, 2503.10935v2, gives the same estimate rounded, «error per CZ gate of 0.1%»); the article does not name the Seeker; a post-selected figure, not ranked",
+    "err_2q_best": "2.9(6)e-4 post-selected CZ infidelity per gate (repeated-gate tomography, up to 15 gates; erasure probability 0.53(2)% per CZ in that experiment; a bound of 1.2(1)e-3 at 103 gates); bit-flip 2.8(4)e-6",
     "readout_error": "5.3(2)e-3 erasure per gate",
     "t1": ">1e-3",
     "t2": "",
@@ -19763,8 +19768,8 @@
      "key": "t_decode",
      "num": 4.4e-07,
      "unit": "s",
-     "text": "",
-     "scope": "best in-loop for a non-Google superconducting machine (per round; range 0.44-0.79 us)",
+     "text": "the paper's Fig. 3c (arXiv:2410.05202v1, read 29 Dec 2026); the 9.6 us response of the nine-round experiment is a record of its own (t_ff): it is measured, 6.5 us of decoding and 3.1 us of communication and control, and is not nine times this figure",
+     "scope": "best in-loop for a non-Google superconducting machine (mean per round: 0.44 us when decoding 5 rounds, 0.79 us when decoding 25)",
      "date": "Jun 2026",
      "url": "https://www.nature.com/articles/s41467-026-73331-6"
     },
@@ -34378,7 +34383,7 @@
     "control": "SLM tweezers + AOD moves + Rydberg lasers",
     "control_placement": "optics (room temperature)",
     "readout": "non-destructive spin-resolved imaging that also detects atom loss; superchecks recover error information from the loss flags",
-    "err_2q_median": "~5e-3 (CZ fidelity 99.3-99.6% by randomized benchmarking of the global Rydberg gate, run on the pairs of the array at once, so an average over them; 99.3% with gates close together and 99.5% with 100 µs between them, ED Fig. 6g; error budget 'roughly 0.5%')",
+    "err_2q_median": "~5e-3 (CZ fidelity 99.3-99.6% «measured via randomized benchmarking» of the global Rydberg gate, ED Fig. 6g, by the method of the group's 2023 paper (Evered et al., Nature 622, 268): an exponential fit to the probability that the pairs driven in parallel return to their initial state, against the number of gates; that paper finds its ten gate sites alike within statistical error, and the figure is read here as a mean over the gate sites (a decay pooled over sites is their mean only to first order, exactly when they are alike); the pages read name neither the number of gate sites benchmarked in this array nor how they are combined; 99.3% with gates close together and 99.5% with 100 µs between them; error budget 'roughly 0.5%')",
     "err_2q_best": "",
     "readout_error": "",
     "t1": "",
@@ -36003,11 +36008,11 @@
    "status": "DEPLOYED",
    "status_date": "2023-2024",
    "physical_qubits_num": 100,
-   "access": "GENCI/CEA, EuroHPC; cloud via Azure Quantum (targets FRESNEL and FRESNEL_CAN1, 100 qubits)",
+   "access": "GENCI/CEA, EuroHPC (the register's earlier reading; in Pasqal's QPU catalogue, updated 7 Dec 2026, the HPC route through CEA belongs to RUBY, a system counted in the Orion row); cloud: targets FRESNEL (France) and FRESNEL_CAN1 (Canada), 100 qubits each, on Pasqal Cloud, Google Cloud, Azure Quantum, OVHCloud and Scaleway",
    "units": {
     "built": "2",
     "in_service": "2",
-    "evidence": "https://learn.microsoft.com/en-gb/azure/quantum/provider-pasqal — two Azure Quantum targets, FRESNEL and FRESNEL_CAN1 (100 qubits each): «FRESNEL is a hardware neutral atoms QPU (Quantum Processing Unit) - Orion Beta generation.» (read 16 Dec 2026); Orion's row counts the on-premises systems (Ruby, Jade)"
+    "evidence": "https://learn.microsoft.com/en-gb/azure/quantum/provider-pasqal — two Azure Quantum targets, FRESNEL and FRESNEL_CAN1 (100 qubits each): «FRESNEL is a hardware neutral atoms QPU (Quantum Processing Unit) - Orion Beta generation.» (read 16 Dec 2026); Orion's row counts the on-premises systems (Ruby, Jade); Pasqal's QPU catalogue (https://docs.pasqal.com/qpu-emulators/qpus/, updated 7 Dec 2026, read 28 Dec 2026) lists the same two targets, FRESNEL (Orion Beta, France, 100 qubits) and FRESNEL_CAN1 (Orion Beta, Canada, 100), each on Pasqal Cloud, Google Cloud, Azure Quantum, OVHCloud and Scaleway, and neither under HPC access"
    },
    "layers": {
     "1": [
@@ -36491,7 +36496,7 @@
    "units": {
     "built": "≥2",
     "in_service": "≥2",
-    "evidence": "https://www.datacenterdynamics.com/en/news/pasqal-delivers-two-neutral-atom-quantum-computers-to-jsc-and-cea/ — Ruby at GENCI/CEA TGCC, Jade at JSC Jülich (inaugurated Nov 2025); the two Azure QPUs of the Orion Beta generation (FRESNEL, FRESNEL_CAN1) are counted in the Fresnel row"
+    "evidence": "https://www.datacenterdynamics.com/en/news/pasqal-delivers-two-neutral-atom-quantum-computers-to-jsc-and-cea/ — Ruby at GENCI/CEA TGCC, Jade at JSC Jülich (inaugurated Nov 2025); the two Azure QPUs of the Orion Beta generation (FRESNEL, FRESNEL_CAN1) are counted in the Fresnel row; Pasqal's QPU catalogue (https://docs.pasqal.com/qpu-emulators/qpus/, updated 7 Dec 2026, read 28 Dec 2026) names six targets in five countries: FRESNEL (Orion Beta, France, 100 qubits), FRESNEL_CAN1 (Orion Beta, Canada, 100), RUBY (Orion Beta, France, 100), JADE (Orion Beta, Germany, 100), SOL (Orion Gamma, Italy, 140) and FRESNEL_SA1 (Orion Gamma, Saudi Arabia, 200; «140-200» in its own entry); FRESNEL and FRESNEL_CAN1 through Pasqal Cloud, Google Cloud, Azure Quantum, OVHCloud and Scaleway, FRESNEL_SA1 through Pasqal Cloud only, RUBY, JADE and SOL through HPC access (CEA, Jülich, Cineca); a target in a catalogue is an endpoint, not a counted unit: the count here stays at the two delivered systems, which «≥2» covers, and SOL and FRESNEL_SA1 are not yet assigned to a row's count"
    },
    "layers": {
     "1": [

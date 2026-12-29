@@ -4,9 +4,9 @@ name: Ion–photon link
 layer: "9 Interconnect"
 status: demonstrated
 since: 2007
-one_line: "Heralded ion–photon entanglement over fibre links separate ion traps into one machine; best published rate 250 s⁻¹ against a ~10⁴ s⁻¹ need."
-verdict: "Real: photon-mediated Bell pairs at 9.7 s⁻¹ between two traps and at 250 s⁻¹ between two ions in one trap, 94–97% fidelity, teleported CZ 86%. Unverified: IonQ's networked-systems claim carries no rate or fidelity. Demote if nothing exceeds 10³ s⁻¹ by end-2028."
-updated: 2026-12-16
+one_line: "Heralded ion–photon entanglement over fibre links separate ion traps into one machine; published rates are 182 s⁻¹ between two traps and 250 s⁻¹ between two ions in one trap, against a ~10⁴ s⁻¹ need."
+verdict: "Real: photon-mediated Bell pairs between two traps at 182 s⁻¹ with 94% fidelity, and at 9.7 s⁻¹ with 97% in the experiment that teleported a CZ gate (86%); 250 s⁻¹ between two ions in one trap. Unverified: IonQ's networked-systems claim carries no rate or fidelity. Demote if nothing exceeds 10³ s⁻¹ by end-2028."
+updated: 2026-12-29
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -19,7 +19,7 @@ Attributes. **Mobility: flying** — the photon, not the ion, carries entangleme
 
 ## Physics & limits
 
-The rate is the whole problem. Success probability per attempt goes as η², where η is collection solid angle × branching ratio × fibre coupling × detector efficiency, since both photons must survive; two in η is four in rate. With free-space objectives η sits in the low per cent, so published rates are 9.7 s⁻¹ over a 2-m link [D][115] and 250 s⁻¹ at the record, set between two ions in one trap [D][116], against the ~10⁴ s⁻¹ a QEC cycle would consume — 40× at best, closing quadratically through collection, not electronics. The η² scaling is not intrinsic: when the ion's photon is reflected from a silicon-vacancy memory in a diamond nanophotonic cavity, a single detected photon heralds the pair, success is linear in collection efficiency and the ion can be excited with near-unit probability; an ion–SiV link built this way delivered Bell pairs at 1.03(1) kHz with 87.9(7)% fidelity — four times the ion–ion record, though between an ion and a solid-state memory, not two ions [P][1034].
+The rate is the whole problem. Success probability per attempt goes as η², where η is collection solid angle × branching ratio × fibre coupling × detector efficiency, since both photons must survive; two in η is four in rate. With free-space objectives η sits in the low per cent, so published rates are 182 s⁻¹ between two traps 2 m apart [D][1087], 9.7 s⁻¹ over the same link once each trap holds a second ion and the re-cooling of the pair is interleaved with the attempts [D][115], and 250 s⁻¹ at the record, set between two ions in one trap [D][116], against the ~10⁴ s⁻¹ a QEC cycle would consume — 40× at best and 55× between separate traps, closing quadratically through collection, not electronics. The η² scaling is not intrinsic: when the ion's photon is reflected from a silicon-vacancy memory in a diamond nanophotonic cavity, a single detected photon heralds the pair, success is linear in collection efficiency and the ion can be excited with near-unit probability; an ion–SiV link built this way delivered Bell pairs at 1.03(1) kHz with 87.9(7)% fidelity — four times the ion–ion record, though between an ion and a solid-state memory, not two ions [P][1034].
 
 Fidelity is the healthier budget: two-photon interference visibility, detector dark counts and jitter, and residual ion motion cap heralded fidelity at 94–97% [D][115], [116]. Because failures are heralded, the error the code sees is loss, so low η costs throughput, not infidelity — an erasure channel at the interconnect layer. What moves the floor: cavity (Purcell) enhancement, waveguide-integrated collection in photonic-chip traps, telecom frequency conversion, emitter multiplexing per module, and quantum memories that let attempts accumulate rather than retry in lockstep.
 
@@ -29,6 +29,7 @@ Best demonstrated is a distributed computation, not just a Bell pair: Oxford ran
 
 | Year | Figure | Who | Tag+key |
 |---|---|---|---|
+| 2020-03 | Two traps 2 m apart, one ⁸⁸Sr⁺ ion in each: Bell pairs at 182 s⁻¹ with 94.0(5)% fidelity | Oxford | [D][1087] |
 | 2024 | Photon-mediated entanglement rate record, 250 s⁻¹ between two ions in one trap, with sympathetic cooling; the fidelity bound ≥ 93.7(1.3)% was measured at 79 s⁻¹ | Duke/Maryland | [D][116] |
 | 2025-02 | 2-m link: remote Bell 96.89(8)% at 9.7 s⁻¹, teleported CZ 86.2(9)% | Oxford | [D][115] |
 | 2025-06 | Lightsynq (photonic interconnect + quantum memory, >20 patents and applications) acquired | IonQ | [C][776] |
@@ -46,7 +47,7 @@ Per link: one collection channel per ion, two detectors, a phase-stable optical 
 
 ## Role in the stack
 
-It requires the trapped atomic ion and single-photon detection (SNSPD/TES) and provides for nothing downstream: a terminal capability, the exit from single-trap scaling. Architectures served: all three trapped-ion architectures, as primary — QCCD (Quantinuum), the linear Paul trap with laser addressing (AQT, Maryland/Duke, Quantum Art) and electronic-gate, chip-controlled ions (IonQ/Oxford Ionics, eleQtron). The graph lists no replacement or conflict, but in-trap transport is the functional rival and currently wins. Derived-clock contribution: dominant where used — at 250 s⁻¹ one inter-module pair costs 4.0×10⁻³ s, comparable to a full-width ion layer; at 9.7 s⁻¹ it is 1.0×10⁻¹ s.
+It requires the trapped atomic ion and single-photon detection (SNSPD/TES) and provides for nothing downstream: a terminal capability, the exit from single-trap scaling. Architectures served: all three trapped-ion architectures, as primary — QCCD (Quantinuum), the linear Paul trap with laser addressing (AQT, Maryland/Duke, Quantum Art) and electronic-gate, chip-controlled ions (IonQ/Oxford Ionics, eleQtron). The graph lists no replacement or conflict, but in-trap transport is the functional rival and currently wins. Derived-clock contribution: dominant where used — at 182 s⁻¹, the rate published between two traps, one inter-module pair costs 5.5×10⁻³ s, comparable to a full-width ion layer; at 9.7 s⁻¹ it is 1.0×10⁻¹ s.
 
 ## Evidence — how the numbers were measured
 
@@ -81,7 +82,7 @@ The ">20 patents and patent applications" Lightsynq brought is IonQ's own count,
 
 **IP & standards.** The only dated IP fact is IonQ's statement that Lightsynq brought "over 20 patents and patent applications" in photonic interconnect and quantum memory — a company count with no family, assignees or filing years [C][776]. No named patent family was found for ion–photon link hardware; no standards body governs it.
 
-**Roadmaps & track record.** IonQ (promised 2025-06 · 2 M physical, 40–80 k logical by 2030 · status 2026-09-03: needs an interconnect ~40× faster than the best published rate) [R][132]; its 2020 roadmap missed 4,000 qubits by 2026 by ~40×. Quantinuum (promised 2024-09 · Sol 2027, Apollo 2029 · no dated photonic-interconnect commitment) [R][118]; Helios launched on schedule, so its dates carry weight.
+**Roadmaps & track record.** IonQ (promised 2025-06 · 2 M physical, 40–80 k logical by 2030 · status 2026-09-03: needs an interconnect ~55× faster than the rate published between two traps) [R][132]; its 2020 roadmap missed 4,000 qubits by 2026 by ~40×. Quantinuum (promised 2024-09 · Sol 2027, Apollo 2029 · no dated photonic-interconnect commitment) [R][118]; Helios launched on schedule, so its dates carry weight.
 
 **Strategic reading.** If heralded links reach production rates the single-trap ceiling stops mattering and every ion vendor becomes modular; IonQ wins that world because it owns each layer, and merchant detector vendors lose their largest customer to a competitor. If rates stay put, Quantinuum wins by ignoring the technology — in-trap transport at 4 m/s is already faster. Supplier power is negligible today and would rise only if link counts grew with module counts.
 
@@ -103,3 +104,4 @@ Confirm by end-2027 if any group publishes above 10³ s⁻¹, or IonQ discloses 
 [589] IonQ, “IonQ Achieves Key Photonic Interconnect Milestone, Demonstrating Networked Quantum Systems Using Entanglement,” Apr. 14, 2026. [Online]. Available: https://www.ionq.com/news/ionq-achieves-key-photonic-interconnect-milestone-demonstrating-networked-quantum-systems-using-entanglement [C]
 [776] IonQ, “IonQ Completes Acquisition of Lightsynq, Accelerating Quantum Computing and Networking Roadmap,” Jun. 3, 2025. [Online]. Available: https://www.ionq.com/news/ionq-completes-acquisition-of-lightsynq-accelerating-quantum-computing-and [C]
 [1034] L. Hartung *et al.*, “Quantum Networking at the Speed of Quantum Computation: Kilohertz Entanglement in a Heterogeneous Quantum System,” [arXiv:2610.10705](https://arxiv.org/abs/2610.10705), Oct. 2026. [P]
+[1087] L. J. Stephenson *et al.*, “High-rate, high-fidelity entanglement of qubits across an elementary quantum network,” *Phys. Rev. Lett.*, vol. 124, no. 11, Art. no. 110501, Mar. 2020, doi: [10.1103/PhysRevLett.124.110501](https://doi.org/10.1103/PhysRevLett.124.110501). [arXiv:1911.10841](https://arxiv.org/abs/1911.10841). [D]

@@ -180,6 +180,31 @@ def changelog_missing():
 
 ERRATA = {
  '2026.09': [
+  ('2026-12-29', "the same review R4, second pass: the records it marks INVESTIGATE and KEEP, each checked against the data and the primary source (data/reviews/R4-2026-12-18.json; data/changes/2026-12-29.json)",
+   "Ion–photon interconnect (ic_ionphoton): the Atlas gave 9.7 s⁻¹ as the rate of photon-mediated entanglement between two ion traps and 250 s⁻¹ as the best "
+   "published rate. The paper of 2025 says of its 9.7 s⁻¹ that the same apparatus had reached 182 s⁻¹ before the extra cooling, and the paper of 2020 reports 182 "
+   "s⁻¹ at 94.0(5)% fidelity between one ion in each of two traps 2 m apart (Phys. Rev. Lett. 124, 110501; work 1087). The technology's description and "
+   "attributes, the brief ic_ionphoton (one-line summary, verdict, the paragraph on the rate, a new first row of its records table, and the derived-clock "
+   "sentence: 5.5×10⁻³ s per pair at 182 s⁻¹ where 4.0×10⁻³ s at 250 s⁻¹ stood), the brief ion, §2.3, §5.1 and the gap sentence of §7.6 now give 182 s⁻¹ between "
+   "two traps, 9.7 s⁻¹ over the same link once each trap holds a second ion and re-cooling is interleaved with the attempts, and 250 s⁻¹ between two ions in one "
+   "trap; «10–182 s⁻¹ between traps (250 s⁻¹ inside one trap)» stands where «10–250 s⁻¹» stood; the gap to the ~10⁴ s⁻¹ needed reads ×55 between separate traps "
+   "beside ×40 for the one-trap record, and the status line of IonQ's roadmap reads ~55× (~40×). §3.1, the table behind the scores of axis A: IBM Heron r2 reads "
+   "2.85×10⁻³, the median CZ error of ibm_fez on 4 Jul 2024 with each pair benchmarked alone (2.0×10⁻³ at 156 q); H2 reads 1.57×10⁻³ by two-qubit randomized "
+   "benchmarking in its four gate zones, on 8 of its 56 qubits (<10⁻³ at 56 q); Helios's 7.9×10⁻⁴ is given as measured on 8 pairs at once, 16 of its 98 qubits, "
+   "and Willow's 1.5×10⁻³ with all 103 working qubits of the chip run at once; for the 448-atom processor the table says that the number of pairs benchmarked is "
+   "not stated; the title says that the scores were set in September 2026 and that the figures are the register's as corrected through December 2026. No score "
+   "changes. The definition of the record key quops_rate follows the paper's Eq. (2): twice the shape's size, times the geometric mean of the executions run and "
+   "kept (a kept fraction p multiplies the rate by √p), times the squared mean polarization, over the wall-clock time; it read «discounted by the square of that "
+   "shape's mean polarization … and by the shots discarded on detected errors». The two rates on record keep their values. §8.4 H5: a sentence gives how many of "
+   "the primary interconnect cells of the devices with a link between modules are verified (5 of 6) and what the mark means; the test, the rule and the verdict "
+   "are unchanged. Register: on Quantum Circuits' Aqumen Seeker the two-qubit cell gives the estimate by interleaved benchmarking, 1.08(5)×10⁻³ per CZ on one "
+   "pair, with its own erasure probability, 0.69(2)% per gate, where the 0.53(2)% of the repeated-gate tomography had stood beside it, and no longer reads the "
+   "seven two-qubit systems of the supplement's stability study as its population; the carrier, encoding and connectivity cells are verified on the builder's page "
+   "of 14 Nov 2024 (758 verified cells of 2,181 where 755 stood; 40 machines with no verified cell where 41 stood). The cell of the 448-atom processor says that "
+   "the mean over gate sites is an inference through the cited method. The Orion and Fresnel rows record the six targets of Pasqal's catalogue (FRESNEL, "
+   "FRESNEL_CAN1, RUBY, JADE, SOL, FRESNEL_SA1); no count changes and the Orion row keeps 140. On Alice & Bob's Helium, GENCI's order of an 18-cat-qubit system "
+   "for 2027, which GENCI calls Kity, is recorded as ordered and not counted. On Rigetti's Ankaa-2 the record of the decoding time per round names its "
+   "configuration (0.44 µs when decoding 5 rounds, 0.79 µs when decoding 25). No hypothesis verdict and no forecast range changes."),
   ('2026-12-28', "external review R4 of 18 Dec 2026, a review of the Atlas at f870d88 by Codex (package AR-20261218), on the editor's word of 28 Dec 2026: the records it marks for correction, each checked against the data and the primary source (data/reviews/R4-2026-12-18.json; data/changes/2026-12-28.json)",
    "Figure 8.1 called each of its 29 marks a median two-qubit error. By the register's class table 13 are medians over pairs, 9 means over pairs, 3 averages over "
    "gate zones, 3 best chains or pairs and 1 has no recorded statistic: the axis reads «reported two-qubit error», the caption counts the marks by statistic, and a "

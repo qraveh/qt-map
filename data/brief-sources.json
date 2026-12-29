@@ -8804,6 +8804,28 @@
    "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.117.110801",
    "verified": true
   },
+  "doi:10.1103/physrevlett.124.110501": {
+   "authors": [
+    "L. J. Stephenson",
+    "D. P. Nadlinger",
+    "B. C. Nichol",
+    "S. An",
+    "P. Drmota",
+    "T. G. Ballance"
+   ],
+   "n_authors": 10,
+   "title": "High-rate, high-fidelity entanglement of qubits across an elementary quantum network",
+   "journal": "Phys. Rev. Lett.",
+   "volume": "124",
+   "issue": "11",
+   "article": "110501",
+   "date": "2020-03-20",
+   "doi": "10.1103/PhysRevLett.124.110501",
+   "arxiv": "1911.10841",
+   "kind": "journal",
+   "url": "https://doi.org/10.1103/PhysRevLett.124.110501",
+   "verified": true
+  },
   "doi:10.1103/physrevlett.127.130501": {
    "authors": [
     "Abhinav Kandala"
@@ -18387,6 +18409,10 @@
    {
     "work": "arxiv:2610.10705",
     "grade": "P"
+   },
+   {
+    "work": "doi:10.1103/physrevlett.124.110501",
+    "grade": "D"
    }
   ],
   "ic_mcm": [
@@ -18781,6 +18807,10 @@
    {
     "work": "report:I59#0",
     "grade": "P"
+   },
+   {
+    "work": "doi:10.1103/physrevlett.124.110501",
+    "grade": "D"
    }
   ],
   "majorana": [

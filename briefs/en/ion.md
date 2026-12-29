@@ -6,7 +6,7 @@ status: demonstrated
 since: 1995
 one_line: "Single Yb⁺/Ba⁺/Ca⁺ ions in rf traps, entangled through shared motional modes; the highest-fidelity and slowest qubit in commercial service."
 verdict: "Fidelity leader and the only platform running dozens of corrected logical qubits, but throughput is set by transport and cooling, not gates; 2D scaling unproven until Sol (2027)."
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -48,7 +48,7 @@ The second concentration is optical: TOPTICA (> €140 M revenue, ~600 staff) su
 
 Per-ion optical addressing is what fails to scale linearly: Helios needs at least seven laser wavelengths alongside 1,228 electrode drives [D][97]. Readout is cheap — fluorescence onto a PMT or camera in ≈ 10 µs, non-destructive and natively mid-circuit. Latency demands are mild: IonQ assumes 1–5 ms syndrome cycles [D][111], inside NVQLink-class round trips [C][324][G:NVQLINK-2025].
 
-The wall moves with N. At 10³ it is drive-source count and optical-table area; the WISE study argues a fully connected 1,000-ion machine could run from ~200 sources with in-trap switching electronics, at 40–2,600 gate layers per second [S][325][G:WISE-ARCH-2023] — paper design, no chip built. At 10⁴ it is inter-module: photon-mediated entanglement stands at 9.7 s⁻¹ between two traps 2 m apart (Bell 96.9%) [D][115] and at 250 s⁻¹ between two ions in one trap [D][116] against ~10⁴ s⁻¹ needed. At 10⁶ it is yield and laser power. Gate generation and microwave control belong to the sibling briefs.
+The wall moves with N. At 10³ it is drive-source count and optical-table area; the WISE study argues a fully connected 1,000-ion machine could run from ~200 sources with in-trap switching electronics, at 40–2,600 gate layers per second [S][325][G:WISE-ARCH-2023] — paper design, no chip built. At 10⁴ it is inter-module: photon-mediated entanglement between two traps 2 m apart stands at 9.7 s⁻¹ with a Bell fidelity of 96.9% [D][115], where the same link gave 182 s⁻¹ in 2020 with one ion in each trap [D][1087], and at 250 s⁻¹ between two ions in one trap [D][116], against ~10⁴ s⁻¹ needed. At 10⁶ it is yield and laser power. Gate generation and microwave control belong to the sibling briefs.
 
 ## Role in the stack
 
@@ -145,3 +145,4 @@ Open questions: does grid-trap heating scale with zone count or electrode area? 
 [328] A. Ingall, “German government tasks Sussex spin-out with building a powerful quantum computer in €67M contract,” University of Sussex Broadcast, Nov. 2, 2022. [Online]. Available: https://www.sussex.ac.uk/broadcast/read/59206 [P]
 [975] A. Erhard, G. Jacob, M. Hettrich, P. C. Holz, J. Ulmanis, and T. Feldker, “LYNX - A trapped-ion quantum information processor,” [arXiv:2610.32518](https://arxiv.org/abs/2610.32518), Oct. 2026. [P]
 [1017] Y. Li *et al.*, “Beating the break-even point with autonomous quantum error correction,” [arXiv:2504.16746](https://arxiv.org/abs/2504.16746), Apr. 2025. [P]
+[1087] L. J. Stephenson *et al.*, “High-rate, high-fidelity entanglement of qubits across an elementary quantum network,” *Phys. Rev. Lett.*, vol. 124, no. 11, Art. no. 110501, Mar. 2020, doi: [10.1103/PhysRevLett.124.110501](https://doi.org/10.1103/PhysRevLett.124.110501). [arXiv:1911.10841](https://arxiv.org/abs/1911.10841). [D]
