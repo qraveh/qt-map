@@ -126,7 +126,7 @@ def number_doc(h, L):
     (DOC_TITLES); a plain table right under a heading (a record page's «Technologies by layer — …») takes the label into that
     heading, which is its caption: «Table 1 — Technologies by layer: the machine's cell per layer». Returns the html."""
     out, pos, n = [], 0, 0
-    plain = [(m.start(), 'p', m) for m in re.finditer(r'(<h[2-4][^>]*>)((?:(?!</h[2-4]>).)*)(</h[2-4]>)(?=\s*<table\b)', h, re.S)]
+    plain = [(m.start(), 'p', m) for m in re.finditer(r'(<h[2-4][^>]*>)((?:(?!</h[2-4]>).)*)(</h[2-4]>)(?=\s*(?:<div class="oc-tw">\s*)?<table\b)', h, re.S)]
     events = sorted([(m.start(), 'f', m) for m in _FOLD.finditer(h)] + plain, key=lambda x: x[0])
     for at, kind, m in events:
         n += 1

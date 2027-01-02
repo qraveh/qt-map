@@ -7,10 +7,12 @@
 What it prints and where each part comes from:
   identity, summary, facts, events   data/orgs/profiles.json — researched facts, each with the page it was read on, the date it is of and
                                      the words of the source (format and rules: data/orgs/README.md)
-  its machines                       data/machines.json through data/orgs/organisations.json: built by it, built with others, standing at it
+  its machines, by role              build/parties.py (data/register/machine-parties.csv): those it made, alone or with others, and where their units
+                                     stand; those it took part in; those of other makers that it owns, runs or hosts; those it supplied parts for
   what the Atlas says                org_knowledge (the briefs' participants and money lines, the dated facts, the roadmaps of §8.4), the
                                      technologies, codes and records of its machines
-An organisation without a profile prints the parts the Atlas has. Headings stand one level under the page's title; the class names
+An organisation without a profile prints the parts the Atlas has; one that makes no machine (data/orgs/parties.json) has the same card, which is
+then short. Headings stand one level under the page's title; the class names
 begin with `oc-`, their styles are ORG_CSS, a part of record.css.
 """
 import collections, html, json, os, re
@@ -189,7 +191,14 @@ class Card:
         return '<ol class="oc-ev">%s</ol>' % ''.join('<li><time datetime="%s">%s</time><span class="oc-k">%s</span><div>%s <span class="oc-src">%s</span></div></li>' % (
             ea(e['date']), esc(day(L, e['date'])), esc(T(L, *EVENT_T[e['kind']])), esc(event_text(L, e)), self.src(L, e)) for e in ev)
 
-    def mtable(self, L, b, ids, org=False):
+    def beside(self, L, r, me, org):
+        """the small line under a machine's name: its makers in a table of other makers' machines, its other makers in a table of one's own"""
+        mk = [x for x in r['mk'] if x != me]
+        if not mk: return ''
+        w = name(r['org']) if org and len(r['mk']) == 1 else ', '.join(name(self.lists.org_name(x)) for x in mk)
+        return ' · ' + (w if org else esc(T(L, 'with ', 'вместе с ', 'יחד עם ')) + w)
+
+    def mtable(self, L, b, ids, org=False, me=''):
         rows = sorted((self.row[i] for i in ids if i in self.row), key=lambda r: (r['st'], -r['d'], r['name']))
         h = '<tr><th scope="col">%s</th><th scope="col">%s</th><th scope="col" class="num">%s</th><th scope="col" class="num">%s</th><th scope="col">%s</th><th scope="col" class="num">%s</th></tr>' % tuple(esc(T(L, *t)) for t in (
             ('Machine', 'Машина', 'מכונה'), ('Status', 'Статус', 'סטטוס'), ('Qubits', 'Кубиты', 'קיוביטים'), ('2Q error', 'Ошибка 2Q', 'שגיאת 2Q'), ('Access', 'Доступ', 'גישה'), ('Date', 'Дата', 'תאריך')))
@@ -197,7 +206,7 @@ class Card:
         for r in rows:
             y, m = r['d'] // 10000, r['d'] // 100 % 100
             out.append('<tr><th scope="row"><a href="%smachine/%s.html">%s</a><small>%s%s</small></th><td class="oc-st"><span class="oc-dot oc-s%d"></span>%s</td><td class="num%s" data-l="%s">%s</td><td class="num%s" data-l="%s"><span dir="ltr">%s</span></td><td>%s</td><td class="num%s">%s</td></tr>' % (
-                b, ea(r['id']), name(r['name']), esc(T(L, *FAMN[r['fam']])), (' · ' + name(r['org'])) if org else (esc(T(L, ' · at ', ' · на площадке: ', ' · באתר: ')) + name(r['at'][1])) if r['at'] else '', r['st'], esc(T(L, *self.lists.STATUS_N[self.lists.STATUS[r['st']]])),
+                b, ea(r['id']), name(r['name']), esc(T(L, *FAMN[r['fam']])), self.beside(L, r, me, org), r['st'], esc(T(L, *self.lists.STATUS_N[self.lists.STATUS[r['st']]])),
                 '' if r['q'] else ' oc-no', ea(T(L, 'qubits', 'кубиты', 'קיוביטים')), esc(qn(L, r['q'])) if r['q'] else '—', '' if r['e2'] else ' oc-no', ea(T(L, '2Q error', 'ошибка 2Q', 'שגיאת 2Q')), (self.err(r['e2']) + ('*' if r['e2c'] else '')) if r['e2'] else '—', esc(', '.join(T(L, *self.lists.ACCESS_CLASSES[a]) for a in r['acc'])),
                 '' if y else ' oc-no', esc(day(L, '%d-%02d' % (y, m) if m else str(y))) if y else '—'))
         star = any(r['e2c'] for r in rows)
@@ -238,7 +247,7 @@ class Card:
         mon = self.K.money(sl, [(e['date'], event_text('en', e)) for e in p.get('events') or []])
         if mon: sec(('Money and promises named in the briefs', 'Деньги и обещания, названные в обзорах', 'כסף והבטחות שנזכרו בסקירות'), '<ul class="oc-l">%s</ul>' % ''.join('<li>%s <span class="oc-src">%s</span></li>' % (esc(dates(L, x['text'][L])), tech(x['brief']) if x['brief'] in self.node else '') for x in mon))
         for n, k in sorted(use.items(), key=lambda x: (-x[1], x[0])): st.setdefault(self.node[n]['layer'], []).append({'id': n, 'machines': k})
-        if st: sec(('Technologies of these machines, by layer', 'Технологии этих машин, по слоям', 'הטכנולוגיות של המכונות האלה, לפי שכבה'), '<dl class="oc-lay">%s</dl>' % ''.join('<div><dt>%s</dt><dd>%s</dd></div>' % (esc(pick(L, l)), ', '.join('%s\u00a0<small>%d</small>' % (tech(s['id']), s['machines']) for s in st[l['n']])) for l in self.layers if l['n'] in st))
+        if st and (own or co): sec(('Technologies of these machines, by layer', 'Технологии этих машин, по слоям', 'הטכנולוגיות של המכונות האלה, לפי שכבה'), '<dl class="oc-lay">%s</dl>' % ''.join('<div><dt>%s</dt><dd>%s</dd></div>' % (esc(pick(L, l)), ', '.join('%s\u00a0<small>%d</small>' % (tech(s['id']), s['machines']) for s in st[l['n']])) for l in self.layers if l['n'] in st))
         if o.get('architectures'): sec(('Architectures', 'Архитектуры', 'ארכיטקטורות'), '<ul class="oc-l">%s</ul>' % ''.join('<li><a href="%sarchitecture/%s.html">%s</a></li>' % (b, ea(a), esc(pick(L, self.path.get(a, {})) or a)) for a in o['architectures']))
         codes = {}
         for i in own:
@@ -268,6 +277,7 @@ class Card:
 
     # ---------- the card
     def html(self, o, L, b):
+        import parties
         p = profiles()['profiles'].get(o['slug']) or {}; F = p.get('facts') or {}; lists = self.lists; out = []
         kind = lists.kind_of(o); ident = [T(L, *lists.KINDS[kind])]
         if F.get('parent') and kind in ('division', 'subsidiary'): ident[0] += ' (%s)' % words(F['parent']['v'], L)
@@ -283,12 +293,16 @@ class Card:
         if p.get('about'): out.append('<p class="oc-about">%s</p>' % esc(words(p['about'], L)))
         out.append(self.kpi(L, o, p))
         h2 = lambda t, n=None: '<h2 class="oc-h">%s%s</h2>' % (esc(T(L, *t)), ' <small>%d</small>' % n if n else '')
-        own, co, hosted = ([i for i in x if i in self.row] for x in lists.machines_of(o))
-        if own: out.append(h2(('Quantum computers', 'Квантовые компьютеры', 'מחשבים קוונטיים'), len(own)) + self.mtable(L, b, own))
+        own, co, hosted = ([i for i in x if i in self.row] for x in lists.machines_of(o)); me = o['slug']
+        if own: out.append(h2(('Quantum computers', 'Квантовые компьютеры', 'מחשבים קוונטיים'), len(own)) + self.mtable(L, b, own, me=me))
+        away = [(i, u) for i in own for u in parties.of(i)['units'] if not u['own'] and any(e['org'] != me for k in parties.OF_UNIT for e in u[k])]
+        if away: out.append('<h3>%s</h3>%s' % (esc(T(L, 'Who has them: units at customers and centres, and orders', 'У кого они стоят: экземпляры у заказчиков и в центрах, заказы', 'אצל מי הן עומדות: יחידות אצל לקוחות ובמרכזים, והזמנות')), parties.units_table(L, b, away, ('machine', 'where', 'owner', 'operator', 'state'), me)))
         sub = [i for i in lists.unit_machines(o) if i in self.row]
-        if sub: out.append(h2(('Machines of its subsidiary', 'Машины её дочерней компании', 'מכונות של חברת הבת שלה'), len(sub)) + self.mtable(L, b, sub, org=True))
-        if co: out.append(h2(('Built with others', 'Построены вместе с другими', 'נבנו עם אחרים'), len(co)) + self.mtable(L, b, co, org=True))
-        if hosted: out.append(h2(('Machines of others on its site', 'Чужие машины на этой площадке', 'מכונות של אחרים באתר הזה'), len(hosted)) + self.mtable(L, b, hosted, org=True))
+        if sub: out.append(h2(('Machines of its subsidiary', 'Машины её дочерней компании', 'מכונות של חברת הבת שלה'), len(sub)) + self.mtable(L, b, sub, org=True, me=me))
+        if co: out.append(h2(('Machines it helped to develop', 'Машины, в разработке которых участвовала', 'מכונות שהשתתפה בפיתוחן'), len(co)) + self.mtable(L, b, co, org=True, me=me))
+        if hosted: out.append(h2(('Machines of other makers', 'Машины других изготовителей', 'מכונות של יצרנים אחרים'), len(hosted)) + parties.units_table(L, b, [(i, u) for i in hosted for u in parties.of(i)['units'] if any(e['org'] == me for k in parties.OF_UNIT for e in u[k])], ('machine', 'role', 'where', 'state'), me))
+        sup = parties.parts_table(L, b, me)
+        if sup: out.append(h2(('Parts supplied for quantum computers', 'Части, поставленные для квантовых компьютеров', 'רכיבים שסופקו למחשבים קוונטיים'), len(parties.roles(me)['supplier'])) + sup)
         fx = self.facts(L, p)
         if fx: out.append(h2(('About the company', 'О компании', 'על החברה') if lists.is_company(o) else ('About it', 'Об организации', 'על הארגון')) + fx)
         gaps = [T(L, *t).lower() for k, t in FACT_T if k in (p.get('gaps') or []) and k not in F]

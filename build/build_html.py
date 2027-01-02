@@ -71,6 +71,8 @@ def mach_slim():
     readout); plus by_node restricted to graph nodes. Field order fixed, so the same input gives identical bytes."""
     if not os.path.exists(MACH_PATH): return {'machines':[],'by_node':{},'families':MACH_FAMILIES,'urls':MACH_URLS}
     M=json.load(open(MACH_PATH,encoding='utf-8'))
+    import parties
+    told={r['machine_id'] for r in parties.rows()}; names={}   # by: who made, owns, runs and hosts a machine, for those with a statement in data/register/machine-parties.csv; names: of these organisations
     out=[]
     for m in M['machines']:
         layers={}; gaps={}; na={}
@@ -87,9 +89,11 @@ def mach_slim():
                     'q':m.get('physical_qubits_num'),'u':[(m.get('units') or {}).get('built',''),(m.get('units') or {}).get('in_service','')],'layers':layers,'gaps':gaps,'na':na,'ev':[ec.get('verified',0),ec.get('total',0)],
                     'prof':[str((m.get('profile') or {}).get(k) or '') for k in ('qubit_type','gate_mechanism','connectivity','control','control_placement','readout')],
                     'refs':[[r['kind'],r['url'],r['title']] for r in (m.get('refs') or [])[:3]]})   # up to three attribution-verified links per machine
+        if m['id'] in told:
+            out[-1]['by']=[parties.holders(m['id'],k) for k in ('maker','owner','operator','site')]; names.update({o:parties.name(o) for l in out[-1]['by'] for o in l})
     by_node={k:{'primary':list(v.get('primary',[])),'alternate':list(v.get('alternate',[]))} for k,v in M['by_node'].items() if not str(k).startswith('∅')}
     import regvocab
-    return {'machines':out,'by_node':by_node,'families':MACH_FAMILIES,'urls':MACH_URLS,'t':regvocab.TABLES}   # t: the register's enumerations per language, {lang: table} (build/regvocab.py); a language without a table prints the register's English
+    return {'machines':out,'names':dict(sorted(names.items())),'by_node':by_node,'families':MACH_FAMILIES,'urls':MACH_URLS,'t':regvocab.TABLES}   # t: the register's enumerations per language, {lang: table} (build/regvocab.py); a language without a table prints the register's English
 
 MACH_PACK=((1,3,4,5),(0,1))   # the positions packed by mach_packed(): a layer cell's role, evidence type, source URL and locator; a reference's kind and URL
 def mach_packed(M=None):

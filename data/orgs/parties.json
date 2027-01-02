@@ -1,0 +1,960 @@
+{
+ "_doc": "Organisations that make no machine of the register under their own name and stand at one in another role: they own, run or host it, supplied a part, or took part in the work (data/register/machine-parties.csv). Written by hand from the pages named there; the builders are in organisations.json, which the register's import rewrites, so the two files are kept apart. slug = the page's address; name = the name on the card; aliases = other names, for the search and for finding it in the briefs; kind = one of build/lists.py KINDS; cc = country, ISO 3166; city = of the head office or the site, empty where no page read names it; url = its own site, empty where none was read.",
+ "organisations": [
+  {
+   "slug": "aalto-university",
+   "name": "Aalto University",
+   "aliases": [],
+   "kind": "university",
+   "cc": "FI",
+   "city": "Espoo",
+   "url": "https://www.aalto.fi/en"
+  },
+  {
+   "slug": "aist",
+   "name": "AIST",
+   "aliases": [
+    "National Institute of Advanced Industrial Science and Technology",
+    "G-QuAT"
+   ],
+   "kind": "laboratory",
+   "cc": "JP",
+   "city": "Tsukuba",
+   "url": "https://unit.aist.go.jp/g-quat/en/"
+  },
+  {
+   "slug": "argonne-national-laboratory",
+   "name": "Argonne National Laboratory",
+   "aliases": [
+    "Argonne",
+    "ANL"
+   ],
+   "kind": "laboratory",
+   "cc": "US",
+   "city": "",
+   "url": "https://www.anl.gov/"
+  },
+  {
+   "slug": "atomology",
+   "name": "Atomology",
+   "aliases": [],
+   "kind": "company",
+   "cc": "CN",
+   "city": "",
+   "url": ""
+  },
+  {
+   "slug": "attocube",
+   "name": "attocube",
+   "aliases": [],
+   "kind": "company",
+   "cc": "DE",
+   "city": "",
+   "url": ""
+  },
+  {
+   "slug": "basque-government",
+   "name": "Basque Government",
+   "aliases": [
+    "BasQ",
+    "Eusko Jaurlaritza"
+   ],
+   "kind": "agency",
+   "cc": "ES",
+   "city": "",
+   "url": "https://www.euskadi.eus/"
+  },
+  {
+   "slug": "bluefors",
+   "name": "Bluefors",
+   "aliases": [],
+   "kind": "company",
+   "cc": "FI",
+   "city": "",
+   "url": ""
+  },
+  {
+   "slug": "c-dac",
+   "name": "C-DAC",
+   "aliases": [
+    "Centre for Development of Advanced Computing"
+   ],
+   "kind": "laboratory",
+   "cc": "IN",
+   "city": "",
+   "url": ""
+  },
+  {
+   "slug": "calcul-quebec",
+   "name": "Calcul Québec",
+   "aliases": [],
+   "kind": "computing-centre",
+   "cc": "CA",
+   "city": "Montreal",
+   "url": "https://www.calculquebec.ca/en/"
+  },
+  {
+   "slug": "cea",
+   "name": "CEA",
+   "aliases": [
+    "TGCC",
+    "Commissariat à l’énergie atomique et aux énergies alternatives"
+   ],
+   "kind": "laboratory",
+   "cc": "FR",
+   "city": "",
+   "url": ""
+  },
+  {
+   "slug": "cesga",
+   "name": "CESGA",
+   "aliases": [
+    "Galicia Supercomputing Center",
+    "Centro de Supercomputación de Galicia"
+   ],
+   "kind": "computing-centre",
+   "cc": "ES",
+   "city": "Santiago de Compostela",
+   "url": "https://www.cesga.es/"
+  },
+  {
+   "slug": "china-mobile",
+   "name": "China Mobile",
+   "aliases": [
+    "中国移动"
+   ],
+   "kind": "company",
+   "cc": "CN",
+   "city": "",
+   "url": ""
+  },
+  {
+   "slug": "china-telecom-quantum-group",
+   "name": "China Telecom Quantum Group",
+   "aliases": [
+    "CTQG",
+    "China Telecom",
+    "中电信量子集团"
+   ],
+   "kind": "company",
+   "cc": "CN",
+   "city": "",
+   "url": ""
+  },
+  {
+   "slug": "chinese-academy-of-sciences",
+   "name": "Chinese Academy of Sciences",
+   "aliases": [
+    "CAS",
+    "中国科学院"
+   ],
+   "kind": "laboratory",
+   "cc": "CN",
+   "city": "",
+   "url": ""
+  },
+  {
+   "slug": "chipx",
+   "name": "CHIPX",
+   "aliases": [],
+   "kind": "laboratory",
+   "cc": "CN",
+   "city": "",
+   "url": ""
+  },
+  {
+   "slug": "chungbuk-national-university",
+   "name": "Chungbuk National University",
+   "aliases": [
+    "CBNU"
+   ],
+   "kind": "university",
+   "cc": "KR",
+   "city": "Cheongju",
+   "url": ""
+  },
+  {
+   "slug": "cineca",
+   "name": "CINECA",
+   "aliases": [],
+   "kind": "computing-centre",
+   "cc": "IT",
+   "city": "Bologna",
+   "url": ""
+  },
+  {
+   "slug": "classiq",
+   "name": "Classiq",
+   "aliases": [],
+   "kind": "company",
+   "cc": "IL",
+   "city": "",
+   "url": ""
+  },
+  {
+   "slug": "cleveland-clinic",
+   "name": "Cleveland Clinic",
+   "aliases": [],
+   "kind": "hospital",
+   "cc": "US",
+   "city": "Cleveland",
+   "url": ""
+  },
+  {
+   "slug": "csc",
+   "name": "CSC – IT Center for Science",
+   "aliases": [
+    "CSC",
+    "LUMI AI Factory"
+   ],
+   "kind": "computing-centre",
+   "cc": "FI",
+   "city": "",
+   "url": "https://csc.fi/en/"
+  },
+  {
+   "slug": "cyxtera",
+   "name": "Cyxtera",
+   "aliases": [],
+   "kind": "company",
+   "cc": "US",
+   "city": "",
+   "url": ""
+  },
+  {
+   "slug": "davidson-technologies",
+   "name": "Davidson Technologies",
+   "aliases": [],
+   "kind": "company",
+   "cc": "US",
+   "city": "Huntsville",
+   "url": ""
+  },
+  {
+   "slug": "delft-university-of-technology",
+   "name": "Delft University of Technology",
+   "aliases": [
+    "TU Delft"
+   ],
+   "kind": "university",
+   "cc": "NL",
+   "city": "Delft",
+   "url": ""
+  },
+  {
+   "slug": "digital-realty",
+   "name": "Digital Realty",
+   "aliases": [],
+   "kind": "company",
+   "cc": "US",
+   "city": "",
+   "url": ""
+  },
+  {
+   "slug": "distriq",
+   "name": "DistriQ",
+   "aliases": [
+    "Zone d’innovation quantique"
+   ],
+   "kind": "nonprofit",
+   "cc": "CA",
+   "city": "Sherbrooke",
+   "url": ""
+  },
+  {
+   "slug": "dlr",
+   "name": "German Aerospace Center (DLR)",
+   "aliases": [
+    "DLR",
+    "DLR Quantum Computing Initiative",
+    "Deutsches Zentrum für Luft- und Raumfahrt"
+   ],
+   "kind": "laboratory",
+   "cc": "DE",
+   "city": "",
+   "url": "https://qci.dlr.de/en/"
+  },
+  {
+   "slug": "drdo",
+   "name": "DRDO",
+   "aliases": [
+    "DYSL-QT",
+    "Defence Research and Development Organisation"
+   ],
+   "kind": "agency",
+   "cc": "IN",
+   "city": "",
+   "url": ""
+  },
+  {
+   "slug": "ecole-de-technologie-superieure",
+   "name": "École de technologie supérieure",
+   "aliases": [
+    "ÉTS",
+    "ETS"
+   ],
+   "kind": "university",
+   "cc": "CA",
+   "city": "",
+   "url": ""
+  },
+  {
+   "slug": "eldorado",
+   "name": "Instituto de Pesquisas Eldorado",
+   "aliases": [
+    "Eldorado Research Institute",
+    "Eldorado"
+   ],
+   "kind": "laboratory",
+   "cc": "BR",
+   "city": "Campinas",
+   "url": ""
+  },
+  {
+   "slug": "epb",
+   "name": "EPB",
+   "aliases": [
+    "EPB Quantum",
+    "EPB of Chattanooga"
+   ],
+   "kind": "company",
+   "cc": "US",
+   "city": "Chattanooga",
+   "url": ""
+  },
+  {
+   "slug": "equinix",
+   "name": "Equinix",
+   "aliases": [],
+   "kind": "company",
+   "cc": "US",
+   "city": "",
+   "url": "https://www.equinix.com/"
+  },
+  {
+   "slug": "eurohpc-ju",
+   "name": "EuroHPC Joint Undertaking",
+   "aliases": [
+    "EuroHPC JU",
+    "EuroHPC"
+   ],
+   "kind": "intergov",
+   "cc": "LU",
+   "city": "",
+   "url": "https://eurohpc-ju.europa.eu/"
+  },
+  {
+   "slug": "european-space-agency",
+   "name": "European Space Agency",
+   "aliases": [
+    "ESA",
+    "ESRIN"
+   ],
+   "kind": "intergov",
+   "cc": "FR",
+   "city": "",
+   "url": "https://www.esa.int/"
+  },
+  {
+   "slug": "fixstars",
+   "name": "Fixstars",
+   "aliases": [
+    "Fixstars Amplify"
+   ],
+   "kind": "company",
+   "cc": "JP",
+   "city": "",
+   "url": ""
+  },
+  {
+   "slug": "florida-atlantic-university",
+   "name": "Florida Atlantic University",
+   "aliases": [
+    "FAU"
+   ],
+   "kind": "university",
+   "cc": "US",
+   "city": "Boca Raton",
+   "url": "https://www.fau.edu/"
+  },
+  {
+   "slug": "florida-international-university",
+   "name": "Florida International University",
+   "aliases": [
+    "FIU"
+   ],
+   "kind": "university",
+   "cc": "US",
+   "city": "Miami",
+   "url": ""
+  },
+  {
+   "slug": "forschungszentrum-julich",
+   "name": "Forschungszentrum Jülich",
+   "aliases": [
+    "FZJ",
+    "JUNIQ",
+    "Jülich Supercomputing Centre",
+    "JSC"
+   ],
+   "kind": "laboratory",
+   "cc": "DE",
+   "city": "Jülich",
+   "url": "https://www.fz-juelich.de/en"
+  },
+  {
+   "slug": "genci",
+   "name": "GENCI",
+   "aliases": [
+    "Grand Équipement National de Calcul Intensif"
+   ],
+   "kind": "agency",
+   "cc": "FR",
+   "city": "",
+   "url": "https://www.genci.fr/en"
+  },
+  {
+   "slug": "globalfoundries",
+   "name": "GlobalFoundries",
+   "aliases": [
+    "GF"
+   ],
+   "kind": "company",
+   "cc": "US",
+   "city": "",
+   "url": ""
+  },
+  {
+   "slug": "gmv",
+   "name": "GMV",
+   "aliases": [],
+   "kind": "company",
+   "cc": "ES",
+   "city": "",
+   "url": ""
+  },
+  {
+   "slug": "government-of-andhra-pradesh",
+   "name": "Government of Andhra Pradesh",
+   "aliases": [
+    "Andhra Pradesh",
+    "Amaravati Quantum Valley"
+   ],
+   "kind": "agency",
+   "cc": "IN",
+   "city": "Amaravati",
+   "url": ""
+  },
+  {
+   "slug": "hefei-national-laboratory",
+   "name": "Hefei National Laboratory",
+   "aliases": [
+    "合肥国家实验室"
+   ],
+   "kind": "laboratory",
+   "cc": "CN",
+   "city": "Hefei",
+   "url": ""
+  },
+  {
+   "slug": "horizon-quantum",
+   "name": "Horizon Quantum",
+   "aliases": [
+    "Horizon Quantum Computing"
+   ],
+   "kind": "company",
+   "cc": "SG",
+   "city": "Singapore",
+   "url": ""
+  },
+  {
+   "slug": "huazhong-university-of-science-and-technology",
+   "name": "Huazhong University of Science and Technology",
+   "aliases": [
+    "HUST",
+    "华中科技大学"
+   ],
+   "kind": "university",
+   "cc": "CN",
+   "city": "",
+   "url": ""
+  },
+  {
+   "slug": "iiit-dharwad",
+   "name": "IIIT Dharwad",
+   "aliases": [
+    "Indian Institute of Information Technology Dharwad"
+   ],
+   "kind": "university",
+   "cc": "IN",
+   "city": "Dharwad",
+   "url": ""
+  },
+  {
+   "slug": "iiit-raichur",
+   "name": "IIIT Raichur",
+   "aliases": [
+    "Indian Institute of Information Technology Raichur"
+   ],
+   "kind": "university",
+   "cc": "IN",
+   "city": "Raichur",
+   "url": ""
+  },
+  {
+   "slug": "ikerbasque",
+   "name": "Ikerbasque",
+   "aliases": [
+    "Ikerbasque Foundation",
+    "Basque Foundation for Science"
+   ],
+   "kind": "nonprofit",
+   "cc": "ES",
+   "city": "",
+   "url": ""
+  },
+  {
+   "slug": "illinois-quantum-and-microelectronics-park",
+   "name": "Illinois Quantum and Microelectronics Park",
+   "aliases": [
+    "IQMP"
+   ],
+   "kind": "nonprofit",
+   "cc": "US",
+   "city": "",
+   "url": ""
+  },
+  {
+   "slug": "infineon",
+   "name": "Infineon",
+   "aliases": [
+    "Infineon Technologies"
+   ],
+   "kind": "company",
+   "cc": "DE",
+   "city": "",
+   "url": "https://www.infineon.com/"
+  },
+  {
+   "slug": "institute-for-molecular-science",
+   "name": "Institute for Molecular Science",
+   "aliases": [
+    "IMS",
+    "National Institutes of Natural Sciences"
+   ],
+   "kind": "laboratory",
+   "cc": "JP",
+   "city": "Okazaki",
+   "url": "https://www.ims.ac.jp/en/"
+  },
+  {
+   "slug": "kaist",
+   "name": "KAIST",
+   "aliases": [],
+   "kind": "university",
+   "cc": "KR",
+   "city": "",
+   "url": ""
+  },
+  {
+   "slug": "kisti",
+   "name": "KISTI",
+   "aliases": [
+    "Korea Institute of Science and Technology Information"
+   ],
+   "kind": "computing-centre",
+   "cc": "KR",
+   "city": "",
+   "url": ""
+  },
+  {
+   "slug": "larsen-toubro",
+   "name": "Larsen & Toubro",
+   "aliases": [
+    "L&T"
+   ],
+   "kind": "company",
+   "cc": "IN",
+   "city": "",
+   "url": ""
+  },
+  {
+   "slug": "leibniz-supercomputing-centre",
+   "name": "Leibniz Supercomputing Centre",
+   "aliases": [
+    "LRZ",
+    "Leibniz-Rechenzentrum"
+   ],
+   "kind": "computing-centre",
+   "cc": "DE",
+   "city": "Garching",
+   "url": "https://www.lrz.de/"
+  },
+  {
+   "slug": "leibniz-university-hannover",
+   "name": "Leibniz University Hannover",
+   "aliases": [
+    "Leibniz Universität Hannover",
+    "LUH"
+   ],
+   "kind": "university",
+   "cc": "DE",
+   "city": "Hannover",
+   "url": ""
+  },
+  {
+   "slug": "montana-state-university",
+   "name": "Montana State University",
+   "aliases": [
+    "MSU Bozeman",
+    "QCORE"
+   ],
+   "kind": "university",
+   "cc": "US",
+   "city": "Bozeman",
+   "url": ""
+  },
+  {
+   "slug": "national-quantum-computing-centre",
+   "name": "National Quantum Computing Centre",
+   "aliases": [
+    "NQCC"
+   ],
+   "kind": "laboratory",
+   "cc": "GB",
+   "city": "Harwell",
+   "url": "https://www.nqcc.ac.uk/"
+  },
+  {
+   "slug": "nict",
+   "name": "NICT",
+   "aliases": [
+    "National Institute of Information and Communications Technology"
+   ],
+   "kind": "laboratory",
+   "cc": "JP",
+   "city": "",
+   "url": ""
+  },
+  {
+   "slug": "notch-compute",
+   "name": "Notch Compute",
+   "aliases": [],
+   "kind": "company",
+   "cc": "US",
+   "city": "",
+   "url": ""
+  },
+  {
+   "slug": "ntt",
+   "name": "NTT",
+   "aliases": [],
+   "kind": "company",
+   "cc": "JP",
+   "city": "",
+   "url": "https://group.ntt/en/"
+  },
+  {
+   "slug": "nvidia",
+   "name": "NVIDIA",
+   "aliases": [
+    "NVAQC",
+    "NVIDIA Accelerated Quantum Research Center"
+   ],
+   "kind": "company",
+   "cc": "US",
+   "city": "",
+   "url": ""
+  },
+  {
+   "slug": "nxp-semiconductors",
+   "name": "NXP Semiconductors",
+   "aliases": [
+    "NXP"
+   ],
+   "kind": "company",
+   "cc": "NL",
+   "city": "",
+   "url": "https://www.nxp.com/"
+  },
+  {
+   "slug": "oak-ridge-national-laboratory",
+   "name": "Oak Ridge National Laboratory",
+   "aliases": [
+    "ORNL"
+   ],
+   "kind": "laboratory",
+   "cc": "US",
+   "city": "Oak Ridge",
+   "url": "https://www.ornl.gov/"
+  },
+  {
+   "slug": "oracle",
+   "name": "Oracle",
+   "aliases": [
+    "OCI",
+    "Oracle Cloud Infrastructure"
+   ],
+   "kind": "company",
+   "cc": "US",
+   "city": "",
+   "url": "https://www.oracle.com/"
+  },
+  {
+   "slug": "osaka-university",
+   "name": "Osaka University",
+   "aliases": [
+    "QIQB"
+   ],
+   "kind": "university",
+   "cc": "JP",
+   "city": "Osaka",
+   "url": ""
+  },
+  {
+   "slug": "ovhcloud",
+   "name": "OVHcloud",
+   "aliases": [],
+   "kind": "company",
+   "cc": "FR",
+   "city": "",
+   "url": ""
+  },
+  {
+   "slug": "parityqc",
+   "name": "ParityQC",
+   "aliases": [],
+   "kind": "company",
+   "cc": "AT",
+   "city": "",
+   "url": ""
+  },
+  {
+   "slug": "pinq2",
+   "name": "PINQ²",
+   "aliases": [
+    "Platform for Digital and Quantum Innovation of Quebec",
+    "PINQ2"
+   ],
+   "kind": "nonprofit",
+   "cc": "CA",
+   "city": "Bromont",
+   "url": ""
+  },
+  {
+   "slug": "pittsburgh-supercomputing-center",
+   "name": "Pittsburgh Supercomputing Center",
+   "aliases": [
+    "PSC"
+   ],
+   "kind": "computing-centre",
+   "cc": "US",
+   "city": "Pittsburgh",
+   "url": ""
+  },
+  {
+   "slug": "ptb",
+   "name": "Physikalisch-Technische Bundesanstalt (PTB)",
+   "aliases": [
+    "PTB"
+   ],
+   "kind": "laboratory",
+   "cc": "DE",
+   "city": "",
+   "url": ""
+  },
+  {
+   "slug": "quantum-machines",
+   "name": "Quantum Machines",
+   "aliases": [],
+   "kind": "company",
+   "cc": "IL",
+   "city": "Tel Aviv",
+   "url": "https://www.quantum-machines.co/"
+  },
+  {
+   "slug": "quantumbasel",
+   "name": "QuantumBasel",
+   "aliases": [],
+   "kind": "company",
+   "cc": "CH",
+   "city": "",
+   "url": ""
+  },
+  {
+   "slug": "qunorth",
+   "name": "QuNorth",
+   "aliases": [],
+   "kind": "company",
+   "cc": "DK",
+   "city": "Copenhagen",
+   "url": ""
+  },
+  {
+   "slug": "rensselaer-polytechnic-institute",
+   "name": "Rensselaer Polytechnic Institute",
+   "aliases": [
+    "RPI"
+   ],
+   "kind": "university",
+   "cc": "US",
+   "city": "Troy",
+   "url": "https://www.rpi.edu/"
+  },
+  {
+   "slug": "riken-center-for-computational-science",
+   "name": "RIKEN Center for Computational Science",
+   "aliases": [
+    "R-CCS",
+    "RIKEN R-CCS"
+   ],
+   "kind": "computing-centre",
+   "cc": "JP",
+   "city": "Kobe",
+   "url": "https://www.r-ccs.riken.jp/en/"
+  },
+  {
+   "slug": "saudi-aramco",
+   "name": "Saudi Aramco",
+   "aliases": [
+    "Aramco"
+   ],
+   "kind": "company",
+   "cc": "SA",
+   "city": "Dhahran",
+   "url": ""
+  },
+  {
+   "slug": "sdt",
+   "name": "SDT",
+   "aliases": [],
+   "kind": "company",
+   "cc": "KR",
+   "city": "",
+   "url": ""
+  },
+  {
+   "slug": "shanghai-jiao-tong-university",
+   "name": "Shanghai Jiao Tong University",
+   "aliases": [
+    "SJTU"
+   ],
+   "kind": "university",
+   "cc": "CN",
+   "city": "Shanghai",
+   "url": ""
+  },
+  {
+   "slug": "stmicroelectronics",
+   "name": "STMicroelectronics",
+   "aliases": [],
+   "kind": "company",
+   "cc": "CH",
+   "city": "",
+   "url": ""
+  },
+  {
+   "slug": "tata-consultancy-services",
+   "name": "Tata Consultancy Services",
+   "aliases": [
+    "TCS"
+   ],
+   "kind": "company",
+   "cc": "IN",
+   "city": "",
+   "url": ""
+  },
+  {
+   "slug": "technical-university-of-braunschweig",
+   "name": "Technical University of Braunschweig",
+   "aliases": [
+    "TU Braunschweig",
+    "Technische Universität Braunschweig"
+   ],
+   "kind": "university",
+   "cc": "DE",
+   "city": "Braunschweig",
+   "url": ""
+  },
+  {
+   "slug": "tel-aviv-university",
+   "name": "Tel Aviv University",
+   "aliases": [],
+   "kind": "university",
+   "cc": "IL",
+   "city": "Tel Aviv",
+   "url": ""
+  },
+  {
+   "slug": "university-of-naples-federico-ii",
+   "name": "University of Naples Federico II",
+   "aliases": [],
+   "kind": "university",
+   "cc": "IT",
+   "city": "Naples",
+   "url": "https://www.unina.it/"
+  },
+  {
+   "slug": "university-of-tokyo",
+   "name": "University of Tokyo",
+   "aliases": [
+    "UTokyo"
+   ],
+   "kind": "university",
+   "cc": "JP",
+   "city": "Tokyo",
+   "url": ""
+  },
+  {
+   "slug": "university-of-trento",
+   "name": "University of Trento",
+   "aliases": [],
+   "kind": "university",
+   "cc": "IT",
+   "city": "Trento",
+   "url": ""
+  },
+  {
+   "slug": "wuhan-institute-of-quantum-technology",
+   "name": "Wuhan Institute of Quantum Technology",
+   "aliases": [
+    "武汉量子技术研究院"
+   ],
+   "kind": "laboratory",
+   "cc": "CN",
+   "city": "Wuhan",
+   "url": ""
+  },
+  {
+   "slug": "wuhan-optics-valley-innovation-center",
+   "name": "Wuhan Optics Valley Information Optoelectronics Innovation Center",
+   "aliases": [
+    "武汉光谷信息光电子创新中心"
+   ],
+   "kind": "company",
+   "cc": "CN",
+   "city": "Wuhan",
+   "url": ""
+  },
+  {
+   "slug": "wuhan-university",
+   "name": "Wuhan University",
+   "aliases": [
+    "武汉大学"
+   ],
+   "kind": "university",
+   "cc": "CN",
+   "city": "Wuhan",
+   "url": ""
+  },
+  {
+   "slug": "yonsei-university",
+   "name": "Yonsei University",
+   "aliases": [],
+   "kind": "university",
+   "cc": "KR",
+   "city": "",
+   "url": ""
+  }
+ ]
+}

@@ -43,7 +43,8 @@ def data_checks():
     check('every machine of the register has one row', ids == {m['id'] for m in reg} and len(ids) == len(M), sorted(ids ^ {m['id'] for m in reg})[:8])
     oids = {r['id'] for r in O}
     check('every organisation has one row', len(oids) == len(O) and slugs <= oids, sorted(slugs - oids)[:8])
-    check('every machine names an organisation of the list', all(r['os'] in oids for r in M), [r['id'] for r in M if r['os'] not in oids][:8])
+    who = ('mk', 'pa', 'su', 'ow', 'op', 'si', 'hd', 'hw')
+    check('every machine names its maker, and every organisation it names is in the list', all(r['mk'] for r in M) and all(i in oids for r in M for k in who for i in r[k]), [(r['id'], i) for r in M for k in who for i in r[k] or ['–'] if i not in oids and (i != '–' or k == 'mk')][:8])
     for L in LANGS:
         miss = [r['id'] for r in M if not os.path.exists(os.path.join(DIST, FOLDER[L], 'machine', r['id'] + '.html'))]
         miss += [r['id'] for r in O if not os.path.exists(os.path.join(DIST, FOLDER[L], 'organisation', r['id'] + '.html'))]
@@ -64,21 +65,21 @@ def data_checks():
     import lists, list_words as W, orgs
     run = {c for m in reg for c in m.get('codes_run') or []}; bare = sorted(c for c in run if '[[' not in lists.code_name(c) and c not in W.CODE)
     check('every error-correcting code has its Russian and its Hebrew name, or is written [[n,k,d]]', not bare, bare[:12])
-    # a machine filed under the centre that runs it: where the register's own text names a maker, the lists name that maker as the builder
+    # a machine filed under the centre that runs it: a company that the register's own text names stands at the machine in some role (data/register/machine-parties.csv)
+    import parties
     mt = orgs.Matcher(orgs.load()['organisations']); kinds = {r['id']: r['kind'] for r in O}; miss = []
     for m in reg:
-        at = orgs.slug_for_machine(m['id'])
-        if kinds.get(at) in lists.COMPANY_KINDS or m['id'] in W.MADE_BY or m['id'] in RUN_ONLY: continue
+        p = parties.of(m['id']); have = {e['org'] for k in parties.OF_MACHINE for e in p[k]} | {e['org'] for u in p['units'] for k in parties.OF_UNIT for e in u[k]}
+        if any(kinds.get(e['org']) in lists.COMPANY_KINDS for e in p['maker']) or m['id'] in RUN_ONLY: continue
         txt = ' · '.join(str(x) for x in (m['name'], m.get('physical_qubits'), m['status'], m.get('access')) if x)
-        who = {sl for _, _, sl in mt.spans(txt) if sl != at and kinds.get(sl) in lists.COMPANY_KINDS}
+        who = {sl for _, _, sl in mt.spans(txt) if sl not in have and kinds.get(sl) in lists.COMPANY_KINDS}
         if who: miss.append((m['id'], sorted(who)))
-    check('a centre\'s machine whose own text names a maker is entered as that maker\'s', not miss, miss[:8])
-    seen = {}; two = []
-    for o in org:
-        own, co, hosted = lists.machines_of(o)
-        for i in own: seen.setdefault(i, []).append(o['slug'])
-        two += [(o['slug'], i) for i in hosted if i in own or i in co]
-    check('every machine is counted once, as its maker\'s; what stands at a centre is counted there apart', all(seen.get(i, [0]) != [0] and len(seen[i]) == 1 for i in ids) and not two, ([(i, seen.get(i)) for i in ids if len(seen.get(i, [])) != 1][:6], two[:6]))
+    check('a company that the register names at a laboratory\'s or a centre\'s machine has its role there', not miss, miss[:8])
+    two = []
+    for o in lists.everyone():
+        own, co, hosted = (set(x) for x in lists.machines_of(o)); two += [(o['slug'], i) for i in own & co | own & hosted]
+        if own != {r['id'] for r in M if o['slug'] in r['mk']}: two.append((o['slug'], 'its machines differ from the rows that name it as the maker'))
+    check('a machine that an organisation made stands among its own, and not among those of others', not two, two[:6])
     import org_card
     flat = lambda t: re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', t))).translate({0x2066: None, 0x2069: None, 0x200e: None}).lower()
     def said(x, at=''):         # the words of a profile: in three languages, or a name that is the same in each
@@ -97,8 +98,8 @@ def data_checks():
             lost += [(L, slug + at, w[:60]) for at, x in said(p) for w in [org_card.words(x, L)] if at not in ('.facts.founded.v', '.facts.kind.v') and flat(w) not in card]
     check('a card prints every word of its company\'s profile, in every language', not lost, lost[:8])
     import org_knowledge
-    K = org_knowledge.Knowledge(orgs.load()['organisations'], LANGS); lost = []
-    for o in orgs.load()['organisations']:
+    K = org_knowledge.Knowledge(lists.everyone(), LANGS); lost = []
+    for o in lists.everyone():
         want = K.who(o['slug'])
         for L in LANGS:
             page = open(os.path.join(DIST, FOLDER[L], 'organisation', o['slug'] + '.html'), encoding='utf-8').read(); tabs = ''.join(re.findall(r'<table class="oc-t oc-who">.*?</table>', page, re.S))
@@ -107,7 +108,7 @@ def data_checks():
     lost = []; seen = 0
     for L in LANGS:
         ids = set(re.findall(r'\bid="(%s-s[\w-]+)"' % L, open(os.path.join(DIST, FOLDER[L], 'index.html'), encoding='utf-8').read()))
-        for o in orgs.load()['organisations']:
+        for o in lists.everyone():
             at = re.findall(r'href="[^"#]*index\.html#([^"]+)"', open(os.path.join(DIST, FOLDER[L], 'organisation', o['slug'] + '.html'), encoding='utf-8').read()); seen += len(at)
             lost += [(L, o['slug'], x) for x in at if x not in ids] + ([(L, o['slug'], len(at), len(K.chapters(o['slug'])))] if len(at) != len(K.chapters(o['slug'])) else [])
     check('a card leads to every chapter of the report that names its organisation, and each of these places exists', not lost and seen, lost[:8] or seen)
@@ -122,7 +123,7 @@ def data_checks():
     check('every country, qubit type and architecture of a row has its name', all(c in n['cc'] for r in M + O for c in r['cc']) and all(r['fam'] in n['fam'] for r in M)
           and all(f in n['fam'] for r in O for f in r.get('fam', [])), [r['id'] for r in M if r['fam'] not in n['fam'] or any(c not in n['cc'] for c in r['cc'])][:8])
     nm, nc, no = lists.counts()
-    check('the counts on the buttons are those of the rows', nm == len(M) and no == len(O) and nc == len(firms(O)), (nm, nc, no, len(M), len(firms(O)), len(O)))
+    check('the counts on the buttons are those of the rows', nm == len(M) and no == len(O) and nc == len(firms(O, M)), (nm, nc, no, len(M), len(firms(O, M)), len(O)))
     for L in LANGS:
         s = open(os.path.join(DIST, FOLDER[L], 'index.html'), encoding='utf-8').read()
         b = re.search(r'id="listsw".*?</div>', s, re.S).group(0)
@@ -134,19 +135,21 @@ def data_checks():
             check('%s: the index page of %ss names every one without scripts' % (L, kind), not lost, lost[:8])
 
 
-def firms(O):
+def firms(O, M):
+    """the companies of the first scope: those that made a machine of the register"""
     import lists
-    return [r for r in O if r['kind'] in lists.COMPANY_KINDS]
+    made = {i for r in M for i in r['mk']}
+    return [r for r in O if r['kind'] in lists.COMPANY_KINDS and r['id'] in made]
 
 
-# machines of a laboratory or centre whose register text names a company in another role than the maker's
-RUN_ONLY = {'iqcc-facility': 'a centre with machines of several makers', 'ustc-zuchongzhi-3.2': 'the company runs the cloud through which it is opened', 'lbnl-aqt': 'AQT is the testbed\'s own abbreviation', 'vtt-q50': 'built by VTT together with the company, entered as a joint machine'}
+# machines of a laboratory or centre whose register text names a company that has no role at them
+RUN_ONLY = {'ustc-zuchongzhi-3.2': 'the company runs the cloud through which it is opened', 'lbnl-aqt': 'AQT is the testbed\'s own abbreviation'}
 
 
 # ---------- what a search must find: (list, language, query, rule, condition on a row)
 # rule: 'all' — exactly the rows that meet the condition; 'few' — all of them and not half as many again; 'top' — the best hits meet it (as many as meet it, at most five); 'some' — every hit meets it
-IL = lambda r: 'IL' in r['cc']
-DE = lambda r: 'DE' in r['cc']
+IL = lambda r: 'IL' in r['cc'] + r.get('pc', [])            # the country of its maker, or one where a unit of it stands
+DE = lambda r: 'DE' in r['cc'] + r.get('pc', [])
 SEARCH = [
     ('machines', 'en', 'heron', 'top', lambda r: 'heron' in r['name'].lower()),
     ('machines', 'en', 'ibm heron r2', 'top1', lambda r: r['id'] == 'ibm-heron-r2'),
@@ -154,9 +157,9 @@ SEARCH = [
     ('machines', 'ru', 'виллоу', 'top1', lambda r: r['id'] == 'google-willow'),
     ('machines', 'ru', 'шиь рукщт', 'top', lambda r: 'heron' in r['name'].lower()),          # «ibm heron» typed in the Russian layout
     ('machines', 'en', 'sycamor', 'top', lambda r: 'sycamore' in r['name'].lower()),
-    ('machines', 'en', 'quantiniuum', 'top', lambda r: r['os'] == 'quantinuum'),                # a slip of the finger
+    ('machines', 'en', 'quantiniuum', 'top', lambda r: 'quantinuum' in r['mk']),                # a slip of the finger
     ('machines', 'ru', '>100 кубитов ионы', 'all', lambda r: (r['q'] or 0) > 100 and r['fam'] == 'ION'),
-    ('machines', 'ru', 'айбиэм 156', 'all', lambda r: r['q'] == 156 and r['os'] == 'ibm'),
+    ('machines', 'ru', 'айбиэм 156', 'all', lambda r: r['q'] == 156 and 'ibm' in r['mk']),
     ('machines', 'ru', 'израильские машины', 'all', IL),
     ('machines', 'ru', 'ионы израиль', 'all', lambda r: IL(r) and r['fam'] == 'ION'),
     ('machines', 'ru', 'машины из германии', 'all', DE),
@@ -183,14 +186,14 @@ SEARCH = [
     ('companies', 'ru', 'израильские компании', 'all', IL),
     ('companies', 'he', 'חברות ישראליות', 'all', IL),
     ('companies', 'ru', 'мит', 'top1', lambda r: r['id'] == 'massachusetts-institute-of-technology'),
-    ('companies', 'ru', 'делфт', 'all', lambda r: r['id'] in ('quantware', 'qutech', 'groove-quantum')),
+    ('companies', 'ru', 'делфт', 'all', lambda r: 'Delft' in str(r['city']) + r['name']),
     ('companies', 'en', 'willow', 'top1', lambda r: r['id'] == 'google-quantum-ai'),          # a company by the name of its machine
 ]
 
 
 def search_part(br, base):
     d, M, O = rows()
-    for o in O: o['_ms'] = sum(1 for m in M if m['os'] == o['id']); o['_q'] = max([m['q'] or 0 for m in M if m['os'] == o['id'] and m['st'] not in (2, 3)] or [0])
+    for o in O: o['_ms'] = sum(1 for m in M if o['id'] in m['mk']); o['_q'] = max([m['q'] or 0 for m in M if o['id'] in m['mk'] and m['st'] not in (2, 3)] or [0])
     p = br.new_page(); errs = []; p.on('pageerror', lambda e: errs.append(str(e)))
     p.goto(base + 'machine/index.html', wait_until='load'); p.wait_for_function("window.__Lists&&window.__Lists._")
     for kind, L, q, rule, cond in SEARCH:
@@ -245,8 +248,8 @@ def chapter_link(p, L, T, phone):
 
 
 def desktop_part(br, base, L):
-    d, M, O = rows(); nm, nf = len(M), len(firms(O))
-    for o in O: o['_ms'] = sum(1 for m in M if m['os'] == o['id'])
+    d, M, O = rows(); nm, nf = len(M), len(firms(O, M))
+    for o in O: o['_ms'] = sum(1 for m in M if o['id'] in m['mk'])
     by = {'machines': {r['id']: r for r in M}, 'companies': {r['id']: r for r in O}}
     ctx = br.new_context(viewport={'width': 1440, 'height': 900}, locale={'ru': 'ru-RU', 'he': 'he-IL'}.get(L, 'en-US'), accept_downloads=True); ctx.grant_permissions(['clipboard-read', 'clipboard-write'], origin=base.rstrip('/'))
     p = ctx.new_page(); p.set_default_timeout(15000); errs = []; p.on('pageerror', lambda e: errs.append(str(e))); url = base + FOLDER[L] + 'index.html'; T = 'desktop %s: ' % L
@@ -307,7 +310,8 @@ def desktop_part(br, base, L):
     import csv, io
     t = open(dl.value.path(), encoding='utf-8-sig').read(); rr = list(csv.DictReader(io.StringIO(t)))
     check(T + 'the CSV file holds the rows shown', len(rr) == n and all(r['id'] in by['machines'] and by['machines'][r['id']]['name'] == r['name'].lstrip("'") and r['page'].startswith('http') for r in rr), (len(rr), n, rr[:1]))
-    check(T + 'it says which error figures are the builder\'s own and which centre runs a machine', all((r['2q_error_is_builders_own_figure'] == ('' if by['machines'][r['id']]['e2'] is None else 'yes' if by['machines'][r['id']]['e2c'] else 'no')) and bool(r['run_by']) == bool(by['machines'][r['id']]['at']) for r in rr) and any(r['run_by'] for r in rr), rr[:1])
+    nn = lambda i, k: '; '.join(by['companies'][x]['name'] for x in by['machines'][i][k])
+    check(T + 'it says which error figures are the maker\'s own, and names owners and operators', all((r['2q_error_is_makers_own_figure'] == ('' if by['machines'][r['id']]['e2'] is None else 'yes' if by['machines'][r['id']]['e2c'] else 'no')) and r['owner'] == nn(r['id'], 'ow') and r['operator'] == nn(r['id'], 'op') for r in rr) and any(r['owner'] for r in rr), rr[:1])
     p.click('#lists details.lx-menu:has([data-act=json])>summary')
     with p.expect_download() as dl: p.click('#lists [data-act=json]')
     j = json.load(open(dl.value.path(), encoding='utf-8')); check(T + 'the JSON file holds them too, with its source and licence', len(j['rows']) == n and j['licence'] == 'CC BY 4.0' and j['data_as_of'] == d['asof'], {k: v for k, v in j.items() if k != 'rows'})
@@ -320,7 +324,7 @@ def desktop_part(br, base, L):
     p.click('#lists [data-act=close]'); wait(0.6); s = st(); check(T + 'the cross closes the card', s['card'] == '' and 'open=' not in s['hash'], s)
     # an address, opened anew; another language
     q = ctx.new_page(); q.on('pageerror', lambda e: errs.append(str(e))); q.goto(url + '#companies:country=DE&open=eleqtron', wait_until='load'); q.wait_for_selector('#lists .lx-row'); q.wait_for_function("()=>!document.querySelector('#lists .lx-card .lx-wait')"); wait(0.8); s = q.evaluate(STATE)
-    want = len([r for r in firms(O) if DE(r)]); check(T + 'an address opens its list, filter and card, in the language of the page, at the top of the window', s['on'] == 'companies' and s['n'] == want and 'eleqtron' in s['card'].lower() and -2 <= s['bar'] < 120 and s['lang'] == L and (L == 'en') == ('companies' in s['sum']), s)
+    want = len([r for r in firms(O, M) if 'DE' in r['cc']]); check(T + 'an address opens its list, filter and card, in the language of the page, at the top of the window', s['on'] == 'companies' and s['n'] == want and 'eleqtron' in s['card'].lower() and -2 <= s['bar'] < 120 and s['lang'] == L and (L == 'en') == ('companies' in s['sum']), s)
     for L2 in [x for x in LANGS if x != L] + [L]:
         q.evaluate("l=>{[...document.querySelectorAll('[data-setlang=\"'+l+'\"]')].find(x=>x.offsetParent).click()}", L2); q.wait_for_function("l=>document.documentElement.lang===l&&!document.documentElement.classList.contains('lang-loading')", arg=L2); wait(0.6); s2 = q.evaluate(STATE)
         check(T + 'switched to %s: the same list, filter, card and place' % L2, s2['n'] == want and s2['on'] == 'companies' and 'eleqtron' in s2['card'].lower() and abs(s2['bar'] - s['bar']) < 30 and (L2 == 'en') == ('companies' in s2['sum']), s2)
@@ -361,7 +365,7 @@ def phone_part(br, base, L):
 def pages_part(br, base, L):
     """the two index pages, with scripts and without, and the card of every organisation as a page"""
     d, M, O = rows(); T = 'pages %s: ' % L; ctx = br.new_context(viewport={'width': 1280, 'height': 850}); p = ctx.new_page(); p.set_default_timeout(15000); errs = []; p.on('pageerror', lambda e: errs.append(str(e)))
-    for kind, folder, n in (('machines', 'machine', len(M)), ('companies', 'organisation', len(firms(O)))):
+    for kind, folder, n in (('machines', 'machine', len(M)), ('companies', 'organisation', len(firms(O, M)))):
         p.goto(base + FOLDER[L] + folder + '/index.html', wait_until='load'); p.wait_for_selector('[data-lists] .lx-row'); r = p.evaluate("()=>({n:window.__Lists.page.rows().length, wide:document.documentElement.scrollWidth-document.documentElement.clientWidth, lang:(document.querySelector('[data-lists] .lx-sum p')||{}).innerText})")
         check(T + 'the index page of %s carries the list' % kind, r['n'] == n and r['wide'] <= 0, r)
         p.goto(base + FOLDER[L] + folder + '/index.html#q=ibm', wait_until='load'); p.wait_for_selector('[data-lists] .lx-row'); k = p.evaluate("window.__Lists.page.rows().length"); check(T + '%s: a query in the address of the index page' % kind, 0 < k < n, k)

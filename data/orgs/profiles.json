@@ -12389,6 +12389,21 @@
       "has announced an investment from Applied Ventures, LLC, the venture capital arm of Applied Materials, Inc."
      ],
      "chk": 1
+    },
+    "systems": {
+     "v": {
+      "en": "its first devices at the Israeli Quantum Computing Center, December 2025; no total is stated",
+      "ru": "первые устройства в Израильском центре квантовых вычислений, декабрь 2025 года; общее число не названо",
+      "he": "ההתקנים הראשונים שלה במרכז הישראלי למחשוב קוונטי, דצמבר 2025; המספר הכולל לא צוין"
+     },
+     "asof": "2025-12-23",
+     "src": [
+      "https://www.businesswire.com/news/home/20251223142847/en/Qolab-Concludes-2025-with-Key-Strategic-Collaborations-to-Advance-Quantum-Hardware"
+     ],
+     "q": [
+      "The company deployed its first superconducting-qubit devices at the Israeli Quantum Computing Center (IQCC)."
+     ],
+     "chk": 1
     }
    },
    "events": [
@@ -12554,8 +12569,7 @@
     "employees",
     "funding_total",
     "fab",
-    "roadmap",
-    "systems"
+    "roadmap"
    ]
   },
   "qpiai": {
@@ -12832,6 +12846,21 @@
       "develop a 100-logical qubit system by 2030"
      ],
      "chk": 1
+    },
+    "systems": {
+     "v": {
+      "en": "a contract of March 2026 for one Indus with 25 qubits for the Indian Institutes of Information Technology in Dharwad and Raichur; no total is stated",
+      "ru": "контракт марта 2026 года на одну Indus с 25 кубитами для Индийских институтов информационных технологий в Дхарваде и Райчуре; общее число не названо",
+      "he": "חוזה ממרץ 2026 ל-Indus אחת בת 25 קיוביטים עבור המכונים ההודיים לטכנולוגיית מידע בדהרוואד ובראיצ׳ור; המספר הכולל לא צוין"
+     },
+     "asof": "2026-03-11",
+     "src": [
+      "https://www.qpiai.tech/newsroom"
+     ],
+     "q": [
+      "QpiAI Awarded Contract to Install 25-Qubit QpiAI Indus System at IIIT-Dharwad and Raichur"
+     ],
+     "chk": 1
     }
    },
    "events": [
@@ -13005,8 +13034,7 @@
     }
    ],
    "gaps": [
-    "funding_total",
-    "systems"
+    "funding_total"
    ]
   },
   "quandela": {
@@ -18388,6 +18416,23 @@
       "SXQ 128 orderable today with 3-month delivery; SXQ 512 from Q2 2027. … A single, embeddable chip with 10,000+ qubits at semiconductor cost."
      ],
      "chk": 1
+    },
+    "systems": {
+     "v": {
+      "en": "delivered to DLR in Ulm in 2023 and in December 2026, and to Fraunhofer IWU; no total is stated",
+      "ru": "поставлены DLR в Ульме в 2023 году и в декабре 2026 года, а также Fraunhofer IWU; общее число не названо",
+      "he": "נמסרו ל-DLR באולם ב-2023 ובדצמבר 2026, וכן ל-Fraunhofer IWU; המספר הכולל לא צוין"
+     },
+     "asof": "2026-12",
+     "src": [
+      "https://www.saxonq.com/news/saxon-q-delivers-sxq8-cryogen-diamond-quantum-computer-with-two-coupled-nv-centers-to-dlr-in-ulm/",
+      "https://www.saxonq.com/investors/"
+     ],
+     "q": [
+      "SAXON Q GmbH has delivered another quantum computer to the",
+      "SAXON Q delivered an NV center quantum computer to the DLR Innovation Centre in Ulm back in 2023. … a new 4-qubit quantum computer delivered by SAXON Q has been running at the Fraunhofer Institute."
+     ],
+     "chk": 1
     }
    },
    "events": [
@@ -18508,7 +18553,6 @@
    ],
    "gaps": [
     "funding_total",
-    "systems",
     "fab"
    ]
   },

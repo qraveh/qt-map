@@ -5,7 +5,7 @@ body.record{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Golos
 .recbar .rb-home{font-weight:600;text-decoration:none;color:var(--ink)} .recbar .rb-kinds a{margin-inline-end:2px} .recbar .rb-sp{flex:1} .recbar .rb-lang{text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:2px 10px}
 .recmain{max-width:1080px;margin:0 auto;padding:18px 20px 60px} .recmain:has(>[data-lists]){max-width:1640px}
 .rectitle{font:700 30px/1.15 "Unbounded","Golos Text",sans-serif;margin:14px 0 6px} .rectitle .recid{font:500 13px "JetBrains Mono",monospace;color:var(--ink2);margin-inline-start:10px;vertical-align:middle}
-.reclead{font-size:17px;color:var(--ink2);margin:0 0 18px} .recorg{margin:0 0 14px;font-size:15px}
+.reclead{font-size:17px;color:var(--ink2);margin:0 0 18px}
 .card{border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0;background:var(--surface)}
 .card h3{margin:0 0 4px;font-size:20px} .card .meta{font-size:13px;color:var(--ink2)} .card .mlinks{margin:6px 0 10px;font-size:14px} .card .maplink{font-weight:600}
 .pictures{margin:18px 0} .pictures h3{margin:0 0 6px} .pictures .empty{margin:0 0 8px}
@@ -64,3 +64,7 @@ body.record .card .pathtag{display:block}}
 .oc .oc-lay{margin:0} .oc .oc-lay>div{display:grid;grid-template-columns:minmax(120px,26%) minmax(0,1fr);gap:2px 16px;padding:5px 0;border-bottom:1px solid var(--rule2)} .oc .oc-lay dt{color:var(--ink2)} .oc .oc-lay dd{margin:0}
 .oc .oc-d{border-bottom:1px solid var(--rule2)} .oc .oc-d>summary{padding:6px 0;cursor:pointer} .oc .oc-rec{margin:0 0 10px;padding:0;border:0} .oc .oc-rec .space{margin:0}
 @container (max-width:640px){.oc .oc-f,.oc .oc-lay>div{grid-template-columns:minmax(0,1fr)} .oc .oc-ev li{grid-template-columns:auto minmax(0,1fr)} .oc .oc-ev li>div{grid-column:1/-1} .oc .oc-t thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)} .oc .oc-t tr{display:block;padding:8px 0;border-bottom:1px solid var(--rule2)} .oc .oc-t th,.oc .oc-t td{display:block;width:auto!important;padding:1px 0;border:0;text-align:start!important} .oc .oc-t:not(.oc-who) td{display:inline-block;margin-inline-end:14px;direction:inherit;unicode-bidi:isolate} .oc .oc-t td.oc-no{display:none!important} .oc .oc-t td[data-l]::before{content:attr(data-l) " ";color:var(--ink2);unicode-bidi:isolate}}
+
+/* the organisations of a machine, by role (3 Jan 2027, build/parties.py); the tables and lines are those of the organisation's card */
+.pp{margin:0 0 22px} .oc .oc-none{color:var(--ink2)} .oc .pp-t td,.oc .pp-t th{min-width:96px} .oc .pp-t .oc-src{display:block} .oc.pp .oc-facts+h3{margin-top:20px}
+@container (max-width:640px){.oc .pp-t td.pp-na{display:none}}

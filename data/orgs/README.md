@@ -1,12 +1,14 @@
-# The organisations of the Atlas: two files
+# The organisations of the Atlas: three files
 
 | File | What it holds | Written by |
 |---|---|---|
 | `organisations.json` | The snapshot of the register of organisations joined with the Atlas: names, country, the machines each has built, built with others or hosts, the briefs that name it. No people, no money. | `build/orgs.py --import` |
 | `profiles.json` | The researched facts of the companies (2 Jan 2027): who a company is, its money, what it makes and for whom, its history. Every fact carries the page it was read on and the words of that page. | by hand, by the rules below; `build/audit/profiles_check.py` checks the form |
+| `parties.json` | The organisations that make no machine of the register and stand at one in another role (3 Jan 2027): they own, run or host it, supplied a part, or took part in the work. Name, other names, kind, country, city, site. Apart from the first file, which an import rewrites. | by hand, with the rows of `data/register/machine-parties.csv` that name them; `build/audit/parties_check.py` checks both |
 
-The card of an organisation (`build/org_card.py`) and the two lists of the main page (`build/lists.py`) are computed from both files. An
-organisation without a profile prints what the first file and the Atlas hold.
+The card of an organisation (`build/org_card.py`) and the two lists of the main page (`build/lists.py`) are computed from these files and
+from the table of roles, `data/register/machine-parties.csv` (who made, owns, runs, hosts or supplied which machine; its definitions stand
+beside it). An organisation without a profile prints what the other files and the Atlas hold.
 
 ## What a fact needs to enter `profiles.json`
 

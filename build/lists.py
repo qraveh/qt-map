@@ -23,8 +23,8 @@ Definitions of the derived fields (the register writes status, date, access and 
              the register ranks none; a figure the register holds as a company claim carries a mark
   evidence   verified cells of all cells of the machine's row (cards.EVC_TIP)
 An organisation is a company when its register tier is quantum-vendor, or when its profile says so; the others are laboratories,
-universities and computing centres. Its machines are those the register files under it; «built with others» and «hosted» come from
-the same register.
+universities and computing centres. Its machines are those of which it is a maker; who else stands at a machine, in which role, comes from
+build/parties.py (data/register/machine-parties.csv), and so do the organisations that make no machine and only own, run, host or supply.
 """
 import hashlib, json, os, re, sys
 
@@ -109,7 +109,7 @@ COUNTRIES = {   # the register's country words → a code, and the names shown (
     'AU': ('Australia', 'Австралия', 'אוסטרליה'), 'RU': ('Russia', 'Россия', 'רוסיה'), 'TW': ('Taiwan', 'Тайвань', 'טאיוואן'), 'SE': ('Sweden', 'Швеция', 'שוודיה'),
     'BR': ('Brazil', 'Бразилия', 'ברזיל'), 'CZ': ('Czechia', 'Чехия', 'צ׳כיה'), 'PL': ('Poland', 'Польша', 'פולין'), 'DK': ('Denmark', 'Дания', 'דנמרק'),
     'IT': ('Italy', 'Италия', 'איטליה'), 'IE': ('Ireland', 'Ирландия', 'אירלנד'), 'BE': ('Belgium', 'Бельгия', 'בלגיה'), 'SG': ('Singapore', 'Сингапур', 'סינגפור'),
-    'NO': ('Norway', 'Норвегия', 'נורווגיה'), 'HU': ('Hungary', 'Венгрия', 'הונגריה'), 'PT': ('Portugal', 'Португалия', 'פורטוגל'), 'AE': ('United Arab Emirates', 'ОАЭ', 'איחוד האמירויות')}
+    'NO': ('Norway', 'Норвегия', 'נורווגיה'), 'LU': ('Luxembourg', 'Люксембург', 'לוקסמבורג'), 'SA': ('Saudi Arabia', 'Саудовская Аравия', 'ערב הסעודית'), 'HU': ('Hungary', 'Венгрия', 'הונגריה'), 'PT': ('Portugal', 'Португалия', 'פורטוגל'), 'AE': ('United Arab Emirates', 'ОАЭ', 'איחוד האמירויות')}
 _CC = {v[0].lower(): k for k, v in COUNTRIES.items()}
 _CC.update({'usa': 'US', 'us': 'US', 'uk': 'GB', 'korea': 'KR', 'czech republic': 'CZ'})
 
@@ -148,13 +148,17 @@ def code_names(c):
 
 # ---------- organisations
 def machines_of(o):
-    """(its own, those built with others, those of others on its site) of an organisation: ids of machines. A machine that the register files under
-    the centre that runs it (list_words.MADE_BY) counts as its maker's, and stands with the centre as a machine of another's on its site; one that the
-    register files under the owner of its maker is in neither list of the owner: see unit_machines"""
-    ids = lambda k: [x if isinstance(x, str) else x['id'] for x in o.get(k) or []]; sl = o['slug']; reg = ids('machines')
-    own = [i for i in reg if W.MADE_BY.get(i, sl) == sl] + [i for i, m in W.MADE_BY.items() if m == sl and i not in reg]; co = [i for i in ids('co_machines') if i not in own]
-    host = [i for i in reg if i not in own and W.UNIT_OF.get(W.MADE_BY[i]) != sl] + [h['machine'] for h in o.get('hosts') or []]
-    return own, co, [i for i in dict.fromkeys(host) if i not in own + co]
+    """(the machines it made, alone or with others; those of other makers in whose development it took part; those of other makers that it owns, runs or
+    hosts) of an organisation: ids of machines, by status and name (parties.roles)"""
+    import parties
+    R = parties.roles(o['slug']); M = parties._mach(); key = lambda i: (STATUS.index(status_class(M[i]['status'])), M[i]['name'].lower())
+    own = sorted(R['maker'], key=key)
+    return own, sorted((i for i in R['partner'] if i not in own), key=key), sorted((i for i in parties.others(o['slug'])), key=key)
+
+
+def org_name(slug):
+    import parties
+    return parties.name(slug)
 
 
 def unit_machines(o):
@@ -163,12 +167,21 @@ def unit_machines(o):
     return [i for u, owner in W.UNIT_OF.items() if owner == o['slug'] for i in machines_of(orgs.by_slug()[u])[0]]
 
 
+def everyone():
+    """every organisation of the lists: the builders of the register, then those that stand at a machine in another role (data/orgs/parties.json)"""
+    import orgs, parties
+    used = {e for m in parties._mach() for k in parties.ROLES for e in parties.holders(m, k)}
+    return orgs.load()['organisations'] + [o for s, o in sorted(parties.extra().items(), key=lambda x: x[1]['name'].lower()) if s in used]
+
+
 KINDS = {   # what an organisation is; the first five are companies
     'public': ('public company', 'публичная компания', 'חברה ציבורית'), 'private': ('private company', 'частная компания', 'חברה פרטית'),
     'subsidiary': ('subsidiary', 'дочерняя компания', 'חברת בת'), 'division': ('unit of a corporation', 'подразделение корпорации', 'יחידה בתאגיד'),
     'state': ('state company', 'государственная компания', 'חברה ממשלתית'),
     'university': ('university', 'университет', 'אוניברסיטה'), 'laboratory': ('research institute', 'научный институт', 'מכון מחקר'),
-    'computing-centre': ('computing centre', 'вычислительный центр', 'מרכז מחשוב'), 'company': ('company', 'компания', 'חברה')}
+    'computing-centre': ('computing centre', 'вычислительный центр', 'מרכז מחשוב'), 'hospital': ('medical centre', 'медицинский центр', 'מרכז רפואי'),
+    'agency': ('public body', 'государственная организация', 'גוף ציבורי'), 'intergov': ('intergovernmental body', 'межгосударственная организация', 'גוף בין-ממשלתי'),
+    'nonprofit': ('non-profit organisation', 'некоммерческая организация', 'ארגון ללא כוונת רווח'), 'company': ('company', 'компания', 'חברה')}
 COMPANY_KINDS = ('public', 'private', 'subsidiary', 'division', 'state', 'company')
 _TIER_KIND = {'quantum-vendor': 'company', 'research': 'laboratory', 'academic': 'laboratory', 'academic-body': 'laboratory'}   # universities are told by their names
 
@@ -185,18 +198,18 @@ def where(o):
     c = (p['city'] or '') if 'city' in p else re.split(r'[,/(]', o['city'] or '')[0].strip()
     if isinstance(c, str): c = [c] + list(W.CITY.get(c) or (c, c)) if c else ['', '', '']
     else: c = [pick(L, c) for L in LANGS]
-    return c, [p['cc']] if p.get('cc') else country_codes(o['country'])
+    return c, [p['cc']] if p.get('cc') else [o['cc']] if o.get('cc') else country_codes(o['country'])
 
 
 def place_of(o, L):
     """«Эспоо, Финляндия»"""
     city, cc = where(o)
-    return ', '.join(x for x in [city[LANGS.index(L)], ' / '.join(pick(L, COUNTRIES[c]) for c in cc)] if x)
+    return ', '.join(x for x in dict.fromkeys([city[LANGS.index(L)], ' / '.join(pick(L, COUNTRIES[c]) for c in cc)]) if x)   # «Singapore» once
 
 
 def kind_of(o):
     p = profiles()['profiles'].get(o['slug']) or {}
-    k = p.get('kind')
+    k = p.get('kind') or o.get('kind')
     if k: return k
     if o['tier'] != 'quantum-vendor' and re.search(r'\b(Universit|Institute of Technology|ETH )', o['name']): return 'university'
     if re.search(r'Supercomput|IT4Innovations|Computing Cent', o['name']) and o['tier'] != 'quantum-vendor': return 'computing-centre'
@@ -207,8 +220,8 @@ def is_company(o): return kind_of(o) in COMPANY_KINDS
 
 
 # ---------- the rows
-M_COLS = ('id', 'name', 'org', 'os', 'at', 'fam', 'arch', 'st', 'stt', 'd', 'dt', 'q', 'e2', 'e2c', 'acc', 'acct', 'cc', 'tech', 'codes', 'dec', 'ev', 'u', 'rec')
-O_COLS = ('id', 'name', 'al', 'kind', 'city', 'cc', 'fam', 'arch', 'co', 'host', 'nb', 'fy', 'fo', 'ceo', 'emp', 'fund', 'rev', 'lst', 'par', 'up', 'ab', 'nf', 'url')
+M_COLS = ('id', 'name', 'org', 'mk', 'pa', 'su', 'ow', 'op', 'si', 'hd', 'hw', 'pl', 'pc', 'fam', 'arch', 'st', 'stt', 'd', 'dt', 'q', 'e2', 'e2c', 'acc', 'acct', 'cc', 'tech', 'codes', 'dec', 'ev', 'u', 'rec')
+O_COLS = ('id', 'name', 'al', 'kind', 'city', 'cc', 'fam', 'arch', 'nb', 'fy', 'fo', 'ceo', 'emp', 'fund', 'rev', 'lst', 'par', 'up', 'ab', 'nf', 'url')
 
 
 def _machines():
@@ -216,11 +229,15 @@ def _machines():
 
 
 def machine_rows():
-    import orgs
-    rows = []; called = {o['slug']: o['name'] for o in orgs.load()['organisations']}
+    import parties
+    rows = []
     for m in _machines():
         p = m.get('profile') or {}; y, mo, da = date_key(m.get('status_date'), status_class(m['status']) == 'PLANNED')
-        at, mk = orgs.slug_for_machine(m['id']) or '', W.MADE_BY.get(m['id'])
+        who = [parties.holders(m['id'], k) for k in parties.ROLES]; pt = parties.of(m['id'])
+        # the maker's name as the register's line has it («Caltech (Endres group)»), or the makers' names where the table of roles names them
+        made = ' + '.join(parties.name(e['org']) + (' (%s)' % e['as'] if e['as'] else '') for e in pt['maker']) if pt['maker'][0]['url'] else m['org']
+        places = [list(dict.fromkeys(u[k] for u in pt['units'] if u[k])) for k in ('city', 'cc')]
+        if pt['kept'] and not places[1]: places[1] = country_codes(m.get('country'))
         tech = []
         for k in sorted(m['layers'], key=int):
             for c in m['layers'][k]:
@@ -228,7 +245,7 @@ def machine_rows():
         e2 = p.get('err_2q_median_num'); txt = str(p.get('err_2q_median') or '')
         claim = 1 if e2 and ((set(p.get('flags') or []) & CLAIM_FLAGS) or 'claim' in txt.lower()) else 0
         ec = m.get('evidence_counts') or {}; u = m.get('units') or {}
-        rows.append([m['id'], m['name'], called[mk] if mk else m['org'], mk or at, [at, m['org']] if mk and W.UNIT_OF.get(mk) != at else '', m['family'], m['map_path'], STATUS.index(status_class(m['status'])),
+        rows.append([m['id'], m['name'], made] + who + [parties.has_it(m['id']), parties.has_it(m['id'], True)] + places + [m['family'], m['map_path'], STATUS.index(status_class(m['status'])),
                      m['status'], y * 10000 + mo * 100 + da, m.get('status_date') or '', m.get('physical_qubits_num'), e2, claim,
                      access_classes(m.get('access')), m.get('access') or '', country_codes(m['country']), tech, [code_name(c) for c in m.get('codes_run') or []],
                      p.get('decoder_mode') or 'none', [ec.get('verified', 0), ec.get('total', 0)], str(u.get('built') or ''), len(m.get('records') or [])])
@@ -253,15 +270,14 @@ def own_names(o):
 
 
 def org_rows():
-    import orgs, org_card
+    import org_card
     P = profiles()['profiles']; rows = []
-    for o in orgs.load()['organisations']:
+    for o in everyone():
         p = P.get(o['slug']) or {}; f = p.get('facts') or {}
         city, cc = where(o)
-        own, co, hosted = machines_of(o)
         last = max(p['events'], key=lambda e: e['date']) if p.get('events') else None
         rows.append([o['slug'], o['name'], own_names(o), kind_of(o), city, cc, o.get('families', []), o.get('architectures', []),
-                     co, len(hosted), len(o.get('mentions', {}).get('briefs', [])) if isinstance(o.get('mentions'), dict) else 0,
+                     len(o.get('mentions', {}).get('briefs', [])) if isinstance(o.get('mentions'), dict) else 0,
                      int(str(f['founded']['v'])[:4]) if f.get('founded') else None, list((f.get('founders') or {}).get('v') or []), (f.get('ceo') or {}).get('v') or '',
                      _num(f.get('employees')), _num(f.get('funding_total')), _num(f.get('revenue')),
                      ['%s: %s' % (x['exchange'], x['ticker']) for x in (f.get('listing') or {}).get('v') or []], _tri(f['parent']['v']) if f.get('parent') else '',
@@ -276,10 +292,12 @@ FAM_S = {   # the qubit types in a word or two, for a table's cell; the full nam
 
 def names():
     """the names the lists print for the codes of the rows: a [en, ru, he] triple each"""
+    import parties
     G = json.load(open(os.path.join(ROOT, 'data', 'graph.json'), encoding='utf-8'))
     tri = lambda x: [pick(L, x) for L in LANGS]; nums = [l['n'] for l in G['layers']]; layer = {n['id']: nums.index(n['layer']) + 1 for n in G['nodes']}
     return {'fam': {k: list(FAMN[k]) for k in FAM_ORDER}, 'famS': {k: list(FAM_S[k]) for k in FAM_ORDER}, 'arch': {p['id']: [p['family'], tri(p.get('short') or p), tri(p)] for p in G['paths']},
             'st': [list(STATUS_N[s]) for s in STATUS], 'acc': {k: [list(v), list(ACCESS_DEF[k])] for k, v in ACCESS_CLASSES.items()},
+            'role': {c: list(parties.ROLE_S[k]) for c, k in zip(('mk', 'pa', 'su', 'ow', 'op', 'si'), parties.ROLES)},
             'cc': {k: list(v) for k, v in COUNTRIES.items()}, 'kind': {k: list(v) for k, v in KINDS.items()},
             'tech': {n['id']: tri(n) + [layer[n['id']]] for n in G['nodes']}, 'layer': [tri(l) for l in G['layers']],   # a technology's fourth value: its layer, 1…
             'code': {code_name(c): code_names(c) for m in _machines() for c in m.get('codes_run') or []}, 'state': [W.STATE.get(s, '') for s in STATUS], 'usd': usd()}
@@ -294,6 +312,7 @@ def usd():
 def data():
     import editions
     mr = machine_rows(); orr = org_rows(); n = names()
+    n['city'] = {c: [c] + list(W.CITY.get(c) or (c, c)) for c in sorted({c for r in mr for c in r[M_COLS.index('pl')]})}
     used = {c for r in mr for c in r[M_COLS.index('cc')]} | {c for r in orr for c in r[O_COLS.index('cc')]}
     n['cc'] = {k: v for k, v in n['cc'].items() if k in used}
     # the words of search (build/list_words.py)
@@ -304,10 +323,9 @@ def data():
 
 
 def counts():
-    """(machines, companies, organisations) — the figures on the buttons"""
-    import orgs
-    O = orgs.load()['organisations']
-    return len(_machines()), sum(1 for o in O if is_company(o)), len(O)
+    """(machines, companies that made one of them, organisations) — the figures on the buttons"""
+    O = everyone()
+    return len(_machines()), sum(1 for o in O if is_company(o) and machines_of(o)[0]), len(O)
 
 
 def scoped(css, pre):
@@ -341,10 +359,10 @@ def _js(x): return json.dumps(x, ensure_ascii=False, separators=(',', ':')).repl
 def version(css=''):
     """ten hex digits of everything the two files are made of: the pages ask for the files by it, so a browser that kept an older copy
     reads the new one (css: the page's own styles, from which the card's styles in lists.js come)"""
-    import org_card
+    import org_card, parties
     h = hashlib.sha256()
     for f in ('lists.css', 'lists.js'): h.update(open(os.path.join(HERE, f), 'rb').read())
-    for x in (css, org_card.ORG_CSS, _js(data())): h.update(x.encode('utf-8'))
+    for x in (css, org_card.ORG_CSS, parties.PARTY_CSS, _js(data())): h.update(x.encode('utf-8'))
     return h.hexdigest()[:10]
 
 

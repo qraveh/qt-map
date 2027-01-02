@@ -11,7 +11,7 @@
 .lx-sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .lx-i{flex:0 0 auto;display:inline-block;vertical-align:-2px}
 .lx-i[data-dir]:dir(rtl){transform:scaleX(-1)}
-.lx-sub{color:var(--ink2)} .lx-nil{color:var(--muted)}
+.lx-sub{color:var(--ink2)} .lx-nil{color:var(--muted)} .lx-self a.lx-o{color:var(--ink2)}
 .lx mark{background:color-mix(in srgb,var(--warn) 30%,transparent);color:inherit;border-radius:2px;padding:0}
 .lx-sw{display:inline-block;width:9px;height:9px;border-radius:2px;background:var(--c);flex:0 0 auto}
 .lx-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--c);flex:0 0 auto}
@@ -101,7 +101,8 @@
 .lx-n{color:var(--ink);font-weight:600;text-decoration:none;overflow-wrap:anywhere} .lx-row:hover .lx-n,.lx-n:focus-visible{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
 .lx-o{color:inherit;text-decoration:underline dotted;text-decoration-thickness:1px;text-decoration-color:color-mix(in srgb,currentColor 50%,transparent);text-underline-offset:3px} .lx-o:hover{color:var(--accent);text-decoration-style:solid}
 .lx-mag{display:block;width:54px;height:3px;margin:3px 0 0;margin-inline-start:auto;border-radius:2px;background:linear-gradient(var(--c),var(--c)) 0 0/var(--w) 100% no-repeat,var(--rule2)} .lx-mag:dir(rtl){background-position:100% 0,0 0}
-.lx-t .c-org{min-width:110px;max-width:190px} .lx-t .c-acc{min-width:96px;max-width:150px} .lx-t .c-arch{min-width:150px;max-width:220px} .lx-t .c-codes{max-width:240px} .lx-t .c-up{min-width:200px;max-width:340px} .lx-t .c-big{min-width:150px;max-width:220px} .lx-t .c-fam{min-width:120px} .lx-t .c-place{min-width:130px}
+.lx-t .c-org,.lx-t .c-ow,.lx-t .c-op,.lx-t .c-pl,.lx-t .c-rl{min-width:110px;max-width:190px} .lx-t .c-wh{min-width:190px;max-width:290px} .lx-t .c-at{min-width:220px;max-width:420px}
+.lx-wh{list-style:none;margin:0;padding:0} .lx-wh li+li{margin-top:3px} .lx-wh small{display:inline;color:var(--ink2);font-size:.92em} .lx-t .c-acc{min-width:96px;max-width:150px} .lx-t .c-arch{min-width:150px;max-width:220px} .lx-t .c-codes{max-width:240px} .lx-t .c-up{min-width:200px;max-width:340px} .lx-t .c-big{min-width:150px;max-width:220px} .lx-t .c-fam{min-width:120px} .lx-t .c-place{min-width:130px}
 .lx-clip,.lx-ev{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .lx-pk{opacity:.28;cursor:pointer} .lx-row:hover .lx-pk,.lx-pk:checked,.lx-pk:focus-visible,.lx-trayon .lx-pk{opacity:1}
 .lx-g th,.lx-t .lx-g th{position:sticky;top:33px;z-index:2;padding:0;background:var(--surface);border-bottom:1px solid var(--rule)} .lx-g button{appearance:none;display:flex;align-items:center;gap:7px;width:100%;min-height:34px;padding:6px 10px 4px;border:0;background:none;font-size:13.5px;font-weight:600;text-align:start} .lx-g button b{font-weight:500;color:var(--ink2)} .lx-g button .lx-i{transition:transform .15s;color:var(--muted)} .lx-g button[aria-expanded="false"] .lx-i{transform:rotate(-90deg)}

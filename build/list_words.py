@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """The words the two lists of the main page understand beside the names the register prints (2 Jan 2027, build/lists.py).
 
-Only for search, except CITY, CODE, MADE_BY and UNIT_OF: nothing else here states a fact about a machine or a company.
+Only for search, except CITY, CODE and UNIT_OF: nothing else here states a fact about a machine or a company.
   CITY    a city as Russian and Hebrew write it; the lists and the cards print it in the page's language
   SAID    how an organisation's name is said or typed in Russian and in Hebrew, its usual abbreviations
   TYPED   the same for the words of the machines' names («виллоу» is Willow)
@@ -11,8 +11,6 @@ Only for search, except CITY, CODE, MADE_BY and UNIT_OF: nothing else here state
   SKIP    words of a question that name no row («машины из Германии» asks for Germany)
   STATE   the other words for a status («запланированные», «работающие», «retired»)
   CODE    an error-correcting code as the lists and the cards print it in Russian and in Hebrew; a code written [[n,k,d]] needs no entry
-  MADE_BY the maker of a machine that the register files under another organisation: the centre that runs it or the company that owns the maker;
-          the register's own text of the row names the maker
   UNIT_OF a company with an entry of its own that belongs whole to another company of the register: its machines are its own, and the owner's card
           names them apart, as the machines of its subsidiary
 """
@@ -28,7 +26,18 @@ CITY = {
     'Pasadena': ('Пасадина', 'פסדינה'), 'Poznań': ('Познань', 'פוזנן'), 'Princeton': ('Принстон', 'פרינסטון'), 'Ramat Gan': ('Рамат-Ган', 'רמת גן'), 'Reading': ('Рединг', 'רדינג'), 'Redmond': ('Редмонд', 'רדמונד'),
     'Rome': ('Рим', 'רומא'), 'San Sebastián': ('Сан-Себастьян', 'סן סבסטיאן'), 'Santa Clara': ('Санта-Клара', 'סנטה קלרה'), 'Seattle': ('Сиэтл', 'סיאטל'), 'Shanghai': ('Шанхай', 'שנגחאי'), 'Shenzhen': ('Шэньчжэнь', 'שנג׳ן'),
     'Sherbrooke': ('Шербрук', 'שרברוק'), 'Siegen': ('Зиген', 'זיגן'), 'Stuttgart': ('Штутгарт', 'שטוטגרט'), 'Sydney': ('Сидней', 'סידני'), 'Taipei': ('Тайбэй', 'טאיפיי'), 'Tel Aviv': ('Тель-Авив', 'תל אביב'),
-    'Tokyo': ('Токио', 'טוקיו'), 'Toronto': ('Торонто', 'טורונטו'), 'Wako': ('Вако', 'ואקו'), 'Wuhan': ('Ухань', 'ווהאן'), 'Yorktown Heights': ('Йорктаун-Хайтс', 'יורקטאון הייטס'), 'Zurich': ('Цюрих', 'ציריך')}
+    'Tokyo': ('Токио', 'טוקיו'), 'Toronto': ('Торонто', 'טורונטו'), 'Wako': ('Вако', 'ואקו'), 'Wuhan': ('Ухань', 'ווהאן'), 'Yorktown Heights': ('Йорктаун-Хайтс', 'יורקטאון הייטס'), 'Zurich': ('Цюрих', 'ציריך'),
+    # places of the units and seats of the organisations of data/orgs/parties.json
+    'Jülich': ('Юлих', 'יוליך'), 'Harwell': ('Харуэлл', 'הארוול'), 'Tsukuba': ('Цукуба', 'צוקובה'), 'Bologna': ('Болонья', 'בולוניה'), 'Oak Ridge': ('Ок-Ридж', 'אוק רידג׳'), 'Okazaki': ('Окадзаки', 'אוקזאקי'),
+    'Osaka': ('Осака', 'אוסקה'), 'Huntsville': ('Хантсвилл', 'האנטסוויל'), 'Cleveland': ('Кливленд', 'קליבלנד'), 'Troy': ('Трой', 'טרוי'), 'Bromont': ('Бромон', 'ברומון'), 'Seoul': ('Сеул', 'סיאול'), 'Incheon': ('Инчхон', 'אינצ׳און'),
+    'Vitoria-Gasteiz': ('Витория-Гастейс', 'ויטוריה-גסטייס'), 'Amaravati': ('Амаравати', 'אמראווטי'), 'Bethesda': ('Бетесда', 'בת׳סדה'), 'Copenhagen': ('Копенгаген', 'קופנהגן'), 'Dhahran': ('Дахран', 'דהראן'),
+    'Santiago de Compostela': ('Сантьяго-де-Компостела', 'סנטיאגו דה קומפוסטלה'), 'Arlesheim': ('Арлесхайм', 'ארלסהיים'), 'Chattanooga': ('Чаттануга', 'צ׳טנוגה'), 'Miami': ('Майами', 'מיאמי'), 'Boca Raton': ('Бока-Ратон', 'בוקה רטון'),
+    'Bozeman': ('Бозмен', 'בוזמן'), 'Singapore': ('Сингапур', 'סינגפור'), 'Pittsburgh': ('Питтсбург', 'פיטסבורג'), 'Cheongju': ('Чхонджу', 'צ׳ונגג׳ו'), 'Campinas': ('Кампинас', 'קמפינאס'), 'Naples': ('Неаполь', 'נאפולי'),
+    'Chicago': ('Чикаго', 'שיקגו'), 'Perth': ('Перт', 'פרת׳'), 'Eindhoven': ('Эйндховен', 'איינדהובן'), 'Munich': ('Мюнхен', 'מינכן'), 'Leuven': ('Лёвен', 'לוון'), 'Malta': ('Мальта', 'מלטה'), 'Madrid': ('Мадрид', 'מדריד'),
+    'Pune': ('Пуна', 'פונה'), 'Trento': ('Тренто', 'טרנטו'), 'Milan': ('Милан', 'מילאנו'), 'Wuxi': ('Уси', 'וושי'), 'Geneva': ('Женева', 'ז׳נבה'), 'Nagoya': ('Нагоя', 'נאגויה'), 'Hellerup': ('Хеллеруп', 'הלרופ'),
+    'Roubaix': ('Рубе', 'רובה'), 'Como': ('Комо', 'קומו'), 'Frascati': ('Фраскати', 'פרסקטי'), 'Ulm': ('Ульм', 'אולם'), 'Hamburg': ('Гамбург', 'המבורג'), 'Ehningen': ('Энинген', 'אהנינגן'),
+    'Bruyères-le-Châtel': ('Брюйер-ле-Шатель', 'ברויר-לה-שאטל'), 'Kawasaki': ('Кавасаки', 'קוואסאקי'), 'Kobe': ('Кобе', 'קובה'), 'Lugano': ('Лугано', 'לוגאנו'), 'New York': ('Нью-Йорк', 'ניו יורק'), 'Dharwad': ('Дхарвад', 'דהארוואד'),
+    'Raichur': ('Райчур', 'ראיצ׳ור'), 'Kajaani': ('Каяани', 'קאיאני'), 'Luxembourg': ('Люксембург', 'לוקסמבורג'), 'Hannover': ('Ганновер', 'האנובר')}
 SAID = {
     'academia-sinica': 'академия синика тайвань אקדמיה סיניקה', 'alice-bob': 'алис боб элис אליס בוב', 'alpine-quantum-technologies': 'aqt альпин квантум אלפיין קוונטום',
     'amazon-web-services': 'aws amazon braket амазон авс אמזון', 'anyon-systems': 'эньон энион аньон אניון', 'arque-systems': 'арке арк ארקה', 'atom-computing': 'атом компьютинг אטום קומפיוטינג',
@@ -52,7 +61,33 @@ SAID = {
     'spinq-technology': 'спинкью спинк ספינקיו', 'tata-institute-of-fundamental-research': 'tifr институт тата טאטא', 'toshiba': 'тошиба тосиба טושיבה', 'tsinghua-university': 'цинхуа университет צינגהואה', 'turingq': 'тьюрингкью тьюринг טיורינג', 'universal-quantum': 'универсал квантум יוניברסל קוונטום',
     'university-of-innsbruck': 'инсбрукский университет инсбрук אוניברסיטת אינסברוק', 'university-of-maryland-college-park': 'umd jqi мэриленд мэрилендский университет אוניברסיטת מרילנד', 'university-of-oxford': 'оксфордский университет אוניברסיטת אוקספורד',
     'university-of-science-and-technology-of-china': 'ustc цзючжан zuchongzhi jiuzhang китайский университет науки и технологий האוניברסיטה למדע וטכנולוגיה של סין', 'vtt-technical-research-centre-of-finland': 'втт финский центр технических исследований המרכז הפיני למחקר טכני',
-    'xanadu': 'занаду ксанаду קסנדו זנאדו', 'yaqumo': 'якумо יאקומו', 'zhejiang-university': 'чжэцзянский университет чжэцзян ג׳ג׳יאנג', 'zhongke-kuyuan': 'cas cold atom чжункэ куюань 中科酷原', 'zhongqi-wuliang': 'чжунци улян 中气无量'}
+    'xanadu': 'занаду ксанаду קסנדו זנאדו', 'yaqumo': 'якумо יאקומו', 'zhejiang-university': 'чжэцзянский университет чжэцзян ג׳ג׳יאנג', 'zhongke-kuyuan': 'cas cold atom чжункэ куюань 中科酷原', 'zhongqi-wuliang': 'чжунци улян 中气无量',
+    # the organisations of parties.json
+    'aalto-university': 'университет аалто аалто אוניברסיטת אלטו', 'aist': 'аист национальный институт передовой промышленной науки и технологии', 'argonne-national-laboratory': 'аргоннская национальная лаборатория аргонн המעבדה הלאומית ארגון ארגון',
+    'atomology': 'атомолоджи', 'attocube': 'аттокуб', 'basque-government': 'правительство страны басков баски ממשלת חבל הבסקים', 'bluefors': 'блюфорс בלופורס', 'c-dac': 'си-дак', 'calcul-quebec': 'калькюль квебек קוויבק',
+    'cea': 'комиссариат по атомной энергии сеа הוועדה לאנרגיה אטומית', 'cesga': 'суперкомпьютерный центр галисии сесга מרכז מחשוב העל של גליסיה', 'china-mobile': 'чайна мобайл צ׳יינה מובייל',
+    'china-telecom-quantum-group': 'чайна телеком китай телеком צ׳יינה טלקום', 'chinese-academy-of-sciences': 'китайская академия наук кан האקדמיה הסינית למדעים', 'chipx': 'чипикс', 'chungbuk-national-university': 'национальный университет чхунбук',
+    'cineca': 'чинека צ׳ינקה', 'classiq': 'классик קלאסיק', 'cleveland-clinic': 'кливлендская клиника кливленд קליבלנד קליניק', 'csc': 'си-эс-си финский центр научных вычислений', 'cyxtera': 'сикстера', 'davidson-technologies': 'дэвидсон דוידסון',
+    'delft-university-of-technology': 'делфтский технический университет האוניברסיטה הטכנולוגית דלפט', 'digital-realty': 'диджитал риэлти דיגיטל ריאלטי', 'distriq': 'дистрик', 'dlr': 'германский центр авиации и космонавтики длр מרכז התעופה והחלל הגרמני',
+    'drdo': 'организация оборонных исследований и разработок индии', 'ecole-de-technologie-superieure': 'высшая технологическая школа монреаль', 'eldorado': 'эльдорадо אלדורדו', 'epb': 'чаттануга צ׳טנוגה', 'equinix': 'эквиникс אקוויניקס',
+    'eurohpc-ju': 'европейское совместное предприятие высокопроизводительных вычислений еврохпс', 'european-space-agency': 'европейское космическое агентство еса еска סוכנות החלל האירופית', 'fixstars': 'фиксстарс',
+    'florida-atlantic-university': 'атлантический университет флориды флорида אוניברסיטת פלורידה אטלנטיק', 'florida-international-university': 'международный университет флориды флорида אוניברסיטת פלורידה הבינלאומית',
+    'forschungszentrum-julich': 'юлих юлихский исследовательский центр יוליך', 'genci': 'женси', 'globalfoundries': 'глобал фаундрис глобалфаундрис גלובל פאונדריז', 'gmv': 'гмв', 'government-of-andhra-pradesh': 'андхра-прадеш אנדרה פרדש',
+    'hefei-national-laboratory': 'хэфэйская национальная лаборатория המעבדה הלאומית חפיי', 'horizon-quantum': 'хорайзон квантум הורייזון קוונטום', 'huazhong-university-of-science-and-technology': 'хуачжунский университет науки и технологии хуачжун',
+    'iiit-dharwad': 'дхарвад', 'iiit-raichur': 'райчур', 'ikerbasque': 'икербаск баскский научный фонд איקרבסק', 'illinois-quantum-and-microelectronics-park': 'иллинойс квантовый парк чикаго אילינוי', 'infineon': 'инфинеон אינפיניאון',
+    'institute-for-molecular-science': 'институт молекулярных наук המכון למדעים מולקולריים', 'kaist': 'кайст', 'kisti': 'кисти корейский институт научно-технической информации', 'larsen-toubro': 'ларсен и тубро לארסן וטוברו',
+    'leibniz-supercomputing-centre': 'лейбниц лейбницевский вычислительный центр лрц מרכז המחשוב לייבניץ לייבניץ', 'leibniz-university-hannover': 'ганноверский университет имени лейбница ганновер אוניברסיטת לייבניץ האנובר',
+    'montana-state-university': 'университет штата монтана монтана אוניברסיטת מונטנה', 'national-quantum-computing-centre': 'национальный центр квантовых вычислений המרכז הלאומי למחשוב קוונטי', 'nict': 'никт', 'notch-compute': 'нотч', 'ntt': 'нтт',
+    'nvidia': 'нвидиа нвидия אנבידיה', 'nxp-semiconductors': 'нхп эн-экс-пи', 'oak-ridge-national-laboratory': 'ок-ридж окридж национальная лаборатория אוק רידג׳ המעבדה הלאומית', 'oracle': 'оракл אורקל',
+    'osaka-university': 'университет осаки осакский университет אוניברסיטת אוסקה', 'ovhcloud': 'овх клауд', 'parityqc': 'парити', 'pinq2': 'пинк квебек פינק קוויבק',
+    'pittsburgh-supercomputing-center': 'питтсбургский суперкомпьютерный центр питтсбург פיטסבורג', 'ptb': 'физико-технический федеральный институт птб המכון הפיזיקלי-טכני הפדרלי', 'quantum-machines': 'квантум машинс קוונטום משינס',
+    'quantumbasel': 'квантум базель базель קוונטום באזל באזל', 'qunorth': 'кунорт קיונורת׳', 'rensselaer-polytechnic-institute': 'политехнический институт ренсселера рпи המכון הפוליטכני רנסלר',
+    'riken-center-for-computational-science': 'рикен центр вычислительных наук кобе ריקן מרכז מדעי החישוב', 'saudi-aramco': 'сауди арамко саудовская арамко ארמקו', 'sdt': 'сдт',
+    'shanghai-jiao-tong-university': 'шанхайский университет цзяотун цзяо тун אוניברסיטת ג׳יאו טונג שנגחאי', 'stmicroelectronics': 'стмикроэлектроникс эс-ти микроэлектроникс', 'tata-consultancy-services': 'тата טאטא',
+    'technical-university-of-braunschweig': 'брауншвейгский технический университет брауншвейг האוניברסיטה הטכנית בראונשווייג', 'tel-aviv-university': 'тель-авивский университет אוניברסיטת תל אביב',
+    'university-of-naples-federico-ii': 'неаполитанский университет федерико II неаполь אוניברסיטת נאפולי', 'university-of-tokyo': 'токийский университет אוניברסיטת טוקיו', 'university-of-trento': 'университет тренто трентский университет אוניברסיטת טרנטו',
+    'wuhan-institute-of-quantum-technology': 'уханьский институт квантовых технологий ухань ווהאן', 'wuhan-optics-valley-innovation-center': 'уханьский инновационный центр оптоэлектроники оптическая долина ухань ווהאן',
+    'wuhan-university': 'уханьский университет ухань אוניברסיטת ווהאן', 'yonsei-university': 'университет ёнсе йонсей אוניברסיטת יונסיי'}
 TYPED = {
     'ankaa': 'анкаа אנקאה', 'apollo': 'аполло אפולו', 'aquila': 'аквила אקווילה', 'aria': 'ария אריה', 'ascella': 'асцелла אסצלה', 'athena': 'афина אתנה', 'atlas': 'атлас אטלס', 'aurora': 'аврора אורורה',
     'belenos': 'беленос בלנוס', 'bell': 'белл בל', 'borealis': 'бореалис בוריאליס', 'boson': 'бозон בוזון', 'canopus': 'канопус קנופוס', 'carina': 'карина קרינה', 'cat': 'кот кошачий חתול', 'centaurus': 'центавр кентавр קנטאורוס', 'cepheus': 'цефей קפאוס',
@@ -102,5 +137,4 @@ CODE = {
     'stellated_dodecahedron_css': ('CSS-код звёздчатого додекаэдра', 'CSS של דודקהדרון מכוכב'), 'yb_erasure': ('код со стиранием на Yb', 'מחיקה ב-Yb'),
     'xzzx': ('XZZX', 'XZZX'), 'gkp': ('GKP', 'GKP'), 'heavy_hex': ('heavy hex', 'heavy hex'), 'iceberg': ('iceberg', 'iceberg'), 'matching': ('matching', 'matching'), 'generalized_bicycle': ('generalized bicycle', 'generalized bicycle'),
     'carbon': ('carbon', 'carbon'), 'many_hypercube': ('many-hypercube', 'many-hypercube'), 'c4_helix': ('C4 helix', 'C4 helix')}
-MADE_BY = {'psnc-piast-q': 'alpine-quantum-technologies', 'it4i-vlq': 'iqm', 'fraunhofer-ehningen': 'ibm', 'basq-system-two': 'ibm', 'hrl-eo-18q': 'hrl-laboratories-ibm'}
 UNIT_OF = {'hrl-laboratories-ibm': 'ibm'}
