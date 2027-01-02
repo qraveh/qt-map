@@ -48,6 +48,7 @@ def quoted(n, qs):
             vals.add(v * UNIT.get(u, 1))
             if table and not u: vals.add(v * table)
             if not u and v >= 1e5: exact.add(v)      # a cell of a table in thousands or millions whose heading is not quoted: all its figures must agree
+    for a, b in re.findall(r'(\d[\d,.]*)億([\d,]+)万', t): vals.add(float(a.replace(',', '')) * 1e8 + float(b.replace(',', '')) * 1e4)      # 91億5,000万円: two parts of one sum
     for w, v in (('千万元', 1e7), ('亿元', 1e8)):        # «突破千万元»: more than ten million yuan, without a figure
         if re.search('(?:突破|超过?|近)' + w, t): vals.add(v)
     for w, v in WORDNUM.items():

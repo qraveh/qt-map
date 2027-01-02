@@ -68,7 +68,7 @@ ROUND_REST = {'extension': ('расширение', 'הרחבה'), 'first close'
 
 def round_name(L, r):
     """«Series A, extension» → Раунд A, расширение / סבב A, הרחבה; None for a name that this function does not know (profiles_check.py asks for such names)"""
-    base, _, rest = r.partition(', '); m = re.fullmatch(r'Series ([A-H]\+?)', base)
+    base, _, rest = r.partition(', '); m = re.fullmatch(r'Series ([A-H]\d?\+?)', base)
     if not (m or base in ('Seed', 'Pre-seed')) or (rest and rest not in ROUND_REST): return None
     head = T(L, base, 'Раунд ' + m.group(1), 'סבב ' + m.group(1)) if m else T(L, base + ' round', {'Seed': 'Посевной раунд', 'Pre-seed': 'Предпосевной раунд'}[base], 'סבב ' + base)
     return head + (', ' + T(L, rest, *ROUND_REST[rest]) if rest else '')

@@ -8469,6 +8469,369 @@
     "fab"
    ]
   },
+  "optqc": {
+   "kind": "private",
+   "city": {
+    "en": "Tokyo",
+    "ru": "Токио",
+    "he": "טוקיו"
+   },
+   "cc": "JP",
+   "about": {
+    "en": "OptQC builds quantum computers that compute with continuous states of light. Its first machine, MoQuren, has been in operation at AIST's centre G-QuAT since July 2026 and is to become part of the centre's platform ABCI-Q. The company came out of the laboratory of Akira Furusawa at the University of Tokyo.",
+    "ru": "OptQC строит квантовые компьютеры, которые вычисляют на непрерывных состояниях света. Её первая машина, MoQuren, с июля 2026 года работает в центре G-QuAT института AIST и должна войти в платформу центра ABCI-Q. Компания вышла из лаборатории Akira Furusawa в Токийском университете.",
+    "he": "OptQC בונה מחשבים קוונטיים המחשבים במצבים רציפים של אור. המכונה הראשונה שלה, MoQuren, פועלת מיולי 2026 במרכז G-QuAT של AIST ואמורה להשתלב בפלטפורמה ABCI-Q של המרכז. החברה צמחה מהמעבדה של Akira Furusawa באוניברסיטת טוקיו."
+   },
+   "links": {
+    "site": "https://www.optqc.com/",
+    "news": "https://www.optqc.com/news-all",
+    "roadmap": "https://www.optqc.com/roadmap"
+   },
+   "checked": "2027-01-02",
+   "facts": {
+    "legal_name": {
+     "v": "OptQC Corp. (OptQC株式会社)",
+     "asof": "2027-01-02",
+     "src": [
+      "https://www.optqc.com/",
+      "https://www.optqc.com/company"
+     ],
+     "q": [
+      "©2024 OptQC Corp.",
+      "OptQC株式会社設立"
+     ],
+     "chk": 1
+    },
+    "kind": {
+     "v": "private",
+     "asof": "2026-08-26",
+     "src": [
+      "https://thebridge.jp/2026/08/optqc-raises-7-billion-yen-series-a2"
+     ],
+     "q": [
+      "シリーズ A2 ラウンドで総額70億円を第三者割当増資により調達したと発表した"
+     ],
+     "chk": 1
+    },
+    "founded": {
+     "v": "2024-09-02",
+     "asof": "2027-01-02",
+     "src": [
+      "https://www.optqc.com/company"
+     ],
+     "q": [
+      "ワリット、古澤と共にOptQCを創業 … 2024年9月2日 … OptQC株式会社設立"
+     ],
+     "chk": 1
+    },
+    "founders": {
+     "v": [
+      "Kan Takase (高瀬寛)",
+      "Warit Asavanant (ワリット・アサバナント)",
+      "Akira Furusawa (古澤明)"
+     ],
+     "asof": "2027-01-02",
+     "src": [
+      "https://www.optqc.com/company",
+      "https://businessnetwork.jp/article/31408/",
+      "https://news.mynavi.jp/techplus/article/20260727-4746605/"
+     ],
+     "q": [
+      "ワリット、古澤と共にOptQCを創業 … 代表取締役 CEO 高瀬 寛 … 取締役 CTO ワリット・アサバナント … 取締役 古澤 明",
+      "OptQC 代表取締役 CEOの高瀬寛氏",
+      "光量子コンピュータ研究の第一人者として知られる東京大学の古澤明教授の研究成果を事業化することを目的に設立された東大発のスタートアップだ"
+     ],
+     "chk": 1
+    },
+    "origin": {
+     "v": {
+      "en": "the laboratory of Akira Furusawa at the University of Tokyo",
+      "ru": "лаборатория Akira Furusawa в Токийском университете",
+      "he": "המעבדה של Akira Furusawa באוניברסיטת טוקיו"
+     },
+     "asof": "2026-07-27",
+     "src": [
+      "https://news.mynavi.jp/techplus/article/20260727-4746605/",
+      "https://www.optqc.com/company"
+     ],
+     "q": [
+      "光量子コンピュータ研究の第一人者として知られる東京大学の古澤明教授の研究成果を事業化することを目的に設立された東大発のスタートアップだ",
+      "東京大学古澤研究室における光量子技術の基礎研究を起点に"
+     ],
+     "chk": 1
+    },
+    "hq": {
+     "v": {
+      "en": "Tokyo, Japan",
+      "ru": "Токио, Япония",
+      "he": "טוקיו, יפן"
+     },
+     "asof": "2027-01-02",
+     "src": [
+      "https://www.optqc.com/company"
+     ],
+     "q": [
+      "東京都豊島区西池袋3-28-13 … IT tower TOKYO 15階"
+     ],
+     "chk": 1
+    },
+    "sites": {
+     "v": [
+      {
+       "place": {
+        "en": "Tokyo, Japan",
+        "ru": "Токио, Япония",
+        "he": "טוקיו, יפן"
+       },
+       "what": {
+        "en": "laboratory beside the head office",
+        "ru": "лаборатория при головном офисе",
+        "he": "מעבדה לצד המשרד הראשי"
+       }
+      }
+     ],
+     "asof": "2027-01-02",
+     "src": [
+      "https://www.optqc.com/company"
+     ],
+     "q": [
+      "東京都豊島区西池袋3-28-13 … ※本社併設の研究所"
+     ],
+     "chk": 1
+    },
+    "ceo": {
+     "v": "Kan Takase (高瀬寛)",
+     "title": {
+      "en": "chief executive",
+      "ru": "генеральный директор",
+      "he": "מנכ״ל"
+     },
+     "asof": "2027-01-02",
+     "src": [
+      "https://www.optqc.com/company",
+      "https://businessnetwork.jp/article/31408/"
+     ],
+     "q": [
+      "代表取締役 CEO 高瀬 寛",
+      "OptQC 代表取締役 CEOの高瀬寛氏"
+     ],
+     "chk": 1
+    },
+    "funding_total": {
+     "v": "JPY 9.15 billion (91億5,000万円)",
+     "n": 9150000000,
+     "cur": "JPY",
+     "covers": {
+      "en": "equity from three rounds: Seed, A1 and A2",
+      "ru": "акционерный капитал трёх раундов: посевного, A1 и A2",
+      "he": "הון מניות משלושה סבבים: Seed, A1 ו-A2"
+     },
+     "asof": "2026-08-26",
+     "src": [
+      "https://thebridge.jp/2026/08/optqc-raises-7-billion-yen-series-a2"
+     ],
+     "q": [
+      "2025年1月のシード6億5,000万円、2025年10月のシリーズ A1 の15億円と合わせ、累計調達額は91億5,000万円となる。"
+     ],
+     "chk": 1
+    },
+    "systems": {
+     "v": {
+      "en": "one machine, MoQuren, in operation at AIST's centre G-QuAT",
+      "ru": "одна машина, MoQuren, работает в центре G-QuAT института AIST",
+      "he": "מכונה אחת, MoQuren, פועלת במרכז G-QuAT של AIST"
+     },
+     "asof": "2026-07-27",
+     "src": [
+      "https://news.mynavi.jp/techplus/article/20260727-4746605/",
+      "https://www.aist.go.jp/aist_e/news/au20260722.html"
+     ],
+     "q": [
+      "OptQC製の商用レベルの光量子コンピュータ1号機となる「MoQuren(モクレン)」を産総研の量子・AI融合技術ビジネス開発グローバル研究センター(G-QuAT)に設置し",
+      "has commenced operations at G-QuAT."
+     ],
+     "chk": 1
+    },
+    "products": {
+     "v": [
+      "MoQuren"
+     ],
+     "asof": "2026-07-27",
+     "src": [
+      "https://news.mynavi.jp/techplus/article/20260727-4746605/",
+      "https://www.aist.go.jp/aist_e/news/au20260722.html"
+     ],
+     "q": [
+      "OptQC製の商用レベルの光量子コンピュータ1号機となる「MoQuren(モクレン)」を産総研の量子・AI融合技術ビジネス開発グローバル研究センター(G-QuAT)に設置し … 光の連続的な状態を利用して計算を行う … 100入力(量子アナログ)に対応し",
+      "It operates at room temperature and ambient pressure."
+     ],
+     "chk": 1
+    },
+    "access": {
+     "v": [
+      {
+       "en": "at AIST's centre G-QuAT; it is to become part of the platform ABCI-Q, open to companies and research institutions",
+       "ru": "в центре G-QuAT института AIST; машина должна войти в платформу ABCI-Q, открытую компаниям и научным институтам",
+       "he": "במרכז G-QuAT של AIST; המכונה אמורה להשתלב בפלטפורמה ABCI-Q, הפתוחה לחברות ולמוסדות מחקר"
+      }
+     ],
+     "asof": "2026-07-27",
+     "src": [
+      "https://www.aist.go.jp/aist_e/news/au20260722.html",
+      "https://news.mynavi.jp/techplus/article/20260727-4746605/"
+     ],
+     "q": [
+      "has commenced operations at G-QuAT. … This will facilitate early application development by enterprises and research institutions.",
+      "この基盤の一部として、「MoQuren」を導入する"
+     ],
+     "chk": 1
+    },
+    "partners": {
+     "v": [
+      "NTT",
+      "AIST"
+     ],
+     "asof": "2026-08-26",
+     "src": [
+      "https://thebridge.jp/2026/08/optqc-raises-7-billion-yen-series-a2",
+      "https://businessnetwork.jp/article/31408/",
+      "https://news.mynavi.jp/techplus/article/20260727-4746605/"
+     ],
+     "q": [
+      "リード投資家は NTT で、事業会社や独立系 VC、公的機関を含む21社が参加している。",
+      "OptQCと光量子コンピューターの実現に向けて連携協定を締結したことを発表",
+      "OptQC製の商用レベルの光量子コンピュータ1号機となる「MoQuren(モクレン)」を産総研の量子・AI融合技術ビジネス開発グローバル研究センター(G-QuAT)に設置し"
+     ],
+     "chk": 1
+    },
+    "roadmap": {
+     "v": {
+      "en": "practical use of the first machine in fiscal 2026; a large and fast model in fiscal 2028; a machine that joins qubits with analog computing in fiscal 2029",
+      "ru": "практическое использование первой машины в 2026 финансовом году; большая быстрая модель в 2028 финансовом году; машина, соединяющая кубиты с аналоговыми вычислениями, в 2029 финансовом году",
+      "he": "שימוש מעשי במכונה הראשונה בשנת הכספים 2026; דגם גדול ומהיר בשנת הכספים 2028; מכונה המשלבת קיוביטים עם חישוב אנלוגי בשנת הכספים 2029"
+     },
+     "asof": "2026-12-30",
+     "src": [
+      "https://www.optqc.com/roadmap",
+      "https://businessnetwork.jp/article/31408/",
+      "https://news.mynavi.jp/techplus/article/20260727-4746605/"
+     ],
+     "q": [
+      "2026年度には、国内外での実用的な利用を予定しています。 … 2028年度予定 … 2029年度予定",
+      "「2030年に世界トップレベルの100万量子ビット」",
+      "2028年内の一般公開を目指す … 2029年内の一般公開を予定している … 量子ビット・アナログハイブリッドモデル"
+     ],
+     "chk": 1
+    }
+   },
+   "events": [
+    {
+     "date": "2024-09-02",
+     "kind": "founding",
+     "text": {
+      "en": "Founded by Kan Takase with Warit Asavanant and Akira Furusawa",
+      "ru": "Основана Kan Takase вместе с Warit Asavanant и Akira Furusawa",
+      "he": "נוסדה בידי Kan Takase יחד עם Warit Asavanant ו-Akira Furusawa"
+     },
+     "src": [
+      "https://www.optqc.com/company"
+     ],
+     "q": [
+      "ワリット、古澤と共にOptQCを創業 … 2024年9月2日 … 東京大学古澤研究室における光量子技術の基礎研究を起点に"
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2025-01",
+     "kind": "funding",
+     "round": "Seed",
+     "n": 650000000,
+     "cur": "JPY",
+     "src": [
+      "https://thebridge.jp/2026/08/optqc-raises-7-billion-yen-series-a2"
+     ],
+     "q": [
+      "2025年1月のシード6億5,000万円、2025年10月のシリーズ A1 の15億円と合わせ、累計調達額は91億5,000万円となる。"
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2025-10",
+     "kind": "funding",
+     "round": "Series A1",
+     "n": 1500000000,
+     "cur": "JPY",
+     "src": [
+      "https://thebridge.jp/2026/08/optqc-raises-7-billion-yen-series-a2"
+     ],
+     "q": [
+      "2025年1月のシード6億5,000万円、2025年10月のシリーズ A1 の15億円と合わせ、累計調達額は91億5,000万円となる。"
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2025-11-18",
+     "kind": "partnership",
+     "text": {
+      "en": "Agreement with NTT on building optical quantum computers; the aim is a million qubits in 2030",
+      "ru": "Соглашение с NTT о создании оптических квантовых компьютеров; цель: миллион кубитов в 2030 году",
+      "he": "הסכם עם NTT על בניית מחשבים קוונטיים אופטיים; היעד: מיליון קיוביטים ב-2030"
+     },
+     "src": [
+      "https://businessnetwork.jp/article/31408/"
+     ],
+     "q": [
+      "OptQCと光量子コンピューターの実現に向けて連携協定を締結したことを発表 … 2025年11月18日に開催した記者説明会で … 「2030年に世界トップレベルの100万量子ビット」"
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2026-07-21",
+     "kind": "product",
+     "text": {
+      "en": "MoQuren, its first machine, is announced in operation at AIST's centre G-QuAT",
+      "ru": "Объявлено, что MoQuren, её первая машина, работает в центре G-QuAT института AIST",
+      "he": "הוכרז כי MoQuren, המכונה הראשונה שלה, פועלת במרכז G-QuAT של AIST"
+     },
+     "src": [
+      "https://news.mynavi.jp/techplus/article/20260727-4746605/",
+      "https://www.aist.go.jp/aist_e/news/au20260722.html"
+     ],
+     "q": [
+      "OptQC製の商用レベルの光量子コンピュータ1号機となる「MoQuren(モクレン)」を産総研の量子・AI融合技術ビジネス開発グローバル研究センター(G-QuAT)に設置し … 両者は7月21日、",
+      "has commenced operations at G-QuAT."
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2026-08",
+     "kind": "funding",
+     "round": "Series A2",
+     "n": 7000000000,
+     "cur": "JPY",
+     "lead": [
+      "NTT"
+     ],
+     "src": [
+      "https://thebridge.jp/2026/08/optqc-raises-7-billion-yen-series-a2"
+     ],
+     "q": [
+      "シリーズ A2 ラウンドで総額70億円を第三者割当増資により調達したと発表した … リード投資家は NTT で、事業会社や独立系 VC、公的機関を含む21社が参加している。"
+     ],
+     "chk": 1,
+     "note": {
+      "en": "21 investors in all",
+      "ru": "всего 21 инвестор",
+      "he": "21 משקיעים בסך הכול"
+     }
+    }
+   ],
+   "gaps": [
+    "employees",
+    "fab",
+    "customers"
+   ]
+  },
   "orca-computing": {
    "kind": "private",
    "city": {
@@ -11424,6 +11787,1228 @@
     "funding_total"
    ]
   },
+  "qilimanjaro-quantum-tech": {
+   "kind": "private",
+   "city": {
+    "en": "Barcelona",
+    "ru": "Барселона",
+    "he": "ברצלונה"
+   },
+   "cc": "ES",
+   "about": {
+    "en": "Qilimanjaro Quantum Tech builds quantum computers on superconducting fluxonium qubits, analog and digital ones. An analog machine with 10 qubits was inaugurated at the Barcelona Supercomputing Center in May 2026. The company sells machines for the customer's own site, gives access through its cloud service SpeQtrum and runs a quantum data centre of its own in Barcelona.",
+    "ru": "Qilimanjaro Quantum Tech строит квантовые компьютеры на сверхпроводниковых кубитах-флаксониумах, аналоговые и цифровые. Аналоговая машина на 10 кубитов открыта в Барселонском суперкомпьютерном центре в мае 2026 года. Компания продаёт машины для установки у заказчика, даёт доступ через свой облачный сервис SpeQtrum и держит в Барселоне собственный квантовый центр обработки данных.",
+    "he": "Qilimanjaro Quantum Tech בונה מחשבים קוונטיים המבוססים על קיוביטי פלוקסוניום מוליכי-על, אנלוגיים ודיגיטליים. מכונה אנלוגית בת 10 קיוביטים נחנכה במרכז מחשבי-העל של ברצלונה במאי 2026. החברה מוכרת מכונות להתקנה באתר הלקוח, נותנת גישה דרך שירות הענן שלה SpeQtrum ומפעילה בברצלונה מרכז נתונים קוונטי משלה."
+   },
+   "links": {
+    "site": "https://qilimanjaro.tech/",
+    "news": "https://qilimanjaro.tech/press-release"
+   },
+   "checked": "2027-01-02",
+   "facts": {
+    "legal_name": {
+     "v": "Qilimanjaro Quantum Tech SL",
+     "asof": "2020-08",
+     "src": [
+      "https://www.ub.edu/web/ub/en/menu_eines/noticies/2020/08/003.html?"
+     ],
+     "q": [
+      "created Qilimanjaro Quantum Tech SL"
+     ],
+     "chk": 1
+    },
+    "kind": {
+     "v": "private",
+     "asof": "2026-10-14",
+     "src": [
+      "https://qilimanjaro.tech/press-release"
+     ],
+     "q": [
+      "Qilimanjaro Quantum Tech announces a nearly €20 million first close of its Series A, led by Indra Group"
+     ],
+     "chk": 1
+    },
+    "founded": {
+     "v": "2019",
+     "asof": "2026-05-28",
+     "src": [
+      "https://qilimanjaro.tech/qilimanjaros-new-analog-quantum-system-inaugurated-at-the-barcelona-supercomputing-center/",
+      "https://thequantuminsider.com/2026/10/14/qilimanjaro-quantum-tech-announces-nearly-e20-million-first-close-of-series-a-led-by-indra-group/"
+     ],
+     "q": [
+      "Founded in 2019",
+      "Founded in Barcelona in 2019."
+     ],
+     "chk": 1
+    },
+    "founders": {
+     "v": [
+      "José Ignacio Latorre",
+      "Pol Forn",
+      "Artur Garcia",
+      "Víctor Canivell",
+      "Jordi Blasco"
+     ],
+     "asof": "2020-08",
+     "src": [
+      "https://www.ub.edu/web/ub/en/menu_eines/noticies/2020/08/003.html?"
+     ],
+     "q": [
+      "The founding team is also formed by Víctor Canivell and Jordi Blasco … led by Professor José Ignacio Latorre, from the Faculty of Physics of the University of Barcelona … and formed by Pol Forn, from the Institute for High Energy Physics (IFAE) … Artur Garcia, from the Barcelona Supercomputing Center (BSC)"
+     ],
+     "chk": 1
+    },
+    "origin": {
+     "v": {
+      "en": "spin-off of the University of Barcelona, the Barcelona Supercomputing Center and the Institute for High Energy Physics (IFAE)",
+      "ru": "выделилась из Барселонского университета, Барселонского суперкомпьютерного центра и Института физики высоких энергий (IFAE)",
+      "he": "חברת spin-off של אוניברסיטת ברצלונה, של מרכז מחשבי-העל של ברצלונה ושל המכון לפיזיקה של אנרגיות גבוהות (IFAE)"
+     },
+     "asof": "2020-08",
+     "src": [
+      "https://www.ub.edu/web/ub/en/menu_eines/noticies/2020/08/003.html?"
+     ],
+     "q": [
+      "a spin-off by the UB, BSC and IFAE"
+     ],
+     "chk": 1
+    },
+    "hq": {
+     "v": {
+      "en": "Barcelona, Spain",
+      "ru": "Барселона, Испания",
+      "he": "ברצלונה, ספרד"
+     },
+     "asof": "2027-01-02",
+     "src": [
+      "https://qilimanjaro.tech/",
+      "https://qilimanjaro.tech/qilimanjaro-selected-for-europes-supreme-pilot-line-to-scale-superconducting-quantum-chip-manufacturing/"
+     ],
+     "q": [
+      "Carrer de Veneçuela, 74, Sant Martí, 08019 Barcelona",
+      "Headquartered in Barcelona."
+     ],
+     "chk": 1
+    },
+    "sites": {
+     "v": [
+      {
+       "place": {
+        "en": "Barcelona, Spain",
+        "ru": "Барселона, Испания",
+        "he": "ברצלונה, ספרד"
+       },
+       "what": {
+        "en": "its own quantum data centre, opened in November 2025",
+        "ru": "собственный квантовый центр обработки данных, открыт в ноябре 2025 года",
+        "he": "מרכז נתונים קוונטי משלה, נפתח בנובמבר 2025"
+       }
+      }
+     ],
+     "asof": "2025-11-06",
+     "src": [
+      "https://www.catalannews.com/tech-science/item/qilimanjaro-launches-worlds-first-multimodal-quantum-data-center-in-barcelona"
+     ],
+     "q": [
+      "Qilimanjaro launches world's first multimodal Quantum Data Centre in Barcelona … First published: November 6, 2025 08:10 PM"
+     ],
+     "chk": 1
+    },
+    "ceo": {
+     "v": "Marta P. Estarellas",
+     "title": {
+      "en": "chief executive",
+      "ru": "генеральный директор",
+      "he": "מנכ״ל"
+     },
+     "asof": "2026-10-14",
+     "src": [
+      "https://thequantuminsider.com/2026/10/14/qilimanjaro-quantum-tech-announces-nearly-e20-million-first-close-of-series-a-led-by-indra-group/",
+      "https://qilimanjaro.tech/qilimanjaros-new-analog-quantum-system-inaugurated-at-the-barcelona-supercomputing-center/"
+     ],
+     "q": [
+      "Marta P. Estarellas, CEO of Qilimanjaro Quantum Tech.",
+      "CEO, Qilimanjaro Quantum Tech"
+     ],
+     "chk": 1
+    },
+    "employees": {
+     "v": "80",
+     "n": 80,
+     "asof": "2026-10-14",
+     "src": [
+      "https://thequantuminsider.com/2026/10/14/qilimanjaro-quantum-tech-announces-nearly-e20-million-first-close-of-series-a-led-by-indra-group/"
+     ],
+     "q": [
+      "The company has 80 employees representing more than 22 nationalities."
+     ],
+     "chk": 1
+    },
+    "systems": {
+     "v": {
+      "en": "eight quantum systems deployed",
+      "ru": "восемь развёрнутых квантовых систем",
+      "he": "שמונה מערכות קוונטיות מוצבות"
+     },
+     "asof": "2026-10-14",
+     "src": [
+      "https://thequantuminsider.com/2026/10/14/qilimanjaro-quantum-tech-announces-nearly-e20-million-first-close-of-series-a-led-by-indra-group/"
+     ],
+     "q": [
+      "has deployed eight quantum systems"
+     ],
+     "chk": 1
+    },
+    "products": {
+     "v": [
+      "SpeQtrum",
+      "Prism",
+      "Aurora",
+      "EduQit",
+      "QiliSDK"
+     ],
+     "asof": "2027-01-02",
+     "src": [
+      "https://qilimanjaro.tech/",
+      "https://qilimanjaro.tech/press-release"
+     ],
+     "q": [
+      "Access analog and digital quantum systems alongside classical computing resources, all through one cloud platform. … SpeQtrum Cloud … Prism … Aurora … Entry-tier system with an analog or digital fluxonium-based QPU … QiliSDK enhances its CUDA-Q Backend by enabling multi-GPU execution",
+      "Qilimanjaro Launches EduQit: A Build-Your-Own Quantum Computer for Education and Research"
+     ],
+     "chk": 1
+    },
+    "access": {
+     "v": [
+      {
+       "en": "own cloud SpeQtrum",
+       "ru": "собственное облако SpeQtrum",
+       "he": "ענן משלה, SpeQtrum"
+      },
+      {
+       "en": "sale for the customer's own site",
+       "ru": "продажа для установки у заказчика",
+       "he": "מכירה להתקנה באתר הלקוח"
+      }
+     ],
+     "asof": "2027-01-02",
+     "src": [
+      "https://qilimanjaro.tech/",
+      "https://qilimanjaro.tech/qilimanjaro-selected-for-europes-supreme-pilot-line-to-scale-superconducting-quantum-chip-manufacturing/"
+     ],
+     "q": [
+      "Access analog and digital quantum systems alongside classical computing resources, all through one cloud platform. … On-premises Systems",
+      "provides remote access to multimodal data centers that combine analog, digital, and classical computing."
+     ],
+     "chk": 1
+    },
+    "customers": {
+     "v": [
+      {
+       "en": "Barcelona Supercomputing Center",
+       "ru": "Барселонский суперкомпьютерный центр",
+       "he": "מרכז מחשבי-העל של ברצלונה"
+      }
+     ],
+     "asof": "2026-05-28",
+     "src": [
+      "https://qilimanjaro.tech/qilimanjaros-new-analog-quantum-system-inaugurated-at-the-barcelona-supercomputing-center/"
+     ],
+     "q": [
+      "the new analog quantum computer built by Qilimanjaro Quantum Tech was inaugurated at the Barcelona Supercomputing Center"
+     ],
+     "chk": 1
+    },
+    "partners": {
+     "v": [
+      {
+       "en": "SUPREME, the European pilot line for superconducting chips",
+       "ru": "SUPREME, европейская опытная линия сверхпроводниковых чипов",
+       "he": "SUPREME, קו הניסיון האירופי לשבבים מוליכי-על"
+      },
+      "Oxigen Data Center"
+     ],
+     "asof": "2026-05-13",
+     "src": [
+      "https://qilimanjaro.tech/press-release",
+      "https://qilimanjaro.tech/qilimanjaro-selected-for-europes-supreme-pilot-line-to-scale-superconducting-quantum-chip-manufacturing/"
+     ],
+     "q": [
+      "Qilimanjaro Selected for Europe's SUPREME Pilot Line to Scale Superconducting Quantum Chip Manufacturing … Qilimanjaro and Oxigen Data Center to Explore the Integration of Multimodal Quantum Computers within Commercial Data Centers",
+      "Coordinated by VTT Technical Research Centre of Finland."
+     ],
+     "chk": 1
+    },
+    "roadmap": {
+     "v": {
+      "en": "two further generations of its analog processor for the Barcelona Supercomputing Center, with deliveries planned for 2026 and 2027",
+      "ru": "ещё два поколения аналогового процессора для Барселонского суперкомпьютерного центра, поставки намечены на 2026 и 2027 годы",
+      "he": "שני דורות נוספים של המעבד האנלוגי שלה עבור מרכז מחשבי-העל של ברצלונה, שאספקתם מתוכננת ל-2026 ול-2027"
+     },
+     "asof": "2026-05-28",
+     "src": [
+      "https://qilimanjaro.tech/qilimanjaros-new-analog-quantum-system-inaugurated-at-the-barcelona-supercomputing-center/"
+     ],
+     "q": [
+      "two further AQPU generations scheduled for delivery in 2026 and 2027 … three generations of Adiabatic Quantum Processing Units (AQPUs) … The new system will be accessible through EuroHPC and the Spanish Supercomputing Network (RES) access calls"
+     ],
+     "chk": 1
+    }
+   },
+   "events": [
+    {
+     "date": "2019",
+     "kind": "founding",
+     "text": {
+      "en": "Founded in Barcelona",
+      "ru": "Основана в Барселоне",
+      "he": "נוסדה בברצלונה"
+     },
+     "src": [
+      "https://thequantuminsider.com/2026/10/14/qilimanjaro-quantum-tech-announces-nearly-e20-million-first-close-of-series-a-led-by-indra-group/",
+      "https://www.ub.edu/web/ub/en/menu_eines/noticies/2020/08/003.html?"
+     ],
+     "q": [
+      "Founded in Barcelona in 2019.",
+      "a spin-off by the UB, BSC and IFAE"
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2025-11-06",
+     "kind": "facility",
+     "text": {
+      "en": "Opens its own quantum data centre in Barcelona, planned for a dozen quantum computers",
+      "ru": "Открыт собственный квантовый центр обработки данных в Барселоне, рассчитанный на двенадцать квантовых компьютеров",
+      "he": "נפתח בברצלונה מרכז נתונים קוונטי משלה, המתוכנן לתריסר מחשבים קוונטיים"
+     },
+     "src": [
+      "https://www.catalannews.com/tech-science/item/qilimanjaro-launches-worlds-first-multimodal-quantum-data-center-in-barcelona"
+     ],
+     "q": [
+      "The centre will have a dozen quantum computers. … Qilimanjaro launches world's first multimodal Quantum Data Centre in Barcelona … First published: November 6, 2025 08:10 PM"
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2026-01-29",
+     "kind": "product",
+     "text": {
+      "en": "Presents EduQit, a quantum computer for teaching and research that the buyer assembles",
+      "ru": "Выпущен EduQit, квантовый компьютер для обучения и исследований, который собирает сам покупатель",
+      "he": "הושק EduQit, מחשב קוונטי להוראה ולמחקר שהקונה מרכיב בעצמו"
+     },
+     "src": [
+      "https://qilimanjaro.tech/press-release"
+     ],
+     "q": [
+      "Qilimanjaro Launches EduQit: A Build-Your-Own Quantum Computer for Education and Research"
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2026-05-13",
+     "kind": "programme",
+     "text": {
+      "en": "Joins SUPREME, the European pilot line for superconducting chips, as a user",
+      "ru": "Вошла как пользователь в SUPREME, европейскую опытную линию сверхпроводниковых чипов",
+      "he": "הצטרפה כמשתמשת ל-SUPREME, קו הניסיון האירופי לשבבים מוליכי-על"
+     },
+     "src": [
+      "https://qilimanjaro.tech/qilimanjaro-selected-for-europes-supreme-pilot-line-to-scale-superconducting-quantum-chip-manufacturing/",
+      "https://qilimanjaro.tech/press-release"
+     ],
+     "q": [
+      "The company will serve as an end user in the consortium … Coordinated by VTT Technical Research Centre of Finland.",
+      "Qilimanjaro Selected for Europe's SUPREME Pilot Line to Scale Superconducting Quantum Chip Manufacturing"
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2026-05-28",
+     "kind": "delivery",
+     "text": {
+      "en": "Its analog machine with 10 qubits is inaugurated at the Barcelona Supercomputing Center, the first of three generations",
+      "ru": "В Барселонском суперкомпьютерном центре открыта её аналоговая машина на 10 кубитов, первое из трёх поколений",
+      "he": "המכונה האנלוגית שלה בת 10 קיוביטים נחנכה במרכז מחשבי-העל של ברצלונה, הראשונה משלושה דורות"
+     },
+     "src": [
+      "https://qilimanjaro.tech/qilimanjaros-new-analog-quantum-system-inaugurated-at-the-barcelona-supercomputing-center/"
+     ],
+     "q": [
+      "the new analog quantum computer built by Qilimanjaro Quantum Tech was inaugurated at the Barcelona Supercomputing Center … beginning with a 10 analog qubit system … a project amounting to a total of €8.5 million and co-financed by the … three generations of Adiabatic Quantum Processing Units (AQPUs)"
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2026-09-11",
+     "kind": "programme",
+     "text": {
+      "en": "Chosen for the Quantum Grand Challenge of EuroHPC",
+      "ru": "Отобрана для Quantum Grand Challenge программы EuroHPC",
+      "he": "נבחרה ל-Quantum Grand Challenge של EuroHPC"
+     },
+     "src": [
+      "https://qilimanjaro.tech/press-release"
+     ],
+     "q": [
+      "Qilimanjaro selected for the EuroHPC Quantum Grand Challenge"
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2026-10-14",
+     "kind": "funding",
+     "src": [
+      "https://qilimanjaro.tech/press-release",
+      "https://qilimanjaro.tech/company"
+     ],
+     "q": [
+      "Indra Group invests €10 million through IndraMind, while SETT renews its support with €9.6 million. … Qilimanjaro Quantum Tech announces a nearly €20 million first close of its Series A, led by Indra Group … The company expects to complete the round in the final quarter of 2026 with Avançsa and other existing investors.",
+      "This company is backed by the Spanish Society for Technological Transformation (SETT), a public business entity"
+     ],
+     "chk": 1,
+     "text": {
+      "en": "First close of the Series A, nearly €20 million: €10 million from Indra Group, which leads it, and €9.6 million from the state body SETT",
+      "ru": "Первое закрытие раунда A, почти €20 млн: €10 млн от ведущего инвестора Indra Group и €9.6 млн от государственной структуры SETT",
+      "he": "סגירה ראשונה של סבב A, כמעט €20 מיליון: €10 מיליון מ-Indra Group, המובילה אותו, ו-€9.6 מיליון מהגוף הממשלתי SETT"
+     }
+    }
+   ],
+   "gaps": [
+    "funding_total",
+    "fab"
+   ]
+  },
+  "qolab": {
+   "kind": "private",
+   "city": {
+    "en": "Los Angeles",
+    "ru": "Лос-Анджелес",
+    "he": "לוס אנג׳לס"
+   },
+   "cc": "US",
+   "about": {
+    "en": "Qolab develops quantum computers on superconducting qubits. Its first product, Qolab Start, works with up to six devices in one cooldown and is offered for the customer's own site or over the cloud. Its first devices were installed at the Israeli Quantum Computing Center in December 2025.",
+    "ru": "Qolab разрабатывает квантовые компьютеры на сверхпроводниковых кубитах. Её первый продукт, Qolab Start, вмещает до шести устройств на одно охлаждение и предлагается для установки у заказчика или через облако. Первые устройства установлены в Израильском центре квантовых вычислений в декабре 2025 года.",
+    "he": "Qolab מפתחת מחשבים קוונטיים המבוססים על קיוביטים מוליכי-על. המוצר הראשון שלה, Qolab Start, עובד עם עד שישה התקנים בקירור אחד ומוצע להתקנה באתר הלקוח או דרך הענן. ההתקנים הראשונים שלה הותקנו במרכז הישראלי למחשוב קוונטי בדצמבר 2025."
+   },
+   "links": {
+    "site": "https://qolab.ai/",
+    "news": "https://qolab.ai/newsroom",
+    "investors": "https://qolab.ai/investors"
+   },
+   "checked": "2027-01-02",
+   "facts": {
+    "legal_name": {
+     "v": "Qolab Inc.",
+     "asof": "2026-07-02",
+     "src": [
+      "https://qolab.ai/press-releases/qolab-announces-54-2-million-series-b-financing-and-commitments-led-by-uc-investments"
+     ],
+     "q": [
+      "SANTA BARBARA, Calif. — July 2, 2026 — Qolab Inc., a leader in quantum computing hardware, today announced"
+     ],
+     "chk": 1
+    },
+    "kind": {
+     "v": "private",
+     "asof": "2026-07-02",
+     "src": [
+      "https://qolab.ai/about"
+     ],
+     "q": [
+      "Qolab announces $54.2 million Series B financing and commitments led by UC Investments"
+     ],
+     "chk": 1
+    },
+    "founded": {
+     "v": "2022",
+     "asof": "2027-01-02",
+     "src": [
+      "https://qolab.ai/about"
+     ],
+     "q": [
+      "Founded to pursue manufacturable superconducting quantum hardware. … 2022"
+     ],
+     "chk": 1
+    },
+    "founders": {
+     "v": [
+      "Alan Ho",
+      "John Martinis",
+      "Robert McDermott"
+     ],
+     "asof": "2026-07-02",
+     "src": [
+      "https://qolab.ai/press-releases/qolab-announces-54-2-million-series-b-financing-and-commitments-led-by-uc-investments",
+      "https://thequantuminsider.com/2024/12/30/qolab-secures-16m-in-series-a-to-advance-scalable-superconducting-quantum-computing/"
+     ],
+     "q": [
+      "Alan Ho, co-founder and CEO of Qolab … Qolab co-founder and Chief Technology Officer Dr. John Martinis",
+      "Dr. Robert McDermott, Head of Hardware and cofounder"
+     ],
+     "chk": 1
+    },
+    "sites": {
+     "v": [
+      {
+       "place": {
+        "en": "Los Angeles, California, USA",
+        "ru": "Лос-Анджелес, Калифорния, США",
+        "he": "לוס אנג׳לס, קליפורניה, ארצות הברית"
+       },
+       "what": {
+        "en": "office",
+        "ru": "офис",
+        "he": "משרד"
+       }
+      },
+      {
+       "place": {
+        "en": "Madison, Wisconsin, USA",
+        "ru": "Мэдисон, Висконсин, США",
+        "he": "מדיסון, ויסקונסין, ארצות הברית"
+       },
+       "what": {
+        "en": "laboratory",
+        "ru": "лаборатория",
+        "he": "מעבדה"
+       }
+      }
+     ],
+     "asof": "2027-01-02",
+     "src": [
+      "https://qolab.ai/about"
+     ],
+     "q": [
+      "Office: Los Angeles, CA … Lab: Madison, WI"
+     ],
+     "chk": 1,
+     "note": {
+      "en": "its releases are dated from Madison and from Santa Barbara; none of the pages read names a head office",
+      "ru": "её релизы помечены Мэдисоном и Санта-Барбарой; ни одна прочитанная страница не называет головной офис",
+      "he": "ההודעות שלה נשלחו ממדיסון ומסנטה ברברה; אף אחד מהדפים שנקראו אינו נוקב במשרד ראשי"
+     }
+    },
+    "ceo": {
+     "v": "Alan Ho",
+     "title": {
+      "en": "chief executive",
+      "ru": "генеральный директор",
+      "he": "מנכ״ל"
+     },
+     "asof": "2026-07-02",
+     "src": [
+      "https://qolab.ai/press-releases/qolab-announces-54-2-million-series-b-financing-and-commitments-led-by-uc-investments"
+     ],
+     "q": [
+      "Alan Ho, co-founder and CEO of Qolab"
+     ],
+     "chk": 1
+    },
+    "products": {
+     "v": [
+      "Qolab Start"
+     ],
+     "asof": "2027-01-02",
+     "src": [
+      "https://qolab.ai/about",
+      "https://qolab.ai/"
+     ],
+     "q": [
+      "Launched Qolab Start, Qolab's first deployable superconducting QPU platform",
+      "up to six devices in a single cooldown"
+     ],
+     "chk": 1
+    },
+    "access": {
+     "v": [
+      {
+       "en": "sale for the customer's own site",
+       "ru": "продажа для установки у заказчика",
+       "he": "מכירה להתקנה באתר הלקוח"
+      },
+      {
+       "en": "over the cloud",
+       "ru": "через облако",
+       "he": "דרך הענן"
+      },
+      {
+       "en": "devices at the Israeli Quantum Computing Center",
+       "ru": "устройства в Израильском центре квантовых вычислений",
+       "he": "התקנים במרכז הישראלי למחשוב קוונטי"
+      }
+     ],
+     "asof": "2027-01-02",
+     "src": [
+      "https://qolab.ai/",
+      "https://www.businesswire.com/news/home/20251223142847/en/Qolab-Concludes-2025-with-Key-Strategic-Collaborations-to-Advance-Quantum-Hardware"
+     ],
+     "q": [
+      "available on-premise or via cloud access",
+      "The company deployed its first superconducting-qubit devices at the Israeli Quantum Computing Center (IQCC)."
+     ],
+     "chk": 1
+    },
+    "customers": {
+     "v": [
+      {
+       "en": "Israeli Quantum Computing Center",
+       "ru": "Израильский центр квантовых вычислений",
+       "he": "המרכז הישראלי למחשוב קוונטי"
+      }
+     ],
+     "asof": "2025-12-23",
+     "src": [
+      "https://www.businesswire.com/news/home/20251223142847/en/Qolab-Concludes-2025-with-Key-Strategic-Collaborations-to-Advance-Quantum-Hardware"
+     ],
+     "q": [
+      "The company deployed its first superconducting-qubit devices at the Israeli Quantum Computing Center (IQCC)."
+     ],
+     "chk": 1
+    },
+    "partners": {
+     "v": [
+      "Western Digital",
+      "Applied Materials",
+      "Hewlett Packard Enterprise",
+      "Synopsys",
+      "Quantum Machines",
+      "1QBit"
+     ],
+     "asof": "2025-12-23",
+     "src": [
+      "https://www.businesswire.com/news/home/20251223142847/en/Qolab-Concludes-2025-with-Key-Strategic-Collaborations-to-Advance-Quantum-Hardware",
+      "https://www.businesswire.com/news/home/20251211351171/en/Qolab-Secures-Strategic-Investment-from-Western-Digital-to-Accelerate-the-Next-Wave-of-Quantum-Innovation",
+      "https://quantumcomputingreport.com/qolab-secures-series-a-investment-from-applied-ventures-and-announces-collaboration-to-advance-quantum-computing-manufacturing/"
+     ],
+     "q": [
+      "includes Hewlett Packard Enterprise, Synopsys, Quantum Machines, 1Qbit … a strategic investment from Western Digital (Nasdaq: WDC)",
+      "world-class expertise in materials science, precision manufacturing, and nanofabrication",
+      "has announced an investment from Applied Ventures, LLC, the venture capital arm of Applied Materials, Inc."
+     ],
+     "chk": 1
+    }
+   },
+   "events": [
+    {
+     "date": "2022",
+     "kind": "founding",
+     "text": {
+      "en": "Founded",
+      "ru": "Основана",
+      "he": "נוסדה"
+     },
+     "src": [
+      "https://qolab.ai/about"
+     ],
+     "q": [
+      "Founded to pursue manufacturable superconducting quantum hardware. … 2022"
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2024-12-30",
+     "kind": "funding",
+     "round": "Series A",
+     "n": 16000000,
+     "cur": "USD",
+     "lead": [
+      "Octave Ventures"
+     ],
+     "src": [
+      "https://thequantuminsider.com/2024/12/30/qolab-secures-16m-in-series-a-to-advance-scalable-superconducting-quantum-computing/"
+     ],
+     "q": [
+      "Qolab, Inc. secured over $16 million in its Series A funding round … led by Octave Ventures with co-investments from the Development Bank of Japan, WARF, and Phoenix Venture Partners"
+     ],
+     "chk": 1,
+     "over": true
+    },
+    {
+     "date": "2024",
+     "kind": "programme",
+     "text": {
+      "en": "With partners from the semiconductor industry publishes a technical plan for a quantum supercomputer",
+      "ru": "Вместе с партнёрами из полупроводниковой отрасли опубликован технический план квантового суперкомпьютера",
+      "he": "פורסמה עם שותפים מתעשיית המוליכים למחצה תוכנית טכנית למחשב-על קוונטי"
+     },
+     "src": [
+      "https://qolab.ai/about"
+     ],
+     "q": [
+      "Published technical roadmap with semiconductor partners: How to Build a Quantum Supercomputer"
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2025-03-17",
+     "kind": "funding",
+     "text": {
+      "en": "Applied Ventures, the venture arm of Applied Materials, invests, and the two companies begin to work together on making superconducting qubits; amount not disclosed",
+      "ru": "Инвестировала Applied Ventures, венчурное подразделение Applied Materials; компании начали вместе работать над изготовлением сверхпроводниковых кубитов; сумма не раскрыта",
+      "he": "Applied Ventures, זרוע הון הסיכון של Applied Materials, השקיעה, ושתי החברות החלו לעבוד יחד על ייצור קיוביטים מוליכי-על; הסכום לא פורסם"
+     },
+     "src": [
+      "https://quantumcomputingreport.com/qolab-secures-series-a-investment-from-applied-ventures-and-announces-collaboration-to-advance-quantum-computing-manufacturing/"
+     ],
+     "q": [
+      "has announced an investment from Applied Ventures, LLC, the venture capital arm of Applied Materials, Inc. … supports a collaboration aimed at advancing advance the development and scalable manufacturing of superconducting qubits"
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2025-04",
+     "kind": "programme",
+     "text": {
+      "en": "Takes part with Hewlett Packard Enterprise in DARPA's Quantum Benchmarking Initiative",
+      "ru": "Вместе с Hewlett Packard Enterprise вошла в программу Quantum Benchmarking Initiative агентства DARPA",
+      "he": "נכנסה עם Hewlett Packard Enterprise לתוכנית Quantum Benchmarking Initiative של DARPA"
+     },
+     "src": [
+      "https://www.businesswire.com/news/home/20251211351171/en/Qolab-Secures-Strategic-Investment-from-Western-Digital-to-Accelerate-the-Next-Wave-of-Quantum-Innovation",
+      "https://www.businesswire.com/news/home/20251223142847/en/Qolab-Concludes-2025-with-Key-Strategic-Collaborations-to-Advance-Quantum-Hardware"
+     ],
+     "q": [
+      "Qolab and HPE participate in DARPA's Quantum Benchmarking Initiative",
+      "co-lead a consortium building a quantum supercomputer"
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2025-12-11",
+     "kind": "funding",
+     "text": {
+      "en": "Western Digital invests and brings its knowledge of materials and nanofabrication; amount not disclosed",
+      "ru": "Инвестировала Western Digital, которая вносит и свои знания о материалах и нанотехнологии; сумма не раскрыта",
+      "he": "Western Digital השקיעה ומביאה גם את הידע שלה בחומרים ובייצור ננומטרי; הסכום לא פורסם"
+     },
+     "src": [
+      "https://www.businesswire.com/news/home/20251223142847/en/Qolab-Concludes-2025-with-Key-Strategic-Collaborations-to-Advance-Quantum-Hardware",
+      "https://www.businesswire.com/news/home/20251211351171/en/Qolab-Secures-Strategic-Investment-from-Western-Digital-to-Accelerate-the-Next-Wave-of-Quantum-Innovation"
+     ],
+     "q": [
+      "a strategic investment from Western Digital (Nasdaq: WDC)",
+      "world-class expertise in materials science, precision manufacturing, and nanofabrication"
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2025-12",
+     "kind": "delivery",
+     "text": {
+      "en": "Its first devices are installed at the Israeli Quantum Computing Center",
+      "ru": "Первые её устройства установлены в Израильском центре квантовых вычислений",
+      "he": "ההתקנים הראשונים שלה הותקנו במרכז הישראלי למחשוב קוונטי"
+     },
+     "src": [
+      "https://www.businesswire.com/news/home/20251223142847/en/Qolab-Concludes-2025-with-Key-Strategic-Collaborations-to-Advance-Quantum-Hardware"
+     ],
+     "q": [
+      "The company deployed its first superconducting-qubit devices at the Israeli Quantum Computing Center (IQCC)."
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2025",
+     "kind": "product",
+     "text": {
+      "en": "Presents Qolab Start, its first platform with superconducting processors for the customer's own site",
+      "ru": "Выпущена Qolab Start, её первая платформа со сверхпроводниковыми процессорами для установки у заказчика",
+      "he": "הושקה Qolab Start, הפלטפורמה הראשונה שלה עם מעבדים מוליכי-על להתקנה באתר הלקוח"
+     },
+     "src": [
+      "https://qolab.ai/about"
+     ],
+     "q": [
+      "Launched Qolab Start, Qolab's first deployable superconducting QPU platform"
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2026-07-02",
+     "kind": "funding",
+     "round": "Series B",
+     "n": 54200000,
+     "cur": "USD",
+     "lead": [
+      "UC Investments"
+     ],
+     "src": [
+      "https://qolab.ai/press-releases/qolab-announces-54-2-million-series-b-financing-and-commitments-led-by-uc-investments"
+     ],
+     "q": [
+      "represents total funding of $54.2 million for the company … The round was led by UC Investments (the University of California Office of the Chief Investment Officer). … the conversion of an aggregate of $12.6 million in convertible securities … a commitment for an aggregate of $10 million in future convertible securities"
+     ],
+     "chk": 1,
+     "note": {
+      "en": "the sum counts $12.6 million of converted securities and $10 million promised for later",
+      "ru": "в сумму входят $12.6 млн конвертированных бумаг и $10 млн, обещанные на будущее",
+      "he": "הסכום כולל $12.6 מיליון בניירות ערך שהומרו ו-$10 מיליון שהובטחו לעתיד"
+     }
+    }
+   ],
+   "gaps": [
+    "hq",
+    "employees",
+    "funding_total",
+    "fab",
+    "roadmap",
+    "systems"
+   ]
+  },
+  "qpiai": {
+   "kind": "private",
+   "city": {
+    "en": "Bengaluru",
+    "ru": "Бенгалуру",
+    "he": "בנגלורו"
+   },
+   "cc": "IN",
+   "about": {
+    "en": "QpiAI builds quantum computers on superconducting qubits and makes the processors in a foundry of its own in Bengaluru. Its machine Indus has 25 qubits, its processor Kaveri 64. In March 2026 it won a contract for an Indus for the Indian Institutes of Information Technology in Dharwad and Raichur; access over the cloud is given on request.",
+    "ru": "QpiAI строит квантовые компьютеры на сверхпроводниковых кубитах и делает процессоры на собственной фабрике в Бенгалуру. В её машине Indus 25 кубитов, в процессоре Kaveri 64. В марте 2026 года получен контракт на Indus для Индийских институтов информационных технологий в Дхарваде и Райчуре; доступ через облако открывают по запросу.",
+    "he": "QpiAI בונה מחשבים קוונטיים המבוססים על קיוביטים מוליכי-על ומייצרת את המעבדים במפעל משלה בבנגלורו. במכונה שלה Indus יש 25 קיוביטים, ובמעבד Kaveri 64. במרץ 2026 זכתה בחוזה ל-Indus עבור המכונים ההודיים לטכנולוגיית מידע בדהרוואד ובראיצ׳ור; גישה דרך הענן ניתנת לפי בקשה."
+   },
+   "links": {
+    "site": "https://www.qpiai.tech/",
+    "news": "https://www.qpiai.tech/newsroom"
+   },
+   "checked": "2027-01-02",
+   "facts": {
+    "kind": {
+     "v": "private",
+     "asof": "2026-08-17",
+     "src": [
+      "https://yourstory.com/2026/08/qpiai-asia-largest-quantum-chip-foundry-targets-10000-qubit-processors",
+      "https://techcrunch.com/2025/07/16/india-eyes-global-quantum-computer-push-and-qpiai-is-its-chosen-vehicle"
+     ],
+     "q": [
+      "QpiAI raised $32 million in a Series A round in 2025 led by Avataar Ventures and the National Quantum Mission.",
+      "considering an initial public offering in either 2026 or 2027"
+     ],
+     "chk": 1
+    },
+    "founded": {
+     "v": "2019",
+     "asof": "2025-07-16",
+     "src": [
+      "https://techcrunch.com/2025/07/16/india-eyes-global-quantum-computer-push-and-qpiai-is-its-chosen-vehicle"
+     ],
+     "q": [
+      "Founded in 2019"
+     ],
+     "chk": 1
+    },
+    "founders": {
+     "v": [
+      "Nagendra Nagaraja"
+     ],
+     "asof": "2026-08-17",
+     "src": [
+      "https://thequantuminsider.com/2026/08/17/qpiai-opens-quantum-chip-foundry-in-india-targets-10000-qubit-processors/",
+      "https://techcrunch.com/2025/07/16/india-eyes-global-quantum-computer-push-and-qpiai-is-its-chosen-vehicle"
+     ],
+     "q": [
+      "founder and CEO Nagendra Nagaraja",
+      "QpiAI founder and CEO Nagendra Nagaraja"
+     ],
+     "chk": 1
+    },
+    "hq": {
+     "v": {
+      "en": "Bengaluru, India",
+      "ru": "Бенгалуру, Индия",
+      "he": "בנגלורו, הודו"
+     },
+     "asof": "2025-07-16",
+     "src": [
+      "https://techcrunch.com/2025/07/16/india-eyes-global-quantum-computer-push-and-qpiai-is-its-chosen-vehicle"
+     ],
+     "q": [
+      "the Bengaluru-headquartered startup"
+     ],
+     "chk": 1
+    },
+    "sites": {
+     "v": [
+      {
+       "place": {
+        "en": "Milpitas, California, USA",
+        "ru": "Милпитас, Калифорния, США",
+        "he": "מילפיטס, קליפורניה, ארצות הברית"
+       },
+       "what": {
+        "en": "office",
+        "ru": "офис",
+        "he": "משרד"
+       }
+      },
+      {
+       "place": {
+        "en": "Espoo, Finland",
+        "ru": "Эспоо, Финляндия",
+        "he": "אספו, פינלנד"
+       },
+       "what": {
+        "en": "office",
+        "ru": "офис",
+        "he": "משרד"
+       }
+      },
+      {
+       "place": {
+        "en": "Singapore",
+        "ru": "Сингапур",
+        "he": "סינגפור"
+       },
+       "what": {
+        "en": "office",
+        "ru": "офис",
+        "he": "משרד"
+       }
+      }
+     ],
+     "asof": "2027-01-02",
+     "src": [
+      "https://www.qpiai.tech/about",
+      "https://yourstory.com/2026/08/qpiai-asia-largest-quantum-chip-foundry-targets-10000-qubit-processors"
+     ],
+     "q": [
+      "Finland Oy Otakaari 5 A, 02150 Espoo Finland … FalconX Suite # 217 691 S Milpitas Blvd.Milpitas CA 95035 … 1 Harbourfront Avenue, #14-07, Keppel Bay Tower, Singapore 098632",
+      "on Monday inaugurated an eight-inch quantum processing unit manufacturing facility at Jakkur in Bengaluru … 70,000-square-foot research and development centre"
+     ],
+     "chk": 1
+    },
+    "ceo": {
+     "v": "Nagendra Nagaraja",
+     "title": {
+      "en": "founder, chairman and chief executive",
+      "ru": "основатель, председатель совета директоров и генеральный директор",
+      "he": "מייסד, יו״ר ומנכ״ל"
+     },
+     "asof": "2027-01-02",
+     "src": [
+      "https://www.qpiai.tech/about"
+     ],
+     "q": [
+      "Dr. Nagendra Nagaraja, PhD … Founder, CEO and Chairman of the Board"
+     ],
+     "chk": 1
+    },
+    "employees": {
+     "v": "100",
+     "n": 100,
+     "asof": "2025-07-16",
+     "src": [
+      "https://techcrunch.com/2025/07/16/india-eyes-global-quantum-computer-push-and-qpiai-is-its-chosen-vehicle"
+     ],
+     "q": [
+      "QpiAI employs a 100-person team"
+     ],
+     "chk": 1
+    },
+    "valuation": {
+     "v": "USD 162 million",
+     "n": 162000000,
+     "cur": "USD",
+     "covers": {
+      "en": "after the money of the Series A of July 2025",
+      "ru": "с деньгами раунда A, июль 2025 года",
+      "he": "אחרי הכסף של סבב A מיולי 2025"
+     },
+     "asof": "2025-07-16",
+     "src": [
+      "https://techcrunch.com/2025/07/16/india-eyes-global-quantum-computer-push-and-qpiai-is-its-chosen-vehicle"
+     ],
+     "q": [
+      "at a post-money valuation of $162 million"
+     ],
+     "chk": 1
+    },
+    "products": {
+     "v": [
+      "QpiAI Indus",
+      "QpiAI Kaveri",
+      "QpiAI-Quantum"
+     ],
+     "asof": "2027-01-02",
+     "src": [
+      "https://www.qpiai.tech/",
+      "https://www.qpiai.tech/newsroom"
+     ],
+     "q": [
+      "QpiAI Kaveri is a 64-qubit superconducting quantum processor chip. … end-to-end Quantum Developer's Platform",
+      "QpiAI Awarded Contract to Install 25-Qubit QpiAI Indus System at IIIT-Dharwad and Raichur"
+     ],
+     "chk": 1
+    },
+    "access": {
+     "v": [
+      {
+       "en": "sale for the customer's own site",
+       "ru": "продажа для установки у заказчика",
+       "he": "מכירה להתקנה באתר הלקוח"
+      },
+      {
+       "en": "own cloud, on request",
+       "ru": "собственное облако, по запросу",
+       "he": "ענן משלה, לפי בקשה"
+      }
+     ],
+     "asof": "2027-01-02",
+     "src": [
+      "https://www.qpiai.tech/",
+      "https://www.qpiai.tech/newsroom"
+     ],
+     "q": [
+      "Contact us for Early QCaaS Access.",
+      "QpiAI Awarded Contract to Install 25-Qubit QpiAI Indus System at IIIT-Dharwad and Raichur"
+     ],
+     "chk": 1
+    },
+    "fab": {
+     "v": {
+      "en": "its own eight-inch foundry in Jakkur, Bengaluru; the second phase opened in August 2026",
+      "ru": "собственная фабрика на восьмидюймовых пластинах в Джаккуре, Бенгалуру; вторая очередь открыта в августе 2026 года",
+      "he": "מפעל ייצור משלה לפרוסות של שמונה אינץ׳ בג׳קור, בנגלורו; השלב השני נפתח באוגוסט 2026"
+     },
+     "asof": "2026-08-17",
+     "src": [
+      "https://yourstory.com/2026/08/qpiai-asia-largest-quantum-chip-foundry-targets-10000-qubit-processors",
+      "https://thequantuminsider.com/2026/08/17/qpiai-opens-quantum-chip-foundry-in-india-targets-10000-qubit-processors/"
+     ],
+     "q": [
+      "on Monday inaugurated an eight-inch quantum processing unit manufacturing facility at Jakkur in Bengaluru … flip-chip superconducting processors with up to 128 qubits … It has fabricated four processors so far.",
+      "on Monday inaugurated the second phase"
+     ],
+     "chk": 1
+    },
+    "customers": {
+     "v": [
+      "IIIT Dharwad",
+      "IIIT Raichur",
+      "Alliance University"
+     ],
+     "asof": "2026-03-11",
+     "src": [
+      "https://www.qpiai.tech/newsroom",
+      "https://techcrunch.com/2025/07/16/india-eyes-global-quantum-computer-push-and-qpiai-is-its-chosen-vehicle"
+     ],
+     "q": [
+      "QpiAI Awarded Contract to Install 25-Qubit QpiAI Indus System at IIIT-Dharwad and Raichur … QpiAI and Alliance University Launch AU QUASAR - India's First 8-Qubit Quantum Computing Experience Center",
+      "around 20 customers in India and the U.S."
+     ],
+     "chk": 1
+    },
+    "partners": {
+     "v": [
+      "Singapore Management University",
+      "Alliance University"
+     ],
+     "asof": "2026-10-28",
+     "src": [
+      "https://www.qpiai.tech/newsroom"
+     ],
+     "q": [
+      "QpiAI and Singapore Management University Sign Strategic MOU to Advance Quantum-AI Innovation … QpiAI and Alliance University Launch AU QUASAR - India's First 8-Qubit Quantum Computing Experience Center"
+     ],
+     "chk": 1
+    },
+    "roadmap": {
+     "v": {
+      "en": "the third phase of its foundry in 2027; a processor with up to 10,000 physical qubits; 100 logical qubits by 2030",
+      "ru": "третья очередь фабрики в 2027 году; процессор до 10,000 физических кубитов; 100 логических кубитов к 2030 году",
+      "he": "השלב השלישי של המפעל ב-2027; מעבד בן עד 10,000 קיוביטים פיזיים; 100 קיוביטים לוגיים עד 2030"
+     },
+     "asof": "2026-08-17",
+     "src": [
+      "https://yourstory.com/2026/08/qpiai-asia-largest-quantum-chip-foundry-targets-10000-qubit-processors",
+      "https://techcrunch.com/2025/07/16/india-eyes-global-quantum-computer-push-and-qpiai-is-its-chosen-vehicle"
+     ],
+     "q": [
+      "A third phase, scheduled for completion in 2027 … fabricate a QPU containing as many as 10,000 physical qubits",
+      "develop a 100-logical qubit system by 2030"
+     ],
+     "chk": 1
+    }
+   },
+   "events": [
+    {
+     "date": "2019",
+     "kind": "founding",
+     "text": {
+      "en": "Founded",
+      "ru": "Основана",
+      "he": "נוסדה"
+     },
+     "src": [
+      "https://techcrunch.com/2025/07/16/india-eyes-global-quantum-computer-push-and-qpiai-is-its-chosen-vehicle"
+     ],
+     "q": [
+      "Founded in 2019 … QpiAI founder and CEO Nagendra Nagaraja"
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2024-06",
+     "kind": "funding",
+     "src": [
+      "https://techcrunch.com/2025/07/16/india-eyes-global-quantum-computer-push-and-qpiai-is-its-chosen-vehicle"
+     ],
+     "q": [
+      "In June of last year, QpiAI raised $6.5 million in a pre-Series A round"
+     ],
+     "chk": 1,
+     "text": {
+      "en": "Pre-Series A round of $6.5 million",
+      "ru": "Раунд перед серией A на $6.5 млн",
+      "he": "סבב Pre-Series A של $6.5 מיליון"
+     }
+    },
+    {
+     "date": "2025-04",
+     "kind": "product",
+     "text": {
+      "en": "Presents Indus, a quantum computer with 25 superconducting qubits",
+      "ru": "Выпущена Indus, квантовый компьютер на 25 сверхпроводниковых кубитов",
+      "he": "הושקה Indus, מחשב קוונטי בן 25 קיוביטים מוליכי-על"
+     },
+     "src": [
+      "https://techcrunch.com/2025/07/16/india-eyes-global-quantum-computer-push-and-qpiai-is-its-chosen-vehicle"
+     ],
+     "q": [
+      "which it launched in April with 25 superconducting qubits"
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2025-07-16",
+     "kind": "funding",
+     "round": "Series A",
+     "n": 32000000,
+     "cur": "USD",
+     "lead": [
+      "Avataar Ventures",
+      "National Quantum Mission"
+     ],
+     "src": [
+      "https://techcrunch.com/2025/07/16/india-eyes-global-quantum-computer-push-and-qpiai-is-its-chosen-vehicle",
+      "https://thequantuminsider.com/2025/07/17/qpiai-raises-32-million-usd-inr-279-cr-in-series-a-round-led-by-avataar-ventures-and-national-quantum-mission/"
+     ],
+     "q": [
+      "has raised $32 million in a new funding round co-led by the Indian government … co-led QpiAI’s all-equity Series A round, alongside Avataar Ventures … at a post-money valuation of $162 million",
+      "QpiAI has raised $32 million in a Series A round led by Avataar Ventures and India's National Quantum Mission."
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2025-11-04",
+     "kind": "product",
+     "text": {
+      "en": "Presents Kaveri, a superconducting processor with 64 qubits",
+      "ru": "Показан Kaveri, сверхпроводниковый процессор на 64 кубита",
+      "he": "הוצג Kaveri, מעבד מוליך-על בן 64 קיוביטים"
+     },
+     "src": [
+      "https://www.qpiai.tech/newsroom",
+      "https://www.qpiai.tech/"
+     ],
+     "q": [
+      "Bengaluru's QpiAI Rolls Out 64-Qubit Superconducting Quantum Chip",
+      "QpiAI Kaveri is a 64-qubit superconducting quantum processor chip."
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2026-02-12",
+     "kind": "partnership",
+     "text": {
+      "en": "Opens with Alliance University the centre AU QUASAR, where one can try quantum computing on 8 qubits",
+      "ru": "Вместе с Alliance University открыт центр AU QUASAR, где можно познакомиться с квантовыми вычислениями на 8 кубитах",
+      "he": "נפתח עם Alliance University המרכז AU QUASAR, שבו אפשר להתנסות בחישוב קוונטי על 8 קיוביטים"
+     },
+     "src": [
+      "https://www.qpiai.tech/newsroom"
+     ],
+     "q": [
+      "QpiAI and Alliance University Launch AU QUASAR - India's First 8-Qubit Quantum Computing Experience Center"
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2026-03-11",
+     "kind": "contract",
+     "text": {
+      "en": "Contract for an Indus with 25 qubits for the Indian Institutes of Information Technology in Dharwad and Raichur",
+      "ru": "Контракт на Indus с 25 кубитами для Индийских институтов информационных технологий в Дхарваде и Райчуре",
+      "he": "חוזה ל-Indus בת 25 קיוביטים עבור המכונים ההודיים לטכנולוגיית מידע בדהרוואד ובראיצ׳ור"
+     },
+     "src": [
+      "https://www.qpiai.tech/newsroom"
+     ],
+     "q": [
+      "QpiAI Awarded Contract to Install 25-Qubit QpiAI Indus System at IIIT-Dharwad and Raichur"
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2026-03-25",
+     "kind": "record",
+     "text": {
+      "en": "Shows a decoder for quantum error correction on its superconducting machines",
+      "ru": "Показан декодер для квантовой коррекции ошибок на её сверхпроводниковых машинах",
+      "he": "הוצג מפענח לתיקון שגיאות קוונטי על המכונות מוליכות-העל שלה"
+     },
+     "src": [
+      "https://www.qpiai.tech/newsroom"
+     ],
+     "q": [
+      "QpiAI Achieves High-Speed Quantum Error Correction on Superconducting Systems with New Decoder Platform … QpiAI High-Speed Decoder Platform Enables Real-Time Quantum Error Correction"
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2026-08-17",
+     "kind": "facility",
+     "text": {
+      "en": "Opens the second phase of its processor foundry in Jakkur, Bengaluru; it can make processors with up to 128 qubits",
+      "ru": "Открыта вторая очередь её фабрики процессоров в Джаккуре, Бенгалуру; она может делать процессоры до 128 кубитов",
+      "he": "נפתח השלב השני של מפעל המעבדים שלה בג׳קור, בנגלורו; הוא יכול לייצר מעבדים בני עד 128 קיוביטים"
+     },
+     "src": [
+      "https://yourstory.com/2026/08/qpiai-asia-largest-quantum-chip-foundry-targets-10000-qubit-processors",
+      "https://thequantuminsider.com/2026/08/17/qpiai-opens-quantum-chip-foundry-in-india-targets-10000-qubit-processors/"
+     ],
+     "q": [
+      "on Monday inaugurated an eight-inch quantum processing unit manufacturing facility at Jakkur in Bengaluru … QpiAI has invested around $20–25 million in the facility so far and plans to invest another $10–15 million … flip-chip superconducting processors with up to 128 qubits",
+      "on Monday inaugurated the second phase"
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2026-10-28",
+     "kind": "partnership",
+     "text": {
+      "en": "Memorandum with Singapore Management University on quantum computing and AI",
+      "ru": "Меморандум с Singapore Management University о квантовых вычислениях и ИИ",
+      "he": "מזכר הבנות עם Singapore Management University על חישוב קוונטי ובינה מלאכותית"
+     },
+     "src": [
+      "https://www.qpiai.tech/newsroom"
+     ],
+     "q": [
+      "QpiAI and Singapore Management University Sign Strategic MOU to Advance Quantum-AI Innovation"
+     ],
+     "chk": 1
+    }
+   ],
+   "gaps": [
+    "funding_total",
+    "systems"
+   ]
+  },
   "quandela": {
    "kind": "private",
    "city": {
@@ -13374,6 +14959,268 @@
     "valuation"
    ]
   },
+  "quantum-x-labs": {
+   "kind": "public",
+   "city": {
+    "en": "Ramat Gan",
+    "ru": "Рамат-Ган",
+    "he": "רמת גן"
+   },
+   "cc": "IL",
+   "about": {
+    "en": "Quantum X Labs, until 2026 Viewbix Inc., is a company listed on Nasdaq that entered quantum technology in March 2026 by buying Quantum X Labs Ltd. That part develops algorithms, error correction and sensors and works towards a computer on neutral atoms; it has trapped 50 atoms in its laboratory and has no qubits yet. The group also owns Gix Media, software for online advertising, which it agreed to sell in December 2026.",
+    "ru": "Quantum X Labs, до 2026 года Viewbix Inc., это компания с акциями на Nasdaq, которая вошла в квантовые технологии в марте 2026 года, купив Quantum X Labs Ltd. Эта часть разрабатывает алгоритмы, коррекцию ошибок и датчики и работает над компьютером на нейтральных атомах; в её лаборатории удержаны 50 атомов, кубитов пока нет. Группе принадлежит и Gix Media, программы для рекламы в интернете; в декабре 2026 года заключено соглашение о её продаже.",
+    "he": "Quantum X Labs, עד 2026 Viewbix Inc., היא חברה הנסחרת ב-Nasdaq, שנכנסה לטכנולוגיה הקוונטית במרץ 2026 ברכישת Quantum X Labs Ltd. חלק זה מפתח אלגוריתמים, תיקון שגיאות וחיישנים ופועל לקראת מחשב המבוסס על אטומים ניטרליים; במעבדה שלו נלכדו 50 אטומים, ועדיין אין קיוביטים. לקבוצה שייכת גם Gix Media, תוכנה לפרסום מקוון, שבדצמבר 2026 הוסכם למכור אותה."
+   },
+   "links": {
+    "site": "https://quantumxlabs.xyz/",
+    "news": "https://quantumxlabs.xyz/articles-english/",
+    "investors": "https://investor.quantumxlabs.xyz/"
+   },
+   "checked": "2027-01-02",
+   "facts": {
+    "legal_name": {
+     "v": "Quantum X Labs Inc.",
+     "asof": "2026-12-11",
+     "src": [
+      "https://www.sec.gov/Archives/edgar/data/797542/000149315226056394/ex99-1.htm"
+     ],
+     "q": [
+      "Quantum X Labs Inc."
+     ],
+     "chk": 1
+    },
+    "kind": {
+     "v": "public",
+     "asof": "2026-12-11",
+     "src": [
+      "https://www.sec.gov/Archives/edgar/data/797542/000149315226015529/forms-3.htm",
+      "https://www.sec.gov/Archives/edgar/data/797542/000149315226056394/ex99-1.htm"
+     ],
+     "q": [
+      "Our common stock is listed on the Nasdaq Capital Market.",
+      "NASDAQ: QXL"
+     ],
+     "chk": 1
+    },
+    "founded": {
+     "v": "1985",
+     "asof": "2026-04-07",
+     "src": [
+      "https://www.sec.gov/Archives/edgar/data/797542/000149315226015529/forms-3.htm"
+     ],
+     "q": [
+      "incorporated in the State of Delaware on August 16, 1985."
+     ],
+     "chk": 1,
+     "note": {
+      "en": "the listed company; it has worked on quantum technology since March 2026",
+      "ru": "публичная компания; квантовыми технологиями она занимается с марта 2026 года",
+      "he": "החברה הנסחרת; בטכנולוגיה קוונטית היא עוסקת ממרץ 2026"
+     }
+    },
+    "origin": {
+     "v": {
+      "en": "the former Viewbix Inc., which bought Quantum X Labs Ltd. in March 2026",
+      "ru": "бывшая Viewbix Inc., которая в марте 2026 года купила Quantum X Labs Ltd.",
+      "he": "לשעבר Viewbix Inc., שרכשה את Quantum X Labs Ltd. במרץ 2026"
+     },
+     "asof": "2026-04-07",
+     "src": [
+      "https://www.sec.gov/Archives/edgar/data/797542/000149315226013205/form10-k.htm",
+      "https://www.sec.gov/Archives/edgar/data/797542/000149315226015529/forms-3.htm"
+     ],
+     "q": [
+      "The transaction closed on March 4, 2026 and resulted in us acquiring 100% of Quantum's … we (either directly through Viewbix, or through Gix Media, Metagramm or Quantum)",
+      "acquiring 100% of Quantum's issued and outstanding share capital."
+     ],
+     "chk": 1
+    },
+    "listing": {
+     "v": [
+      {
+       "exchange": "Nasdaq Capital Market",
+       "ticker": "QXL"
+      }
+     ],
+     "asof": "2026-12-11",
+     "src": [
+      "https://www.sec.gov/Archives/edgar/data/797542/000149315226015529/forms-3.htm",
+      "https://www.sec.gov/Archives/edgar/data/797542/000149315226056394/ex99-1.htm"
+     ],
+     "q": [
+      "Our common stock is listed on the Nasdaq Capital Market.",
+      "NASDAQ: QXL"
+     ],
+     "chk": 1
+    },
+    "hq": {
+     "v": {
+      "en": "Ramat Gan, Israel",
+      "ru": "Рамат-Ган, Израиль",
+      "he": "רמת גן, ישראל"
+     },
+     "asof": "2026-04-07",
+     "src": [
+      "https://www.sec.gov/Archives/edgar/data/797542/000149315226015529/forms-3.htm"
+     ],
+     "q": [
+      "Ramat Gan, Israel 5252903. … 2 Jabotinsky St, Atrium Tower, 18th floor"
+     ],
+     "chk": 1
+    },
+    "ceo": {
+     "v": "Yaki Baranes",
+     "title": {
+      "en": "chief executive",
+      "ru": "генеральный директор",
+      "he": "מנכ״ל"
+     },
+     "conflict": {
+      "en": "a filing of 7 April 2026 names Amihay Hadad as the chief executive of the listed company",
+      "ru": "в документе для биржи от 7 апреля 2026 года генеральным директором публичной компании назван Amihay Hadad",
+      "he": "במסמך לבורסה מ-7 באפריל 2026 נקוב Amihay Hadad כמנכ״ל החברה הנסחרת"
+     },
+     "conflict_src": [
+      "https://www.sec.gov/Archives/edgar/data/797542/000149315226015529/forms-3.htm"
+     ],
+     "asof": "2027-01-02",
+     "src": [
+      "https://quantumxlabs.xyz/"
+     ],
+     "q": [
+      "Yaki Baranes CEO, QXL"
+     ],
+     "chk": 1
+    },
+    "employees": {
+     "v": "21",
+     "n": 21,
+     "asof": "2026-03-26",
+     "src": [
+      "https://www.sec.gov/Archives/edgar/data/797542/000149315226013205/form10-k.htm"
+     ],
+     "q": [
+      "As of March 26, 2026, we (either directly through Viewbix, or through Gix Media, Metagramm or Quantum) employ 21"
+     ],
+     "chk": 1,
+     "covers": {
+      "en": "the whole group",
+      "ru": "вся группа",
+      "he": "כל הקבוצה"
+     }
+    },
+    "systems": {
+     "v": {
+      "en": "none yet; 50 trapped atoms in the laboratory, which are not qubits yet",
+      "ru": "пока нет; в лаборатории 50 удержанных атомов, это ещё не кубиты",
+      "he": "עדיין אין; 50 אטומים לכודים במעבדה, שעדיין אינם קיוביטים"
+     },
+     "asof": "2027-01-02",
+     "src": [
+      "https://quantumxlabs.xyz/",
+      "https://www.sec.gov/Archives/edgar/data/797542/000149315226013205/form10-k.htm"
+     ],
+     "q": [
+      "Today: 50 trapped atoms and a cold atom cloud in our lab, the building blocks on our way to qubits.",
+      "Quantum X Labs is an early-stage company and has a limited operating history,"
+     ],
+     "chk": 1
+    },
+    "access": {
+     "v": [
+      {
+       "en": "none yet",
+       "ru": "пока нет",
+       "he": "עדיין אין"
+      }
+     ],
+     "asof": "2027-01-02",
+     "src": [
+      "https://quantumxlabs.xyz/"
+     ],
+     "q": [
+      "Today: 50 trapped atoms and a cold atom cloud in our lab, the building blocks on our way to qubits."
+     ],
+     "chk": 1
+    },
+    "roadmap": {
+     "v": {
+      "en": "fewer than 20 logical qubits on more than 1,000 physical ones in 2027; about 100 logical qubits in 2029; about 800 on more than 100,000 physical ones in 2030",
+      "ru": "меньше 20 логических кубитов на более чем 1,000 физических в 2027 году; около 100 логических в 2029 году; около 800 на более чем 100,000 физических в 2030 году",
+      "he": "פחות מ-20 קיוביטים לוגיים על יותר מ-1,000 פיזיים ב-2027; כ-100 לוגיים ב-2029; כ-800 על יותר מ-100,000 פיזיים ב-2030"
+     },
+     "asof": "2027-01-02",
+     "src": [
+      "https://quantumxlabs.xyz/"
+     ],
+     "q": [
+      "Physical qubits 1,000+ … Logical qubits <20 … Logical qubits ~100 … Physical qubits 10,000+ … Logical qubits ~800 … Physical qubits 100,000+"
+     ],
+     "chk": 1
+    }
+   },
+   "events": [
+    {
+     "date": "2026-03-04",
+     "kind": "acquisition",
+     "text": {
+      "en": "Completes the purchase of Quantum X Labs Ltd., a company for quantum algorithms",
+      "ru": "Завершена покупка Quantum X Labs Ltd., компании по квантовым алгоритмам",
+      "he": "הושלמה רכישת Quantum X Labs Ltd., חברה לאלגוריתמים קוונטיים"
+     },
+     "src": [
+      "https://www.sec.gov/Archives/edgar/data/797542/000149315226013205/form10-k.htm",
+      "https://www.sec.gov/Archives/edgar/data/797542/000149315226015529/forms-3.htm"
+     ],
+     "q": [
+      "The transaction closed on March 4, 2026 and resulted in us acquiring 100% of Quantum's",
+      "focused on developing and promoting quantum algorithms for the transportation, drug discovery and security segments."
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2026-12-11",
+     "kind": "acquisition",
+     "text": {
+      "en": "Agreement to sell its subsidiary Gix Media, software for online advertising, for a first payment of $228,000",
+      "ru": "Соглашение о продаже дочерней компании Gix Media, программы для рекламы в интернете, с первым платежом $228,000",
+      "he": "הסכם למכירת חברת הבת Gix Media, תוכנה לפרסום מקוון, בתשלום ראשון של $228,000"
+     },
+     "src": [
+      "https://www.sec.gov/Archives/edgar/data/797542/000149315226056394/ex99-1.htm",
+      "https://www.sec.gov/Archives/edgar/data/797542/000149315226015529/forms-3.htm"
+     ],
+     "q": [
+      "Quantum X Labs Deepens Its Focus on Quantum Technologies with Agreement to Sell Gix Media Subsidiary … The aggregate initial consideration under the agreement is $228,000,",
+      "develops and markets a variety of technological software solutions that automate, optimize and monetize online campaigns."
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2026",
+     "kind": "listing",
+     "text": {
+      "en": "Viewbix Inc. takes the name Quantum X Labs Inc.; its ticker on Nasdaq becomes QXL",
+      "ru": "Viewbix Inc. переименована в Quantum X Labs Inc.; её тикер на Nasdaq теперь QXL",
+      "he": "Viewbix Inc. שינתה את שמה ל-Quantum X Labs Inc.; הסימול שלה ב-Nasdaq הוא כעת QXL"
+     },
+     "src": [
+      "https://www.sec.gov/Archives/edgar/data/797542/000149315226013205/form10-k.htm",
+      "https://www.sec.gov/Archives/edgar/data/797542/000149315226056394/ex99-1.htm"
+     ],
+     "q": [
+      "Common Stock, par value $0.0001 per share | VBIX | The Nasdaq Capital Market.",
+      "NASDAQ: QXL … Quantum X Labs Inc."
+     ],
+     "chk": 1
+    }
+   ],
+   "gaps": [
+    "founders",
+    "revenue"
+   ]
+  },
   "quantumctek": {
    "kind": "public",
    "city": {
@@ -14074,6 +15921,162 @@
    ],
    "gaps": [
     "employees"
+   ]
+  },
+  "qudoor": {
+   "kind": "private",
+   "city": {
+    "en": "Beijing",
+    "ru": "Пекин",
+    "he": "בייג׳ינג"
+   },
+   "cc": "CN",
+   "about": {
+    "en": "QUDOOR develops quantum computers on trapped ions under the name AbaQ, together with software and a cloud service. It has also made equipment for quantum communication: a device for quantum key distribution was shown in 2021.",
+    "ru": "QUDOOR разрабатывает квантовые компьютеры на ионах в ловушках под названием AbaQ, а также программы и облачный сервис. Компания делала и оборудование для квантовой связи: в 2021 году показано устройство для квантового распределения ключей.",
+    "he": "QUDOOR מפתחת מחשבים קוונטיים המבוססים על יונים לכודים בשם AbaQ, וכן תוכנה ושירות ענן. היא ייצרה גם ציוד לתקשורת קוונטית: התקן להפצת מפתחות קוונטית הוצג ב-2021."
+   },
+   "links": {
+    "site": "https://www.qudoor.com"
+   },
+   "checked": "2027-01-02",
+   "facts": {
+    "kind": {
+     "v": "private",
+     "asof": "2021-01-29",
+     "src": [
+      "https://thequantuminsider.com/2021/01/29/chinese-based-qike-quantum-garners-50-million-yuan-7-8-million-u-s-in-angel-round-financing/"
+     ],
+     "q": [
+      "received 50 million yuan in an Angel financing round."
+     ],
+     "chk": 1
+    },
+    "founded": {
+     "v": "2019-01",
+     "asof": "2021-01-29",
+     "src": [
+      "https://thequantuminsider.com/2021/01/29/chinese-based-qike-quantum-garners-50-million-yuan-7-8-million-u-s-in-angel-round-financing/"
+     ],
+     "q": [
+      "the company was established in January 2019."
+     ],
+     "chk": 1
+    },
+    "hq": {
+     "v": {
+      "en": "Beijing, China",
+      "ru": "Пекин, Китай",
+      "he": "בייג׳ינג, סין"
+     },
+     "asof": "2026-05-15",
+     "src": [
+      "https://thequantuminsider.com/2026/05/15/10-plus-companies-leading-the-quantum-technologies-race-in-china/",
+      "https://thequantuminsider.com/2021/01/29/chinese-based-qike-quantum-garners-50-million-yuan-7-8-million-u-s-in-angel-round-financing/"
+     ],
+     "q": [
+      "Qudoor (Guokaike Quantum Technology) is a Beijing-based company developing ion trap quantum computers",
+      "The company is based in Haidian District, Beijing."
+     ],
+     "chk": 1,
+     "note": {
+      "en": "by the trade press; the company's own site could not be read",
+      "ru": "по отраслевой прессе; сайт самой компании прочитать не удалось",
+      "he": "לפי העיתונות המקצועית; לא ניתן היה לקרוא את אתר החברה"
+     }
+    },
+    "products": {
+     "v": [
+      "AbaQ"
+     ],
+     "asof": "2026-05-15",
+     "src": [
+      "https://thequantuminsider.com/2026/05/15/10-plus-companies-leading-the-quantum-technologies-race-in-china/"
+     ],
+     "q": [
+      "Qudoor | Ion trap QC, full-stack | AbaQ ion trap quantum computer, quantum cloud … alongside quantum software, algorithms, and cloud services."
+     ],
+     "chk": 1
+    },
+    "access": {
+     "v": [
+      {
+       "en": "own cloud",
+       "ru": "собственное облако",
+       "he": "ענן משלה"
+      }
+     ],
+     "asof": "2026-05-15",
+     "src": [
+      "https://thequantuminsider.com/2026/05/15/10-plus-companies-leading-the-quantum-technologies-race-in-china/"
+     ],
+     "q": [
+      "Qudoor | Ion trap QC, full-stack | AbaQ ion trap quantum computer, quantum cloud … quantum programming languages, and quantum cloud infrastructure."
+     ],
+     "chk": 1
+    }
+   },
+   "events": [
+    {
+     "date": "2019-01",
+     "kind": "founding",
+     "text": {
+      "en": "Founded",
+      "ru": "Основана",
+      "he": "נוסדה"
+     },
+     "src": [
+      "https://thequantuminsider.com/2021/01/29/chinese-based-qike-quantum-garners-50-million-yuan-7-8-million-u-s-in-angel-round-financing/"
+     ],
+     "q": [
+      "the company was established in January 2019. … The company is based in Haidian District, Beijing."
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2021-01",
+     "kind": "funding",
+     "src": [
+      "https://thequantuminsider.com/2021/01/29/chinese-based-qike-quantum-garners-50-million-yuan-7-8-million-u-s-in-angel-round-financing/"
+     ],
+     "q": [
+      "received 50 million yuan in an Angel financing round. … Zhongguancun Development Frontier Fund … Zhongguancun Gold Seed Fund"
+     ],
+     "chk": 1,
+     "text": {
+      "en": "Angel round of CN¥50 million",
+      "ru": "Ангельский раунд на CN¥50 млн",
+      "he": "סבב אנג׳ל של CN¥50 מיליון"
+     }
+    },
+    {
+     "date": "2021-07",
+     "kind": "product",
+     "text": {
+      "en": "Shows QCS-288, a device for quantum key distribution",
+      "ru": "Показано QCS-288, устройство для квантового распределения ключей",
+      "he": "הוצג QCS-288, התקן להפצת מפתחות קוונטית"
+     },
+     "src": [
+      "https://thequantuminsider.com/2021/07/10/quantum-china-weekly-volume-13-2021-07-03-2021-07-09/",
+      "https://thequantuminsider.com/2021/01/29/chinese-based-qike-quantum-garners-50-million-yuan-7-8-million-u-s-in-angel-round-financing/"
+     ],
+     "q": [
+      "including the new generation QKD device “QCS-288” … QUDOOR held the “Quantum Empowerment – Extraordinary Journey” 2021 product launch event in Beijing",
+      "new generation of miniaturized quantum communication equipment."
+     ],
+     "chk": 1
+    }
+   ],
+   "gaps": [
+    "founders",
+    "ceo",
+    "employees",
+    "funding_total",
+    "customers",
+    "fab",
+    "systems",
+    "roadmap"
    ]
   },
   "qudora-technologies": {
@@ -16142,6 +18145,688 @@
      ],
      "chk": 1
     }
+   ]
+  },
+  "saxonq": {
+   "kind": "private",
+   "city": {
+    "en": "Leipzig",
+    "ru": "Лейпциг",
+    "he": "לייפציג"
+   },
+   "cc": "DE",
+   "about": {
+    "en": "SaxonQ builds small quantum computers on NV centres in diamond that work at room temperature and can be moved. It has delivered machines to the German Aerospace Center (DLR) in Ulm and to Fraunhofer IWU. It sells them for the customer's own site, with Bechtle as a sales partner.",
+    "ru": "SaxonQ строит небольшие переносные квантовые компьютеры на NV-центрах в алмазе, которые работают при комнатной температуре. Машины поставлены Германскому центру авиации и космонавтики (DLR) в Ульме и институту Fraunhofer IWU. Компания продаёт их для установки у заказчика, партнёр по продажам: Bechtle.",
+    "he": "SaxonQ בונה מחשבים קוונטיים קטנים וניידים המבוססים על מרכזי NV ביהלום, הפועלים בטמפרטורת החדר. היא מסרה מכונות למרכז התעופה והחלל הגרמני (DLR) באולם ול-Fraunhofer IWU. המכונות נמכרות להתקנה באתר הלקוח, ו-Bechtle היא שותפת מכירות."
+   },
+   "links": {
+    "site": "https://www.saxonq.com/",
+    "news": "https://www.saxonq.com/news-press/",
+    "investors": "https://www.saxonq.com/investors/"
+   },
+   "checked": "2027-01-02",
+   "facts": {
+    "legal_name": {
+     "v": "SAXON Q GmbH",
+     "asof": "2026-12",
+     "src": [
+      "https://www.saxonq.com/news/saxon-q-delivers-sxq8-cryogen-diamond-quantum-computer-with-two-coupled-nv-centers-to-dlr-in-ulm/",
+      "https://saxonq.com/"
+     ],
+     "q": [
+      "SAXON Q GmbH has delivered another quantum computer to the",
+      "HRB 39110, Amtsgericht Leipzig"
+     ],
+     "chk": 1
+    },
+    "kind": {
+     "v": "private",
+     "asof": "2025-11-05",
+     "src": [
+      "https://www.saxonq.com/en/auftakt-fuer-groessere-finanzierungsrunde-tgfs-investiert-in-saxonq-und-skalierbares-quantencomputing-aus-sachsen/",
+      "https://www.saxonq.com/investors/"
+     ],
+     "q": [
+      "The TGFS Technologiegründerfonds Sachsen is investing a seven-figure amount in SaxonQ GmbH.",
+      "In parallel, SAXON Q is preparing a larger capital round."
+     ],
+     "chk": 1
+    },
+    "founded": {
+     "v": "2021",
+     "asof": "2025-11-05",
+     "src": [
+      "https://www.saxonq.com/en/auftakt-fuer-groessere-finanzierungsrunde-tgfs-investiert-in-saxonq-und-skalierbares-quantencomputing-aus-sachsen/",
+      "https://www.saxonq.com/company/"
+     ],
+     "q": [
+      "SaxonQ was founded in 2021 by Prof. Dr. Marius Grundmann and Prof. Dr. Jan Meijer from Leipzig University.",
+      "they founded SAXON Q in 2021."
+     ],
+     "chk": 1
+    },
+    "founders": {
+     "v": [
+      "Marius Grundmann",
+      "Jan Meijer"
+     ],
+     "conflict": {
+      "en": "its own page on the company also calls Bernd Burchard a co-founder",
+      "ru": "на странице самой компании сооснователем назван и Bernd Burchard",
+      "he": "בדף של החברה עצמה גם Bernd Burchard מכונה מייסד שותף"
+     },
+     "conflict_src": [
+      "https://www.saxonq.com/company/"
+     ],
+     "asof": "2025-11-05",
+     "src": [
+      "https://www.saxonq.com/en/auftakt-fuer-groessere-finanzierungsrunde-tgfs-investiert-in-saxonq-und-skalierbares-quantencomputing-aus-sachsen/",
+      "https://www.saxonq.com/company/"
+     ],
+     "q": [
+      "SaxonQ was founded in 2021 by Prof. Dr. Marius Grundmann and Prof. Dr. Jan Meijer from Leipzig University.",
+      "founders Marius Grundmann and Jan Meijer."
+     ],
+     "chk": 1
+    },
+    "origin": {
+     "v": {
+      "en": "spin-off of the Felix Bloch Institute for Solid State Physics, Leipzig University",
+      "ru": "выделилась из Института физики твёрдого тела имени Феликса Блоха Лейпцигского университета",
+      "he": "חברת spin-off של מכון פליקס בלוך לפיזיקה של מצב מוצק, אוניברסיטת לייפציג"
+     },
+     "asof": "2027-01-01",
+     "src": [
+      "https://www.saxonq.com/company/"
+     ],
+     "q": [
+      "SAXON Q is a spin-off of the Felix Bloch Institute for Solid State Physics at Leipzig University"
+     ],
+     "chk": 1
+    },
+    "hq": {
+     "v": {
+      "en": "Leipzig, Germany",
+      "ru": "Лейпциг, Германия",
+      "he": "לייפציג, גרמניה"
+     },
+     "asof": "2027-01-02",
+     "src": [
+      "https://saxonq.com/"
+     ],
+     "q": [
+      "Emilienstr. 15 · 04107 Leipzig · Germany"
+     ],
+     "chk": 1
+    },
+    "ceo": {
+     "v": "Marius Grundmann",
+     "title": {
+      "en": "co-founder and managing director",
+      "ru": "сооснователь и управляющий директор",
+      "he": "מייסד שותף ומנהל"
+     },
+     "asof": "2026-04",
+     "src": [
+      "https://www.saxonq.com/news/saxon-q-unveils-dual-core-quantum-computer/"
+     ],
+     "q": [
+      "Co-founder and managing director Prof. Marius Grundmann"
+     ],
+     "chk": 1,
+     "note": {
+      "en": "Frank Schlichting is the second managing director",
+      "ru": "второй управляющий директор: Frank Schlichting",
+      "he": "המנהל השני הוא Frank Schlichting"
+     }
+    },
+    "employees": {
+     "v": "around 20",
+     "n": 20,
+     "asof": "2027-01-01",
+     "src": [
+      "https://www.saxonq.com/company/"
+     ],
+     "q": [
+      "around twenty physicists and computer scientists work on mobile quantum computers"
+     ],
+     "chk": 1,
+     "covers": {
+      "en": "physicists and computer scientists",
+      "ru": "физики и программисты",
+      "he": "פיזיקאים ומדעני מחשב"
+     }
+    },
+    "products": {
+     "v": [
+      "SXQ4",
+      "SXQ8 CryoGen",
+      {
+       "en": "SXQ128, open for orders, no delivery reported",
+       "ru": "SXQ128, заказы принимаются, о поставках не сообщалось",
+       "he": "SXQ128, פתוחה להזמנות, לא דווח על אספקה"
+      }
+     ],
+     "asof": "2027-01-02",
+     "src": [
+      "https://saxonq.com/",
+      "https://www.saxonq.com/news/saxon-q-delivers-sxq8-cryogen-diamond-quantum-computer-with-two-coupled-nv-centers-to-dlr-in-ulm/"
+     ],
+     "q": [
+      "SXQ 128 orderable today with 3-month delivery; SXQ 512 from Q2 2027. … 4 qubits … SAXON Q delivers SXQ8 CryoGen diamond quantum computer with two coupled NV centers to DLR in Ulm.",
+      "the register currently comprises up to eight qubits."
+     ],
+     "chk": 1
+    },
+    "access": {
+     "v": [
+      {
+       "en": "sale for the customer's own site",
+       "ru": "продажа для установки у заказчика",
+       "he": "מכירה להתקנה באתר הלקוח"
+      }
+     ],
+     "asof": "2027-01-02",
+     "src": [
+      "https://saxonq.com/",
+      "https://www.saxonq.com/company/"
+     ],
+     "q": [
+      "SXQ 128 orderable today with 3-month delivery; SXQ 512 from Q2 2027. … Delivered to DLR & Fraunhofer",
+      "Bechtle is an official sales partner for the SAXON Q quantum computer"
+     ],
+     "chk": 1
+    },
+    "customers": {
+     "v": [
+      {
+       "en": "German Aerospace Center (DLR)",
+       "ru": "Германский центр авиации и космонавтики (DLR)",
+       "he": "מרכז התעופה והחלל הגרמני (DLR)"
+      },
+      "Fraunhofer IWU"
+     ],
+     "asof": "2025-11-05",
+     "src": [
+      "https://www.saxonq.com/en/auftakt-fuer-groessere-finanzierungsrunde-tgfs-investiert-in-saxonq-und-skalierbares-quantencomputing-aus-sachsen/",
+      "https://www.saxonq.com/investors/"
+     ],
+     "q": [
+      "The first systems are already in productive use – for example, at the Fraunhofer IWU and the German Aerospace Center.",
+      "a new 4-qubit quantum computer delivered by SAXON Q has been running at the Fraunhofer Institute. … SAXON Q delivered an NV center quantum computer to the DLR Innovation Centre in Ulm back in 2023."
+     ],
+     "chk": 1
+    },
+    "partners": {
+     "v": [
+      "Bechtle",
+      "Fraunhofer IWU"
+     ],
+     "asof": "2026-09",
+     "src": [
+      "https://www.saxonq.com/news-press/",
+      "https://www.saxonq.com/company/"
+     ],
+     "q": [
+      "Bechtle becomes SAXON Q's first certified partner … SAXON Q and Fraunhofer IWU publish first three-qubit Grover search on a commercial room-temperature quantum computer",
+      "Bechtle is an official sales partner for the SAXON Q quantum computer"
+     ],
+     "chk": 1
+    },
+    "roadmap": {
+     "v": {
+      "en": "SXQ512, a machine with 512 qubits, from the second quarter of 2027; later a single chip with more than 10,000 qubits",
+      "ru": "SXQ512, машина на 512 кубитов, со второго квартала 2027 года; позже один чип более чем на 10,000 кубитов",
+      "he": "SXQ512, מכונה בת 512 קיוביטים, מהרבעון השני של 2027; בהמשך שבב יחיד בן יותר מ-10,000 קיוביטים"
+     },
+     "asof": "2027-01-02",
+     "src": [
+      "https://saxonq.com/"
+     ],
+     "q": [
+      "SXQ 128 orderable today with 3-month delivery; SXQ 512 from Q2 2027. … A single, embeddable chip with 10,000+ qubits at semiconductor cost."
+     ],
+     "chk": 1
+    }
+   },
+   "events": [
+    {
+     "date": "2021",
+     "kind": "founding",
+     "text": {
+      "en": "Founded by Marius Grundmann and Jan Meijer of Leipzig University",
+      "ru": "Основана профессорами Лейпцигского университета Marius Grundmann и Jan Meijer",
+      "he": "נוסדה בידי Marius Grundmann ו-Jan Meijer מאוניברסיטת לייפציג"
+     },
+     "src": [
+      "https://www.saxonq.com/en/auftakt-fuer-groessere-finanzierungsrunde-tgfs-investiert-in-saxonq-und-skalierbares-quantencomputing-aus-sachsen/"
+     ],
+     "q": [
+      "SaxonQ was founded in 2021 by Prof. Dr. Marius Grundmann and Prof. Dr. Jan Meijer from Leipzig University."
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2023-09-04",
+     "kind": "delivery",
+     "text": {
+      "en": "Delivers a machine with four qubits to the German Aerospace Center (DLR) in Ulm",
+      "ru": "Машина на четыре кубита поставлена Германскому центру авиации и космонавтики (DLR) в Ульме",
+      "he": "מכונה בת ארבעה קיוביטים נמסרה למרכז התעופה והחלל הגרמני (DLR) באולם"
+     },
+     "src": [
+      "https://qci.dlr.de/en/project-sunqc-saxonq-delivers-nv-center-quantum-computer-to-the-ulm-innovation-center/",
+      "https://www.saxonq.com/news/saxon-q-delivers-sxq8-cryogen-diamond-quantum-computer-with-two-coupled-nv-centers-to-dlr-in-ulm/"
+     ],
+     "q": [
+      "The Leipzig-based quantum start-up SaxonQ has delivered the first quantum computer of the SuNQC project to us. … It is a four-qubit system based on NV centers in diamond. … 4. September 2023",
+      "SAXON Q's room-temperature 4-qubit system based on NV/diamond, which has been in operation at DLR since 2024."
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2025-11-05",
+     "kind": "funding",
+     "text": {
+      "en": "TGFS Technologiegründerfonds Sachsen invests a sum of seven figures, the exact amount not disclosed",
+      "ru": "Инвестировал фонд TGFS Technologiegründerfonds Sachsen; сумма семизначная, точная не раскрыта",
+      "he": "קרן TGFS Technologiegründerfonds Sachsen השקיעה סכום בן שבע ספרות; הסכום המדויק לא פורסם"
+     },
+     "src": [
+      "https://www.saxonq.com/en/auftakt-fuer-groessere-finanzierungsrunde-tgfs-investiert-in-saxonq-und-skalierbares-quantencomputing-aus-sachsen/"
+     ],
+     "q": [
+      "The TGFS Technologiegründerfonds Sachsen is investing a seven-figure amount in SaxonQ GmbH. … Press Release November 05, 2025"
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2026-04",
+     "kind": "product",
+     "text": {
+      "en": "Shows QC2026 DUAL CORE, a mobile machine with two processors, at Hannover Messe",
+      "ru": "На выставке Hannover Messe показана QC2026 DUAL CORE, переносная машина с двумя процессорами",
+      "he": "בתערוכה Hannover Messe הוצגה QC2026 DUAL CORE, מכונה ניידת עם שני מעבדים"
+     },
+     "src": [
+      "https://www.saxonq.com/news/saxon-q-unveils-dual-core-quantum-computer/"
+     ],
+     "q": [
+      "This week at Hannover Messe, the company presented the QC2026 DUAL CORE … two quantum processors computing in parallel … 5 qubits per processor core … Third generation of the mobile quantum computer"
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2026-06",
+     "kind": "partnership",
+     "text": {
+      "en": "Bechtle becomes its first certified partner",
+      "ru": "Bechtle стала её первым сертифицированным партнёром",
+      "he": "Bechtle היא השותפה המוסמכת הראשונה שלה"
+     },
+     "src": [
+      "https://www.saxonq.com/news-press/"
+     ],
+     "q": [
+      "Bechtle becomes SAXON Q's first certified partner"
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2026-08",
+     "kind": "product",
+     "text": {
+      "en": "Opens orders for its quantum computers that work at room temperature",
+      "ru": "Открыт приём заказов на её квантовые компьютеры, работающие при комнатной температуре",
+      "he": "נפתחה קבלת הזמנות למחשבים הקוונטיים שלה הפועלים בטמפרטורת החדר"
+     },
+     "src": [
+      "https://www.saxonq.com/news-press/"
+     ],
+     "q": [
+      "SAXON Q Opens Orders for Room-Temperature Quantum Computers Built for the Real World"
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2026-12",
+     "kind": "delivery",
+     "text": {
+      "en": "Delivers SXQ8 CryoGen, a machine with up to eight qubits, to DLR in Ulm",
+      "ru": "SXQ8 CryoGen, машина до восьми кубитов, поставлена DLR в Ульме",
+      "he": "SXQ8 CryoGen, מכונה בת עד שמונה קיוביטים, נמסרה ל-DLR באולם"
+     },
+     "src": [
+      "https://www.saxonq.com/news/saxon-q-delivers-sxq8-cryogen-diamond-quantum-computer-with-two-coupled-nv-centers-to-dlr-in-ulm/"
+     ],
+     "q": [
+      "SAXON Q GmbH has delivered another quantum computer to the … the register currently comprises up to eight qubits. … The register is currently being calibrated and benchmarked at the DLR QCI Innovation Center in Ulm/Germany."
+     ],
+     "chk": 1
+    }
+   ],
+   "gaps": [
+    "funding_total",
+    "systems",
+    "fab"
+   ]
+  },
+  "seeqc": {
+   "kind": "private",
+   "city": {
+    "en": "Elmsford",
+    "ru": "Элмсфорд",
+    "he": "אלמספורד"
+   },
+   "cc": "US",
+   "about": {
+    "en": "SEEQC develops superconducting control chips for quantum computers and makes them in a foundry of its own, whose services it also sells. In March 2026 it reported its first quantum computer, a superconducting processor with five qubits joined to a control chip and run at 10 millikelvin. No sale of a whole quantum computer is reported.",
+    "ru": "SEEQC разрабатывает сверхпроводниковые управляющие чипы для квантовых компьютеров и делает их на собственной фабрике, услуги которой также продаёт. В марте 2026 года показан её первый квантовый компьютер: сверхпроводниковый процессор на пять кубитов, соединённый с управляющим чипом, при температуре 10 милликельвинов. О продаже квантового компьютера целиком не сообщается.",
+    "he": "SEEQC מפתחת שבבי בקרה מוליכי-על למחשבים קוונטיים ומייצרת אותם במפעל משלה, שאת שירותיו היא גם מוכרת. במרץ 2026 הוצג המחשב הקוונטי הראשון שלה: מעבד מוליך-על בן חמישה קיוביטים המחובר לשבב בקרה, בטמפרטורה של 10 מיליקלווין. לא דווח על מכירת מחשב קוונטי שלם."
+   },
+   "links": {
+    "site": "https://seeqc.com/",
+    "news": "https://seeqc.com/resources"
+   },
+   "checked": "2027-01-02",
+   "facts": {
+    "legal_name": {
+     "v": "SeeQC, Inc.",
+     "asof": "2026-08-25",
+     "src": [
+      "https://www.sec.gov/Archives/edgar/data/1779977/000121390026095175/ea028847004ex2-2.htm"
+     ],
+     "q": [
+      "SeeQC, Inc., a Delaware corporation"
+     ],
+     "chk": 1
+    },
+    "kind": {
+     "v": "private",
+     "asof": "2026-11-06",
+     "src": [
+      "https://www.sec.gov/Archives/edgar/data/1779977/000121390026116829/ea0288470-11.htm"
+     ],
+     "q": [
+      "Prior to this offering, there has been no public market for our common stock. … We have applied to list our common stock on the Nasdaq Global Market … We may not sell these securities until the registration statement filed with the Securities and … As filed with the Securities and Exchange Commission on November 6, 2026"
+     ],
+     "chk": 1,
+     "note": {
+      "en": "it has applied for a listing on Nasdaq; on 6 November 2026 its shares were not traded yet",
+      "ru": "подала заявку на листинг на Nasdaq; 6 ноября 2026 года её акции ещё не торговались",
+      "he": "הגישה בקשה להירשם למסחר ב-Nasdaq; ב-6 בנובמבר 2026 מניותיה עוד לא נסחרו"
+     }
+    },
+    "founded": {
+     "v": "2019",
+     "asof": "2026-11-06",
+     "src": [
+      "https://www.sec.gov/Archives/edgar/data/1779977/000121390026116829/ea0288470-11.htm",
+      "https://seeqc.com/"
+     ],
+     "q": [
+      "SEEQC was formed in 2019 through a transfer of assets from Hypres, Inc.",
+      "Founded in 2019"
+     ],
+     "chk": 1
+    },
+    "origin": {
+     "v": {
+      "en": "spin-off of Hypres, Inc.",
+      "ru": "выделилась из Hypres, Inc.",
+      "he": "חברת spin-off של Hypres, Inc."
+     },
+     "asof": "2020-09-16",
+     "src": [
+      "https://seeqc.com/resources/seeqc-secures-22.4-million-in-series-a-round-strategic-investment-led-by-eqt-ventures"
+     ],
+     "q": [
+      "In 2019 SEEQC gained significant infrastructure and intellectual property (IP) when the company spun off from Hypres, Inc."
+     ],
+     "chk": 1
+    },
+    "hq": {
+     "v": {
+      "en": "Elmsford, New York, USA",
+      "ru": "Элмсфорд, Нью-Йорк, США",
+      "he": "אלמספורד, ניו יורק, ארצות הברית"
+     },
+     "asof": "2026-11-06",
+     "src": [
+      "https://www.sec.gov/Archives/edgar/data/1779977/000121390026116829/ea0288470-11.htm"
+     ],
+     "q": [
+      "150 Clearbrook Road, Suite 170, Elmsford, New York 10523"
+     ],
+     "chk": 1
+    },
+    "ceo": {
+     "v": "John Levy",
+     "title": {
+      "en": "president and chief executive",
+      "ru": "президент и генеральный директор",
+      "he": "נשיא ומנכ״ל"
+     },
+     "asof": "2026-08-25",
+     "src": [
+      "https://www.sec.gov/Archives/edgar/data/1779977/000121390026095175/ea028847004ex2-2.htm"
+     ],
+     "q": [
+      "Name: John Levy … President, Chief Executive Officer"
+     ],
+     "chk": 1
+    },
+    "revenue": {
+     "v": "USD 4.1 million",
+     "n": 4100000,
+     "cur": "USD",
+     "period": {
+      "en": "2025",
+      "ru": "2025 год",
+      "he": "שנת 2025"
+     },
+     "asof": "2026-11-06",
+     "src": [
+      "https://www.sec.gov/Archives/edgar/data/1779977/000121390026116829/ea0288470-11.htm"
+     ],
+     "q": [
+      "in the years ended December 31, 2025 and 2024, our total revenue was $4.1 million and $0.8 million"
+     ],
+     "chk": 1
+    },
+    "products": {
+     "v": [
+      {
+       "en": "services of its superconducting foundry",
+       "ru": "услуги её сверхпроводниковой фабрики",
+       "he": "שירותי מפעל הייצור מוליך-העל שלה"
+      }
+     ],
+     "asof": "2026-11-06",
+     "src": [
+      "https://www.sec.gov/Archives/edgar/data/1779977/000121390026116829/ea0288470-11.htm",
+      "https://seeqc.com/resources/seeqc-secures-22.4-million-in-series-a-round-strategic-investment-led-by-eqt-ventures"
+     ],
+     "q": [
+      "We operate an in-house superconducting foundry supporting multi-layer SFQ circuit fabrication with rapid cycle times.",
+      "owns and operates one of the only multi-layer superconductor commercial chip foundries in the world"
+     ],
+     "chk": 1
+    },
+    "fab": {
+     "v": {
+      "en": "its own foundry for superconducting circuits",
+      "ru": "собственная фабрика сверхпроводниковых схем",
+      "he": "מפעל ייצור משלה למעגלים מוליכי-על"
+     },
+     "asof": "2026-11-06",
+     "src": [
+      "https://www.sec.gov/Archives/edgar/data/1779977/000121390026116829/ea0288470-11.htm",
+      "https://www.businesswire.com/news/home/20260318263078/en/SEEQC-Reports-First-Quantum-Computer-with-Integrated-Qubit-Control-on-a-Chip-at-Millikelvin-Temperatures"
+     ],
+     "q": [
+      "We operate an in-house superconducting foundry supporting multi-layer SFQ circuit fabrication with rapid cycle times.",
+      "The company operates advanced chip development and fabrication facilities in the United States and Europe."
+     ],
+     "chk": 1
+    },
+    "partners": {
+     "v": [
+      "NVIDIA",
+      "IBM"
+     ],
+     "asof": "2026-06-29",
+     "src": [
+      "https://www.businesswire.com/news/home/20260629077919/en/SEEQC-Files-Registration-Statement-for-Proposed-Initial-Public-Offering"
+     ],
+     "q": [
+      "collaborations with NVIDIA, IBM and major government research institutions"
+     ],
+     "chk": 1
+    },
+    "roadmap": {
+     "v": {
+      "en": "digital flux control and digital readout of the qubits on the chip itself; no years stated",
+      "ru": "цифровое управление магнитным потоком и цифровое считывание кубитов на самом чипе; годы не указаны",
+      "he": "בקרת שטף דיגיטלית וקריאה דיגיטלית של הקיוביטים על השבב עצמו; לא צוינו שנים"
+     },
+     "asof": "2026-03-18",
+     "src": [
+      "https://www.businesswire.com/news/home/20260318263078/en/SEEQC-Reports-First-Quantum-Computer-with-Integrated-Qubit-Control-on-a-Chip-at-Millikelvin-Temperatures"
+     ],
+     "q": [
+      "Our next milestones include integrating digital flux control and digital qubit readout directly on die."
+     ],
+     "chk": 1
+    }
+   },
+   "events": [
+    {
+     "date": "2019",
+     "kind": "founding",
+     "text": {
+      "en": "Founded; Hypres, Inc. hands over assets to it",
+      "ru": "Основана; Hypres, Inc. передала ей активы",
+      "he": "נוסדה; Hypres, Inc. העבירה אליה נכסים"
+     },
+     "src": [
+      "https://www.sec.gov/Archives/edgar/data/1779977/000121390026116829/ea0288470-11.htm",
+      "https://seeqc.com/resources/seeqc-secures-22.4-million-in-series-a-round-strategic-investment-led-by-eqt-ventures"
+     ],
+     "q": [
+      "SEEQC was formed in 2019 through a transfer of assets from Hypres, Inc.",
+      "In 2019 SEEQC gained significant infrastructure and intellectual property (IP) when the company spun off from Hypres, Inc."
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2020-09-16",
+     "kind": "funding",
+     "round": "Series A",
+     "n": 22400000,
+     "cur": "USD",
+     "lead": [
+      "EQT Ventures"
+     ],
+     "src": [
+      "https://seeqc.com/resources/seeqc-secures-22.4-million-in-series-a-round-strategic-investment-led-by-eqt-ventures"
+     ],
+     "q": [
+      "secured a total of $22.4 million in its Series A fundraising, led by the EQT Ventures fund. … $5 million from M Ventures … M Ventures, the strategic, corporate venture capital arm of Merck KGaA, Darmstadt, Germany … This investment brings SEEQC's total venture funding to over $29 million."
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2026-01-16",
+     "kind": "merger",
+     "text": {
+      "en": "Agreement to merge with Allegro Merger Corp.",
+      "ru": "Соглашение о слиянии с Allegro Merger Corp.",
+      "he": "הסכם מיזוג עם Allegro Merger Corp."
+     },
+     "src": [
+      "https://www.sec.gov/Archives/edgar/data/1779977/000121390026116829/ea0288470-11.htm",
+      "https://www.sec.gov/Archives/edgar/data/1779977/000121390026095175/ea028847004ex2-2.htm"
+     ],
+     "q": [
+      "we terminated the Agreement and Plan of Merger, dated January 16, 2026 … Effective as of August 25, 2026, we entered into the Settlement, Termination and Release Agreement",
+      "Allegro Merger Corp., a Delaware corporation"
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2026-03-18",
+     "kind": "product",
+     "text": {
+      "en": "Reports its first quantum computer: a superconducting processor with five qubits joined to a control chip, at 10 millikelvin",
+      "ru": "Показан её первый квантовый компьютер: сверхпроводниковый процессор на пять кубитов, соединённый с управляющим чипом, при 10 милликельвинах",
+      "he": "הוצג המחשב הקוונטי הראשון שלה: מעבד מוליך-על בן חמישה קיוביטים המחובר לשבב בקרה, ב-10 מיליקלווין"
+     },
+     "src": [
+      "https://www.businesswire.com/news/home/20260318263078/en/SEEQC-Reports-First-Quantum-Computer-with-Integrated-Qubit-Control-on-a-Chip-at-Millikelvin-Temperatures"
+     ],
+     "q": [
+      "five-qubit superconducting quantum processor integrated with a separate control chip … operated inside a dilution refrigerator at 10 millikelvin … Single-qubit gate fidelities exceeding 99.5%, with peak results above 99.9%"
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2026-06-29",
+     "kind": "listing",
+     "text": {
+      "en": "Files for a first public offering, meant for Nasdaq under the symbol SEQC",
+      "ru": "Подана заявка на первое публичное размещение акций, предполагаются биржа Nasdaq и тикер SEQC",
+      "he": "הוגשה בקשה להנפקה ראשונה לציבור, המיועדת ל-Nasdaq בסימול SEQC"
+     },
+     "src": [
+      "https://www.businesswire.com/news/home/20260629077919/en/SEEQC-Files-Registration-Statement-for-Proposed-Initial-Public-Offering"
+     ],
+     "q": [
+      "publicly filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission … intends to list its common stock on the Nasdaq Global Market under the ticker symbol \"SEQC.\" … has been filed with the SEC but has not yet become effective"
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2026-08-25",
+     "kind": "merger",
+     "text": {
+      "en": "The merger with Allegro Merger Corp. is called off by agreement",
+      "ru": "Слияние с Allegro Merger Corp. отменено по соглашению сторон",
+      "he": "המיזוג עם Allegro Merger Corp. בוטל בהסכמה"
+     },
+     "src": [
+      "https://www.sec.gov/Archives/edgar/data/1779977/000121390026095175/ea028847004ex2-2.htm"
+     ],
+     "q": [
+      "are hereby terminated by mutual agreement … up to $2,000,000.00 of documented, reasonable third-party transaction expenses … equal to $6 million in the aggregate … based on a $1.3 billion pre-money valuation of the Company"
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2026-11-06",
+     "kind": "listing",
+     "text": {
+      "en": "Fifth amendment to the filing: the number of shares and the price are still left open",
+      "ru": "Пятая поправка к заявке: число акций и цена ещё не указаны",
+      "he": "תיקון חמישי לבקשה: מספר המניות והמחיר עוד לא צוינו"
+     },
+     "src": [
+      "https://www.sec.gov/Archives/edgar/data/1779977/000121390026116829/ea0288470-11.htm"
+     ],
+     "q": [
+      "AMENDMENT NO. 5 TO FORM S-1 … Prior to this offering, there has been no public market for our common stock. … We have applied to list our common stock on the Nasdaq Global Market … We currently expect that the initial public offering price will be between $ and $ per share"
+     ],
+     "chk": 1
+    }
+   ],
+   "gaps": [
+    "founders",
+    "employees",
+    "funding_total",
+    "customers",
+    "access",
+    "systems"
    ]
   },
   "silicon-quantum-computing": {
@@ -18360,6 +21045,822 @@
    "gaps": [
     "employees",
     "access"
+   ]
+  },
+  "yaqumo": {
+   "kind": "private",
+   "city": {
+    "en": "Tokyo",
+    "ru": "Токио",
+    "he": "טוקיו"
+   },
+   "cc": "JP",
+   "about": {
+    "en": "Yaqumo develops quantum computers on neutral ytterbium atoms. Its machine is still being built; since August 2026 the company and Fujitsu have used it to test an architecture and basic software. Yaqumo came out of laboratories of Kyoto University and the Institute for Molecular Science.",
+    "ru": "Yaqumo разрабатывает квантовые компьютеры на нейтральных атомах иттербия. Её машина ещё строится; с августа 2026 года компания вместе с Fujitsu проверяет на ней архитектуру и базовое программное обеспечение. Yaqumo вышла из лабораторий Киотского университета и Института молекулярных наук.",
+    "he": "Yaqumo מפתחת מחשבים קוונטיים המבוססים על אטומי איטרביום ניטרליים. המכונה שלה עדיין בבנייה; מאוגוסט 2026 בודקות בה החברה ו-Fujitsu ארכיטקטורה ותוכנת בסיס. Yaqumo צמחה ממעבדות של אוניברסיטת קיוטו ושל המכון למדע מולקולרי."
+   },
+   "links": {
+    "site": "https://yaqumo.com/",
+    "news": "https://yaqumo.com/news/"
+   },
+   "checked": "2027-01-02",
+   "facts": {
+    "legal_name": {
+     "v": "株式会社Yaqumo",
+     "asof": "2026-05-28",
+     "src": [
+      "https://yaqumo.com/news/",
+      "https://yaqumo.com/about/"
+     ],
+     "q": [
+      "インド理科大学院（IISc）と株式会社Yaqumo、量子技術分野における戦略的連携に向けたLOIを締結",
+      "株式会社Yaqumo"
+     ],
+     "chk": 1
+    },
+    "kind": {
+     "v": "private",
+     "asof": "2026-07-13",
+     "src": [
+      "https://yaqumo.com/news/"
+     ],
+     "q": [
+      "Yaqumo、政府系ファンドJIC ベンチャー・グロース・インベストメンツとトヨタ・インベンション・パートナーズを新たな投資家に迎え、シードエクステンションラウンドを実施"
+     ],
+     "chk": 1
+    },
+    "founded": {
+     "v": "2025-04-01",
+     "asof": "2027-01-02",
+     "src": [
+      "https://yaqumo.com/about/",
+      "https://yaqumo.com/members/"
+     ],
+     "q": [
+      "設立日 | 2025年4月1日",
+      "Yaqumoを2025年4月に創業"
+     ],
+     "chk": 1
+    },
+    "founders": {
+     "v": [
+      "Kazuhiro Nakashoji (中小司和広)",
+      "Yuma Nakamura (中村勇真)",
+      "Takafumi Tomita (富田隆文)",
+      "Yoshiro Takahashi (高橋義朗)",
+      "Kenji Ohmori (大森賢治)",
+      "Sylvain de Léséleuc"
+     ],
+     "asof": "2027-01-02",
+     "src": [
+      "https://yaqumo.com/members/"
+     ],
+     "q": [
+      "Kazuhiro Nakashoji 中小司 和広 … 代表取締役CEO (Chief Exective Officer) / Founder … Yuma Nakamura 中村 勇真 … 取締役CTO (Chief Technology Officer) / Founder … Takafumi Tomita 富田 隆文 … 取締役CSO(Chief Scientific Officer) / Founder … Yoshiro Takahashi 高橋 義朗 … Kenji Ohmori 大森 賢治 … Executive Advisor / Founder … Sylvain de Léséleuc"
+     ],
+     "chk": 1
+    },
+    "origin": {
+     "v": {
+      "en": "the laboratories of Yoshiro Takahashi at Kyoto University and of Kenji Ohmori at the Institute for Molecular Science",
+      "ru": "лаборатории Yoshiro Takahashi в Киотском университете и Kenji Ohmori в Институте молекулярных наук",
+      "he": "המעבדות של Yoshiro Takahashi באוניברסיטת קיוטו ושל Kenji Ohmori במכון למדע מולקולרי"
+     },
+     "asof": "2027-01-02",
+     "src": [
+      "https://yaqumo.com/about/",
+      "https://thebridge.jp/2026/04/yaqumo-raises-seed-extension-funding-from-quantonation"
+     ],
+     "q": [
+      "京都大学高橋研究室と分子科学研究所大森研究室",
+      "京都大学高橋研究室および分子科学研究所大森研究室の成果"
+     ],
+     "chk": 1
+    },
+    "hq": {
+     "v": {
+      "en": "Tokyo, Japan",
+      "ru": "Токио, Япония",
+      "he": "טוקיו, יפן"
+     },
+     "asof": "2027-01-02",
+     "src": [
+      "https://yaqumo.com/about/",
+      "https://yaqumo.com/news/487/"
+     ],
+     "q": [
+      "〒100-0005 東京都千代田区丸の内3-2-2 丸の内二重橋ビル 2階",
+      "本社 東京都千代田区、代表取締役 CEO 中小司 和広"
+     ],
+     "chk": 1
+    },
+    "ceo": {
+     "v": "Kazuhiro Nakashoji (中小司和広)",
+     "title": {
+      "en": "chief executive",
+      "ru": "генеральный директор",
+      "he": "מנכ״ל"
+     },
+     "asof": "2027-01-02",
+     "src": [
+      "https://yaqumo.com/members/",
+      "https://yaqumo.com/news/487/"
+     ],
+     "q": [
+      "Kazuhiro Nakashoji 中小司 和広 … 代表取締役CEO (Chief Exective Officer) / Founder",
+      "本社 東京都千代田区、代表取締役 CEO 中小司 和広"
+     ],
+     "chk": 1
+    },
+    "systems": {
+     "v": {
+      "en": "one machine under development, used for tests with Fujitsu since August 2026",
+      "ru": "одна машина в разработке; с августа 2026 года на ней идут испытания с Fujitsu",
+      "he": "מכונה אחת בפיתוח, המשמשת מאוגוסט 2026 לבדיקות עם Fujitsu"
+     },
+     "asof": "2026-09-09",
+     "src": [
+      "https://yaqumo.com/news/487/"
+     ],
+     "q": [
+      "8月から実機利用による検証を開始しました … Yaqumoが開発中の中性原子型量子コンピュータ … イッテルビウム中性原子を用いた量子コンピュータのハードウェア研究開発を手がけるスタートアップです。"
+     ],
+     "chk": 1
+    },
+    "access": {
+     "v": [
+      {
+       "en": "partners only: tests with Fujitsu",
+       "ru": "только для партнёров: испытания с Fujitsu",
+       "he": "לשותפים בלבד: בדיקות עם Fujitsu"
+      }
+     ],
+     "asof": "2026-09-09",
+     "src": [
+      "https://yaqumo.com/news/487/"
+     ],
+     "q": [
+      "8月から実機利用による検証を開始しました … 外部の利用者がクラウド経由で中性原子型量子コンピュータを利用できる環境を整え"
+     ],
+     "chk": 1
+    },
+    "partners": {
+     "v": [
+      "Fujitsu",
+      "Hamamatsu Photonics",
+      "NKT Photonics",
+      "SCREEN Holdings",
+      "Entropica Labs",
+      "Indian Institute of Science"
+     ],
+     "asof": "2026-09-09",
+     "src": [
+      "https://yaqumo.com/news/"
+     ],
+     "q": [
+      "Yaqumoと富士通、量子コンピュータの実利用加速に向け、中性原子型量子コンピュータ実機によるアーキテクチャ・基本ソフトウェアの検証を開始 … Yaqumo、NKT Photonicsおよび浜松ホトニクスが、量子コンピュータの産業化に向けた先端光学システムに関する覚書を締結 … Yaqumo、NEDOの研究開発事業に採択。SCREENホールディングスとの共同研究を開始 … Yaqumo、NEDO「ディープテック・スタートアップ支援基金／国際共同研究開発」に採択。シンガポールEntropica Labsと共同研究を開始 … インド理科大学院（IISc）と株式会社Yaqumo、量子技術分野における戦略的連携に向けたLOIを締結"
+     ],
+     "chk": 1
+    },
+    "roadmap": {
+     "v": {
+      "en": "a machine with several hundred qubits or more and quantum error correction by about fiscal 2027; access over the cloud for outside users, no year stated",
+      "ru": "машина на несколько сотен кубитов или больше с квантовой коррекцией ошибок примерно к 2027 финансовому году; доступ через облако для внешних пользователей, год не указан",
+      "he": "מכונה בת כמה מאות קיוביטים או יותר עם תיקון שגיאות קוונטי, עד שנת הכספים 2027 לערך; גישה דרך הענן למשתמשים חיצוניים, השנה לא צוינה"
+     },
+     "asof": "2026-09-09",
+     "src": [
+      "https://yaqumo.com/news/487/",
+      "https://thebridge.jp/2026/04/yaqumo-raises-seed-extension-funding-from-quantonation"
+     ],
+     "q": [
+      "2027年度を目処に、量子エラー訂正機能を備えた数百量子ビットを超える規模の実機開発を目指しています。 … 外部の利用者がクラウド経由で中性原子型量子コンピュータを利用できる環境を整え",
+      "2027年度中に開発する計画"
+     ],
+     "chk": 1
+    }
+   },
+   "events": [
+    {
+     "date": "2025-04-01",
+     "kind": "founding",
+     "text": {
+      "en": "Founded out of laboratories of Kyoto University and the Institute for Molecular Science",
+      "ru": "Основана на базе лабораторий Киотского университета и Института молекулярных наук",
+      "he": "נוסדה מתוך מעבדות של אוניברסיטת קיוטו ושל המכון למדע מולקולרי"
+     },
+     "src": [
+      "https://yaqumo.com/about/"
+     ],
+     "q": [
+      "設立日 | 2025年4月1日 … 京都大学高橋研究室と分子科学研究所大森研究室"
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2025-08",
+     "kind": "funding",
+     "n": 700000000,
+     "cur": "JPY",
+     "src": [
+      "https://thebridge.jp/2026/04/yaqumo-raises-seed-extension-funding-from-quantonation"
+     ],
+     "q": [
+      "同社は2025年8月に第三者割当増資で合計7億円の調達"
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2026-04-09",
+     "kind": "funding",
+     "text": {
+      "en": "Quantonation invests, for the first time in a Japanese company; amount not disclosed",
+      "ru": "Инвестировал фонд Quantonation, впервые в японскую компанию; сумма не раскрыта",
+      "he": "קרן Quantonation השקיעה, לראשונה בחברה יפנית; הסכום לא פורסם"
+     },
+     "src": [
+      "https://yaqumo.com/news/",
+      "https://thebridge.jp/2026/04/yaqumo-raises-seed-extension-funding-from-quantonation"
+     ],
+     "q": [
+      "Yaqumo、量子特化型グローバルVC「Quantonation」より資金調達を実施。日本企業として初の投資対象に選出。",
+      "シードエクステンションラウンドによる資金調達を実施したこと … 引受先は量子技術特化のグローバル VC である Quantonation II FPCI で"
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2026-06-04",
+     "kind": "partnership",
+     "text": {
+      "en": "Memorandum with NKT Photonics and Hamamatsu Photonics on optical systems for quantum computers",
+      "ru": "Меморандум с NKT Photonics и Hamamatsu Photonics об оптических системах для квантовых компьютеров",
+      "he": "מזכר הבנות עם NKT Photonics ועם Hamamatsu Photonics על מערכות אופטיות למחשבים קוונטיים"
+     },
+     "src": [
+      "https://yaqumo.com/news/"
+     ],
+     "q": [
+      "Yaqumo、NKT Photonicsおよび浜松ホトニクスが、量子コンピュータの産業化に向けた先端光学システムに関する覚書を締結"
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2026-06-12",
+     "kind": "funding",
+     "text": {
+      "en": "Alumni Ventures of the United States invests, for the first time in Japan; amount not disclosed",
+      "ru": "Инвестировала Alumni Ventures из США, впервые в Японии; сумма не раскрыта",
+      "he": "Alumni Ventures מארה״ב השקיעה, לראשונה ביפן; הסכום לא פורסם"
+     },
+     "src": [
+      "https://yaqumo.com/news/"
+     ],
+     "q": [
+      "Yaqumo、米国大手ベンチャーキャピタル「Alumni Ventures」より資金調達を実施。Alumni Venturesにとって日本初の投資案件に選出。"
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2026-06-29",
+     "kind": "programme",
+     "text": {
+      "en": "Chosen for the deep-tech start-up fund of NEDO; joint research with Entropica Labs of Singapore begins",
+      "ru": "Отобрана фондом NEDO для стартапов в сложных технологиях; начато совместное исследование с Entropica Labs из Сингапура",
+      "he": "נבחרה לקרן של NEDO לחברות הזנק בטכנולוגיה עמוקה; החל מחקר משותף עם Entropica Labs מסינגפור"
+     },
+     "src": [
+      "https://yaqumo.com/news/"
+     ],
+     "q": [
+      "Yaqumo、NEDO「ディープテック・スタートアップ支援基金／国際共同研究開発」に採択。シンガポールEntropica Labsと共同研究を開始"
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2026-07-13",
+     "kind": "funding",
+     "text": {
+      "en": "JIC Venture Growth Investments and Toyota Invention Partners join the extension of its seed round; amount not disclosed",
+      "ru": "JIC Venture Growth Investments и Toyota Invention Partners вошли в расширение посевного раунда; сумма не раскрыта",
+      "he": "JIC Venture Growth Investments ו-Toyota Invention Partners הצטרפו להרחבת סבב ה-Seed; הסכום לא פורסם"
+     },
+     "src": [
+      "https://yaqumo.com/news/",
+      "https://yaqumo.com/news/392/"
+     ],
+     "q": [
+      "Yaqumo、政府系ファンドJIC ベンチャー・グロース・インベストメンツとトヨタ・インベンション・パートナーズを新たな投資家に迎え、シードエクステンションラウンドを実施",
+      "JICベンチャー・グロース・インベストメンツ株式会社（JIC Venture Growth Investments Co., Ltd.、以下「JIC VGI」）およびトヨタ・インベンション・パートナーズ株式会社"
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2026-08-31",
+     "kind": "programme",
+     "text": {
+      "en": "Chosen for a research project of NEDO; joint research with SCREEN Holdings begins",
+      "ru": "Отобрана для исследовательского проекта NEDO; начато совместное исследование с SCREEN Holdings",
+      "he": "נבחרה לפרויקט מחקר של NEDO; החל מחקר משותף עם SCREEN Holdings"
+     },
+     "src": [
+      "https://yaqumo.com/news/"
+     ],
+     "q": [
+      "Yaqumo、NEDOの研究開発事業に採択。SCREENホールディングスとの共同研究を開始"
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2026-09-09",
+     "kind": "partnership",
+     "text": {
+      "en": "Announces with Fujitsu tests of an architecture and basic software on its machine, under way since August 2026",
+      "ru": "Вместе с Fujitsu объявлено об испытаниях архитектуры и базового программного обеспечения на её машине, они идут с августа 2026 года",
+      "he": "הוכרזו עם Fujitsu בדיקות של ארכיטקטורה ותוכנת בסיס על המכונה שלה, הנמשכות מאוגוסט 2026"
+     },
+     "src": [
+      "https://yaqumo.com/news/",
+      "https://yaqumo.com/news/487/"
+     ],
+     "q": [
+      "Yaqumoと富士通、量子コンピュータの実利用加速に向け、中性原子型量子コンピュータ実機によるアーキテクチャ・基本ソフトウェアの検証を開始",
+      "8月から実機利用による検証を開始しました"
+     ],
+     "chk": 1
+    }
+   ],
+   "gaps": [
+    "employees",
+    "funding_total",
+    "fab",
+    "customers",
+    "products"
+   ]
+  },
+  "zhongke-kuyuan": {
+   "kind": "private",
+   "city": {
+    "en": "Wuhan",
+    "ru": "Ухань",
+    "he": "ווהאן"
+   },
+   "cc": "CN",
+   "about": {
+    "en": "Zhongke Kuyuan builds quantum computers on neutral atoms. Its first machine, Hanyuan-1 with 100 qubits, went to a subsidiary of China Mobile in 2025 and runs on China Mobile's cloud. Hanyuan-2, with 200 qubits on two isotopes of rubidium, was presented in May 2026.",
+    "ru": "Zhongke Kuyuan строит квантовые компьютеры на нейтральных атомах. Первая машина, Hanyuan-1 на 100 кубитов, в 2025 году поставлена дочерней компании China Mobile и работает в облаке China Mobile. Hanyuan-2, где 200 кубитов это атомы двух изотопов рубидия, показана в мае 2026 года.",
+    "he": "Zhongke Kuyuan בונה מחשבים קוונטיים המבוססים על אטומים ניטרליים. המכונה הראשונה שלה, Hanyuan-1 בת 100 קיוביטים, נמסרה ב-2025 לחברת בת של China Mobile ופועלת בענן של China Mobile. Hanyuan-2, בת 200 קיוביטים משני איזוטופים של רובידיום, הוצגה במאי 2026."
+   },
+   "links": {},
+   "checked": "2027-01-02",
+   "facts": {
+    "legal_name": {
+     "v": "中科酷原科技（武汉）有限公司",
+     "asof": "2026-05-07",
+     "src": [
+      "https://www.stdaily.com/web/gdxw/2026-05/07/content_512907.html",
+      "https://eu.36kr.com/zh/p/3637227648402438"
+     ],
+     "q": [
+      "中科酷原科技（武汉）有限公司",
+      "中科酷原科技（武汉）有限公司"
+     ],
+     "chk": 1
+    },
+    "kind": {
+     "v": "private",
+     "asof": "2026-05-08",
+     "src": [
+      "https://caifuhao.eastmoney.com/news/20260508000253140433400",
+      "https://eu.36kr.com/zh/p/3637227648402438"
+     ],
+     "q": [
+      "这家脱胎于中国科学院的创业公司",
+      "完成新一轮近亿元的战略融资，由中国移动链长基金独家投资"
+     ],
+     "chk": 1
+    },
+    "origin": {
+     "v": {
+      "en": "spin-off of the Innovation Academy for Precision Measurement Science and Technology, Chinese Academy of Sciences",
+      "ru": "выделилась из Инновационной академии прецизионных измерений Китайской академии наук",
+      "he": "חברת spin-off של Innovation Academy for Precision Measurement Science and Technology, האקדמיה הסינית למדעים"
+     },
+     "asof": "2026-05-07",
+     "src": [
+      "https://www.stdaily.com/web/gdxw/2026-05/07/content_512907.html",
+      "https://caifuhao.eastmoney.com/news/20260508000253140433400",
+      "https://www.scmp.com/news/china/science/article/3331241/chinas-atomic-quantum-computer-reports-first-sales-orders-worth-us56-million"
+     ],
+     "q": [
+      "其核心团队源自中国科学院精密测量科学与技术创新研究院",
+      "这家脱胎于中国科学院的创业公司",
+      "led by the Innovation Academy for Precision Measurement Science and Technology in the central city of Wuhan."
+     ],
+     "chk": 1
+    },
+    "hq": {
+     "v": {
+      "en": "Wuhan, China",
+      "ru": "Ухань, Китай",
+      "he": "ווהאן, סין"
+     },
+     "asof": "2026-05-07",
+     "src": [
+      "https://www.stdaily.com/web/gdxw/2026-05/07/content_512907.html"
+     ],
+     "q": [
+      "中科酷原科技（武汉）有限公司"
+     ],
+     "chk": 1
+    },
+    "ceo": {
+     "v": "Tang Biao (汤彪)",
+     "title": {
+      "en": "founder, chairman and general manager",
+      "ru": "основатель, председатель совета директоров и генеральный директор",
+      "he": "מייסד, יו״ר ומנכ״ל"
+     },
+     "asof": "2026-05-08",
+     "src": [
+      "https://caifuhao.eastmoney.com/news/20260508000253140433400",
+      "https://eu.36kr.com/zh/p/3637227648402438",
+      "https://www.cls.cn/detail/2366383"
+     ],
+     "q": [
+      "5月5日，中科酷原科技（武汉）有限公司（以下简称“中科酷原”）董事长兼总经理汤彪在接受《中国经营报》记者采访时",
+      "公司创始人兼董事长汤彪",
+      "公司总经理汤彪透露"
+     ],
+     "chk": 1
+    },
+    "systems": {
+     "v": {
+      "en": "Hanyuan-1 delivered to a subsidiary of China Mobile in 2025; an order from Pakistan",
+      "ru": "Hanyuan-1 поставлена дочерней компании China Mobile в 2025 году; есть заказ из Пакистана",
+      "he": "Hanyuan-1 נמסרה לחברת בת של China Mobile ב-2025; יש הזמנה מפקיסטן"
+     },
+     "conflict": {
+      "en": "one report of May 2026 says that Hanyuan-1 had already been exported, another of the same day speaks of an order from abroad",
+      "ru": "по одному сообщению мая 2026 года Hanyuan-1 уже поставлена за рубеж, по другому, того же дня, есть зарубежный заказ",
+      "he": "לפי דיווח אחד ממאי 2026 Hanyuan-1 כבר יוצאה לחו״ל, ולפי אחר מאותו יום יש הזמנה מחו״ל"
+     },
+     "conflict_src": [
+      "https://www.cls.cn/detail/2366383"
+     ],
+     "asof": "2026-05-08",
+     "src": [
+      "https://caifuhao.eastmoney.com/news/20260508000253140433400",
+      "https://www.scmp.com/news/china/science/article/3331241/chinas-atomic-quantum-computer-reports-first-sales-orders-worth-us56-million"
+     ],
+     "q": [
+      "2025年，中科酷原向中国移动交付国内首台原子量子计算机 … 并获得了海外出口订单",
+      "the first commercial Hanyuan-1 unit had been delivered to a subsidiary of telecoms provider China Mobile. … while Pakistan had also placed an order."
+     ],
+     "chk": 1
+    },
+    "products": {
+     "v": [
+      "Hanyuan-1",
+      "Hanyuan-2"
+     ],
+     "asof": "2026-05-07",
+     "src": [
+      "https://www.stdaily.com/web/gdxw/2026-05/07/content_512907.html",
+      "https://quantumcomputingreport.com/chinas-first-atomic-quantum-computer-hanyuan-1-achieves-commercialization-and-secures-export-order-to-pakistan/"
+     ],
+     "q": [
+      "创新集成100个⁸⁷Rb原子与100个⁸⁵Rb原子，构建起总计200个量子比特的双核协同计算系统 … 2024年推出国内首台中性原子商用量子计算机“汉原1号”",
+      "The Hanyuan-1 system features 100 qubits"
+     ],
+     "chk": 1
+    },
+    "access": {
+     "v": [
+      {
+       "en": "sale for the customer's own site",
+       "ru": "продажа для установки у заказчика",
+       "he": "מכירה להתקנה באתר הלקוח"
+      },
+      {
+       "en": "China Mobile's cloud",
+       "ru": "облако China Mobile",
+       "he": "הענן של China Mobile"
+      }
+     ],
+     "asof": "2026-05-08",
+     "src": [
+      "https://www.cls.cn/detail/2366383",
+      "https://caifuhao.eastmoney.com/news/20260508000253140433400"
+     ],
+     "q": [
+      "目前已经在中国移动云平台投入运营",
+      "2025年，中科酷原向中国移动交付国内首台原子量子计算机"
+     ],
+     "chk": 1
+    },
+    "customers": {
+     "v": [
+      {
+       "en": "a subsidiary of China Mobile",
+       "ru": "дочерняя компания China Mobile",
+       "he": "חברת בת של China Mobile"
+      },
+      {
+       "en": "a buyer in Pakistan",
+       "ru": "покупатель в Пакистане",
+       "he": "קונה בפקיסטן"
+      }
+     ],
+     "asof": "2026-05-08",
+     "src": [
+      "https://caifuhao.eastmoney.com/news/20260508000253140433400",
+      "https://www.scmp.com/news/china/science/article/3331241/chinas-atomic-quantum-computer-reports-first-sales-orders-worth-us56-million",
+      "https://quantumcomputingreport.com/chinas-first-atomic-quantum-computer-hanyuan-1-achieves-commercialization-and-secures-export-order-to-pakistan/"
+     ],
+     "q": [
+      "2025年，中科酷原向中国移动交付国内首台原子量子计算机",
+      "the first commercial Hanyuan-1 unit had been delivered to a subsidiary of telecoms provider China Mobile. … while Pakistan had also placed an order.",
+      "including its first overseas export order to Pakistan"
+     ],
+     "chk": 1
+    },
+    "roadmap": {
+     "v": {
+      "en": "Hanyuan-2 to be delivered within eight months of May 2026; Hanyuan-3 with 1,000 qubits in 2027",
+      "ru": "поставка Hanyuan-2 в течение восьми месяцев после мая 2026 года; Hanyuan-3 на 1,000 кубитов в 2027 году",
+      "he": "אספקת Hanyuan-2 בתוך שמונה חודשים ממאי 2026; Hanyuan-3 בת 1,000 קיוביטים ב-2027"
+     },
+     "asof": "2026-05-08",
+     "src": [
+      "https://www.cls.cn/detail/2366383",
+      "https://quantumcomputingreport.com/chinas-first-atomic-quantum-computer-hanyuan-1-achieves-commercialization-and-secures-export-order-to-pakistan/"
+     ],
+     "q": [
+      "明年将发布1000个量子比特的“汉原3号” … “汉原2号”计划在8个月内完成交付",
+      "The team is currently establishing China's first atomic quantum computing center in Hubei … with the goal of providing large-scale atomic computing power services by 2027"
+     ],
+     "chk": 1
+    }
+   },
+   "events": [
+    {
+     "date": "2024-06",
+     "kind": "product",
+     "text": {
+      "en": "Presents Hanyuan-1, its first quantum computer on neutral atoms",
+      "ru": "Показана Hanyuan-1, её первый квантовый компьютер на нейтральных атомах",
+      "he": "הוצגה Hanyuan-1, המחשב הקוונטי הראשון שלה המבוסס על אטומים ניטרליים"
+     },
+     "src": [
+      "https://www.tmtpost.com/7635442.html"
+     ],
+     "q": [
+      "2024年6月，中科酷原发布了国内首台原子量子计算机——汉原1号。"
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2025-07-23",
+     "kind": "funding",
+     "text": {
+      "en": "A round of several tens of millions of yuan; the investors are Xinguang Quantum Fund, Optics Valley Angel Fund, a fund of Hubei Science and Technology Investment, and Caixun",
+      "ru": "Раунд на несколько десятков миллионов юаней; инвесторы: Xinguang Quantum Fund, Optics Valley Angel Fund, фонд Hubei Science and Technology Investment и Caixun",
+      "he": "סבב של כמה עשרות מיליוני יואן; המשקיעים: Xinguang Quantum Fund, Optics Valley Angel Fund, קרן של Hubei Science and Technology Investment ו-Caixun"
+     },
+     "src": [
+      "https://www.tmtpost.com/7635442.html"
+     ],
+     "q": [
+      "宣布完成数千万元战略融资，投资方为芯光量子基金、光谷天使基金、湖北科投天使基金和彩讯股份（300634.sz）。"
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2025-11-03",
+     "kind": "contract",
+     "text": {
+      "en": "Orders for Hanyuan-1 worth more than CN¥40 million are reported, among them the first from abroad, from Pakistan",
+      "ru": "Сообщено о заказах на Hanyuan-1 более чем на CN¥40 млн, среди них первый зарубежный, из Пакистана",
+      "he": "דווח על הזמנות ל-Hanyuan-1 ביותר מ-CN¥40 מיליון, ובהן הראשונה מחו״ל, מפקיסטן"
+     },
+     "src": [
+      "https://quantumcomputingreport.com/chinas-first-atomic-quantum-computer-hanyuan-1-achieves-commercialization-and-secures-export-order-to-pakistan/",
+      "https://www.scmp.com/news/china/science/article/3331241/chinas-atomic-quantum-computer-reports-first-sales-orders-worth-us56-million"
+     ],
+     "q": [
+      "securing orders worth over 40 million yuan ($5.6 million USD) … including its first overseas export order to Pakistan",
+      "The sales were valued at more than 40 million yuan (US$5.6 million)."
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2025",
+     "kind": "delivery",
+     "text": {
+      "en": "The first Hanyuan-1 goes to a subsidiary of China Mobile",
+      "ru": "Первая Hanyuan-1 поставлена дочерней компании China Mobile",
+      "he": "Hanyuan-1 הראשונה נמסרה לחברת בת של China Mobile"
+     },
+     "src": [
+      "https://caifuhao.eastmoney.com/news/20260508000253140433400",
+      "https://www.scmp.com/news/china/science/article/3331241/chinas-atomic-quantum-computer-reports-first-sales-orders-worth-us56-million"
+     ],
+     "q": [
+      "2025年，中科酷原向中国移动交付国内首台原子量子计算机",
+      "the first commercial Hanyuan-1 unit had been delivered to a subsidiary of telecoms provider China Mobile."
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2026-01-13",
+     "kind": "funding",
+     "src": [
+      "https://eu.36kr.com/zh/p/3637227648402438"
+     ],
+     "q": [
+      "完成新一轮近亿元的战略融资，由中国移动链长基金独家投资"
+     ],
+     "chk": 1,
+     "text": {
+      "en": "A round of nearly CN¥100 million, with a fund of China Mobile as the only investor",
+      "ru": "Раунд почти на CN¥100 млн, единственный инвестор: фонд China Mobile",
+      "he": "סבב של כמעט CN¥100 מיליון; המשקיע היחיד: קרן של China Mobile"
+     }
+    },
+    {
+     "date": "2026-05-07",
+     "kind": "product",
+     "text": {
+      "en": "Presents Hanyuan-2: 200 qubits in two cores, 100 atoms of each of two isotopes of rubidium",
+      "ru": "Показана Hanyuan-2: 200 кубитов в двух ядрах, по 100 атомов каждого из двух изотопов рубидия",
+      "he": "הוצגה Hanyuan-2: 200 קיוביטים בשתי ליבות, 100 אטומים מכל אחד משני איזוטופים של רובידיום"
+     },
+     "src": [
+      "https://www.stdaily.com/web/gdxw/2026-05/07/content_512907.html"
+     ],
+     "q": [
+      "创新集成100个⁸⁷Rb原子与100个⁸⁵Rb原子，构建起总计200个量子比特的双核协同计算系统 … 7日下午，中科酷原正式发布"
+     ],
+     "chk": 1
+    }
+   ],
+   "gaps": [
+    "founded",
+    "employees",
+    "funding_total",
+    "fab"
+   ]
+  },
+  "zhongqi-wuliang": {
+   "kind": "private",
+   "city": {
+    "en": "Shanghai",
+    "ru": "Шанхай",
+    "he": "שנגחאי"
+   },
+   "cc": "CN",
+   "about": {
+    "en": "Zhongqi Wuliang builds quantum computers on neutral atoms held by optical tweezers. In July 2026 it announced Qinghe No. 1, a machine made for computing centres, where it is to work beside classical processors. The number of its qubits is not published; no buyer and no access for outside users has been named.",
+    "ru": "Zhongqi Wuliang строит квантовые компьютеры на нейтральных атомах, которые держат оптические пинцеты. В июле 2026 года объявлена машина Qinghe No. 1 для вычислительных центров, где она должна работать рядом с классическими процессорами. Число её кубитов не опубликовано; ни покупатели, ни доступ для внешних пользователей не названы.",
+    "he": "Zhongqi Wuliang בונה מחשבים קוונטיים המבוססים על אטומים ניטרליים המוחזקים במלקחיים אופטיים. ביולי 2026 הוכרזה Qinghe No. 1, מכונה למרכזי חישוב, שבהם היא אמורה לפעול לצד מעבדים קלאסיים. מספר הקיוביטים שלה לא פורסם, ולא צוינו קונה או גישה למשתמשים חיצוניים."
+   },
+   "links": {
+    "news": "https://www.cls.cn/detail/2430131"
+   },
+   "checked": "2027-01-02",
+   "facts": {
+    "kind": {
+     "v": "private",
+     "asof": "2026-07-20",
+     "src": [
+      "https://quantumcomputingreport.com/?p=44387"
+     ],
+     "q": [
+      "At the World Artificial Intelligence Conference (WAIC 2026) in Shanghai, Chinese deep-tech startup Zhongqi Wuliang"
+     ],
+     "chk": 1
+    },
+    "founders": {
+     "v": [
+      "Lu Xudong (吕旭东)"
+     ],
+     "asof": "2026-08-23",
+     "src": [
+      "https://www.cls.cn/detail/2461730",
+      "https://quantumcomputingreport.com/?p=44387"
+     ],
+     "q": [
+      "璇相科技创始人许渊、中器无量创始人吕旭东接受了《科创板日报》独家专访 … 吕旭东现任中国科学院上海光机所研究员，曾在加州理工学院物理教授Manuel Endres团队深度参与当时全球最大规模的6100比特中性原子量子处理器的实验工作。",
+      "Chinese Academy of Sciences’ Shanghai Institute of Optics and Fine Mechanics (CAS SIOM) and founded by Lu Xudong"
+     ],
+     "chk": 1
+    },
+    "origin": {
+     "v": {
+      "en": "spin-off of the Shanghai Institute of Optics and Fine Mechanics, Chinese Academy of Sciences",
+      "ru": "выделилась из Шанхайского института оптики и точной механики Китайской академии наук",
+      "he": "חברת spin-off של המכון לאופטיקה ולמכניקה עדינה בשנגחאי, האקדמיה הסינית למדעים"
+     },
+     "asof": "2026-07-20",
+     "src": [
+      "https://quantumcomputingreport.com/?p=44387"
+     ],
+     "q": [
+      "Spun out from the Chinese Academy of Sciences’ Shanghai Institute of Optics and Fine Mechanics (CAS SIOM)"
+     ],
+     "chk": 1
+    },
+    "products": {
+     "v": [
+      "Qinghe No. 1"
+     ],
+     "asof": "2026-07-18",
+     "src": [
+      "https://www.cls.cn/detail/2430131"
+     ],
+     "q": [
+      "中器无量7月18日在WAIC 2026徐汇西岸会场发布算力中心级中性原子量子计算机“清河一号” … 清河一号面向算力中心进行整机设计，可直接部署于现有计算集群，接入CPU/GPU等经典算力，统一调度、协同计算。"
+     ],
+     "chk": 1
+    },
+    "partners": {
+     "v": [
+      "Xuanxiang Technology"
+     ],
+     "asof": "2026-06-24",
+     "src": [
+      "https://www.cls.cn/detail/2408268"
+     ],
+     "q": [
+      "本次成果由璇相科技与原子量子计算企业中器无量联合攻关，其中璇相科技负责芯片研发，中器无量提供中性原子实验平台及系统级验证支持。"
+     ],
+     "chk": 1
+    },
+    "roadmap": {
+     "v": {
+      "en": "sale of complete machines, a cloud service and solutions that join quantum computing with AI; about 100,000 atoms as the next goal and one million later; no years stated",
+      "ru": "продажа машин целиком, облачный сервис и решения, соединяющие квантовые вычисления с ИИ; ближайшая цель около 100,000 атомов, дальняя миллион; годы не указаны",
+      "he": "מכירת מכונות שלמות, שירות ענן ופתרונות המשלבים חישוב קוונטי עם בינה מלאכותית; היעד הקרוב כ-100,000 אטומים, והרחוק מיליון; לא צוינו שנים"
+     },
+     "asof": "2026-06-24",
+     "src": [
+      "https://www.cls.cn/detail/2408268"
+     ],
+     "q": [
+      "中器无量相关负责人表示，公司规划了三个层面的商业化路径：整机销售、云服务以及量智融合等特定解决方案。 … 中期目标实现10万级原子装载与稳定捕获，远期目标迈向100万原子量级。"
+     ],
+     "chk": 1
+    }
+   },
+   "events": [
+    {
+     "date": "2026-06",
+     "kind": "record",
+     "text": {
+      "en": "With Xuanxiang Technology tests a chip that forms one million optical tweezers; the test with atoms was still going on in August 2026",
+      "ru": "Вместе с Xuanxiang Technology испытан чип, который создаёт миллион оптических пинцетов; проверка с атомами в августе 2026 года ещё шла",
+      "he": "נבדק עם Xuanxiang Technology שבב היוצר מיליון מלקחיים אופטיים; הבדיקה עם אטומים עוד נמשכה באוגוסט 2026"
+     },
+     "src": [
+      "https://www.cls.cn/detail/2408268",
+      "https://www.cls.cn/detail/2461730"
+     ],
+     "q": [
+      "上海量子产业链协同创新再添里程碑：全球首个中性原子芯片级百万光镊验证完成",
+      "中器无量作为整机平台，承担了从光学系统适配、光镊阵列标定测量及目前正在进行的真实原子系统闭环验证等全链条工作。"
+     ],
+     "chk": 1
+    },
+    {
+     "date": "2026-07-18",
+     "kind": "product",
+     "text": {
+      "en": "Announces Qinghe No. 1, a neutral-atom quantum computer for computing centres, at the World Artificial Intelligence Conference in Shanghai",
+      "ru": "На Всемирной конференции по искусственному интеллекту в Шанхае объявлена Qinghe No. 1, квантовый компьютер на нейтральных атомах для вычислительных центров",
+      "he": "בכנס העולמי לבינה מלאכותית בשנגחאי הוכרזה Qinghe No. 1, מחשב קוונטי מבוסס אטומים ניטרליים למרכזי חישוב"
+     },
+     "src": [
+      "https://www.cls.cn/detail/2430131",
+      "https://quantumcomputingreport.com/?p=44387"
+     ],
+     "q": [
+      "中器无量7月18日在WAIC 2026徐汇西岸会场发布算力中心级中性原子量子计算机“清河一号”",
+      "Zhongqi Wuliang has not yet published peer-reviewed metrics for Qinghe No. 1, such as independent qubit counts"
+     ],
+     "chk": 1
+    }
+   ],
+   "gaps": [
+    "hq",
+    "founded",
+    "ceo",
+    "employees",
+    "funding_total",
+    "fab",
+    "access",
+    "customers",
+    "systems"
    ]
   }
  }
