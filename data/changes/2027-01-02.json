@@ -302,7 +302,7 @@
     "id": "ct_vio"
    },
    "fields": {
-    "brief ct_vio (EN, RU, HE)": "verdict and §Evidence: crosstalk between lines is published in a paper only for OQC's four-qubit device and as a company figure for QuantWare's 48-channel VIO-HDK; a row of the table for VIO-HDK (insertion loss below 1 dB, crosstalk isolation below −50 dB, median critical current 25 mA); Bass-D18K beside VIO-40K; KiloFab as still being built; the line budgets, with the ratio of announced capacities told from the installed 2.25 per qubit in Naples; the list of carriers, where Toshiko and GENESIS stand as unverified; both modules pictured on the D-line page by name; the planar and the vertical reading of Tenor-D64; the round of May 2026 without a lead; Fujitsu's 1,000 qubits and QuantWare's three dates; the state of the test in the outlook; updated 2027-01-02",
+    "brief ct_vio (EN, RU, HE)": "verdict and §Evidence: crosstalk between lines is published in a paper only for OQC's four-qubit device and as a company figure for QuantWare's 48-channel VIO-HDK; a row of the table for VIO-HDK (insertion loss below 1 dB, crosstalk isolation below −50 dB, median critical current 25 mA); Bass-D18K beside VIO-40K; KiloFab as still being built; the line budgets, with the ratio of announced capacities told from the installed 2.25 per qubit in Naples; the list of carriers, where Toshiko and GENESIS stand as unverified; both modules pictured on the D-line page by name; the planar and the vertical reading of Tenor-D64; the round of May 2026 without a lead; Fujitsu's 1,000 qubits and QuantWare's three dates; the test in the outlook, read on 2027-03-31 where it named 2026-12-31; updated 2027-01-02",
     "attributes (EN, RU, HE)": "lines per qubit are not reduced (0.11–4 in the published cases), where «stay ~1–2» stood",
     "bibliography": "works 1115 (QuantWare's whitepaper), 1117 (the laboratory in Naples), 1118 (QuantWare's release of 3 Sep 2024), 1119 (the foundry page), grade C; 1116 (Techzine, 16 Nov 2026), grade P"
    },
@@ -410,7 +410,7 @@
    "fields": {
     "field": "control cell: does this processor leave the chip through its face (ct_vio) or in its plane (ct_rt)"
    },
-   "note": "Found by the thread. QuantWare's release of 3 Sep 2024 calls VIO-176, with up to 176 signal lines, the technology that powers the 64-qubit Tenor; its foundry page as read on 2 Jan 2027 sells up to 176 lines as «Planar Architecture» and begins VIO at 400 lines; the D-line card of Tenor-D64 carries neither label; the host in Naples lists the lines and not how they enter the chip. The cell stays ct_rt, verified for the electronics at room temperature, and its text says that the sources disagree. Recommendation: keep it until a product sheet or a paper of the host describes the package.",
+   "note": "Found by the thread. QuantWare's release of 3 Sep 2024 calls VIO-176, with up to 176 signal lines, the technology that powers the 64-qubit Tenor; its foundry page as read on 2 Jan 2027 sells up to 176 lines as «Planar Architecture» and begins VIO at 400 lines; the D-line card of Tenor-D64 carries neither label; the host in Naples lists the lines and not how they enter the chip. The cell stays ct_rt, verified for the electronics at room temperature, and its text says that the sources disagree. Recommendation: keep it until a product sheet or a paper of the host describes the package. The editor agreed on 2 Jan 2027.",
    "sources": [
     "https://quantware.com/news/quantware-introduces-vio",
     "https://quantware.com/product/foundry-services",
@@ -427,7 +427,7 @@
    "fields": {
     "field": "the brief's own test: demote if Fujitsu's 1,000-qubit machine passes 2026-12-31 undisclosed"
    },
-   "note": "Found by the thread. The date has passed and no launch was found on 2 Jan 2027; Fujitsu's quantum page no longer names the 1,000 qubits. The joint release of 22 Apr 2025 sets the installation for 2026; a note of Fujitsu's press office of 30 Jan 2025 says fiscal 2026, which ends on 31 March 2027. The brief states both and moves no mark. Recommendation: read the test at the end of the fiscal year, 2027-03-31, and then apply it.",
+   "note": "Found by the thread. The date has passed and no launch was found on 2 Jan 2027; Fujitsu's quantum page no longer names the 1,000 qubits. The joint release of 22 Apr 2025 sets the installation for 2026; a note of Fujitsu's press office of 30 Jan 2025 says fiscal 2026, which ends on 31 March 2027. The brief states both and moves no mark. Recommendation: read the test at the end of the fiscal year, 2027-03-31, and then apply it. The editor agreed on 2 Jan 2027, and the brief's test now names 2027-03-31 in the three languages.",
    "sources": [
     "https://info.archives.global.fujitsu/global/about/resources/news/press-releases/2025/0422-01.html",
     "https://note.com/fujitsu_pr/n/na57a82e09652",
@@ -443,7 +443,7 @@
    "fields": {
     "field": "rows for the other announced processors of the two lines: Tenor-A41, Baritone-A250, Baritone-D450"
    },
-   "note": "Found by the thread. The three stand in the roadmap text of their sisters. Neither product page prints a date or a shipping status for them as read on 2 Jan 2027; the whitepaper dates VIO-1K, at 250 qubits, to 2027 and does not name Baritone-A250. Recommendation: no rows until a date, a customer or a delivery is published for one of them by name.",
+   "note": "Found by the thread. The three stand in the roadmap text of their sisters. Neither product page prints a date or a shipping status for them as read on 2 Jan 2027; the whitepaper dates VIO-1K, at 250 qubits, to 2027 and does not name Baritone-A250. Recommendation: no rows until a date, a customer or a delivery is published for one of them by name. The editor agreed on 2 Jan 2027.",
    "sources": [
     "https://quantware.com/product/processors/a-line",
     "https://quantware.com/product/processors/d-line",

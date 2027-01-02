@@ -192,7 +192,8 @@ ERRATA = {
    "(29 Feb 2024) and its 99.4% between chips (whitepaper) name no protocol and are not ranked. Texts: the briefs ct_vio, ic_mcm and cx_lr, the description of the transmon architecture, the "
    "fact chip on VIO-40K and the technology card of vertical wiring (works 1115–1119). Corrected on the way: cx_lr set 10,000 qubits of degree six equal to VIO-40K's 40,000 lines, where its "
    "own assumption gives 50,000–60,000; ct_vio and ic_mcm spoke of the plant KiloFab as open, and it was still being built in November 2026; ct_vio named Intel Capital and In-Q-Tel as leads "
-   "of a round whose release names no lead, and called the vertical wiring of OQC's Toshiko and GENESIS verified, which the register has not done since 17 Dec 2026. No hypothesis changed "
+   "of a round whose release names no lead, and called the vertical wiring of OQC's Toshiko and GENESIS verified, which the register has not done since 17 Dec 2026. The test of "
+   "ct_vio on Fujitsu's 1,000-qubit machine is read on 31 March 2027, the end of Fujitsu's fiscal 2026, where it named 31 Dec 2026 (the editor's word of 2 Jan 2027). No hypothesis changed "
    "its verdict and no forecast range moved."),
   ('2026-12-29', "the editor's word of 29 Dec 2026 on the rows that review R4 proposed: the five machines and the gap of the map that its third pass had filed as doubt items, each entered as its item recommends (data/reviews/R4-2026-12-18.json; data/changes/2026-12-29.json)",
    "Register: five machines enter it, each as its doubt item recommends. ARQUE Systems' five-qubit quantum computer at JUNIQ: deployed by the report of Forschungszentrum Jülich of 24 Nov 2026; the date of "
