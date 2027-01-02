@@ -17,11 +17,11 @@ from langs import LANGS
 import lists, org_card
 
 REFUSED = re.compile(r'(?:^|\.)(?:wikipedia\.org|crunchbase\.com|pitchbook\.com|cbinsights\.com|tracxn\.com|dealroom\.co|linkedin\.com|owler\.com|zoominfo\.com|craft\.co|golden\.com|rocketreach\.co|leadiq\.com|growjo\.com|stockanalysis\.com|getlatka\.com)$')
-DATE = re.compile(r'^(?:19|20)\d\d(?:-(?:0[1-9]|1[0-2])(?:-(?:0[1-9]|[12]\d|3[01]))?)?$')
+DATE = re.compile(r'^(?:18|19|20)\d\d(?:-(?:0[1-9]|1[0-2])(?:-(?:0[1-9]|[12]\d|3[01]))?)?$')
 KEYS = [k for k, _ in org_card.FACT_T]
 MONEY = ('funding_total', 'valuation', 'revenue')
 ADVERT = re.compile(r'\b(?:leading|leader|world-class|pioneer\w*|unique|cutting-edge|state-of-the-art|revolutionary|groundbreaking|best-in-class)\b', re.I)
-WORDNUM = {'one': 1, 'two': 2, 'three': 3, 'four': 4, 'five': 5, 'six': 6, 'seven': 7, 'eight': 8, 'nine': 9, 'ten': 10, 'eleven': 11, 'twelve': 12, 'twenty': 20, 'thirty': 30}
+WORDNUM = {'one': 1, 'two': 2, 'three': 3, 'four': 4, 'five': 5, 'six': 6, 'seven': 7, 'eight': 8, 'nine': 9, 'ten': 10, 'eleven': 11, 'elf': 11, 'twelve': 12, 'twenty': 20, 'thirty': 30}
 
 
 def figures(s):
@@ -31,25 +31,28 @@ def figures(s):
     return sorted(x.replace(',', '.') for x in re.findall(r'\d+(?:[.,]\d+)?', s))
 
 
-UNIT = {'billion': 1e9, 'bn': 1e9, 'b': 1e9, 'mrd': 1e9, 'milliard': 1e9, 'miljard': 1e9, 'million': 1e6, 'miljoen': 1e6, 'millon': 1e6, 'mn': 1e6, 'mio': 1e6, 'm': 1e6, 'thousand': 1e3, 'k': 1e3,
+UNIT = {'trillion': 1e12, '兆': 1e12, 'billion': 1e9, 'bn': 1e9, 'b': 1e9, 'mrd': 1e9, 'milliard': 1e9, 'miljard': 1e9, 'million': 1e6, 'miljoen': 1e6, 'millon': 1e6, 'mn': 1e6, 'mio': 1e6, 'm': 1e6, 'thousand': 1e3, 'k': 1e3,
         '億': 1e8, '亿': 1e8, '万': 1e4, '萬': 1e4, '百万': 1e6, '千万': 1e7}
 
 
 def quoted(n, qs):
     """does the figure n stand in the quoted words: 320000000 as «320 million», «$320M», «320,000,000», «0.32 billion», «320 miljoen»;
     24018 as «24.018,00»; 85100 as «85.1» in a table whose quoted heading says «in thousands»"""
-    t = ' '.join(qs).replace('\u00a0', ' ').replace('\u202f', ' '); vals = set()
+    t = ' '.join(qs).replace('\u00a0', ' ').replace('\u202f', ' '); vals, exact = set(), set()
     table = 1e3 if re.search(r'\bin thousands\b', t, re.I) else 1e6 if re.search(r'\bin millions\b', t, re.I) else None
-    for m in re.finditer(r'(\d{1,3}(?: \d{3})+(?:[.,]\d+)?(?!\d)|\d[\d,.]*\d|\d)\s*(百万|千万|billion|bn|milliard|miljard|mrd|million|miljoen|mill[oó]n|mio|mn|thousand|[億亿万萬]|[bmk]\b)?', t, re.I):
+    for m in re.finditer(r'(\d{1,3}(?: \d{3})+(?:[.,]\d+)?(?!\d)|\d[\d,.]*\d|\d)\s*(百万|千万|trillion|billion|bn|milliard|miljard|mrd|million|miljoen|mill[oó]n|mio|mn|thousand|[兆億亿万萬]|[bmk]\b)?', t, re.I):
         a = m.group(1).replace(' ', ''); u = (m.group(2) or '').lower().replace('ó', 'o')
         for x in {a.replace(',', ''), a.replace('.', '').replace(',', '.'), a.replace(',', '.')}:
             try: v = float(x)
             except ValueError: continue
             vals.add(v * UNIT.get(u, 1))
             if table and not u: vals.add(v * table)
+            if not u and v >= 1e5: exact.add(v)      # a cell of a table in thousands or millions whose heading is not quoted: all its figures must agree
+    for w, v in (('千万元', 1e7), ('亿元', 1e8)):        # «突破千万元»: more than ten million yuan, without a figure
+        if re.search('(?:突破|超过?|近)' + w, t): vals.add(v)
     for w, v in WORDNUM.items():
         if re.search(r'\b%s\b' % w, t, re.I): vals.add(float(v)); vals.add(v * 1e6) if re.search(r'\b%s million' % w, t, re.I) else None
-    return any(abs(v - n) <= abs(n) * 0.005 for v in vals)
+    return any(abs(v - n) <= abs(n) * 0.005 for v in vals) or any(v * k == n for v in exact for k in (1e3, 1e6))
 
 
 def check(data):
@@ -124,7 +127,8 @@ def check(data):
                 if not isinstance(f.get('n'), int): say(k, 'n %r' % f.get('n'))
                 elif not quoted(f['n'], q): say(k, 'the number %s does not stand in the quotation %r' % (f['n'], ' | '.join(q)[:160]))
             elif k == 'ceo':
-                if str(v).split()[-1].lower() not in ' '.join(q).lower(): say(k, 'the name does not stand in the quotation')
+                m = re.match(r'(.*?)\s*(?:\(([^()]+)\))?$', str(v)); script = m.group(2)     # «Zhang Hui (张辉)»: the name in its own script, or the Latin one
+                if not (script and script in ' '.join(q)) and m.group(1).split()[-1].lower() not in ' '.join(q).lower(): say(k, 'the name does not stand in the quotation')
                 text('ceo.title', f.get('title') or {})
             elif k == 'sites':
                 for x in v:
@@ -145,6 +149,8 @@ def check(data):
             last = str(e.get('date')); q = source(at, e)
             if e.get('text'): text(at, e['text'])
             elif e.get('kind') != 'funding' or not e.get('n'): say(at, 'no text')
+            if e.get('note'): text(at + ' note', e['note'])
+            if e.get('round') and not org_card.round_name('en', e['round']): say(at, 'a round that org_card.round_name does not know: %r' % e['round'])
             if e.get('n') and not quoted(e['n'], q): say(at, 'the sum %s does not stand in the quotation %r' % (e['n'], ' | '.join(q)[:160]))
             if e.get('n') and e.get('cur') not in org_card.CUR: say(at, 'cur %r' % e.get('cur'))
         for k in p.get('gaps') or []:

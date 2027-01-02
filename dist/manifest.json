@@ -17,7 +17,7 @@
     "organisation": 95,
     "technology": 126
    },
-   "sha256": "61b6aac97bb9c09e99911347f02eb4753f5962d7c0b3020970992cf5d47e0323"
+   "sha256": "02347d67973a752affa6d6ee124878187c35000ed1d98b402288877b95680abb"
   },
   "he": {
    "bytes": 8821371,
@@ -32,7 +32,7 @@
     "organisation": 95,
     "technology": 126
    },
-   "sha256": "70b2003a4c369ae959647cf53c7f2b01a4bdc73b9a4470a7b261ded468183f6f"
+   "sha256": "e92fe8018eff94c8ecbbd08c7a78a8b92ede6865fe2de78a44c7c263761c06e1"
   },
   "ru": {
    "bytes": 9860779,
@@ -47,7 +47,7 @@
     "organisation": 95,
     "technology": 126
    },
-   "sha256": "0ebaf533a40724f6580eaad817fffe16b5039ddcfb2baa63637dc7704cd0f038"
+   "sha256": "fbe846fa52a6d7308dd6856a9546a2ce08bb8f2469a525f892b4efcda8b77a74"
   }
  },
  "main": "Quantum-Technology-Atlas-2026.09.html",

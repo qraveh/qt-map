@@ -29,7 +29,7 @@ and not found is named in `gaps`, and the card says so.
 {"_doc": {…}, "checked": "2027-01-02",
  "usd": {"asof", "src", "per_eur": {"USD": 1.0585, …}},            the rates by which the list orders sums in different currencies; the sums themselves are printed in the currency of the source
  "profiles": {"<slug>": {
-   "kind":   public | private | subsidiary | division | state | university | laboratory | computing-centre
+   "kind":   public | private | subsidiary | division | company | state | university | laboratory | computing-centre
    "city":   {"en","ru","he"}, "cc": "FI"                           the head office; for a unit of a corporation, the unit's; an empty city: no source read names the head office, `hq` stands in `gaps`
    "about":  {"en","ru","he"}                                       two or three sentences, nothing the facts below do not carry
    "links":  {"site","news","investors","docs","roadmap"}
@@ -44,7 +44,7 @@ and not found is named in `gaps`, and the card says so.
 | key | what it says | further fields |
 |---|---|---|
 | `legal_name` | the registered name | |
-| `kind` | `public`: its own shares trade; `subsidiary`: most of it belongs to another company, with a name of its own; `division`: a unit of a larger corporation | |
+| `kind` | `public`: its own shares trade; `subsidiary`: most of it belongs to another company, with a name of its own; `division`: a unit of a larger corporation; `company`: no source read says who owns it, and `kind` stands in `gaps` | |
 | `parent` | the owner of a subsidiary or a unit | `since` |
 | `listing` | list of `{exchange, ticker, since}`; for a unit, the corporation's | |
 | `founded` | `YYYY`, `YYYY-MM` or `YYYY-MM-DD`; for a unit, when the quantum group began | |
@@ -58,6 +58,9 @@ and not found is named in `gaps`, and the card says so.
 | `revenue` | the last full year or the newest period reported | `period` |
 | `systems` | quantum computers built, sold or delivered, as stated | |
 | `products`, `access`, `fab`, `customers`, `partners`, `roadmap` | what it offers, how one can use its machines, where the processors are made, named customers, named partners, the plan with its years | |
+
+Any fact and any event may carry a `note`: one line printed under the value, for what the value needs to be read rightly (who controls a listed
+company, what a sum does not include).
 
 Money is written in full units of the currency of the source (`320000000`, `USD`). An event of the kind `funding` may leave `text` out: the card
 then writes the line from `round`, `n`, `cur`, `over` and `lead`. Kinds of events: founding, funding, grant, contract, listing, merger,

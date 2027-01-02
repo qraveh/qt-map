@@ -1,6 +1,6 @@
-# results_20270102-3 — the single suite on the build that settles the second look at the lists and the cards (cloud thread, 2 Jan 2027)
+# results_20270102-4 — the single suite on the build that settles the second look at the lists and the cards (cloud thread, 2 Jan 2027)
 
-`VV_PAGE=<abs path>/dist/Quantum-Technology-Atlas-2026.09.html python runner.py single --out results_20270102-3/`, run from `build/audit/vv/` on the dist of the commit that carries this folder (English page, sha256 61b6aac97bb9c09e…), with a Playwright 1.63 venv (Chromium of `/opt/pw-browsers`) in the cloud (`PLAYWRIGHT_BROWSERS_PATH=/opt/pw-browsers`).
+`VV_PAGE=<abs path>/dist/Quantum-Technology-Atlas-2026.09.html python runner.py single --out results_20270102-4/`, run from `build/audit/vv/` on the dist of the commit that carries this folder (English page, sha256 61b6aac97bb9c09e…), with a Playwright 1.63 venv (Chromium of `/opt/pw-browsers`) in the cloud (`PLAYWRIGHT_BROWSERS_PATH=/opt/pw-browsers`).
 
 | suite | states | disagreements | seconds | note |
 |---|---|---|---|---|

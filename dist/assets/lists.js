@@ -28,7 +28,7 @@ function isoKey(s){ var p=String(s||'').split('-'); return (+p[0]||0)*10000+(+p[
 var SUP='⁰¹²³⁴⁵⁶⁷⁸⁹';
 function ferr(x){ if(x==null)return ''; var e=x.toExponential(1).split('e'); return e[0]+'×10⁻'+String(Math.abs(+e[1])).split('').map(function(d){return SUP[+d];}).join(''); }
 var CUR={USD:'$',EUR:'€',GBP:'£',JPY:'¥',CAD:'CA$',AUD:'A$',CNY:'CN¥',INR:'₹',ILS:'₪',KRW:'₩',DKK:'DKK ',CHF:'CHF '};
-function money(a){ if(!a)return ''; var n=a[0],c=CUR[a[1]]||(a[1]+' '),u=''; if(n>=1e9){ n=n/1e9; u=T('B','\u00a0млрд','B'); } else if(n>=1e6){ n=n/1e6; u=T('M','\u00a0млн','M'); } else if(n>=1e3){ n=n/1e3; u=T('K','\u00a0тыс.','K'); }
+function money(a){ if(!a)return ''; var n=a[0],c=CUR[a[1]]||(a[1]+' '),u=''; if(n>=1e12){ n=n/1e12; u=T('T','\u00a0трлн','T'); } else if(n>=1e9){ n=n/1e9; u=T('B','\u00a0млрд','B'); } else if(n>=1e6){ n=n/1e6; u=T('M','\u00a0млн','M'); } else if(n>=1e3){ n=n/1e3; u=T('K','\u00a0тыс.','K'); }
   return '\u2066'+c+String(+n.toPrecision(4))+u+(a[3]?'+':'')+'\u2069'; }
 // ---------- rows
 function objs(cols,rows){ return rows.map(function(r,i){ var o={_i:i}; cols.forEach(function(c,j){ o[c]=r[j]; }); return o; }); }

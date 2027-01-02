@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """The words the two lists of the main page understand beside the names the register prints (2 Jan 2027, build/lists.py).
 
-Only for search, except CITY, CODE and MADE_BY: nothing else here states a fact about a machine or a company.
+Only for search, except CITY, CODE, MADE_BY and UNIT_OF: nothing else here states a fact about a machine or a company.
   CITY    a city as Russian and Hebrew write it; the lists and the cards print it in the page's language
   SAID    how an organisation's name is said or typed in Russian and in Hebrew, its usual abbreviations
   TYPED   the same for the words of the machines' names («виллоу» is Willow)
@@ -11,7 +11,10 @@ Only for search, except CITY, CODE and MADE_BY: nothing else here states a fact 
   SKIP    words of a question that name no row («машины из Германии» asks for Germany)
   STATE   the other words for a status («запланированные», «работающие», «retired»)
   CODE    an error-correcting code as the lists and the cards print it in Russian and in Hebrew; a code written [[n,k,d]] needs no entry
-  MADE_BY the maker of a machine that the register files under the centre that runs it; the register's own text of the row names the maker
+  MADE_BY the maker of a machine that the register files under another organisation: the centre that runs it or the company that owns the maker;
+          the register's own text of the row names the maker
+  UNIT_OF a company with an entry of its own that belongs whole to another company of the register: its machines are its own, and the owner's card
+          names them apart, as the machines of its subsidiary
 """
 CITY = {
     'Albuquerque': ('Альбукерке', 'אלבקרקי'), 'Ann Arbor': ('Анн-Арбор', 'אן ארבור'), 'Barcelona': ('Барселона', 'ברצלונה'), 'Beijing': ('Пекин', 'בייג׳ינג'),
@@ -99,4 +102,5 @@ CODE = {
     'stellated_dodecahedron_css': ('CSS-код звёздчатого додекаэдра', 'CSS של דודקהדרון מכוכב'), 'yb_erasure': ('код со стиранием на Yb', 'מחיקה ב-Yb'),
     'xzzx': ('XZZX', 'XZZX'), 'gkp': ('GKP', 'GKP'), 'heavy_hex': ('heavy hex', 'heavy hex'), 'iceberg': ('iceberg', 'iceberg'), 'matching': ('matching', 'matching'), 'generalized_bicycle': ('generalized bicycle', 'generalized bicycle'),
     'carbon': ('carbon', 'carbon'), 'many_hypercube': ('many-hypercube', 'many-hypercube'), 'c4_helix': ('C4 helix', 'C4 helix')}
-MADE_BY = {'psnc-piast-q': 'alpine-quantum-technologies', 'it4i-vlq': 'iqm', 'fraunhofer-ehningen': 'ibm', 'basq-system-two': 'ibm'}
+MADE_BY = {'psnc-piast-q': 'alpine-quantum-technologies', 'it4i-vlq': 'iqm', 'fraunhofer-ehningen': 'ibm', 'basq-system-two': 'ibm', 'hrl-eo-18q': 'hrl-laboratories-ibm'}
+UNIT_OF = {'hrl-laboratories-ibm': 'ibm'}

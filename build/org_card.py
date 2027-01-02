@@ -57,19 +57,31 @@ def money(L, n, cur, short=False):
     """«EUR 545000000» → €545 million, €545 млн, €545 מיליון; short: €545M, for a tile or a table's cell. Four significant digits, the decimal point in
     every language (as in the briefs), an amount under a million in full; kept left to right inside Hebrew"""
     u, x = '', float(n); c = CUR.get(cur, cur + ' ')
-    for lim, a, w in ((1e9, ('B', '\u00a0млрд', 'B'), ('billion', 'млрд', 'מיליארד')), (1e6, ('M', '\u00a0млн', 'M'), ('million', 'млн', 'מיליון'))) + (((1e3, ('K', '\u00a0тыс.', 'K'), None),) if short else ()):
+    for lim, a, w in ((1e12, ('T', '\u00a0трлн', 'T'), ('trillion', 'трлн', 'טריליון')), (1e9, ('B', '\u00a0млрд', 'B'), ('billion', 'млрд', 'מיליארד')), (1e6, ('M', '\u00a0млн', 'M'), ('million', 'млн', 'מיליון'))) + (((1e3, ('K', '\u00a0тыс.', 'K'), None),) if short else ()):
         if x >= lim: x /= lim; u = T(L, *a) if short else '\u00a0' + T(L, *w); break
     s = '{:,}'.format(int(x)) if x >= 1000 else '%g' % float('%.4g' % x)
     return '\u2066%s%s%s\u2069' % (c, s, u) if short or L != 'he' or not u else '\u2066%s%s\u2069%s' % (c, s, u)
 
 
+ROUND_REST = {'extension': ('расширение', 'הרחבה'), 'first close': ('первое закрытие', 'סגירה ראשונה'), 'second close': ('второе закрытие', 'סגירה שנייה')}
+
+
+def round_name(L, r):
+    """«Series A, extension» → Раунд A, расширение / סבב A, הרחבה; None for a name that this function does not know (profiles_check.py asks for such names)"""
+    base, _, rest = r.partition(', '); m = re.fullmatch(r'Series ([A-H]\+?)', base)
+    if not (m or base in ('Seed', 'Pre-seed')) or (rest and rest not in ROUND_REST): return None
+    head = T(L, base, 'Раунд ' + m.group(1), 'סבב ' + m.group(1)) if m else T(L, base + ' round', {'Seed': 'Посевной раунд', 'Pre-seed': 'Предпосевной раунд'}[base], 'סבב ' + base)
+    return head + (', ' + T(L, rest, *ROUND_REST[rest]) if rest else '')
+
+
 def event_text(L, e):
-    """the line of an event: its own text, or, for money raised, the line made of its fields, so that the three languages cannot differ"""
-    if e.get('text'): return words(e['text'], L)
-    r = e.get('round') or ''; low = r.lower(); who = ', '.join(e.get('lead') or [])
-    head = {'seed': T(L, 'Seed round', 'Посевной раунд', 'סבב Seed'), 'pre-seed': T(L, 'Pre-seed round', 'Предпосевной раунд', 'סבב Pre-Seed')}.get(low) or (T(L, r, 'Раунд ' + r, 'סבב ' + r) if r else T(L, 'Raised', 'Привлечено', 'גויסו'))
+    """the line of an event: its own text, or, for money raised, the line made of its fields, so that the three languages cannot differ; then its note"""
+    note = '; ' + words(e['note'], L) if e.get('note') else ''
+    if e.get('text'): return words(e['text'], L) + note
+    r = e.get('round') or ''; who = ', '.join(e.get('lead') or [])
+    head = round_name(L, r) or r if r else T(L, 'Raised', 'Привлечено', 'גויסו')
     s = head + (': ' if r else ' ') + (T(L, 'over ', 'более ', 'מעל ') if e.get('over') else '') + money(L, e['n'], e['cur'])
-    return s + (T(L, ', led by ', ', ведущий инвестор ' if len(e['lead']) == 1 else ', ведущие инвесторы ', ', בהובלת ') + who if who else '')
+    return s + (T(L, ', led by ', ', ведущий инвестор ' if len(e['lead']) == 1 else ', ведущие инвесторы ', ', בהובלת ') + who if who else '') + note
 
 
 def day(L, d):
@@ -265,6 +277,8 @@ class Card:
         h2 = lambda t, n=None: '<h2 class="oc-h">%s%s</h2>' % (esc(T(L, *t)), ' <small>%d</small>' % n if n else '')
         own, co, hosted = ([i for i in x if i in self.row] for x in lists.machines_of(o))
         if own: out.append(h2(('Quantum computers', 'Квантовые компьютеры', 'מחשבים קוונטיים'), len(own)) + self.mtable(L, b, own))
+        sub = [i for i in lists.unit_machines(o) if i in self.row]
+        if sub: out.append(h2(('Machines of its subsidiary', 'Машины её дочерней компании', 'מכונות של חברת הבת שלה'), len(sub)) + self.mtable(L, b, sub, org=True))
         if co: out.append(h2(('Built with others', 'Построены вместе с другими', 'נבנו עם אחרים'), len(co)) + self.mtable(L, b, co, org=True))
         if hosted: out.append(h2(('Machines of others on its site', 'Чужие машины на этой площадке', 'מכונות של אחרים באתר הזה'), len(hosted)) + self.mtable(L, b, hosted, org=True))
         fx = self.facts(L, p)

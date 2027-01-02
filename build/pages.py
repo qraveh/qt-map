@@ -225,8 +225,10 @@ class Site:
             card = cards.machine_card_html(mid, lang, base)
             oslug = self.org_of.get(mid)
             orgline = (f'<p class="recorg"><a href="{self.href("organisation", oslug, lang)}">{html.escape(m["org"])}</a></p>' if oslug else f'<p class="recorg">{html.escape(m["org"])}</p>')
-            mk = lists.W.MADE_BY.get(mid)          # filed under the centre that runs it: the maker stands first, as in the list
-            if mk: orgline = f'<p class="recorg"><a href="{self.href("organisation", mk, lang)}">{html.escape(next(o["name"] for o in self.orgs if o["slug"] == mk))}</a> · {cards.T(lang, "at ", "на площадке: ", "באתר: ")}' + orgline[len('<p class="recorg">'):]
+            mk = lists.W.MADE_BY.get(mid)          # filed under another organisation: the maker stands first, as in the list, then the centre that runs it
+            if mk:
+                by = f'<p class="recorg"><a href="{self.href("organisation", mk, lang)}">{html.escape(next(o["name"] for o in self.orgs if o["slug"] == mk))}</a>'
+                orgline = by + '</p>' if lists.W.UNIT_OF.get(mk) == oslug else by + f' · {cards.T(lang, "at ", "на площадке: ", "באתר: ")}' + orgline[len('<p class="recorg">'):]
             pics = self.gallery('machine:' + mid, lang)
             name = m['name']; p = self.path.get(m['map_path'])
             q = m.get('physical_qubits_num')

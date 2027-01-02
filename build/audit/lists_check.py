@@ -11,7 +11,7 @@
 What a search must find is written as a condition on the rows (Israel's ion machines), not as a list of names, so that a new machine
 does not break the check. Exit code 1 when something failed.
 """
-import argparse, functools, http.server, json, os, re, sys, threading, time
+import argparse, functools, html, http.server, json, os, re, sys, threading, time
 from urllib.parse import unquote
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -79,6 +79,31 @@ def data_checks():
         for i in own: seen.setdefault(i, []).append(o['slug'])
         two += [(o['slug'], i) for i in hosted if i in own or i in co]
     check('every machine is counted once, as its maker\'s; what stands at a centre is counted there apart', all(seen.get(i, [0]) != [0] and len(seen[i]) == 1 for i in ids) and not two, ([(i, seen.get(i)) for i in ids if len(seen.get(i, [])) != 1][:6], two[:6]))
+    import org_card
+    flat = lambda t: re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', t))).translate({0x2066: None, 0x2069: None, 0x200e: None}).lower()
+    def said(x, at=''):         # the words of a profile: in three languages, or a name that is the same in each
+        if isinstance(x, dict):
+            if {'en', 'ru', 'he'} <= set(x): yield at, x
+            else:
+                for k, v in x.items():
+                    if not (k == 'v' and 'n' in x) and k not in ('q', 'src', 'conflict_src', 'date', 'asof', 'since', 'kind', 'city', 'cc', 'cur', 'round', 'links', 'gaps', 'checked'): yield from said(v, at + '.' + k)
+        elif isinstance(x, list):
+            for v in x: yield from said(v, at)
+        elif isinstance(x, str): yield at, x
+    lost = []
+    for slug, p in lists.profiles()['profiles'].items():
+        for L in LANGS:
+            page = open(os.path.join(DIST, FOLDER[L], 'organisation', slug + '.html'), encoding='utf-8').read(); card = flat(page[page.index('class="orgcard'):])
+            lost += [(L, slug + at, w[:60]) for at, x in said(p) for w in [org_card.words(x, L)] if at not in ('.facts.founded.v', '.facts.kind.v') and flat(w) not in card]
+    check('a card prints every word of its company\'s profile, in every language', not lost, lost[:8])
+    by = orgs.by_slug(); lost = []
+    for u, owner in W.UNIT_OF.items():      # a subsidiary's machines: on its own card, and apart on the owner's
+        ms = lists.machines_of(by[u])[0]; mixed = set(ms) & {i for x in lists.machines_of(by[owner]) for i in x}
+        if not ms or mixed or not set(ms) <= set(lists.unit_machines(by[owner])): lost.append((u, owner, sorted(mixed)))
+        for L in LANGS:
+            page = open(os.path.join(DIST, FOLDER[L], 'organisation', owner + '.html'), encoding='utf-8').read(); card = page[page.index('class="orgcard'):]
+            lost += [(L, owner, i) for i in ms if card.count('/machine/%s.html"' % i) != 1]
+    check('a subsidiary\'s machines are its own, and its owner\'s card names them apart, once', not lost, lost[:8])
     check('every country, qubit type and architecture of a row has its name', all(c in n['cc'] for r in M + O for c in r['cc']) and all(r['fam'] in n['fam'] for r in M)
           and all(f in n['fam'] for r in O for f in r.get('fam', [])), [r['id'] for r in M if r['fam'] not in n['fam'] or any(c not in n['cc'] for c in r['cc'])][:8])
     nm, nc, no = lists.counts()

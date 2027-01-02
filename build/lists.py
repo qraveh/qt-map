@@ -149,11 +149,18 @@ def code_names(c):
 # ---------- organisations
 def machines_of(o):
     """(its own, those built with others, those of others on its site) of an organisation: ids of machines. A machine that the register files under
-    the centre that runs it (list_words.MADE_BY) counts as its maker's, and stands with the centre as a machine of another's on its site"""
+    the centre that runs it (list_words.MADE_BY) counts as its maker's, and stands with the centre as a machine of another's on its site; one that the
+    register files under the owner of its maker is in neither list of the owner: see unit_machines"""
     ids = lambda k: [x if isinstance(x, str) else x['id'] for x in o.get(k) or []]; sl = o['slug']; reg = ids('machines')
     own = [i for i in reg if W.MADE_BY.get(i, sl) == sl] + [i for i, m in W.MADE_BY.items() if m == sl and i not in reg]; co = [i for i in ids('co_machines') if i not in own]
-    host = [i for i in reg if i not in own] + [h['machine'] for h in o.get('hosts') or []]
+    host = [i for i in reg if i not in own and W.UNIT_OF.get(W.MADE_BY[i]) != sl] + [h['machine'] for h in o.get('hosts') or []]
     return own, co, [i for i in dict.fromkeys(host) if i not in own + co]
+
+
+def unit_machines(o):
+    """the machines of the companies that belong whole to this one and have an entry of their own (list_words.UNIT_OF)"""
+    import orgs
+    return [i for u, owner in W.UNIT_OF.items() if owner == o['slug'] for i in machines_of(orgs.by_slug()[u])[0]]
 
 
 KINDS = {   # what an organisation is; the first five are companies
@@ -221,7 +228,7 @@ def machine_rows():
         e2 = p.get('err_2q_median_num'); txt = str(p.get('err_2q_median') or '')
         claim = 1 if e2 and ((set(p.get('flags') or []) & CLAIM_FLAGS) or 'claim' in txt.lower()) else 0
         ec = m.get('evidence_counts') or {}; u = m.get('units') or {}
-        rows.append([m['id'], m['name'], called[mk] if mk else m['org'], mk or at, [at, m['org']] if mk else '', m['family'], m['map_path'], STATUS.index(status_class(m['status'])),
+        rows.append([m['id'], m['name'], called[mk] if mk else m['org'], mk or at, [at, m['org']] if mk and W.UNIT_OF.get(mk) != at else '', m['family'], m['map_path'], STATUS.index(status_class(m['status'])),
                      m['status'], y * 10000 + mo * 100 + da, m.get('status_date') or '', m.get('physical_qubits_num'), e2, claim,
                      access_classes(m.get('access')), m.get('access') or '', country_codes(m['country']), tech, [code_name(c) for c in m.get('codes_run') or []],
                      p.get('decoder_mode') or 'none', [ec.get('verified', 0), ec.get('total', 0)], str(u.get('built') or ''), len(m.get('records') or [])])
