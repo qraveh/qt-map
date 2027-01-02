@@ -303,6 +303,8 @@ class Card:
         if hosted: out.append(h2(('Machines of other makers', 'Машины других изготовителей', 'מכונות של יצרנים אחרים'), len(hosted)) + parties.units_table(L, b, [(i, u) for i in hosted for u in parties.of(i)['units'] if any(e['org'] == me for k in parties.OF_UNIT for e in u[k])], ('machine', 'role', 'where', 'state'), me))
         sup = parties.parts_table(L, b, me)
         if sup: out.append(h2(('Parts supplied for quantum computers', 'Части, поставленные для квантовых компьютеров', 'רכיבים שסופקו למחשבים קוונטיים'), len(parties.roles(me)['supplier'])) + sup)
+        filed = [i for i in o.get('machines') or [] if i in self.row and i not in sub and not any(i in parties.roles(me)[k] for k in parties.ROLES)]   # the register's filing alone is not a role
+        if filed: out.append('<p class="oc-not">%s %s</p>' % (esc(T(L, 'The register files this machine under it, and no page read names its part there:', 'Реестр записывает за ней эту машину, но ни одна прочитанная страница не называет её роли:', 'המרשם רושם תחתיו את המכונה הזאת, ואף עמוד שנקרא אינו נוקב בתפקידו בה:')), ', '.join('<a href="%smachine/%s.html">%s</a>' % (b, ea(i), name(self.row[i]['name'])) for i in filed)))
         fx = self.facts(L, p)
         if fx: out.append(h2(('About the company', 'О компании', 'על החברה') if lists.is_company(o) else ('About it', 'Об организации', 'על הארגון')) + fx)
         gaps = [T(L, *t).lower() for k, t in FACT_T if k in (p.get('gaps') or []) and k not in F]

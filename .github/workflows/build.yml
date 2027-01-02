@@ -31,6 +31,9 @@ jobs:
           python3 build/brief_refs.py --check
           python3 build/media.py --check
           python3 build/manifest.py --check   # dist/manifest.json matches the pages (2 Oct 2026)
+          python3 build/audit/profiles_check.py   # the researched facts of the company cards: a page, its words and a date for each (3 Jan 2027)
+          python3 build/audit/parties_check.py --pages   # the organisations of each machine by role, and their names on the pages
+          python3 build/audit/lists_check.py   # the lists of machines and companies against the register
       - name: manifest
         run: cat dist/manifest.json
       - name: package the site

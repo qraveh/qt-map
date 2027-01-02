@@ -10,6 +10,8 @@ arque-juniq-5q,,site,forschungszentrum-julich,JUNIQ,,Jülich,DE,installed,2026-1
 atom-computing-magne,,supplier,microsoft,,software,,,,,https://novonordiskfonden.dk/en/news/new-quantum-computer-with-great-potential-to-boost-nordic-research-and-innovation/,"Microsoft will integrate its Azure software, which will be tailored to Atom Computing's neutral atom technology.",1
 atom-computing-magne,,owner,qunorth,,,Copenhagen,DK,ordered,2025-07-17,https://novonordiskfonden.dk/en/news/new-quantum-computer-with-great-potential-to-boost-nordic-research-and-innovation/,"QuNorth, which has purchased Magne",1
 atom-computing-magne,,operator,qunorth,,,,,,,https://novonordiskfonden.dk/en/news/new-quantum-computer-with-great-potential-to-boost-nordic-research-and-innovation/,"The company's main task is to procure, build and operate the world's most powerful commercial quantum computer",1
+baqis-shenglian-84,,maker,beijing-academy-of-quantum-information-sciences,,,,,,,https://arxiv.org/html/2607.01422,"Beijing Key Laboratory of Fault-Tolerant Quantum Computing, Beijing Academy of Quantum Information Sciences, Beijing 100193, China",1
+baqis-shenglian-84,,partner,hefei-national-laboratory,,,,,,,https://arxiv.org/html/2607.01422,"Hefei National Laboratory, Hefei 230088, China",1
 basq-system-two,,maker,ibm,,,,,,,https://newsroom.ibm.com/2025-10-14-the-basque-government-and-ibm-inaugurate-europes-first-ibm-quantum-system-two-in-donostia-san-sebastian,today unveiled the first IBM Quantum System Two in Europe,1
 basq-system-two,,operator,ibm,,,,,,,https://newsroom.ibm.com/2025-03-13-IBM-and-Basque-Government-announce-plan-to-install-Europes-first-IBM-Quantum-System-Two-at-the-IBM-Euskadi-Quantum-Computational-Center-in-Spain,"BasQ's IBM Quantum System Two, to be managed by IBM",1
 basq-system-two,,operator,basque-government,BasQ,,,,,,https://www.euskadi.eus/gobierno-vasco/-/noticia/2026/la-apuesta-cuantica-de-euskadi-se-abre-a-la-industria-para-facilitar-la-generacion-de-nuevos-productos-y-oportunidades-de-negocio/,un protocolo gestionado por la alianza BasQ,1
@@ -26,6 +28,7 @@ ctqg-tianyan-504,,partner,chinese-academy-of-sciences,,,,,,,https://thequantumin
 ctqg-tianyan-504,,owner,china-telecom-quantum-group,,,,CN,in operation,2024,https://stcn.com/article/detail/3695900.html,为中电信量子集团提供的国内单台比特数最多的超导量子计算机“天衍-504”完成验收,1
 ctqg-tianyan-504,,operator,china-telecom-quantum-group,Tianyan,,,,,,https://arxiv.org/pdf/2512.10504,Tianyan operates the world's most advanced fleet of utility-scale quantum systems,1
 diraq-equinix-sydney,,site,equinix,,,Sydney,AU,in operation,2026-11-09,https://hpcwire.com/off-the-wire/diraq-installs-silicon-spin-quantum-computer-at-equinix-data-center,"now live at Equinix in Sydney, Australia.",1
+diraq-imec-8q,,supplier,imec,,chip fabrication,,,,,https://postquantum.com/industry-news/diraq-eight-qubit-foundry/,"fabricated on imec’s 300 mm CMOS pilot line in Leuven, Belgium",1
 drdo-tifr-tcs-6q,,maker,tata-institute-of-fundamental-research,,,,,,,https://www.pib.gov.in/PressReleasePage.aspx?PRID=2049356,The qubits were designed and fabricated at TIFR,1
 drdo-tifr-tcs-6q,,supplier,drdo,DYSL-QT,control,,,,,https://www.pib.gov.in/PressReleasePage.aspx?PRID=2049356,The DYSL-QT scientists put together the control and measurement apparatus,1
 drdo-tifr-tcs-6q,,supplier,tata-consultancy-services,,software,,,,,https://www.pib.gov.in/PressReleasePage.aspx?PRID=2049356,The cloud-based interface to the quantum hardware is developed by TCS,1
@@ -62,6 +65,11 @@ hanyuan-1,,partner,wuhan-institute-of-quantum-technology,,,,,,,https://news.hube
 hanyuan-1,,partner,huazhong-university-of-science-and-technology,,,,,,,https://news.hubeidaily.net/pc/c_4727100.html,由中国科学院精密测量科学与技术创新研究院（下称 “精密测量院”）牵头，联合武汉大学、中科酷原科技（武汉）有限公司、武汉光谷信息光电子创新中心有限公司（下称 “光创中心”）、武汉量子技术研究院和华中科技大学的团队研发,1
 hanyuan-1,,partner,wuhan-optics-valley-innovation-center,,,,,,,https://news.hubeidaily.net/pc/c_4727100.html,由中国科学院精密测量科学与技术创新研究院（下称 “精密测量院”）牵头，联合武汉大学、中科酷原科技（武汉）有限公司、武汉光谷信息光电子创新中心有限公司（下称 “光创中心”）、武汉量子技术研究院和华中科技大学的团队研发,1
 hanyuan-1,,owner,china-mobile,,,,CN,delivered,2025,https://www.scmp.com/news/china/science/article/3331241/chinas-atomic-quantum-computer-reports-first-sales-orders-worth-us56-million,the first commercial Hanyuan-1 unit had been delivered to a subsidiary of telecoms provider China Mobile.,1
+harvard-448,,maker,harvard-university,,,,,,,https://arxiv.org/html/2506.20661,"Department of Physics, Harvard University, Cambridge, MA 02138, USA",1
+harvard-448,,partner,massachusetts-institute-of-technology,,,,,,,https://arxiv.org/html/2506.20661,"Department of Physics and Research Laboratory of Electronics, Massachusetts Institute of Technology, Cambridge, MA 02139, USA",1
+harvard-448,,partner,quera-computing,,,,,,,https://arxiv.org/html/2506.20661,"QuEra Computing Inc., Boston, MA 02135, USA",1
+harvard-continuous-3000,,maker,harvard-university,,,,,,,https://arxiv.org/html/2506.20660,"Department of Physics, Harvard University, Cambridge, MA 02138, USA",1
+harvard-continuous-3000,,partner,massachusetts-institute-of-technology,,,,,,,https://arxiv.org/html/2506.20660,"Department of Physics and Research Laboratory of Electronics, Massachusetts Institute of Technology, Cambridge, MA 02139, USA",1
 hitachi-intel18a,,partner,aist,,,,,,,https://www.hitachi.com/content/dam/hitachi/global/en/press/files/2026/07/260722a.pdf,Hitachi and AIST will develop a cloud system compatible with experimental environments,1
 hitachi-intel18a,,supplier,intel,,chip fabrication,,,,,https://www.hitachi.com/content/dam/hitachi/global/en/press/files/2026/07/260722a.pdf,Intel's quantum-device manufacturing processes based on Intel 18A process technology,1
 hrl-eo-18q,,maker,hrl-laboratories-ibm,,,,,,,https://arxiv.org/abs/2604.16216,Members of the HRL Quantum Team,1
@@ -140,6 +148,8 @@ orca-pt1,Montana State University,site,montana-state-university,QCORE,,,US,in op
 orca-pt1,PCSS,owner,poznan-supercomputing-and-networking-center-pcss,,,Poznań,PL,delivered,2023,https://orcacomputing.com/orca-computing-to-provide-poznan-supercomputing-and-networking-center-psnc-with-first-quantum-computers/,PT-1 systems have been procured under EUROHPC-PL project,1
 orca-pt2,,site,national-quantum-computing-centre,,,Harwell,GB,installed,2025-06-11,https://orcacomputing.com/installation-marks-key-milestone-in-the-uks-121m-quantum-initiative-advancing-practical-quantum-research/,at the UK’s National Quantum Computing Centre (NQCC),1
 orca-pt3,,operator,digital-realty,Digital Realty Innovation Lab,,London,GB,in operation,2026-10-15,https://orcacomputing.com/orca-computing-launches-pt-3-the-first-quantum-computer-built-for-commercial-quantum-advantage/,"Through Digital Realty, enterprise users can now put it to work",1
+oxford-ion-network,,maker,university-of-oxford,,,,,,,https://arxiv.org/html/2407.00835,"Department of Physics, University of Oxford, Clarendon Laboratory",1
+oxford-ion-network,,supplier,sandia-national-laboratories,,traps,,,,,https://arxiv.org/html/2407.00835,"trap, fabricated by Sandia National Laboratories",1
 pasqal-orion,DistriQ,owner,distriq,Espace Quantique 1,,Sherbrooke,CA,in operation,2026-04,https://thequantuminsider.com/2026/04/21/pinq2-distriq-exclusive-distributor-pasqal-quantum-canada/,DistriQ's purchase of the Pasqal Orion Alpha QPU at Espace Quantique 1 is the foundation,1
 pasqal-orion,DistriQ,operator,pinq2,,,,,,,https://thequantuminsider.com/2026/04/21/pinq2-distriq-exclusive-distributor-pasqal-quantum-canada/,is now accessible to Canadian researchers and enterprises through the PINQ² platform,1
 pasqal-orion,Jade,site,forschungszentrum-julich,Jülich Supercomputing Centre,,Jülich,DE,installed,2025,https://www.datacenterdynamics.com/en/news/pasqal-delivers-two-neutral-atom-quantum-computers-to-jsc-and-cea/,Pasqal's Jade quantum computer at JSC – Jülich Supercomputing Centre,1
@@ -198,12 +208,12 @@ riken-144q,,maker,riken-center-for-quantum-computing,,,,,,,https://www.riken.jp/
 riken-144q,,partner,osaka-university,,,,,,,https://www.riken.jp/pr/news/2026/20260326_1/,『叡-Ⅱ』では、縦12列、横12列の2次元配置により144量子ビットチップを実現しました,1
 riken-144q,,operator,riken-center-for-quantum-computing,RIKEN,,,JP,in operation,2026-03-26,https://www.riken.jp/pr/news/2026/20260326_1/,共同研究グループが提供する量子クラウドサービス,1
 riken-144q,,operator,osaka-university,QIQB,,,,,,https://www.riken.jp/pr/news/2026/20260326_1/,共同研究グループが提供する量子クラウドサービス,1
-riken-64q,,maker,riken-center-for-quantum-computing,,,,,,,https://group.ntt/en/newsrelease/2023/03/24/230324a.html,the joint research group developed a controller that can generate stable microwave phases with high precision,1
-riken-64q,,partner,aist,,,,,,,https://group.ntt/en/newsrelease/2023/03/24/230324a.html,the joint research group developed a controller that can generate stable microwave phases with high precision,1
-riken-64q,,partner,nict,,,,,,,https://group.ntt/en/newsrelease/2023/03/24/230324a.html,the joint research group developed a controller that can generate stable microwave phases with high precision,1
-riken-64q,,partner,osaka-university,,,,,,,https://group.ntt/en/newsrelease/2023/03/24/230324a.html,the joint research group developed a controller that can generate stable microwave phases with high precision,1
-riken-64q,,partner,fujitsu,,,,,,,https://group.ntt/en/newsrelease/2023/03/24/230324a.html,the joint research group developed a controller that can generate stable microwave phases with high precision,1
-riken-64q,,partner,ntt,,,,,,,https://group.ntt/en/newsrelease/2023/03/24/230324a.html,the joint research group developed a controller that can generate stable microwave phases with high precision,1
+riken-64q,,maker,riken-center-for-quantum-computing,,,,,,,https://group.ntt/en/newsrelease/2023/03/24/230324a.html,"A consortium of joint research partners including RIKEN, the National",1
+riken-64q,,partner,aist,,,,,,,https://group.ntt/en/newsrelease/2023/03/24/230324a.html,"A consortium of joint research partners including RIKEN, the National",1
+riken-64q,,partner,nict,,,,,,,https://group.ntt/en/newsrelease/2023/03/24/230324a.html,"A consortium of joint research partners including RIKEN, the National",1
+riken-64q,,partner,osaka-university,,,,,,,https://group.ntt/en/newsrelease/2023/03/24/230324a.html,"A consortium of joint research partners including RIKEN, the National",1
+riken-64q,,partner,fujitsu,,,,,,,https://group.ntt/en/newsrelease/2023/03/24/230324a.html,"A consortium of joint research partners including RIKEN, the National",1
+riken-64q,,partner,ntt,,,,,,,https://group.ntt/en/newsrelease/2023/03/24/230324a.html,"A consortium of joint research partners including RIKEN, the National",1
 riken-64q,,operator,riken-center-for-quantum-computing,RIKEN,,,JP,in operation,2023-03-27,https://group.ntt/en/newsrelease/2023/03/24/230324a.html,RIKEN is providing the newly developed superconducting quantum computing technology,1
 riken-fujitsu-256q,,maker,fujitsu,,,,,,,https://www.riken.jp/en/news_pubs/news/2025/20250422_1/index.html,RIKEN and Fujitsu Limited have developed a 256-qubit superconducting quantum computer,1
 riken-fujitsu-256q,,maker,riken-center-for-quantum-computing,,,,,,,https://www.riken.jp/en/news_pubs/news/2025/20250422_1/index.html,RIKEN and Fujitsu Limited have developed a 256-qubit superconducting quantum computer,1
@@ -214,6 +224,10 @@ riken-fujitsu-64q,,maker,fujitsu,,,,,,,https://www.riken.jp/en/news_pubs/news/20
 riken-fujitsu-64q,,maker,riken-center-for-quantum-computing,,,,,,,https://www.riken.jp/en/news_pubs/news/2025/20250422_1/index.html,"RIKEN and Fujitsu Limited have developed a 256-qubit superconducting quantum computer … the 64-qubit iteration, which was launched with the support of … in October 2023",1
 riken-optical-qc,,supplier,ntt,,optics,,,,,https://sj.jst.go.jp/news/202412/n1223-02k.html,the four optical parametric amplifiers developed by NTT,1
 riken-optical-qc,,supplier,fixstars,,software,,,,,https://sj.jst.go.jp/news/202412/n1223-02k.html,We developed a software that can be used by nonquantum computer specialists to design quantum circuits in Python,1
+sapienza-qolossus3d,,maker,sapienza-university-of-rome,,,,,,,https://arxiv.org/html/2605.04162,"Dipartimento di Fisica, Sapienza Università di Roma",1
+sapienza-qolossus3d,,partner,politecnico-di-milano,,,,,,,https://arxiv.org/html/2605.04162,"Dipartimento di Fisica, Politecnico di Milano",1
+sapienza-qolossus3d,,partner,cnr,IFN-CNR,,,,,,https://arxiv.org/html/2605.04162,"Istituto di Fotonica e Nanotecnologie, Consiglio Nazionale delle Ricerche (IFN-CNR)",1
+sapienza-qolossus3d,,partner,ephos,,,,,,,https://arxiv.org/html/2605.04162,Ephos,1
 saxonq-sxq4-4,DLR,owner,dlr,,,Ulm,DE,in operation,2024,https://qci.dlr.de/en/project-sunqc-saxonq-delivers-nv-center-quantum-computer-to-the-ulm-innovation-center/,SuNQC is one of two NV-center quantum computer projects we commissioned,1
 saxonq-sxq4-4,DLR,operator,dlr,,,,,,,https://qci.dlr.de/en/project-sunqc-saxonq-delivers-nv-center-quantum-computer-to-the-ulm-innovation-center/,"we will take delivery of the device, pay the milestone and put it into operation",1
 saxonq-sxq4-4,Fraunhofer IWU,site,fraunhofer-gesellschaft-iaf-iao-ipms,Fraunhofer IWU,,,DE,in operation,,https://www.saxonq.com/investors/,a new 4-qubit quantum computer delivered by SAXON Q has been running at the Fraunhofer Institute.,1
@@ -222,10 +236,48 @@ sjtu-zhiyuan3,,maker,turingq,,,,,,,https://arxiv.org/abs/2609.11922,"TuringQ Co.
 sjtu-zhiyuan3,,partner,chipx,,,,,,,https://arxiv.org/abs/2609.11922,"CHIPX, Shanghai Jiao Tong University, Wuxi",1
 sjtu-zhiyuan3,,partner,atomology,,,,,,,https://arxiv.org/abs/2609.11922,"Atomology Co., Ltd.",1
 sjtu-zhiyuan3,,partner,hefei-national-laboratory,,,,,,,https://arxiv.org/abs/2609.11922,Hefei National Laboratory,1
+sustech-dualrail-8,,maker,southern-university-of-science-and-technology,,,,,,,https://arxiv.org/html/2504.12099,"Shenzhen Institute for Quantum Science and Engineering, Southern University of Science and Technology",1
+sustech-dualrail-8,,partner,international-quantum-academy,,,,,,,https://arxiv.org/html/2504.12099,International Quantum Academy,1
+sustech-dualrail-8,,partner,hefei-national-laboratory,Shenzhen Branch,,,,,,https://arxiv.org/html/2504.12099,Hefei National Laboratory,1
 toshiba-dtc,,maker,toshiba,,,,,,,https://www.global.toshiba/ww/technology/corporate/rdc/rd/topics/24/2411-03.html,Toshiba and RIKEN's joint research group successfully conducted the world's first experimental demonstration,1
 toshiba-dtc,,maker,riken-center-for-quantum-computing,,,,,,,https://www.global.toshiba/ww/technology/corporate/rdc/rd/topics/24/2411-03.html,Toshiba and RIKEN's joint research group successfully conducted the world's first experimental demonstration,1
+toshiba-dtc,,partner,university-of-tokyo,,,,,,,https://arxiv.org/html/2402.18926,"Department of Applied Physics, Graduate School of Engineering, The University of Tokyo",1
+tsinghua-kunlun-32,,maker,zhejiang-university,,,,,,,https://arxiv.org/html/2505.09684,"Zhejiang Key Laboratory of Micro-nano Quantum Chips and Quantum Control, Zhejiang University, Hangzhou, China",1
+tsinghua-kunlun-32,,partner,tsinghua-university,,,,,,,https://arxiv.org/html/2505.09684,"Center for Quantum Information, IIIS, Tsinghua University, Beijing 100084, China",1
+tsinghua-kunlun-32,,partner,shanghai-qi-zhi-institute,,,,,,,https://arxiv.org/html/2505.09684,"Shanghai Qi Zhi Institute, Shanghai 200232, China",1
+tsinghua-kunlun-32,,partner,hefei-national-laboratory,,,,,,,https://arxiv.org/html/2505.09684,"Hefei National Laboratory, Hefei 230088, China",1
+uibk-iqoqi-sim-51,,maker,university-of-innsbruck,,,,,,,https://arxiv.org/html/2511.23392,"Institute for Experimental Physics, University of Innsbruck",1
+uibk-iqoqi-sim-51,,maker,austrian-academy-of-sciences,IQOQI Innsbruck,,,,,,https://arxiv.org/html/2511.23392,"Institute for Quantum Optics and Quantum Information, Austrian Academy of Sciences",1
+umd-duke-ion,,maker,university-of-maryland-college-park,Joint Quantum Institute,,,,,,https://iontrap.duke.edu/files/2025/03/s41586-021-03928-y.pdf,"Joint Quantum Institute, Center for Quantum Information and Computer Science, University of Maryland, College Park",1
+umd-duke-ion,,maker,duke-university,,,,,,,https://iontrap.duke.edu/files/2025/03/s41586-021-03928-y.pdf,"Departments of Physics, and of Electrical and Computer Engineering, Duke University, Durham, NC",1
+umd-duke-ion,,partner,ionq,,,,,,,https://iontrap.duke.edu/files/2025/03/s41586-021-03928-y.pdf,"IonQ, Inc., College Park, MD",1
 universal-quantum-iqpu,*,owner,universal-quantum,,,,,,,,,
 universal-quantum-iqpu,DLR,owner,dlr,,,Hamburg,DE,ordered,2022-11-02,https://thequantuminsider.com/2022/11/02/universal-quantum-subsidiary-wins-e67-million-german-contract-to-build-quantum-computer/,The German Aerospace Center (DLR) has commissioned,1
+ustc-2024-atom-array,,maker,university-of-science-and-technology-of-china,,,,,,,https://arxiv.org/html/2412.14647,"Hefei National Research Center for Physical Sciences at the Microscale and School of Physical Sciences, University of Science and Technology of China, Hefei 230026, China",1
+ustc-2024-atom-array,,partner,hefei-national-laboratory,,,,,,,https://arxiv.org/html/2412.14647,"Hefei National Laboratory, University of Science and Technology of China, Hefei 230088, China",1
+ustc-jiuzhang4,,maker,university-of-science-and-technology-of-china,,,,,,,https://arxiv.org/html/2508.09092v3,"Hefei National Laboratory for Physical Sciences at Microscale and School of Physical Sciences, New Cornerstone Science Laboratory, University of Science and Technology of China, Hefei",1
+ustc-jiuzhang4,,partner,hefei-national-laboratory,,,,,,,https://arxiv.org/html/2508.09092v3,"Hefei National Laboratory, University of Science and Technology of China, Hefei, China",1
+ustc-jiuzhang4,,partner,tsinghua-university,,,,,,,https://arxiv.org/html/2508.09092v3,"Department of Computer Science and Technology and Beijing National Research Center for Information Science and Technology, Tsinghua University",1
+ustc-zuchongzhi-2.1,,maker,university-of-science-and-technology-of-china,,,,,,,https://arxiv.org/html/2112.13505,"Department of Modern Physics, University of Science and Technology of China, Hefei, China",1
+ustc-zuchongzhi-2.1,,supplier,quantumctek,,control,,,,,https://arxiv.org/html/2112.13505,supporting the fabrication and the maintenance of room-temperature electronics,1
+ustc-zuchongzhi-3.0,,maker,university-of-science-and-technology-of-china,,,,,,,https://arxiv.org/html/2412.11924,"Hefei National Research Center for Physical Sciences at the Microscale and School of Physical Sciences, University of Science and Technology of China, Hefei",1
+ustc-zuchongzhi-3.0,,partner,hefei-national-laboratory,,,,,,,https://arxiv.org/html/2412.11924,"Hefei National Laboratory, University of Science and Technology of China, Hefei",1
+ustc-zuchongzhi-3.0,,partner,quantumctek,,,,,,,https://arxiv.org/html/2412.11924,"QuantumCTek Co., Ltd., Hefei",1
+ustc-zuchongzhi-3.0,,partner,chinese-academy-of-sciences,Institute of Theoretical Physics,,,,,,https://arxiv.org/html/2412.11924,"CAS Key Laboratory for Theoretical Physics, Institute of Theoretical Physics, Chinese Academy of Sciences, Beijing",1
+ustc-zuchongzhi-3.2,,maker,university-of-science-and-technology-of-china,,,,,,,https://arxiv.org/html/2607.01473,"Hefei National Research Center for Physical Sciences at the Microscale and School of Physical Sciences, University of Science and Technology of China",1
+ustc-zuchongzhi-3.2,,partner,hefei-national-laboratory,,,,,,,https://arxiv.org/html/2607.01473,Hefei National Laboratory,1
+ustc-zuchongzhi-3.2,,partner,quantumctek,,,,,,,https://arxiv.org/html/2607.01473,"QuantumCTek Co., Ltd.",1
+ustc-zuchongzhi-3.2,,partner,tsinghua-university,,,,,,,https://arxiv.org/html/2607.01473,"Department of Computer Science and Technology, Tsinghua University",1
 vtt-q50,,maker,vtt-technical-research-centre-of-finland,,,,,,,https://www.vttresearch.com/en/news-and-ideas/vtt-and-iqm-launch-first-50-qubit-quantum-computer-developed-europe,"both parties, VTT and IQM, developed part of the technology",1
 vtt-q50,,maker,iqm,,,,,,,https://www.vttresearch.com/en/news-and-ideas/vtt-and-iqm-launch-first-50-qubit-quantum-computer-developed-europe,"both parties, VTT and IQM, developed part of the technology",1
 vtt-q50,,operator,vtt-technical-research-centre-of-finland,VTT QX,,Espoo,FI,in operation,2025-03-04,https://www.vttresearch.com/en/news-and-ideas/vtt-and-iqm-launch-first-50-qubit-quantum-computer-developed-europe,now open to researchers and companies through the VTT QX quantum computing service,1
+zhuangzi-2.0,,maker,chinese-academy-of-sciences,Institute of Physics,,,,,,https://arxiv.org/html/2503.21553,"Institute of Physics, Chinese Academy of Sciences",1
+zhuangzi-2.0,,partner,peking-university,,,,,,,https://arxiv.org/html/2503.21553,"School of Physics, Peking University",1
+zhuangzi-2.0,,partner,beijing-academy-of-quantum-information-sciences,,,,,,,https://arxiv.org/html/2503.21553,Beijing Academy of Quantum Information Sciences,1
+zhuangzi-2.0,,partner,hefei-national-laboratory,,,,,,,https://arxiv.org/html/2503.21553,Hefei National Laboratory,1
+zju-125q,,maker,zhejiang-university,,,,,,,https://arxiv.org/html/2606.06598,Zhejiang Key Laboratory of Micro-nano Quantum Chips and Quantum Control,1
+zju-125q,,partner,china-academy-of-engineering-physics,,,,,,,https://arxiv.org/html/2606.06598,Graduate School of China Academy of Engineering Physics,1
+zju-bb36,,maker,zhejiang-university,,,,,,,https://arxiv.org/html/2612.22522,"Zhejiang Key Laboratory of Micro-nano Quantum Chips and Quantum Control, Zhejiang University, Hangzhou, China",1
+zju-bb36,,partner,tsinghua-university,,,,,,,https://arxiv.org/html/2612.22522,"Center for Quantum Information, IIIS, Tsinghua University, Beijing 100084, China",1
+zju-bb36,,partner,shanghai-qi-zhi-institute,,,,,,,https://arxiv.org/html/2612.22522,"Shanghai Qi Zhi Institute, Shanghai 200232, China",1
+zju-bb36,,partner,hefei-national-laboratory,,,,,,,https://arxiv.org/html/2612.22522,"Hefei National Laboratory, Hefei 230088, China",1

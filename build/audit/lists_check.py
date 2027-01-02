@@ -286,6 +286,23 @@ def desktop_part(br, base, L):
         check(T + '%s: every grouping shows every row' % kind, len(g) >= 3 and all(r == s_ and i == total for _, r, s_, i in g), g)
         w = p.evaluate("""k=>{const X=window.__lists.list(); const cs=[...document.querySelectorAll('#lists [data-col]')].map(x=>x.dataset.col); X.restore(k,'cols='+cs.join()); const hd=document.querySelectorAll('#lists .lx-t thead th').length, tr=document.querySelector('#lists .lx-t tbody .lx-row'); const r=[cs.length,hd,tr?tr.children.length-1:0,document.documentElement.scrollWidth-document.documentElement.clientWidth]; X.restore(k,''); return r;}""", kind)
         check(T + '%s: all columns at once scroll inside the list' % kind, w[0] >= (10 if kind == 'machines' else 8) and w[0] == w[1] == w[2] and w[3] <= 0, w)
+    # who stands at a machine and as what, and the same from the side of an organisation: every line of the two columns against the table of roles
+    i3 = LANGS.index(L); role = lambda k: d['n']['role'][k][i3]; both = ('owner and operator', 'владелец и оператор', 'בעלים ומפעיל')[i3]; later = (' (to come)', ' (ожидается)', ' (צפויה)')[i3]
+    def at(m, o):
+        t = both if o in m['ow'] and o in m['op'] else role('ow') if o in m['ow'] else role('op') if o in m['op'] else role('si') if o in m['si'] else ''
+        return t + (later if t and o not in m['mk'] and o not in m['hd'] else '')
+    CELL = """([k,s,c])=>{const X=window.__lists.list(); X.restore(k,s); return [...document.querySelectorAll('#lists .lx-t tbody .lx-row')].map(tr=>[tr.dataset.id,[...tr.querySelectorAll('.c-'+c+' li')].map(li=>{const a=li.querySelector('a[data-open]'); return a?[a.dataset.open,li.querySelector('small').textContent]:['',(li.textContent.match(/\\d+/)||['0'])[0]];})]);}"""
+    def column(kind, st_, c, want):   # want(row) → {id: text}
+        bad = []; n = 0
+        for i, li in p.evaluate(CELL, [kind, st_, c]):
+            w = want(by[kind][i]); got = {x: t for x, t in li if x}; more = sum(int(t) for x, t in li if not x); n += bool(w)
+            if any(w.get(x) != t for x, t in got.items()) or len(got) + more != len(w): bad.append((i, li[:4], w))
+        return n, bad
+    n, bad = column('machines', 'cols=name,wh', 'wh', lambda m: {o: at(m, o) for o in dict.fromkeys(m['hd'] + m['hw'] + [o for o in m['ow'] + m['op'] if o in m['mk']])})
+    check(T + 'the column of owners, operators and sites names all of them and the role of each, %d machines' % n, n > 100 and not bad, bad[:3])
+    mine = lambda o: {m['id']: ', '.join(x for x in [at(m, o['id'])] + [role(k) for k in ('pa', 'su') if o['id'] in m[k]] if x) for m in M if o['id'] not in m['mk'] and any(o['id'] in m[k] for k in ('ow', 'op', 'si', 'pa', 'su'))}
+    n, bad = column('companies', 'scope=all&cols=name,at', 'at', mine)
+    check(T + 'the column of machines of other makers names all of them and the role at each, %d organisations' % n, n > 80 and not bad, bad[:3])
     # comparison
     p.evaluate("()=>window.__lists.list().restore('machines','q=heron')"); wait()
     for b in p.query_selector_all('#lists .lx-row .lx-pk')[:3]: b.click()

@@ -8,8 +8,8 @@ organisation's card lists its machines by role, and the lists of the main page f
 
 | `role` | who it is | belongs to |
 |---|---|---|
-| `maker` | designed and built the machine as a whole; for a row of the register that is a processor, the processor. Several where a source says that they developed it together | the machine |
-| `partner` | took part in the development, and no part of the machine is named as its delivery: the release says so, or the authors of the paper that describes the machine carry its name | the machine |
+| `maker` | designed and built the machine as a whole; for a row of the register that is a processor, the processor. Several where a source says that they developed it together. For a machine that only a paper describes, the laboratory that made the device by the paper's statement of contributions, else the one under which the register files it | the machine |
+| `partner` | took part in the development, and no part of the machine is named as its delivery: the release says so, or the authors of the paper that describes the machine carry its name. Of the institutions of a paper, those stand here that the register's entry names or that have a card in the Atlas for another reason; the paper names the rest | the machine |
 | `supplier` | delivered a named part of the machine (`part`) | the machine |
 | `owner` | bought it, ordered it, or keeps what it built | a unit |
 | `operator` | runs it, or gives its users access to a unit that stands on its premises; two organisations may share this (a maker that services the machine and a centre that admits the users) | a unit |
@@ -39,8 +39,8 @@ Who pays is not a role: a programme that funds a machine and does not own it is 
   written where that is another organisation (a centre that runs a machine which a company made) or where several made it together.
 - **No `owner`, `operator` or `site` at all**, and the register's access entry says that only the builders use the machine, that they open
   it through a cloud, by application or to partners, or that such access has ended, and its status is deployed, demonstrated or
-  retired: the maker keeps and runs it itself. The page prints that reason. Not so where the register files the machine under another
-  organisation than its maker.
+  retired: the maker keeps and runs it itself. The page prints that reason. Not so where the register files the machine under an
+  organisation that is neither its maker nor a partner of it (a centre that runs it).
 - **No unit at all and the machine is announced or planned**: nobody owns it yet, and the page says so.
 - **Otherwise** a role without a row is printed as not named in the sources read. Nothing is inferred: «installed at a centre» is a site, and
   becomes an owner or an operator only when a page says who bought it or runs it.

@@ -53,6 +53,20 @@
    "url": ""
   },
   {
+   "slug": "austrian-academy-of-sciences",
+   "name": "Austrian Academy of Sciences",
+   "aliases": [
+    "IQOQI",
+    "IQOQI Innsbruck",
+    "Österreichische Akademie der Wissenschaften",
+    "ÖAW"
+   ],
+   "kind": "laboratory",
+   "cc": "AT",
+   "city": "",
+   "url": ""
+  },
+  {
    "slug": "basque-government",
    "name": "Basque Government",
    "aliases": [
@@ -118,6 +132,17 @@
    "url": "https://www.cesga.es/"
   },
   {
+   "slug": "china-academy-of-engineering-physics",
+   "name": "China Academy of Engineering Physics",
+   "aliases": [
+    "CAEP"
+   ],
+   "kind": "laboratory",
+   "cc": "CN",
+   "city": "",
+   "url": ""
+  },
+  {
    "slug": "china-mobile",
    "name": "China Mobile",
    "aliases": [
@@ -159,7 +184,7 @@
    "aliases": [],
    "kind": "laboratory",
    "cc": "CN",
-   "city": "",
+   "city": "Wuxi",
    "url": ""
   },
   {
@@ -198,6 +223,18 @@
    "kind": "hospital",
    "cc": "US",
    "city": "Cleveland",
+   "url": ""
+  },
+  {
+   "slug": "cnr",
+   "name": "CNR",
+   "aliases": [
+    "IFN-CNR",
+    "Consiglio Nazionale delle Ricerche"
+   ],
+   "kind": "laboratory",
+   "cc": "IT",
+   "city": "",
    "url": ""
   },
   {
@@ -320,6 +357,15 @@
    "kind": "company",
    "cc": "US",
    "city": "Chattanooga",
+   "url": ""
+  },
+  {
+   "slug": "ephos",
+   "name": "Ephos",
+   "aliases": [],
+   "kind": "company",
+   "cc": "IT",
+   "city": "",
    "url": ""
   },
   {
@@ -525,6 +571,15 @@
    "url": ""
   },
   {
+   "slug": "imec",
+   "name": "imec",
+   "aliases": [],
+   "kind": "laboratory",
+   "cc": "BE",
+   "city": "Leuven",
+   "url": ""
+  },
+  {
    "slug": "infineon",
    "name": "Infineon",
    "aliases": [
@@ -546,6 +601,18 @@
    "cc": "JP",
    "city": "Okazaki",
    "url": "https://www.ims.ac.jp/en/"
+  },
+  {
+   "slug": "international-quantum-academy",
+   "name": "International Quantum Academy",
+   "aliases": [
+    "SZIQA",
+    "Shenzhen International Quantum Academy"
+   ],
+   "kind": "laboratory",
+   "cc": "CN",
+   "city": "Shenzhen",
+   "url": ""
   },
   {
    "slug": "kaist",
@@ -753,6 +820,15 @@
    "url": ""
   },
   {
+   "slug": "politecnico-di-milano",
+   "name": "Politecnico di Milano",
+   "aliases": [],
+   "kind": "university",
+   "cc": "IT",
+   "city": "Milan",
+   "url": ""
+  },
+  {
    "slug": "ptb",
    "name": "Physikalisch-Technische Bundesanstalt (PTB)",
    "aliases": [
@@ -840,6 +916,17 @@
     "SJTU"
    ],
    "kind": "university",
+   "cc": "CN",
+   "city": "Shanghai",
+   "url": ""
+  },
+  {
+   "slug": "shanghai-qi-zhi-institute",
+   "name": "Shanghai Qi Zhi Institute",
+   "aliases": [
+    "Shanghai Qizhi Institute"
+   ],
+   "kind": "laboratory",
    "cc": "CN",
    "city": "Shanghai",
    "url": ""

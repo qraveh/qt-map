@@ -107,7 +107,7 @@ def of(mid):
             for k in ('owner', 'operator'): u[k] = u[k] or [dict(e, url='', quote='') for e in out['maker'][:1]]
     st = list(STATES); out['units'] = sorted(units.values(), key=lambda u: (not u['own'], st.index(u['state']) if u['state'] in STATES else len(st), [-int(x) for x in re.findall(r'\d+', u['since'])[:3]], u['key'].lower()))
     acc = [a for a in lists.access_classes(m.get('access')) if a in KEPT]
-    mine = not rr or (orgs.slug_for_machine(mid) or '') in [e['org'] for e in out['maker']]   # a machine filed under the centre that runs it is not kept by its maker
+    mine = not rr or (orgs.slug_for_machine(mid) or '') in [e['org'] for e in out['maker'] + out['partner']]   # a machine filed under the centre that runs it is not kept by its maker
     out['kept'] = acc[0] if acc and mine and not out['units'] and status_class(m['status']) in ('DEPLOYED', 'DEMONSTRATED', 'RETIRED', 'OTHER') else ''
     return out
 
