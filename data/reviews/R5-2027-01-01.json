@@ -1,0 +1,182 @@
+{
+ "id": "R5",
+ "date": "2027-01-01",
+ "reviewer": "a package on QuantWare's VIO-40K prepared by the editor with ChatGPT (1 Jan 2027, received as an archive): 14 claims with a target, sources, limits and a test each, a research note and a patch against the register; eleven claims on the Atlas, two on the course, one held back",
+ "edition_reviewed": "the Atlas at 99574b0 (edition 2026.09 and its updates, data through 29 Dec 2026) and the course at 093e136",
+ "verdict_quoted": "none quoted: each claim carries its own decision word (KEEP 1, CORRECT 12, HOLD 1)",
+ "editor_verdict": "«Прочти и внеси в атлас» (2 Jan 2027). Each claim was checked at its primary source by the project thread on that day; what held up is applied in data/changes/2027-01-02.json. The package's patch was not applied: every row was edited against the sources.",
+ "findings": [
+  {
+   "id": "R5-VIO-A01",
+   "claim": "Bass-A10K is a planned processor of 10,000 physical qubits; VIO-40K is the architecture that carries up to 40,000 signal lines. One row, no built unit, no benchmark.",
+   "verdict": "confirmed at the A-line page, the technology page and the release of 8 Dec 2025; a control that holds",
+   "class": "C",
+   "disposition": "kept — the identifier, the alias, the count and the ANNOUNCED status stand; the A-line page and the whitepaper become verified references of the row.",
+   "fix_commit": "r5-2027-01-01 (2 Jan 2027)",
+   "pages": [
+    "§8 (machines chapter)",
+    "record: quantware-vio-40k"
+   ]
+  },
+  {
+   "id": "R5-VIO-A02",
+   "claim": "The row still carries 2027 from an earlier reading of the A-line page, while the company's current date for VIO-40K is 2028.",
+   "verdict": "confirmed: the release, the whitepaper (p. 11) and the foundry page say 2028; the A-line page prints no dates as read on 2 Jan 2027",
+   "class": "B",
+   "disposition": "fixed — the status gives 2028 with its sources first and the reading of 2027 with its dates; the roadmaps of the A-line rows say the same.",
+   "fix_commit": "r5-2027-01-01 (2 Jan 2027)",
+   "pages": [
+    "§8 (machines chapter)",
+    "record: quantware-vio-40k",
+    "record: quantware-contralto-a17"
+   ]
+  },
+  {
+   "id": "R5-VIO-A03",
+   "claim": "Degree four, a verified nearest-neighbour cell and tiling «without edge penalties» stand in the row with no coupling graph and no comparison behind them.",
+   "verdict": "confirmed: none of the pages opened gives a graph, a degree or the error cost of a boundary",
+   "class": "B",
+   "disposition": "fixed in part otherwise than proposed — the degree is empty, the phrase is gone and the cell has lost its mark; the cell stays cx_nn, unverified, where the review proposes «undisclosed», because the whitepaper (p. 9) takes the surface code with nearest neighbours as its default assumption.",
+   "fix_commit": "r5-2027-01-01 (2 Jan 2027)",
+   "pages": [
+    "§8 (machines chapter)",
+    "record: quantware-vio-40k"
+   ]
+  },
+  {
+   "id": "R5-VIO-A04",
+   "claim": "The gate text describes the links between chips, not the gate of the A-line.",
+   "verdict": "confirmed at the A-line page (tunable couplers for the whole line; CZ gates in its FAQ)",
+   "class": "B",
+   "disposition": "fixed — the gate text and the cell name tunable couplers; disagreement on the mark: the cell is verified, since the maker's page shows the technology for every processor of the line, this one included; no gate time or fidelity is entered.",
+   "fix_commit": "r5-2027-01-01 (2 Jan 2027)",
+   "pages": [
+    "§8 (machines chapter)",
+    "record: quantware-vio-40k"
+   ]
+  },
+  {
+   "id": "R5-VIO-A05",
+   "claim": "Four lines per qubit is a ratio of two capacities, printed without its derivation.",
+   "verdict": "confirmed; a primary source for the same ratio was found on the way (whitepaper, p. 4: about 400 lines for a typical 100-qubit processor with tunable couplers)",
+   "class": "C",
+   "disposition": "fixed — the record, the control cell and the brief call it a ratio of announced capacities, graded as a calculation.",
+   "fix_commit": "r5-2027-01-01 (2 Jan 2027)",
+   "pages": [
+    "brief ct_vio",
+    "§8 (machines chapter)",
+    "record: quantware-vio-40k"
+   ]
+  },
+  {
+   "id": "R5-VIO-D01",
+   "claim": "Bass-D18K, 18,000 qubits, stands in roadmaps only and has no row of its own; it adds no device.",
+   "verdict": "confirmed at the D-line page",
+   "class": "coverage",
+   "disposition": "added on the editor's word of 2 Jan 2027 as quantware-bass-d18k, PLANNED. One cell verified (the carrier). Otherwise than proposed: the fabrication cell is unverified, since no source read says where this processor will be made, and the status text keeps both readings of its date, 2028 from the page in autumn 2026 and none today.",
+   "fix_commit": "r5-2027-01-01 (2 Jan 2027)",
+   "pages": [
+    "§8 (machines chapter)",
+    "record: quantware-bass-d18k",
+    "organisation: quantware"
+   ]
+  },
+  {
+   "id": "R5-VIO-D02",
+   "claim": "Three D-line processors sit under the tunable-coupler gate, although their maker gives them fixed couplers.",
+   "verdict": "confirmed at the D-line page; the host in Naples describes the coupling of Tenor-D64 as high-frequency bus resonators",
+   "class": "B",
+   "disposition": "fixed — the gate cells of Soprano-D5, Contralto-D21, Tenor-D64 and Bass-D18K are «undisclosed» and the text keeps the fixed couplers; no gate is inferred and no technology is added; the description of the transmon architecture names the four among its nominal members.",
+   "fix_commit": "r5-2027-01-01 (2 Jan 2027)",
+   "pages": [
+    "§8 (machines chapter)",
+    "records of the four machines",
+    "record: g_tc"
+   ]
+  },
+  {
+   "id": "R5-VIO-B01",
+   "claim": "The brief on long-range couplers sets the 40,000 lines of VIO-40K against 10,000 qubits that by its own count need five to six lines each, 50,000–60,000.",
+   "verdict": "confirmed by the brief's own arithmetic",
+   "class": "A",
+   "disposition": "fixed — the brief says 50,000–60,000 lines, more than the 40,000 announced, in three languages.",
+   "fix_commit": "r5-2027-01-01 (2 Jan 2027)",
+   "pages": [
+    "brief cx_lr"
+   ]
+  },
+  {
+   "id": "R5-VIO-B02",
+   "claim": "KiloFab and its twentyfold capacity read in several places as open or achieved.",
+   "verdict": "confirmed: QuantWare's release of 6 Oct 2026 and Techzine's report of 16 Nov 2026 speak of a plant under construction; no report of an opening was found on 2 Jan 2027",
+   "class": "B",
+   "disposition": "fixed — two briefs, the fact chip and the fabrication cells speak of a plant scheduled for 2026 and still being built in November.",
+   "fix_commit": "r5-2027-01-01 (2 Jan 2027)",
+   "pages": [
+    "brief ct_vio",
+    "brief ic_mcm",
+    "records of three machines"
+   ]
+  },
+  {
+   "id": "R5-VIO-B03",
+   "claim": "The brief names Intel Capital and In-Q-Tel as leads of the round of 5 May 2026; the release names no lead.",
+   "verdict": "confirmed at the release",
+   "class": "B",
+   "disposition": "fixed — the three new investors by name, no lead named.",
+   "fix_commit": "r5-2027-01-01 (2 Jan 2027)",
+   "pages": [
+    "brief ct_vio"
+   ]
+  },
+  {
+   "id": "R5-VIO-B04",
+   "claim": "The two modules pictured on the D-line page now belong to named cards, Baritone-D450 (VIO 1K) and Bass-D18K (VIO 40K); a label on a picture is no delivery and no wiring count.",
+   "verdict": "confirmed at the D-line page",
+   "class": "C",
+   "disposition": "fixed — the brief names both and leaves the vertical wiring of Bass-D18K unverified.",
+   "fix_commit": "r5-2027-01-01 (2 Jan 2027)",
+   "pages": [
+    "brief ct_vio"
+   ]
+  },
+  {
+   "id": "R5-VIO-C01",
+   "claim": "Course, chapter sc-05: two announced capacities are tagged as measured.",
+   "verdict": "confirmed in the course's repository at 093e136",
+   "class": "B",
+   "disposition": "not applied here — it concerns the course, whose chapters wait for the editor's reading; recorded for the next round of the chapters.",
+   "fix_commit": null,
+   "pages": []
+  },
+  {
+   "id": "R5-VIO-C02",
+   "claim": "Course, chapters sc-00 and sc-05: the exercises should state the assumptions under which the announced line count is compared with a lattice.",
+   "verdict": "confirmed in the course's repository at 093e136",
+   "class": "C",
+   "disposition": "not applied here — as VIO-C01.",
+   "fix_commit": null,
+   "pages": []
+  },
+  {
+   "id": "R5-VIO-X01",
+   "claim": "A trade page reports a chip-to-chip two-qubit gate above 99.4%; the apparatus and the protocol are unknown, and the review keeps the figure out of the Atlas.",
+   "verdict": "closed at the primary source: the whitepaper (p. 9) states the figure as an in-house result and names no device, gate, protocol, number of pairs or statistic",
+   "class": "C",
+   "disposition": "entered as a company's claim in the brief ic_mcm and in the text of the interconnect cell, with what it leaves unnamed; in no number field, in no record and in no ranking.",
+   "fix_commit": "r5-2027-01-01 (2 Jan 2027)",
+   "pages": [
+    "brief ic_mcm",
+    "§8 (machines chapter)",
+    "record: quantware-vio-40k"
+   ]
+  }
+ ],
+ "what_checks_out": [
+  "the counts of the package at 99574b0: 206 rows, 152 devices",
+  "the arithmetic of VIO-A05 and VIO-B01",
+  "the reading of the D-line page on fixed couplers and of the A-line page on tunable ones",
+  "the amount and the date of the round of May 2026"
+ ],
+ "integrator_note": "Classes as in the earlier ledgers: A changes what a reader concludes, B is a wrong fact, C is presentation or tooling, coverage is something the Atlas lacks. The package stays out of the repository; each claim above is the integrator's short wording. Found on the way and marked so in the change ledger: the host's page in Naples, which verifies the connectivity and the control of Tenor-D64 and gives two installed line counts (2.25 and 2.38 per qubit); the three D-line processors in use at named hosts, whose status becomes DEPLOYED, so that three more rows count as devices, with the dates of their release or installation; «Planar Architecture», which the register had read as a coupling graph; the two-qubit figure of the Generation-D line, kept and not ranked; the disagreement of QuantWare's own pages on the wiring of Tenor-D64; the stale marks of Toshiko and GENESIS in the brief ct_vio; the date in that brief's test on Fujitsu's machine, which has passed. Three doubt items go to the editor: the wiring of Tenor-D64, the date of that test, and rows for three more announced processors. The conclusions guard ran after the build: no hypothesis verdict changed and no forecast range moved."
+}

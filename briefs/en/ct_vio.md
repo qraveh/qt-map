@@ -5,8 +5,8 @@ layer: "5 Control"
 status: demonstrated
 since: 2016
 one_line: "Control and readout lines from room-temperature electronics reach each superconducting qubit through the face of the chip — coaxial pins, contact probes, superconducting vias or a stacked signal die — instead of being routed in the chip plane to its edge."
-verdict: "Carries a 256-qubit processor (RIKEN/Fujitsu) and a >500-qubit wafer-scale package (OQC); it removes the edge-routing wall but not the line count, and line crosstalk has been published only for a four-qubit device as of 2026-09-26."
-updated: 2026-12-29
+verdict: "Carries a 256-qubit processor (RIKEN/Fujitsu) and a >500-qubit wafer-scale package (OQC); it removes the edge-routing wall but not the line count; as of 2027-01-02 line crosstalk is published in a paper only for a four-qubit device, and as a company figure for QuantWare's 48-channel module."
+updated: 2027-01-02
 ---
 
 TSV = through-silicon via; MXC = mixing chamber, the coldest refrigerator stage; T1, T2e = relaxation and echoed dephasing times; G1–G7 = the report's goal classes (see Actors & economics).
@@ -32,24 +32,25 @@ Heat is set per line, not by the route: OQC's fully wired wafer-scale package is
 | 2023-03 | 64 qubits, 2 cm chip, contact probes, 96 input + 16 output lines | RIKEN consortium | [C][542] |
 | 2025-04 | 256 qubits; density ×4 in the same refrigerator | RIKEN / Fujitsu | [C][51] |
 | 2026-02 | >500 qubits on a 3-inch die; median T1 97 µs, T2e 129 µs | OQC | [D][311] |
+| 2026 | VIO-HDK, a 48-channel module: insertion loss below 1 dB, crosstalk isolation below −50 dB, median critical current 25 mA | QuantWare | [C][1115] |
 
-Among the register's carriers, beyond 256 gate-coupled qubits only claims exist: VIO-40K (VIO is QuantWare's vertical-wiring architecture), 40,000 lines for 10,000 qubits in chiplet modules, shipping 2028 [C][536]. No Japanese machine has a two-qubit error in the register, and OQC's package reports coherence and readout, not gates [D][311].
+Among the register's carriers, beyond 256 gate-coupled qubits only claims exist: VIO-40K (VIO is QuantWare's vertical-wiring architecture), 40,000 lines for 10,000 qubits in chiplet modules, shipping 2028 [C][536], and Bass-D18K, 18,000 qubits with fixed couplers, shown under the same VIO 40K label with no date [C][545]; in November 2026 no processor of that scale worked yet [P][1116]. No Japanese machine has a two-qubit error in the register, and OQC's package reports coherence and readout, not gates [D][311].
 
 A line through a chip is not a coupler through a chip. In a Nanjing University and Tencent device of May 2026, tunable couplers inside a sapphire carrier chip join qubits on the two chips bonded to its faces; what crosses the carrier chip is a two-qubit interaction, not a control or readout line, so the result is filed with ic_mcm and adds no machine to this family [P][1109].
 
 ## Manufacturing, materials & supply chain
-Vias: MIT Lincoln Laboratory fabricates qubits on a TSV-bearing surface [D][540]; Rigetti's sloped walls let evaporated or sputtered films coat the via [D][539]. Pins: OQC's package manages differential thermal contraction across 3 inches with 0.5 mm pin gaps [D][311]. Stacks: QuantWare integrates "all signal conditioning components" [C][537] and opens KiloFab, Delft, in 2026 at 20× its 2025 capacity [C][536]. Pin, via and bump yields at 10³–10⁴ contacts are unpublished as of 2026-09-26.
+Vias: MIT Lincoln Laboratory fabricates qubits on a TSV-bearing surface [D][540]; Rigetti's sloped walls let evaporated or sputtered films coat the via [D][539]. Pins: OQC's package manages differential thermal contraction across 3 inches with 0.5 mm pin gaps [D][311]. Stacks: QuantWare integrates "all signal conditioning components" [C][537]; KiloFab, its plant in Delft planned at 20× the 2025 capacity, was to open in 2026 [C][536] and was still being built in November 2026 [P][1116], with no report of an opening found as of 2027-01-02. Pin, via and bump yields at 10³–10⁴ contacts are unpublished as of 2026-09-26.
 
 ## Control, readout & I/O burden
-Vertical delivery moves lines; it does not remove them. RIKEN's 64 qubits take 112 lines [C][542], 1.75 per qubit [S]; OQC's four-qubit device two per qubit [D][538]; VIO-40K four [C][536]. OQC's wafer-scale package shares each line among nine qubits, control riding on readout [D][311] — ~0.11 per qubit [S]; the dimon, GENESIS's qubit [C][543], drives both modes through one control line [D][250]. At 10³ qubits that is 10²–4×10³ lines [S]; at 10⁴ QuantWare claims one cryostat [C][537]; at 10⁶ only cold multiplexing — ct_cryocmos, ct_sfq — closes the gap [S]. Loop latency is unchanged [S].
+Vertical delivery moves lines; it does not remove them. RIKEN's 64 qubits take 112 lines [C][542], 1.75 per qubit [S]; OQC's four-qubit device two per qubit [D][538]. For VIO-40K QuantWare announces 40,000 lines for 10,000 qubits [C][536], four per qubit [S], the same budget as its figure for a 100-qubit processor with tunable couplers, about 400 lines [C][1115]. Fixed couplers need fewer: 144 drive, flux and readout lines for the 64-qubit Tenor in Naples [C][1117], 2.25 per qubit [S]. OQC's wafer-scale package shares each line among nine qubits, control riding on readout [D][311] — ~0.11 per qubit [S]; the dimon, GENESIS's qubit [C][543], drives both modes through one control line [D][250]. At 10³ qubits that is 10²–4×10³ lines [S]; at 10⁴ QuantWare claims one cryostat [C][537]; at 10⁶ only cold multiplexing — ct_cryocmos, ct_sfq — closes the gap [S]. Loop latency is unchanged [S].
 
 ## Role in the stack
-Slot 5 of "Transmon lattice with tunable couplers" and "Dual-rail erasure qubits". It **requires** ct_rt's electronics behind the vertical wiring and fab_sc's vias, pins and interposers; it and ct_rt **replace** one another ("edge-routed vs vertical signal delivery"); no **provides** edge is recorded. What it frees is the die edge, for chip-to-chip links between edge qubits [C][537] — a precondition for ic_multidie. {{N_T_CT_VIO_MACHINES_W_CAP}} register machines carry it ({{N_T_CT_VIO_PRIMARY}} as primary). RIKEN 64 and RIKEN–Fujitsu 256 are ✅ on vendor figures; Toshiko's ✅ rests on the four-qubit paper, GENESIS's on the dual-rail paper, VIO-40K's on its announcement. The Fujitsu 1,000-qubit machine is 🔎: the cited article names high-density packaging, not perpendicular wiring [P][546]; the 10,000-qubit cell's wiring is undisclosed. Contralto-A17 and Tenor-D64 are not among them: the source presents Contralto-A as "a cost-efficient upgrade path to QuantWare's VIO-powered QPUs", not as one [C][544], and the D-line page pictures "VIO 1K" and "VIO 40K" modules without naming a processor [C][545]. Gap G-vio, answered: lines per qubit span 0.11–4; routing-layer count is undisclosed by every carrier.
+Slot 5 of "Transmon lattice with tunable couplers" and "Dual-rail erasure qubits". It **requires** ct_rt's electronics behind the vertical wiring and fab_sc's vias, pins and interposers; it and ct_rt **replace** one another ("edge-routed vs vertical signal delivery"); no **provides** edge is recorded. What it frees is the die edge, for chip-to-chip links between edge qubits [C][537] — a precondition for ic_multidie. {{N_T_CT_VIO_MACHINES_W_CAP}} register machines carry it ({{N_T_CT_VIO_PRIMARY}} as primary). RIKEN 64 and RIKEN–Fujitsu 256 are ✅ on vendor figures, VIO-40K on its announcement. The others are 🔎: Toshiko rests on the four-qubit paper and GENESIS on the dual-rail paper, and neither names the machine; for the Fujitsu 1,000-qubit machine the cited article names high-density packaging, not perpendicular wiring [P][546]; Bass-D18K's card on the D-line page pictures a module labelled "VIO 40K" (Baritone-D450's, one labelled "VIO 1K") and says nothing of the wiring [C][545]. The wiring of Fujitsu's 10,000-qubit machine is undisclosed. QuantWare's processors of 5 to 64 qubits are not among the carriers: Contralto-A is presented as "a cost-efficient upgrade path to QuantWare's VIO-powered QPUs", not as one [C][544]; Soprano-D5 and Contralto-D21 carry the label "Planar Architecture", lines routed in the chip plane [C][545]; on Tenor-D64 the sources disagree, a 2024 release naming the 176-line VIO-176 as the technology behind the 64-qubit Tenor [C][1118] and the foundry page selling 176 lines as planar [C][1119]. Gap G-vio, answered: lines per qubit span 0.11–4, the upper end a ratio of announced capacities; routing-layer count is undisclosed by every carrier.
 
 ## Evidence — how the numbers were measured
-Line crosstalk exists only as OQC's four-qubit selectivity matrix [D][538]; RIKEN, Fujitsu and QuantWare publish none in the sources opened, as of 2026-09-26. OQC's package is the one many-qubit dataset: median T1, T2e ~100 µs over ~100 qubits, readout fidelity 97.5% and qubit temperature 36 mK over 54 [D][311]. Missing: simultaneous benchmarks over >100 lines; contact yield across thermal cycles.
+Line crosstalk is published in full only as OQC's four-qubit selectivity matrix [D][538]. QuantWare gives one figure, below −50 dB on the 48-channel VIO-HDK, from cryogenic measurements with no frequency range, line pairs or statistic [C][1115]; RIKEN and Fujitsu publish none in the sources opened, as of 2026-09-26. OQC's package is the one many-qubit dataset: median T1, T2e ~100 µs over ~100 qubits, readout fidelity 97.5% and qubit temperature 36 mK over 54 [D][311]. Missing: simultaneous benchmarks over >100 lines; contact yield across thermal cycles.
 
-Not published: whether IBM's Eagle-generation signals enter through the chip face; Rigetti Ankaa's signal delivery; QuantWare's impedance, yield and heat-load data for VIO, and which processor carries "VIO 1K"; and, for OQC's package with nine-way sharing over 56 cells, the number of lines entering the package and whether its qubits are coupled.
+Not published: whether IBM's Eagle-generation signals enter through the chip face; Rigetti Ankaa's signal delivery; QuantWare's impedance and yield data for VIO, and a measured heat load (the whitepaper's is a thermal simulation [C][1115]); and, for OQC's package with nine-way sharing over 56 cells, the number of lines entering the package and whether its qubits are coupled.
 
 ## Actors & economics
 **Who.**
@@ -57,27 +58,27 @@ Not published: whether IBM's Eagle-generation signals enter through the chip fac
 | Organisation | Role | Country | What exactly they do with this technology | Evidence |
 |---|---|---|---|---|
 | RIKEN | research | JP | Contact-probe package, 64 qubits | [C][542] |
-| Fujitsu | developer | JP | 256-qubit unit-cell tiling; 1,000 qubits listed for 2026 | [C][51] |
+| Fujitsu | developer | JP | 256-qubit unit-cell tiling; 1,000 qubits announced for 2026, no launch found as of 2027-01-02 | [C][51] |
 | Oxford Quantum Circuits | developer | UK | Coaxmon on Toshiko and GENESIS; wafer-scale package | [C][543][D][311] |
-| QuantWare | supplier | NL | VIO chip stack; VIO-40K for 2028 | [C][537] |
+| QuantWare | supplier | NL | VIO chip stack: the 48-channel VIO-HDK on sale, VIO-1K for 2027, VIO-40K for 2028 | [C][537][C][1115] |
 | MIT Lincoln Laboratory | research | US | TSVs in bump-bonded stacks | [D][540] |
 | Rigetti Computing | developer | US | Superconducting TSV process | [D][539] |
 | IBM | developer | US | Multi-level wiring (Eagle) | [C][541] |
 
 **Money.**
-- 2026-05-05 · QuantWare · Series B led by Intel Capital and In-Q-Tel, naming VIO-40K and KiloFab · USD 178 M · announced [C][547]
+- 2026-05-05 · QuantWare · Series B naming VIO-40K and KiloFab; new investors Intel Capital, In-Q-Tel and ETF Partners, no lead named · USD 178 M · announced [C][547]
 - 2026-06-02 · OQC · Series C led by Bullhound Capital, coaxmon not named · GBP 260 M · announced [C][60]
 
 **Market & supply chain.** RIKEN/Fujitsu and OQC build their own packages; QuantWare sells VIO to "scale the qubit chiplets and designs of third parties" [C][547]. Serves G2–G4 (transmon) and G3–G4 (dual-rail).
 
 **IP & standards.** OQC calls the coaxmon "patented" [C][543], no number traced; QuantWare pitches VIO-40K as the standard of its Quantum Open Architecture [P][495]. No standards body, as of 2026-09-26.
 
-**Roadmaps & track record.** In July 2020 RIKEN aimed for a 64-qubit device "within the next three years" [C][534] and opened it on 2023-03-27 [C][542] — kept. Fujitsu still lists 1,000 qubits for 2026 [C][75], no launch found as of 2026-09-26. QuantWare: VIO-40K 2028 [C][536]; no interim VIO data, as of 2026-09-26.
+**Roadmaps & track record.** In July 2020 RIKEN aimed for a 64-qubit device "within the next three years" [C][534] and opened it on 2023-03-27 [C][542] — kept. Fujitsu scheduled 1,000 qubits for 2026 [C][51], or fiscal 2026, to March 2027 [R][G:FUJITSU-1000Q]; its quantum page no longer names them [C][75], and no launch was found as of 2027-01-02. QuantWare: VIO-HDK now, VIO-1K in 2027, VIO-40K in 2028 [C][1115], the last as in its release of 2025 [C][536]; its VP of Product expects the first 10,000-qubit systems to run by the end of the decade [P][1116].
 
 **Strategic reading.** Past ~100 qubits vertical entry decides whether a die tiles, not whether a refrigerator can feed it; value moves to via, bump and pin capacity and to whoever first publishes crosstalk and yield at scale.
 
 ## Outlook & open questions
-Confirm if, by 2027-12-31, a vertically wired processor above 256 qubits publishes two-qubit errors with simultaneous crosstalk; demote if Fujitsu's 1,000-qubit machine passes 2026-12-31 undisclosed or VIO-40K slips past 2028. Open questions. (1) What pitch holds selectivity below −40 dB at 1 mm qubit spacing? (2) Can non-galvanic pins serve flux-tuned couplers? (3) What is contact yield per thermal cycle at 10⁴ pins? (4) Does nine-way line sharing survive coupled qubits and gates? (5) At what scale does the stack's own heat bind?
+Confirm if, by 2027-12-31, a vertically wired processor above 256 qubits publishes two-qubit errors with simultaneous crosstalk; demote if Fujitsu's 1,000-qubit machine passes 2026-12-31 undisclosed or VIO-40K slips past 2028. The first of these dates has passed with no launch found as of 2027-01-02; Fujitsu's fiscal 2026 runs to 2027-03-31. Open questions. (1) What pitch holds selectivity below −40 dB at 1 mm qubit spacing? (2) Can non-galvanic pins serve flux-tuned couplers? (3) What is contact yield per thermal cycle at 10⁴ pins? (4) Does nine-way line sharing survive coupled qubits and gates? (5) At what scale does the stack's own heat bind?
 
 ## References
 [51] Fujitsu Limited and RIKEN, “Fujitsu and RIKEN develop world-leading 256-qubit superconducting quantum computer,” Fujitsu Global, Apr. 22, 2025. [Online]. Available: https://info.archives.global.fujitsu/global/about/resources/news/press-releases/2025/0422-01.html [C]
@@ -103,3 +104,8 @@ Confirm if, by 2027-12-31, a vertically wired processor above 256 qubits publish
 [546] M. Swayne, “How Fujitsu Is Tackling a 10,000-Qubit Quantum Computer for Practical Applications,” The Quantum Insider, Dec. 8, 2025. [Online]. Available: https://thequantuminsider.com/2025/12/08/how-fujitsu-is-tackling-a-10000-qubit-quantum-computer-for-practical-applications/ [P]
 [547] QuantWare, “QuantWare Raises $178 Million to Build World’s Most Powerful Quantum Processors at an Industrial Scale,” May 5, 2026. [Online]. Available: https://quantware.com/news/quantware-raises-178-million [C]
 [1109] X. Liao *et al.*, “Breaking the scalability barrier via a vertical tunable coupler in 3D integrated transmon system,” [arXiv:2605.11488](https://arxiv.org/abs/2605.11488), May 2026. [P]
+[1115] QuantWare, “Hyperscaling quantum processors with VIO™,” QuantWare whitepaper, 2026. [Online]. Available: https://hs-9202776.f.hubspotemail.net/hubfs/9202776/Whitepaper_QuantWare.pdf Also https://quantware.com/articles/whitepaper-hyperscaling-quantum-processors-with-vio-tm. [C]
+[1116] K. Loohuis, “Delft explores three paths from quantum lab to factory,” Techzine Global, Nov. 16, 2026. [Online]. Available: https://www.techzine.eu/blogs/infrastructure/145838/delft-explores-three-paths-from-quantum-lab-to-factory/ [P]
+[1117] QTLab, University of Naples Federico II, “Quantum Computing Center.” [Online]. Available: https://www.qtlab.unina.it/labs/icsc-qc1-quantum-computing-ccenter/ [C]
+[1118] QuantWare, “QuantWare introduces VIO to Foundry Services to provide fabrication of 100+ qubit devices to its customers,” Sep. 3, 2024. [Online]. Available: https://quantware.com/news/quantware-introduces-vio [C]
+[1119] QuantWare, “Foundry Services — Hyper-scale your qubit chip design with VIO™.” [Online]. Available: https://quantware.com/product/foundry-services [C]

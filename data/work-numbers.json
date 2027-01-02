@@ -1,5 +1,5 @@
 {
- "next": 1115,
+ "next": 1120,
  "works": [
   {
    "n": 1,
@@ -9537,6 +9537,43 @@
     "t:boson sampling with a reconfigurable 128 modes 3d integrated"
    ],
    "label": "MHC+26"
+  },
+  {
+   "n": 1115,
+   "ids": [
+    "u:https://hs-9202776.f.hubspotemail.net/hubfs/9202776/whitepaper_quantware.pdf",
+    "u:https://quantware.com/articles/whitepaper-hyperscaling-quantum-processors-with-vio-tm",
+    "t:hyperscaling quantum processors with vio"
+   ]
+  },
+  {
+   "n": 1116,
+   "ids": [
+    "u:https://www.techzine.eu/blogs/infrastructure/145838/delft-explores-three-paths-from-quantum-lab-to-factory",
+    "t:delft explores three paths from quantum lab to factory"
+   ],
+   "label": "Loo26"
+  },
+  {
+   "n": 1117,
+   "ids": [
+    "u:https://www.qtlab.unina.it/labs/icsc-qc1-quantum-computing-ccenter",
+    "t:quantum computing center"
+   ]
+  },
+  {
+   "n": 1118,
+   "ids": [
+    "u:https://quantware.com/news/quantware-introduces-vio",
+    "t:quantware introduces vio to foundry services to provide fabr"
+   ]
+  },
+  {
+   "n": 1119,
+   "ids": [
+    "u:https://quantware.com/product/foundry-services",
+    "t:foundry services hyper scale your qubit chip design with vio"
+   ]
   }
  ]
 }

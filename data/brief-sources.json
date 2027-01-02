@@ -10076,6 +10076,18 @@
    "url": "https://group.ntt/en/newsrelease/2023/03/24/230324a.html",
    "verified": true
   },
+  "https://hs-9202776.f.hubspotemail.net/hubfs/9202776/Whitepaper_QuantWare.pdf": {
+   "org": "QuantWare",
+   "title": "Hyperscaling quantum processors with VIO™",
+   "date": "2026",
+   "kind": "report",
+   "publisher": "QuantWare whitepaper",
+   "url": "https://hs-9202776.f.hubspotemail.net/hubfs/9202776/Whitepaper_QuantWare.pdf",
+   "also": [
+    "https://quantware.com/articles/whitepaper-hyperscaling-quantum-processors-with-vio-tm"
+   ],
+   "verified": true
+  },
   "https://investors.ionq.com/news/news-details/2025/ionq-completes-acquisition-of-id-quantique-cementing-leadership-in-quantum-networking-and-secure-communications/default.aspx": {
    "org": "IonQ",
    "title": "IonQ Completes Acquisition of ID Quantique, Cementing Leadership in Quantum Networking and Secure Communications",
@@ -10873,6 +10885,15 @@
    "url": "https://quantware.com/news/quantware-announces-scaling-breakthrough-with-vio-40k",
    "verified": true
   },
+  "https://quantware.com/news/quantware-introduces-vio": {
+   "org": "QuantWare",
+   "title": "QuantWare introduces VIO to Foundry Services to provide fabrication of 100+ qubit devices to its customers",
+   "date": "2024-09-03",
+   "kind": "web",
+   "site": "QuantWare",
+   "url": "https://quantware.com/news/quantware-introduces-vio",
+   "verified": true
+  },
   "https://quantware.com/news/quantware-raises-178-million": {
    "org": "QuantWare",
    "title": "QuantWare Raises $178 Million to Build World’s Most Powerful Quantum Processors at an Industrial Scale",
@@ -10881,6 +10902,14 @@
    "site": "QuantWare",
    "publisher": "QuantWare",
    "url": "https://quantware.com/news/quantware-raises-178-million",
+   "verified": true
+  },
+  "https://quantware.com/product/foundry-services": {
+   "org": "QuantWare",
+   "title": "Foundry Services | Hyper-scale your qubit chip design with VIO™",
+   "kind": "web",
+   "site": "QuantWare",
+   "url": "https://quantware.com/product/foundry-services",
    "verified": true
   },
   "https://quantware.com/product/peripherals": {
@@ -12083,6 +12112,14 @@
    "url": "https://www.psiquantum.com/news-import/psiquantum-1b-fundraise",
    "verified": true
   },
+  "https://www.qtlab.unina.it/labs/icsc-qc1-quantum-computing-ccenter": {
+   "org": "QTLab, University of Naples Federico II",
+   "title": "Quantum Computing Center",
+   "kind": "web",
+   "site": "QTLab, University of Naples Federico II",
+   "url": "https://www.qtlab.unina.it/labs/icsc-qc1-quantum-computing-ccenter/",
+   "verified": true
+  },
   "https://www.quandela.com/about-us/newsroom/quandela-secures-e50-million-to-support-international-expansion": {
    "org": "Quandela",
    "title": "Quandela secures €50 million to support international expansion",
@@ -12431,6 +12468,18 @@
    "kind": "web",
    "site": "Tech Times",
    "url": "https://www.techtimes.com/articles/326188/20260901/neutral-atom-quantum-processors-get-chip-scale-photonic-link-osaka-hits-10-channels.htm",
+   "verified": true
+  },
+  "https://www.techzine.eu/blogs/infrastructure/145838/delft-explores-three-paths-from-quantum-lab-to-factory": {
+   "authors": [
+    "Kim Loohuis"
+   ],
+   "org": "Techzine",
+   "title": "Delft explores three paths from quantum lab to factory",
+   "date": "2026-11-16",
+   "kind": "web",
+   "site": "Techzine Global",
+   "url": "https://www.techzine.eu/blogs/infrastructure/145838/delft-explores-three-paths-from-quantum-lab-to-factory/",
    "verified": true
   },
   "https://www.tipranks.com/news/private-companies/single-quantum-hits-400-system-milestone-as-it-deepens-european-quantum-partnerships": {
@@ -14598,6 +14647,26 @@
    {
     "work": "arxiv:2605.11488",
     "grade": "P"
+   },
+   {
+    "work": "https://hs-9202776.f.hubspotemail.net/hubfs/9202776/Whitepaper_QuantWare.pdf",
+    "grade": "C"
+   },
+   {
+    "work": "https://www.techzine.eu/blogs/infrastructure/145838/delft-explores-three-paths-from-quantum-lab-to-factory",
+    "grade": "P"
+   },
+   {
+    "work": "https://www.qtlab.unina.it/labs/icsc-qc1-quantum-computing-ccenter",
+    "grade": "C"
+   },
+   {
+    "work": "https://quantware.com/news/quantware-introduces-vio",
+    "grade": "C"
+   },
+   {
+    "work": "https://quantware.com/product/foundry-services",
+    "grade": "C"
    }
   ],
   "cx_aod": [
@@ -19017,6 +19086,14 @@
    },
    {
     "work": "arxiv:2608.27789",
+    "grade": "P"
+   },
+   {
+    "work": "https://hs-9202776.f.hubspotemail.net/hubfs/9202776/Whitepaper_QuantWare.pdf",
+    "grade": "C"
+   },
+   {
+    "work": "https://www.techzine.eu/blogs/infrastructure/145838/delft-explores-three-paths-from-quantum-lab-to-factory",
     "grade": "P"
    }
   ],

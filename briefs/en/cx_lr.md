@@ -6,7 +6,7 @@ status: emerging
 since: 2023
 one_line: Waveguide- or resonator-extended tunable couplers that entangle fixed superconducting qubits millimetres apart, buying the degree-6 graphs that qLDPC codes need.
 verdict: One 2 mm CZ at 99.81% (IQM, 2023) and IBM's Loon components without numbers; demote if no coupler of ≥ 5 mm reports a CZ ≥ 99.5% with error bars by end-2027.
-updated: 2026-09-30
+updated: 2027-01-02
 ---
 
 Λ = error-suppression factor per code-distance step; QBI = DARPA Quantum Benchmarking Initiative (Stage A concept → B R&D plan → C government V&V); G1–G7 = the report's goal classes (see Actors & economics).
@@ -54,7 +54,7 @@ Supply chain: IBM fabricates in-house with NY CREATES [C][49]; IQM in Espoo [D][
 
 ## Control, readout & I/O burden
 
-A tunable long-range coupler needs one flux line and a 22 ns-class flux pulse [D][480]; a fixed resonator hub needs none but pays with MOVE operations [C][487], [494]. At degree 6 the coupler flux lines alone are three per qubit, on top of drive, qubit flux and multiplexed readout — five to six lines per qubit. At 10³ qubits that is 5,000–6,000 lines and cold multiplexing; at 10⁴ it is the 40,000 lines QuantWare promises for 2028 [C][536] [G:QUANTWARE-VIO]; at 10⁶ only on-chip flux generation (cryo-CMOS or SFQ, SEEQC's mK control being the published pointer [G:SEEQC-2026]) closes the gap. Loop latency is unchanged: a bivariate bicycle round is "a depth-7 circuit composed of nearest-neighbor CNOT gates" [D][248]; what the coupler moves is the decoder, since bicycle codes lack the matching decoders that keep surface-code decoding within a microsecond.
+A tunable long-range coupler needs one flux line and a 22 ns-class flux pulse [D][480]; a fixed resonator hub needs none but pays with MOVE operations [C][487], [494]. At degree 6 the coupler flux lines alone are three per qubit, on top of drive, qubit flux and multiplexed readout — five to six lines per qubit. At 10³ qubits that is 5,000–6,000 lines and cold multiplexing; at 10⁴ it is 50,000–60,000 lines [S], more than the 40,000 QuantWare announces for 2028 [C][536] [G:QUANTWARE-VIO]; at 10⁶ only on-chip flux generation (cryo-CMOS or SFQ, SEEQC's mK control being the published pointer [G:SEEQC-2026]) closes the gap. Loop latency is unchanged: a bivariate bicycle round is "a depth-7 circuit composed of nearest-neighbor CNOT gates" [D][248]; what the coupler moves is the decoder, since bicycle codes lack the matching decoders that keep surface-code decoding within a microsecond.
 
 ## Role in the stack
 

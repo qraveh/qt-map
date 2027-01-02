@@ -1625,7 +1625,7 @@
      "ic_cryolink",
      "ic_transducer"
     ],
-    "count": 49
+    "count": 51
    }
   },
   {
@@ -4932,10 +4932,11 @@
    "note": "",
    "machines": [
     "quantware-contralto-a17",
-    "quantware-vio-40k",
     "quantware-contralto-d21",
     "quantware-soprano-d5",
-    "quantware-tenor-d64"
+    "quantware-tenor-d64",
+    "quantware-vio-40k",
+    "quantware-bass-d18k"
    ],
    "co_machines": [
     "iqcc-facility"
@@ -4949,15 +4950,15 @@
    "stations": [
     {
      "id": "transmon",
-     "machines": 5
+     "machines": 6
     },
     {
      "id": "enc_bare",
-     "machines": 5
+     "machines": 6
     },
     {
-     "id": "g_tc",
-     "machines": 5
+     "id": "fab_sc",
+     "machines": 6
     },
     {
      "id": "cx_nn",
@@ -4972,12 +4973,12 @@
      "machines": 5
     },
     {
-     "id": "fab_sc",
-     "machines": 5
+     "id": "g_tc",
+     "machines": 2
     },
     {
      "id": "ct_vio",
-     "machines": 1
+     "machines": 2
     },
     {
      "id": "code_surface",
@@ -5003,7 +5004,7 @@
      "ro_disp",
      "transmon"
     ],
-    "count": 54
+    "count": 65
    }
   },
   {

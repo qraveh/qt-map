@@ -18478,6 +18478,222 @@
    }
   },
   {
+   "id": "quantware-bass-d18k",
+   "name": "QuantWare Bass-D18K",
+   "org": "QuantWare",
+   "org_id": "QuantWare",
+   "country": "Netherlands",
+   "family": "SC",
+   "map_path": "sc",
+   "status": "PLANNED (the 18,000-qubit step of QuantWare's D-line; the register recorded 2028 from the D-line page in autumn 2026, and the page as read on 2 Jan 2027 prints no date)",
+   "status_date": "2028 target",
+   "physical_qubits_num": 18000,
+   "access": "n/a",
+   "units": {
+    "built": "",
+    "in_service": "",
+    "evidence": ""
+   },
+   "layers": {
+    "1": [
+     {
+      "node": "transmon",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "tunable transmon qubits with fixed couplers (the D-line); 18,000 qubits, a target and not a built device",
+      "evidence": {
+       "type": "vendor-architecture-page",
+       "url": "https://quantware.com/product/processors/d-line",
+       "locator": "§Bass-D18K card (18K qubits); intro (tunable transmon qubits with fixed couplers)",
+       "verified": true
+      }
+     }
+    ],
+    "2": [
+     {
+      "node": "enc_bare",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "bare transmon, no encoding layer",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://quantware.com/product/processors/d-line",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "3": [
+     {
+      "node": "undisclosed",
+      "role": "primary",
+      "gap": false,
+      "state": "undisclosed",
+      "summary": "fixed couplers by the D-line page; the entangling gate is not named there, and the map's tunable-coupler gate does not describe a fixed coupling",
+      "evidence": {
+       "type": "vendor-architecture-page",
+       "url": "https://quantware.com/product/processors/d-line",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "4": [
+     {
+      "node": "undisclosed",
+      "role": "primary",
+      "gap": false,
+      "state": "undisclosed",
+      "summary": "no coupling graph published",
+      "evidence": {
+       "type": "vendor-architecture-page",
+       "url": "https://quantware.com/product/processors/d-line",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "5": [
+     {
+      "node": "ct_vio",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "the picture on its product card is labelled «VIO 40K»; no number of lines per qubit is given: 40,000 lines over 18,000 qubits would be 2.2 per qubit, a calculation and not a published plan",
+      "evidence": {
+       "type": "vendor-architecture-page",
+       "url": "https://quantware.com/product/processors/d-line",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "6": [
+     {
+      "node": "undisclosed",
+      "role": "primary",
+      "gap": false,
+      "state": "undisclosed",
+      "summary": "no readout published",
+      "evidence": {
+       "type": "vendor-architecture-page",
+       "url": "https://quantware.com/product/processors/d-line",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "7": [
+     {
+      "node": "none",
+      "role": "primary",
+      "gap": false,
+      "state": "none",
+      "summary": "no code announced",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://quantware.com/product/processors/d-line",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "8": [
+     {
+      "node": "none",
+      "role": "primary",
+      "gap": false,
+      "state": "none",
+      "summary": "no decoder announced",
+      "evidence": {
+       "type": "inferred",
+       "url": "https://quantware.com/product/processors/d-line",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "9": [
+     {
+      "node": "undisclosed",
+      "role": "primary",
+      "gap": false,
+      "state": "undisclosed",
+      "summary": "the card calls it a single, integration-ready QPU; whether it is tiled from chips, as VIO-40K is, is not said on the D-line page",
+      "evidence": {
+       "type": "vendor-architecture-page",
+       "url": "https://quantware.com/product/processors/d-line",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ],
+    "10": [
+     {
+      "node": "fab_sc",
+      "role": "primary",
+      "gap": false,
+      "state": "station",
+      "summary": "superconducting fabrication by QuantWare; its whitepaper says that the company designs, makes and integrates processors on VIO",
+      "evidence": {
+       "type": "technical-whitepaper",
+       "url": "https://hs-9202776.f.hubspotemail.net/hubfs/9202776/Whitepaper_QuantWare.pdf",
+       "locator": "",
+       "verified": false
+      }
+     }
+    ]
+   },
+   "records": [],
+   "codes": [],
+   "codes_run": [],
+   "evidence_counts": {
+    "verified": 1,
+    "total": 10
+   },
+   "refs": [
+    {
+     "url": "https://quantware.com/product/processors/d-line",
+     "title": "D-line QPUs | Build bigger, scale faster",
+     "kind": "product"
+    }
+   ],
+   "profile": {
+    "qubit_type": "tunable transmon with fixed couplers (D-line)",
+    "gate_mechanism": "fixed couplers (D-line); the entangling gate is not named",
+    "connectivity": "not published",
+    "degree": "",
+    "control": "VIO, by the label «VIO 40K» on the picture of its product card; the number of lines per qubit is not published (40,000 lines over 18,000 qubits would be 2.2)",
+    "control_placement": "room-temp (out-of-plane)",
+    "readout": "not published",
+    "err_2q_median": "not published",
+    "err_2q_best": "",
+    "readout_error": "",
+    "t1": "",
+    "t2": "",
+    "t_2q": "",
+    "t_meas": "",
+    "best_logical": "none",
+    "decoder": "none",
+    "realtime": "none",
+    "roadmap": "the last step of the D-line after Tenor-D64 (64 q) and Baritone-D450 (450 q, pictured with the label VIO 1K); no date on the D-line page as read on 2 Jan 2027",
+    "role": "",
+    "gate_evidence": "none",
+    "decoder_mode": "none",
+    "err_2q_median_num": null,
+    "flags": [
+     "no-published-error-rates",
+     "target-not-device"
+    ],
+    "qubits_accessible": null,
+    "gate_evidence_derived": true,
+    "decoder_mode_derived": true,
+    "benchmarked": false
+   }
+  },
+  {
    "id": "quantware-contralto-a17",
    "name": "QuantWare Contralto-A17",
    "org": "QuantWare",
@@ -18485,7 +18701,7 @@
    "country": "Netherlands",
    "family": "SC",
    "map_path": "sc",
-   "status": "DEPLOYED (sold as a QPU; 'Shipping now' on QuantWare's A-line page as read in Sep 2026; the page as read on 16 Dec 2026 prints no shipping status; early access and pre-order since 25 Feb 2025)",
+   "status": "DEPLOYED (sold as a QPU; 'Shipping now' on QuantWare's A-line page as read in Sep 2026; the page as read on 16 Dec 2026 and 2 Jan 2027 prints no shipping status; early access and pre-order since 25 Feb 2025)",
    "status_date": "2026 (GA; early access Feb 2025)",
    "physical_qubits_num": 17,
    "access": "sold as components",
@@ -18561,7 +18777,7 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "no control scheme published for Contralto-A; the page calls it 'a cost-efficient upgrade path to QuantWare's VIO-powered QPUs', i.e. not a VIO device; customer room-temperature RF (register)",
+      "summary": "no control scheme published for Contralto-A; the page calls it 'a cost-efficient upgrade path to QuantWare's VIO-powered QPUs', i.e. not a VIO device, and the A-line page heads its card «Planar Architecture», QuantWare's word for routing the signal lines in the chip plane (read 2 Jan 2027); customer room-temperature RF (register)",
       "evidence": {
        "type": "inferred",
        "url": "https://quantware.com/news/introducing-contralto-a-qpu-for-quantum-error-correction",
@@ -18634,7 +18850,7 @@
       "role": "primary",
       "gap": false,
       "state": "none",
-      "summary": "monolithic single 17-q chip; VIO chiplet tiling (no published chip-to-chip fidelity) is the 2028 VIO-40K target",
+      "summary": "monolithic single 17-q chip; the tiling of qubit chips belongs to VIO-40K, a target for 2028",
       "evidence": {
        "type": "press-technical",
        "url": "https://quantware.com/news/quantware-announces-scaling-breakthrough-with-vio-40k",
@@ -18649,7 +18865,7 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "superconducting QPU supplier fab; KiloFab (Delft) opens 2026 for a claimed 20× capacity increase; the cited release announces the VIO-40K architecture and the Kilofab plant and does not name Contralto",
+      "summary": "superconducting QPU supplier fab; the cited release announces the VIO-40K architecture and the KiloFab plant (Delft, scheduled to open in 2026 at a claimed 20× capacity; still being built in November 2026) and does not name Contralto",
       "evidence": {
        "type": "press-technical",
        "url": "https://quantware.com/news/quantware-announces-scaling-breakthrough-with-vio-40k",
@@ -18669,6 +18885,11 @@
     "total": 11
    },
    "refs": [
+    {
+     "url": "https://quantware.com/product/processors/a-line",
+     "title": "A-Line QPUs | Master Quantum Error Correction",
+     "kind": "product"
+    },
     {
      "url": "https://quantware.com/news/introducing-contralto-a-qpu-for-quantum-error-correction",
      "title": "Introducing Contralto-A: a QPU for quantum error correction | Quantware",
@@ -18693,7 +18914,7 @@
     "best_logical": "none - QuantWare's customers run the codes",
     "decoder": "none",
     "realtime": "none",
-    "roadmap": "A-line: Tenor-A41 (41 q) shipping 2026; Baritone-A250 (250 q) 2028; Bass-A10K (10,000 q) 2027 as printed on the A-line page (order inconsistent); the A-line page as read on 16 Dec 2026 prints no years",
+    "roadmap": "A-line: Tenor-A41 (41 q) shipping 2026; Baritone-A250 (250 q) 2028; Bass-A10K (10,000 q) 2027 as printed on the A-line page (order inconsistent); the A-line page as read on 16 Dec 2026 and 2 Jan 2027 prints no years; QuantWare's whitepaper of 2026 gives 2027 for VIO-1K (250 qubits) and 2028 for VIO-40K (10,000 qubits)",
     "role": "",
     "gate_evidence": "none",
     "decoder_mode": "none",
@@ -18716,14 +18937,14 @@
    "country": "Netherlands",
    "family": "SC",
    "map_path": "sc",
-   "status": "shipping (D-line page: «Shipping now», read 6 Nov 2026)",
-   "status_date": "2026",
+   "status": "DEPLOYED (released on 29 Feb 2024 as Contralto-D, with up to 21 qubits; the University of Naples Federico II hosts one, by the page of its laboratory as read on 2 Jan 2027, and ETRI in Korea has used one, by QuantWare's undated article; sold as a component: «Shipping now» on the D-line page)",
+   "status_date": "29 Feb 2024 (released as Contralto-D)",
    "physical_qubits_num": 21,
    "access": "sold as components",
    "units": {
-    "built": "≥1",
+    "built": "≥2",
     "in_service": "?",
-    "evidence": "«Shipping now» on the D-line page (read 6 Nov 2026); no customer named"
+    "evidence": "https://www.qtlab.unina.it/labs/icsc-qc1-quantum-computing-ccenter/ — the cryostat Ligea of the University of Naples Federico II hosts one (read 2 Jan 2027); https://quantware.com/articles/driving-progress-toward-fault-tolerant-superconducting-quantum-systems-5d074 — ETRI in Korea built its multi-qubit control system on another (QuantWare's undated article, read 2 Jan 2027); «Shipping now» on the D-line page (read 6 Nov 2026 and 2 Jan 2027)"
    },
    "layers": {
     "1": [
@@ -18758,15 +18979,15 @@
     ],
     "3": [
      {
-      "node": "g_tc",
+      "node": "undisclosed",
       "role": "primary",
       "gap": false,
-      "state": "station",
-      "summary": "fixed couplers per the D-line page; the cell follows the register's quantware-tenor-d64 row",
+      "state": "undisclosed",
+      "summary": "fixed couplers by the D-line page; the entangling gate is not named there, and the map's tunable-coupler gate does not describe a fixed coupling",
       "evidence": {
        "type": "vendor-architecture-page",
        "url": "https://quantware.com/product/processors/d-line",
-       "locator": "intro («tunable transmon qubits with fixed couplers in a streamlined architecture»)",
+       "locator": "",
        "verified": false
       }
      }
@@ -18777,12 +18998,12 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "«Planar» architecture per the product card",
+      "summary": "nearest-neighbour coupling presumed from fixed couplers on one chip; no coupling graph is published: «Planar Architecture» on the product card is QuantWare's label for routing the signal lines in the chip plane",
       "evidence": {
-       "type": "vendor-architecture-page",
+       "type": "inferred",
        "url": "https://quantware.com/product/processors/d-line",
-       "locator": "product card",
-       "verified": true
+       "locator": "",
+       "verified": false
       }
      }
     ],
@@ -18792,10 +19013,10 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "room-temperature RF presumed (sold as a QPU component)",
+      "summary": "21 drive, 21 flux, 4 read-in and 4 read-out lines in the cryostat Ligea at the University of Naples Federico II, whose laboratory lists Qblox room-temperature electronics; which processor they serve is not said for this cryostat, and room temperature is presumed",
       "evidence": {
-       "type": "inferred",
-       "url": "https://quantware.com/product/processors/d-line",
+       "type": "owner page",
+       "url": "https://www.qtlab.unina.it/labs/icsc-qc1-quantum-computing-ccenter/",
        "locator": "",
        "verified": false
       }
@@ -18877,11 +19098,21 @@
      }
     ]
    },
-   "records": [],
+   "records": [
+    {
+     "key": "lines_per_qubit",
+     "num": 2.38,
+     "unit": "lines/qubit",
+     "text": "derived, not stated: 21 drive, 21 flux, 4 read-in and 4 read-out lines of the cryostat Ligea in Naples for 21 qubits",
+     "scope": "typical (installed system: 50 lines / 21 qubits)",
+     "date": "Jan 2027",
+     "url": "https://www.qtlab.unina.it/labs/icsc-qc1-quantum-computing-ccenter/"
+    }
+   ],
    "codes": [],
    "codes_run": [],
    "evidence_counts": {
-    "verified": 2,
+    "verified": 1,
     "total": 10
    },
    "refs": [
@@ -18889,17 +19120,37 @@
      "url": "https://quantware.com/product/processors/d-line",
      "title": "D-line QPUs | Build bigger, scale faster",
      "kind": "product"
+    },
+    {
+     "url": "https://quantware.com/articles/driving-progress-toward-fault-tolerant-superconducting-quantum-systems-5d074",
+     "title": "Driving progress toward fault-tolerant superconducting quantum systems",
+     "kind": "blog"
+    },
+    {
+     "url": "https://www.eenewseurope.com/en/off-the-shelf-quantum-processors-cut-the-cost-of-building-quantum-computers",
+     "title": "Off the shelf quantum processors cut the cost of building quantum computers",
+     "kind": "press"
+    },
+    {
+     "url": "https://quantware.com/news/generation-d-quantum-processors",
+     "title": "QuantWare releases Contralto-D and Soprano-D: the next generation of Quantum Processors",
+     "kind": "press"
+    },
+    {
+     "url": "https://www.qtlab.unina.it/labs/icsc-qc1-quantum-computing-ccenter/",
+     "title": "Quantum Computing Center",
+     "kind": "other"
     }
    ],
    "profile": {
     "qubit_type": "tunable transmon with fixed couplers (D-line)",
-    "gate_mechanism": "fixed couplers (the D-line page: «tunable transmon qubits with fixed couplers in a streamlined architecture»)",
-    "connectivity": "planar (the D-line page)",
+    "gate_mechanism": "fixed couplers (the D-line page: «tunable transmon qubits with fixed couplers in a streamlined architecture»); the entangling gate is not named",
+    "connectivity": "not published; «Planar Architecture» on the product card is QuantWare's label for routing the signal lines in the chip plane, as against VIO, and not a coupling graph",
     "degree": "",
-    "control": "room-temperature RF",
+    "control": "room-temperature RF (21 drive, 21 flux, 4 read-in and 4 read-out lines at the laboratory in Naples that hosts one)",
     "control_placement": "room-temp",
     "readout": "dispersive",
-    "err_2q_median": "no fidelity metrics published (the D-line page; the product sheet not opened)",
+    "err_2q_median": "not ranked: QuantWare's release of 29 Feb 2024 on its Generation-D processors (Soprano-D and Contralto-D) gives a two-qubit gate fidelity of 99.7% from «reference setup measurement results», with no gate, protocol, number of pairs or statistic; the D-line page prints no figure, and the product sheet was not opened",
     "err_2q_best": "",
     "readout_error": "",
     "t1": "",
@@ -18909,19 +19160,18 @@
     "best_logical": "none - QuantWare's customers run the codes",
     "decoder": "none",
     "realtime": "none",
-    "roadmap": "D-line: Tenor-D64 (64 q) shipping 2026; Baritone-D450 (450 q) 2027; Bass-D18K (18,000 q) 2028",
+    "roadmap": "D-line: Tenor-D64 (64 q) shipping 2026; Baritone-D450 (450 q) 2027; Bass-D18K (18,000 q) 2028; the D-line page as read on 2 Jan 2027 prints no years",
     "role": "",
-    "gate_evidence": "none",
+    "gate_evidence": "vendor-figure",
     "decoder_mode": "none",
     "err_2q_median_num": null,
     "flags": [
-     "datasheet-not-opened",
-     "no-published-error-rates"
+     "datasheet-not-opened"
     ],
     "qubits_accessible": null,
-    "gate_evidence_derived": true,
+    "gate_evidence_derived": false,
     "decoder_mode_derived": true,
-    "benchmarked": false
+    "benchmarked": true
    }
   },
   {
@@ -18932,14 +19182,14 @@
    "country": "Netherlands",
    "family": "SC",
    "map_path": "sc",
-   "status": "shipping (D-line page: «Shipping now», read 6 Nov 2026; as read on 16 Dec 2026 that label stands on the Contralto-D21 card only, and the Soprano-D5 card shows no status)",
-   "status_date": "2026",
+   "status": "DEPLOYED (released on 29 Feb 2024 as Soprano-D, with up to 5 qubits; in use at Qblox's Qubit Lab, by QuantWare's article of 2026; sold as a component; its card on the D-line page prints no status as read on 16 Dec 2026 and 2 Jan 2027)",
+   "status_date": "29 Feb 2024 (released as Soprano-D)",
    "physical_qubits_num": 5,
    "access": "sold as components",
    "units": {
-    "built": "≥1",
-    "in_service": "?",
-    "evidence": "«Shipping now» on the D-line page (read 6 Nov 2026); no customer named; as read on 16 Dec 2026 «Shipping now» stands on the Contralto-D21 card only"
+    "built": "≥2",
+    "in_service": "≥1",
+    "evidence": "https://quantware.com/articles/open-architecture-in-practice-raising-the-standard-for-quantum-control-with-quantwares-soprano-d5-qpu — one in use at Qblox's Qubit Lab, by QuantWare's article of 2026 (read 2 Jan 2027); https://www.eenewseurope.com/en/off-the-shelf-quantum-processors-cut-the-cost-of-building-quantum-computers — eeNews Europe, 29 Feb 2024: FormFactor's Echo-5Q system runs on a Soprano-D, by QuantWare's chief executive; «Shipping now» on the D-line page (read 6 Nov 2026), a label that as read on 16 Dec 2026 and 2 Jan 2027 stands on the Contralto-D21 card only"
    },
    "layers": {
     "1": [
@@ -18974,15 +19224,15 @@
     ],
     "3": [
      {
-      "node": "g_tc",
+      "node": "undisclosed",
       "role": "primary",
       "gap": false,
-      "state": "station",
-      "summary": "fixed couplers per the D-line page; the cell follows the register's quantware-tenor-d64 row",
+      "state": "undisclosed",
+      "summary": "fixed couplers by the D-line page; the entangling gate is not named there, and the map's tunable-coupler gate does not describe a fixed coupling",
       "evidence": {
        "type": "vendor-architecture-page",
        "url": "https://quantware.com/product/processors/d-line",
-       "locator": "intro («tunable transmon qubits with fixed couplers in a streamlined architecture»)",
+       "locator": "",
        "verified": false
       }
      }
@@ -18993,12 +19243,12 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "«Planar» architecture per the product card",
+      "summary": "nearest-neighbour coupling presumed from fixed couplers on one chip; no coupling graph is published: «Planar Architecture» on the product card is QuantWare's label for routing the signal lines in the chip plane",
       "evidence": {
-       "type": "vendor-architecture-page",
+       "type": "inferred",
        "url": "https://quantware.com/product/processors/d-line",
-       "locator": "product card",
-       "verified": true
+       "locator": "",
+       "verified": false
       }
      }
     ],
@@ -19008,10 +19258,10 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "room-temperature RF presumed (sold as a QPU component)",
+      "summary": "Qblox runs one with its own control electronics in its Qubit Lab (QuantWare's article of 2026); where the electronics stand is not said, and room temperature is presumed",
       "evidence": {
-       "type": "inferred",
-       "url": "https://quantware.com/product/processors/d-line",
+       "type": "press-technical",
+       "url": "https://quantware.com/articles/open-architecture-in-practice-raising-the-standard-for-quantum-control-with-quantwares-soprano-d5-qpu",
        "locator": "",
        "verified": false
       }
@@ -19097,7 +19347,7 @@
    "codes": [],
    "codes_run": [],
    "evidence_counts": {
-    "verified": 2,
+    "verified": 1,
     "total": 10
    },
    "refs": [
@@ -19105,17 +19355,32 @@
      "url": "https://quantware.com/product/processors/d-line",
      "title": "D-line QPUs | Build bigger, scale faster",
      "kind": "product"
+    },
+    {
+     "url": "https://quantware.com/articles/open-architecture-in-practice-raising-the-standard-for-quantum-control-with-quantwares-soprano-d5-qpu",
+     "title": "Open architecture in practice: raising the standard for quantum control with QuantWare's Soprano-D5 QPU",
+     "kind": "blog"
+    },
+    {
+     "url": "https://www.eenewseurope.com/en/off-the-shelf-quantum-processors-cut-the-cost-of-building-quantum-computers",
+     "title": "Off the shelf quantum processors cut the cost of building quantum computers",
+     "kind": "press"
+    },
+    {
+     "url": "https://quantware.com/news/generation-d-quantum-processors",
+     "title": "QuantWare releases Contralto-D and Soprano-D: the next generation of Quantum Processors",
+     "kind": "press"
     }
    ],
    "profile": {
     "qubit_type": "tunable transmon with fixed couplers (D-line)",
-    "gate_mechanism": "fixed couplers (the D-line page: «tunable transmon qubits with fixed couplers in a streamlined architecture»)",
-    "connectivity": "planar (the D-line page)",
+    "gate_mechanism": "fixed couplers (the D-line page: «tunable transmon qubits with fixed couplers in a streamlined architecture»); the entangling gate is not named",
+    "connectivity": "not published; «Planar Architecture» on the product card is QuantWare's label for routing the signal lines in the chip plane, as against VIO, and not a coupling graph",
     "degree": "",
     "control": "room-temperature RF",
     "control_placement": "room-temp",
     "readout": "dispersive",
-    "err_2q_median": "no fidelity metrics published (the D-line page; the product sheet not opened)",
+    "err_2q_median": "not ranked: QuantWare's release of 29 Feb 2024 on its Generation-D processors (Soprano-D and Contralto-D) gives a two-qubit gate fidelity of 99.7% from «reference setup measurement results», with no gate, protocol, number of pairs or statistic; the D-line page prints no figure, and the product sheet was not opened",
     "err_2q_best": "",
     "readout_error": "",
     "t1": "",
@@ -19125,19 +19390,18 @@
     "best_logical": "none - QuantWare's customers run the codes",
     "decoder": "none",
     "realtime": "none",
-    "roadmap": "D-line: Tenor-D64 (64 q) shipping 2026; Baritone-D450 (450 q) 2027; Bass-D18K (18,000 q) 2028",
+    "roadmap": "D-line: Tenor-D64 (64 q) shipping 2026; Baritone-D450 (450 q) 2027; Bass-D18K (18,000 q) 2028; the D-line page as read on 2 Jan 2027 prints no years",
     "role": "",
-    "gate_evidence": "none",
+    "gate_evidence": "vendor-figure",
     "decoder_mode": "none",
     "err_2q_median_num": null,
     "flags": [
-     "datasheet-not-opened",
-     "no-published-error-rates"
+     "datasheet-not-opened"
     ],
     "qubits_accessible": null,
-    "gate_evidence_derived": true,
+    "gate_evidence_derived": false,
     "decoder_mode_derived": true,
-    "benchmarked": false
+    "benchmarked": true
    }
   },
   {
@@ -19148,14 +19412,14 @@
    "country": "Netherlands",
    "family": "SC",
    "map_path": "sc",
-   "status": "shipping (stated 2026; the D-line page as read on 16 Dec 2026 shows no shipping status on the Tenor-D64 card)",
-   "status_date": "2026",
+   "status": "DEPLOYED (at the University of Naples Federico II: delivered by 30 Sep 2025, by QuantWare's release of that day; installed in the cryostat Partenope in February 2026, by Il Sole 24 Ore of 10 Mar 2026; under characterization by the laboratory's page as read on 2 Jan 2027; sold as a component)",
+   "status_date": "Feb 2026 (installed in Naples; delivered by 30 Sep 2025)",
    "physical_qubits_num": 64,
    "access": "sold as components",
    "units": {
-    "built": "unknown",
-    "in_service": "",
-    "evidence": ""
+    "built": "≥1",
+    "in_service": "?",
+    "evidence": "https://www.qtlab.unina.it/labs/icsc-qc1-quantum-computing-ccenter/ — the cryostat Partenope of the University of Naples Federico II hosts a 64-qubit Tenor, under characterization (read 2 Jan 2027); https://quantware.com/news/quantware-wins-2026-gold-edison-award — QuantWare, 17 Apr 2026: «Currently deployed at the University of Naples»; https://quantware.com/news/quantware-delivers-tenor-qpu-to-power-italys-largest-quantum-computer — QuantWare, 30 Sep 2025: delivered to Naples and «now operating» there, the first for its early-access partners; https://en.ilsole24ore.com/art/quantum-computers-federico-ii-boosts-partenope-64-qubits-service-companies-and-researchers-AIekHasB — Il Sole 24 Ore, 10 Mar 2026: the new 64-qubit processor of Partenope installed in February, its measurement campaign still to begin; further units are not named"
    },
    "layers": {
     "1": [
@@ -19164,7 +19428,7 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "tunable transmon with fixed couplers (D-line); 64 q, \"shipping 2026\"",
+      "summary": "tunable transmon with fixed couplers (D-line); 64 qubits",
       "evidence": {
        "type": "vendor-architecture-page",
        "url": "https://quantware.com/product/processors/d-line",
@@ -19190,16 +19454,16 @@
     ],
     "3": [
      {
-      "node": "g_tc",
+      "node": "undisclosed",
       "role": "primary",
       "gap": false,
-      "state": "station",
-      "summary": "fixed couplers (D-line); no fidelity metrics published",
+      "state": "undisclosed",
+      "summary": "fixed couplers by the D-line page, high-frequency bus resonators by the laboratory in Naples that hosts one; neither names the entangling gate or gives a fidelity, and the map's tunable-coupler gate does not describe a fixed coupling",
       "evidence": {
        "type": "vendor-architecture-page",
        "url": "https://quantware.com/product/processors/d-line",
-       "locator": "§D-line (tunable transmon qubits with fixed couplers)",
-       "verified": true
+       "locator": "",
+       "verified": false
       }
      }
     ],
@@ -19209,12 +19473,12 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "planar square lattice per chip, 64 q",
+      "summary": "qubits coupled in a rectangular lattice through high-frequency bus resonators, by the page of the laboratory in Naples that hosts one",
       "evidence": {
-       "type": "press-technical",
-       "url": "https://quantware.com/news/quantware-announces-scaling-breakthrough-with-vio-40k",
-       "locator": "",
-       "verified": false
+       "type": "owner page",
+       "url": "https://www.qtlab.unina.it/labs/icsc-qc1-quantum-computing-ccenter/",
+       "locator": "§Facilities, Bluefors XLD 1000 SL (Partenope)",
+       "verified": true
       }
      }
     ],
@@ -19224,12 +19488,12 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "D-line page gives no control or packaging for Tenor-D64; VIO 1K / VIO 40K labels sit with Baritone-D450 / Bass-D18K; customer room-temperature RF (register)",
+      "summary": "room-temperature electronics (Qblox clusters) at the laboratory in Naples that hosts one, over 64 drive, 64 flux, 8 read-in and 8 read-out lines and 8 pump lines; how the signals enter the chip is not stated there: QuantWare's release of 3 Sep 2024 calls its VIO-176 packaging the technology behind the 64-qubit Tenor, while its foundry page of 2026 sells 176 lines as a planar architecture",
       "evidence": {
-       "type": "inferred",
-       "url": "https://quantware.com/product/processors/d-line",
-       "locator": "§D-line; §Tenor-D64",
-       "verified": false
+       "type": "owner page",
+       "url": "https://www.qtlab.unina.it/labs/icsc-qc1-quantum-computing-ccenter/",
+       "locator": "§Facilities (Partenope: lines; Qblox room-temperature electronics)",
+       "verified": true
       }
      }
     ],
@@ -19299,7 +19563,7 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "QuantWare superconducting QPU fab; KiloFab (Delft) opens 2026 for a claimed 20× capacity increase; the cited release announces the VIO-40K architecture and the Kilofab plant and does not name Tenor",
+      "summary": "QuantWare superconducting QPU fab; the cited release announces the VIO-40K architecture and the KiloFab plant (Delft, scheduled to open in 2026 at a claimed 20× capacity; still being built in November 2026) and does not name Tenor",
       "evidence": {
        "type": "press-technical",
        "url": "https://quantware.com/news/quantware-announces-scaling-breakthrough-with-vio-40k",
@@ -19309,11 +19573,21 @@
      }
     ]
    },
-   "records": [],
+   "records": [
+    {
+     "key": "lines_per_qubit",
+     "num": 2.25,
+     "unit": "lines/qubit",
+     "text": "derived, not stated: 64 drive, 64 flux, 8 read-in and 8 read-out lines of the cryostat Partenope in Naples for 64 qubits; 2.4 with the 8 pump lines of the amplifiers; spare lines not counted",
+     "scope": "typical (installed system: 144 lines / 64 qubits)",
+     "date": "Jan 2027",
+     "url": "https://www.qtlab.unina.it/labs/icsc-qc1-quantum-computing-ccenter/"
+    }
+   ],
    "codes": [],
    "codes_run": [],
    "evidence_counts": {
-    "verified": 2,
+    "verified": 3,
     "total": 10
    },
    "refs": [
@@ -19321,17 +19595,37 @@
      "url": "https://quantware.com/product/processors/d-line",
      "title": "D-line QPUs | Build bigger, scale faster",
      "kind": "product"
+    },
+    {
+     "url": "https://quantware.com/news/quantware-wins-2026-gold-edison-award",
+     "title": "QuantWare Wins 2026 Gold Edison Award",
+     "kind": "press"
+    },
+    {
+     "url": "https://quantware.com/news/quantware-delivers-tenor-qpu-to-power-italys-largest-quantum-computer",
+     "title": "QuantWare delivers Tenor QPU to power Italy's largest quantum computer",
+     "kind": "press"
+    },
+    {
+     "url": "https://quantware.com/news/quantware-introduces-vio",
+     "title": "QuantWare introduces VIO to Foundry Services to provide fabrication of 100+ qubit devices to its customers",
+     "kind": "press"
+    },
+    {
+     "url": "https://www.qtlab.unina.it/labs/icsc-qc1-quantum-computing-ccenter/",
+     "title": "Quantum Computing Center",
+     "kind": "other"
     }
    ],
    "profile": {
     "qubit_type": "tunable transmon with fixed couplers (D-line)",
-    "gate_mechanism": "fixed couplers",
-    "connectivity": "planar square lattice",
+    "gate_mechanism": "fixed couplers (the D-line page), realised as high-frequency bus resonators (the laboratory in Naples that hosts one); the entangling gate is not named",
+    "connectivity": "rectangular lattice (the host's page)",
     "degree": "4",
-    "control": "room-temperature RF",
+    "control": "room-temperature RF (Qblox clusters at the laboratory in Naples that hosts one: 64 drive, 64 flux, 8 read-in and 8 read-out lines, 8 pump lines)",
     "control_placement": "room-temp",
     "readout": "dispersive",
-    "err_2q_median": "no fidelity metrics published",
+    "err_2q_median": "no fidelity metrics published (the D-line page, read on 2 Jan 2027; the host's page says that the processor is under characterization)",
     "err_2q_best": "",
     "readout_error": "",
     "t1": "",
@@ -19341,7 +19635,7 @@
     "best_logical": "none",
     "decoder": "none",
     "realtime": "none",
-    "roadmap": "Baritone-D450 (450 q) 2027; Bass-D18K (18,000 q) 2028",
+    "roadmap": "Baritone-D450 (450 q) 2027; Bass-D18K (18,000 q) 2028; the D-line page as read on 2 Jan 2027 prints no years",
     "role": "",
     "gate_evidence": "none",
     "decoder_mode": "none",
@@ -19363,7 +19657,7 @@
    "country": "Netherlands",
    "family": "SC",
    "map_path": "sc",
-   "status": "ANNOUNCED (A-line page: 'Shipping in 2027' as read earlier; as read on 16 Dec 2026 the page lists Bass-A10K with no ship date; VIO-40K release: first devices to customers in 2028)",
+   "status": "ANNOUNCED (release of 8 Dec 2025: reservations open, first devices to customers in 2028; QuantWare's whitepaper of 2026 repeats 2028; the A-line page printed 'Shipping in 2027' as read earlier and prints no ship date as read on 16 Dec 2026 and 2 Jan 2027)",
    "status_date": "8 Dec 2025",
    "physical_qubits_num": 10000,
    "access": "reservations open",
@@ -19379,12 +19673,12 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "tunable transmon chiplets; 10,000-qubit processor is a 2028 target spec, not a built device",
+      "summary": "tunable transmon qubits with tunable couplers and Purcell filters (the A-line); the 10,000-qubit processor is a target for 2028, not a built device",
       "evidence": {
        "type": "vendor-architecture-page",
-       "url": "https://quantware.com/news/quantware-announces-scaling-breakthrough-with-vio-40k",
-       "locator": "§VIO-40K announcement (QPUs with 10 KiloQubits)",
-       "verified": false
+       "url": "https://quantware.com/product/processors/a-line",
+       "locator": "intro (tunable transmon qubits); §Bass-A10K card (10,000 qubits)",
+       "verified": true
       }
      }
     ],
@@ -19409,12 +19703,12 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "chiplets stitched by \"ultra-high-fidelity chip-to-chip connections\"; no fidelity figure published",
+      "summary": "tunable couplers on every A-line processor, for CZ gates by the page's FAQ; no gate time or fidelity published for this processor",
       "evidence": {
        "type": "vendor-architecture-page",
-       "url": "https://quantware.com/news/quantware-announces-scaling-breakthrough-with-vio-40k",
-       "locator": "§VIO-40K announcement (chiplet modules via ultra-high-fidelity chip-to-chip connections)",
-       "verified": false
+       "url": "https://quantware.com/product/processors/a-line",
+       "locator": "intro (tunable couplers); FAQ (tunable couplers, CZ gates)",
+       "verified": true
       }
      }
     ],
@@ -19424,12 +19718,12 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "chiplets tile without edge penalties (VIO removes the edge-routing penalty)",
+      "summary": "nearest-neighbour lattice presumed: QuantWare's whitepaper takes the surface code, which needs no more, as its default assumption and leaves room for longer-range couplers; no coupling graph or degree is published for this processor",
       "evidence": {
-       "type": "press-technical",
-       "url": "https://quantware.com/news/quantware-announces-scaling-breakthrough-with-vio-40k",
-       "locator": "",
-       "verified": true
+       "type": "technical-whitepaper",
+       "url": "https://hs-9202776.f.hubspotemail.net/hubfs/9202776/Whitepaper_QuantWare.pdf",
+       "locator": "p. 9",
+       "verified": false
       }
      }
     ],
@@ -19439,7 +19733,7 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "VIO: 3-D out-of-plane signal delivery through a stacked interposer; up to 40,000 lines for 10,000 qubits (4 lines/qubit), 2028 target spec",
+      "summary": "VIO: signals reach the qubit chips through a vertical stack of silicon chips; 40,000 lines announced for 10,000 qubits, four per qubit by calculation (how many lines the processor uses per qubit is not published); a target for 2028",
       "evidence": {
        "type": "vendor-architecture-page",
        "url": "https://quantware.com/news/quantware-announces-scaling-breakthrough-with-vio-40k",
@@ -19452,12 +19746,12 @@
       "role": "alternate",
       "gap": false,
       "state": "station",
-      "summary": "room-temperature control lines delivered out-of-plane via VIO interposer (2028 target)",
+      "summary": "control electronics at room temperature, joined to the processor by high-density flexible cabling (a target for 2028)",
       "evidence": {
-       "type": "press-technical",
-       "url": "https://quantware.com/news/quantware-announces-scaling-breakthrough-with-vio-40k",
-       "locator": "",
-       "verified": false
+       "type": "technical-whitepaper",
+       "url": "https://hs-9202776.f.hubspotemail.net/hubfs/9202776/Whitepaper_QuantWare.pdf",
+       "locator": "p. 13, Fig. 11",
+       "verified": true
       }
      }
     ],
@@ -19467,10 +19761,10 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "dispersive",
+      "summary": "dispersive readout presumed; the A-line page names Purcell filters",
       "evidence": {
-       "type": "inferred",
-       "url": "https://quantware.com/news/quantware-announces-scaling-breakthrough-with-vio-40k",
+       "type": "vendor-architecture-page",
+       "url": "https://quantware.com/product/processors/a-line",
        "locator": "",
        "verified": false
       }
@@ -19512,7 +19806,7 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "VIO chiplet tiling via chip-to-chip connections; interface fidelity unpublished; first customer shipments 2028",
+      "summary": "qubit chips joined into one plane by chip-to-chip links; QuantWare's whitepaper of 2026 claims an in-house chip-to-chip gate fidelity above 99.4% and names no device, gate, protocol, statistic or number of pairs, so the figure is not ranked; first customer shipments 2028",
       "evidence": {
        "type": "vendor-architecture-page",
        "url": "https://quantware.com/news/quantware-announces-scaling-breakthrough-with-vio-40k",
@@ -19527,11 +19821,11 @@
       "role": "primary",
       "gap": false,
       "state": "station",
-      "summary": "QuantWare superconducting QPU fab; KiloFab (Delft) opens 2026 for a claimed 20× capacity increase",
+      "summary": "KiloFab (Delft), QuantWare's own plant for VIO-40K processors, scheduled to open in 2026 at a claimed 20× capacity; still being built in November 2026 (Techzine), and no report of its opening found by 2 Jan 2027",
       "evidence": {
        "type": "vendor-architecture-page",
        "url": "https://quantware.com/news/quantware-announces-scaling-breakthrough-with-vio-40k",
-       "locator": "§VIO-40K announcement (Kilofab, Delft, opens 2026, 20× capacity)",
+       "locator": "§VIO-40K announcement (Kilofab, scheduled to open in 2026; 20× capacity)",
        "verified": true
       }
      }
@@ -19542,7 +19836,7 @@
      "key": "lines_per_qubit",
      "num": 4.0,
      "unit": "lines/qubit",
-     "text": "derived, not stated: 40,000 I/O lines supported by VIO-40K ÷ 10,000 qubits (Bass-A10K); line capacity, not a per-qubit specification",
+     "text": "derived, not stated: 40,000 I/O lines supported by VIO-40K ÷ 10,000 qubits (Bass-A10K); line capacity, not a per-qubit specification; QuantWare's whitepaper of 2026 counts about 400 lines for a typical 100-qubit flux-tunable processor with tunable couplers, the same ratio",
      "scope": "2028 target specification, not a built device",
      "date": "Dec 2025",
      "url": "https://quantware.com/news/quantware-announces-scaling-breakthrough-with-vio-40k"
@@ -19551,10 +19845,25 @@
    "codes": [],
    "codes_run": [],
    "evidence_counts": {
-    "verified": 4,
+    "verified": 6,
     "total": 11
    },
    "refs": [
+    {
+     "url": "https://hs-9202776.f.hubspotemail.net/hubfs/9202776/Whitepaper_QuantWare.pdf",
+     "title": "Hyperscaling quantum processors with VIO",
+     "kind": "whitepaper"
+    },
+    {
+     "url": "https://quantware.com/product/processors/a-line",
+     "title": "A-Line QPUs | Master Quantum Error Correction",
+     "kind": "product"
+    },
+    {
+     "url": "https://quantware.com/news/quantware-and-maybell-partner-to-maximize-compute-per-watt-performance-of-vio-40k-systems",
+     "title": "QuantWare and Maybell partner to maximize compute-per-watt performance of VIO-40K systems",
+     "kind": "press"
+    },
     {
      "url": "https://quantware.com/news/quantware-announces-scaling-breakthrough-with-vio-40k",
      "title": "QuantWare announces scaling breakthrough with VIO-40K, delivering 10,000 qubit Quantum Processors for the first time",
@@ -19563,13 +19872,13 @@
    ],
    "profile": {
     "qubit_type": "tunable transmon",
-    "gate_mechanism": "chiplets stitched by \"ultra-high-fidelity chip-to-chip connections\" (no fidelity published)",
-    "connectivity": "chiplet tiling without edge penalties",
-    "degree": "4",
-    "control": "VIO (Vertical I/O): 3-D out-of-plane signal delivery through a stacked interposer",
+    "gate_mechanism": "tunable couplers (the A-line page, whose FAQ speaks of CZ gates); chip-to-chip links join the edge qubits of neighbouring chips; no gate time or fidelity published for this processor",
+    "connectivity": "qubit chips tiled into one plane and linked at their edges; QuantWare's whitepaper takes the surface code, which needs nearest-neighbour coupling only, as its default assumption; no coupling graph or degree published for this processor",
+    "degree": "",
+    "control": "VIO (Vertical I/O): a vertical stack of silicon chips carries the signals to the qubit chips; 40,000 signal lines in 40 modules of 1,000 (QuantWare's whitepaper, 2026); four lines per qubit is the ratio of the two announced capacities, not a published wiring plan",
     "control_placement": "room-temp (out-of-plane)",
     "readout": "dispersive",
-    "err_2q_median": "no fidelity metrics published",
+    "err_2q_median": "no gate fidelity published for this processor",
     "err_2q_best": "",
     "readout_error": "",
     "t1": "",
@@ -19579,7 +19888,7 @@
     "best_logical": "none",
     "decoder": "none",
     "realtime": "none",
-    "roadmap": "KiloFab (Delft) scheduled to open 2026; the same VIO-40K architecture carries the D-line Bass-D18K (18,000 q, shipping 2028)",
+    "roadmap": "QuantWare's whitepaper of 2026: the 48-channel VIO-HDK available now, VIO-1K (1,000 lines, 250 qubits) in 2027, VIO-40K in 2028; KiloFab, the plant in Delft meant to make VIO-40K processors, was scheduled to open in 2026 and was still being built by QuantWare's release of 6 Oct 2026 and Techzine's report of 16 Nov 2026, and no report of its opening was found by 2 Jan 2027; Bass-D18K, the D-line processor pictured with a VIO 40K label, is a row of its own; the cooling is to come from Maybell's ColdCloud, by a partnership announced on 24 Jun 2026, and Maybell plans its first commercial deployment for 2027",
     "role": "",
     "gate_evidence": "none",
     "decoder_mode": "none",
@@ -50281,6 +50590,7 @@
     "oqc-genesis-16",
     "oqc-titan-2000",
     "oqc-toshiko-32",
+    "quantware-bass-d18k",
     "quantware-vio-40k",
     "riken-64q",
     "riken-fujitsu-256q",
@@ -50695,6 +51005,7 @@
     "qolab-iqcc",
     "qpiai-indus-25",
     "qpiai-kaveri-64",
+    "quantware-bass-d18k",
     "quantware-contralto-a17",
     "quantware-contralto-d21",
     "quantware-soprano-d5",
@@ -51097,6 +51408,7 @@
     "qolab-iqcc",
     "qpiai-indus-25",
     "qpiai-kaveri-64",
+    "quantware-bass-d18k",
     "quantware-contralto-a17",
     "quantware-contralto-d21",
     "quantware-soprano-d5",
@@ -51434,9 +51746,6 @@
     "qpiai-indus-25",
     "qpiai-kaveri-64",
     "quantware-contralto-a17",
-    "quantware-contralto-d21",
-    "quantware-soprano-d5",
-    "quantware-tenor-d64",
     "quantware-vio-40k",
     "rigetti-ankaa-2",
     "rigetti-ankaa-3",
@@ -51973,6 +52282,7 @@
     "qolab-iqcc",
     "qpiai-indus-25",
     "qpiai-kaveri-64",
+    "quantware-bass-d18k",
     "quantware-contralto-a17",
     "quantware-contralto-d21",
     "quantware-soprano-d5",

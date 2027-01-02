@@ -601,7 +601,7 @@ quantware-contralto-a17,carrier,transmon,primary,
 quantware-contralto-a17,encoding,enc_bare,primary,
 quantware-contralto-a17,gate,g_tc,primary,
 quantware-contralto-a17,connect,cx_nn,primary,
-quantware-contralto-a17,control,ct_rt,primary,out-of-plane vertical signal delivery
+quantware-contralto-a17,control,ct_rt,primary,
 quantware-contralto-a17,readout,ro_disp,primary,
 quantware-contralto-a17,code,none,primary,no code (NISQ)
 quantware-contralto-a17,code,code_surface,alternate,
@@ -610,9 +610,9 @@ quantware-contralto-a17,interconnect,none,primary,"monolithic, single module"
 quantware-contralto-a17,fab,fab_sc,primary,
 quantware-tenor-d64,carrier,transmon,primary,
 quantware-tenor-d64,encoding,enc_bare,primary,
-quantware-tenor-d64,gate,g_tc,primary,
+quantware-tenor-d64,gate,undisclosed,primary,gate mechanism not published
 quantware-tenor-d64,connect,cx_nn,primary,
-quantware-tenor-d64,control,ct_rt,primary,out-of-plane vertical signal delivery
+quantware-tenor-d64,control,ct_rt,primary,
 quantware-tenor-d64,readout,ro_disp,primary,
 quantware-tenor-d64,code,none,primary,no code (NISQ)
 quantware-tenor-d64,decoder,none,primary,"no decoder, and no deployment-mode axis"
@@ -2065,8 +2065,8 @@ riken-optical-qc,interconnect,none,primary,"monolithic, single module"
 riken-optical-qc,fab,fab_bulk,primary,presumed; fibre-based components from optical communication (trade press)
 quantware-soprano-d5,carrier,transmon,primary,tunable transmon (D-line page)
 quantware-soprano-d5,encoding,enc_bare,primary,
-quantware-soprano-d5,gate,g_tc,primary,as quantware-tenor-d64: the D-line page says fixed couplers
-quantware-soprano-d5,connect,cx_nn,primary,planar (D-line page)
+quantware-soprano-d5,gate,undisclosed,primary,gate mechanism not published
+quantware-soprano-d5,connect,cx_nn,primary,
 quantware-soprano-d5,control,ct_rt,primary,
 quantware-soprano-d5,readout,ro_disp,primary,
 quantware-soprano-d5,code,none,primary,no code (NISQ)
@@ -2075,8 +2075,8 @@ quantware-soprano-d5,interconnect,none,primary,"monolithic, single module"
 quantware-soprano-d5,fab,fab_sc,primary,
 quantware-contralto-d21,carrier,transmon,primary,tunable transmon (D-line page)
 quantware-contralto-d21,encoding,enc_bare,primary,
-quantware-contralto-d21,gate,g_tc,primary,as quantware-tenor-d64: the D-line page says fixed couplers
-quantware-contralto-d21,connect,cx_nn,primary,planar (D-line page)
+quantware-contralto-d21,gate,undisclosed,primary,gate mechanism not published
+quantware-contralto-d21,connect,cx_nn,primary,
 quantware-contralto-d21,control,ct_rt,primary,
 quantware-contralto-d21,readout,ro_disp,primary,
 quantware-contralto-d21,code,none,primary,no code (NISQ)
@@ -2230,3 +2230,13 @@ nec-aist-parametron-8q,code,none,primary,no code (NISQ)
 nec-aist-parametron-8q,decoder,none,primary,"no decoder, and no deployment-mode axis"
 nec-aist-parametron-8q,interconnect,none,primary,"monolithic, single module"
 nec-aist-parametron-8q,fab,fab_sc,primary,
+quantware-bass-d18k,carrier,transmon,primary,
+quantware-bass-d18k,encoding,enc_bare,primary,
+quantware-bass-d18k,gate,undisclosed,primary,gate mechanism not published
+quantware-bass-d18k,connect,undisclosed,primary,connectivity not published
+quantware-bass-d18k,control,ct_vio,primary,
+quantware-bass-d18k,readout,undisclosed,primary,readout not published
+quantware-bass-d18k,code,none,primary,no code (NISQ)
+quantware-bass-d18k,decoder,none,primary,"no decoder, and no deployment-mode axis"
+quantware-bass-d18k,interconnect,undisclosed,primary,inter-chip or inter-module link not published
+quantware-bass-d18k,fab,fab_sc,primary,

@@ -180,6 +180,20 @@ def changelog_missing():
 
 ERRATA = {
  '2026.09': [
+  ('2027-01-02', "review R5, a package on QuantWare's VIO-40K prepared with ChatGPT (1 Jan 2027, fourteen records), on the editor's word of 2 Jan 2027, each record checked at its primary source (data/reviews/R5-2027-01-01.json; data/changes/2027-01-02.json)",
+   "Register: QuantWare Bass-D18K enters as PLANNED (18,000 qubits; the D-line page as read on 2 Jan 2027 prints no date). The gate cell of the four D-line rows reads undisclosed; on "
+   "Soprano-D5, Contralto-D21 and Tenor-D64 it read tunable couplers (g_tc), while the D-line page names fixed ones. Tenor-D64, Contralto-D21 and Soprano-D5 become DEPLOYED: the first two "
+   "at the University of Naples Federico II, by its laboratory's page (the first also by QuantWare's release of 17 Apr 2026), the third at Qblox's Qubit Lab, by QuantWare's article of 2026. "
+   "Contralto-D21 and Soprano-D5 are dated to their release of 29 Feb 2024, where the register had 2026, the year in which the page was read; Tenor-D64 was delivered by 30 Sep 2025 and "
+   "installed in February 2026. The connectivity cells of Soprano-D5 and Contralto-D21 lose their verified mark, since «Planar Architecture» on the product cards names the routing of the "
+   "signal lines and not a coupling graph; the connectivity and control cells of Tenor-D64 are verified on the laboratory's page. Bass-A10K (VIO-40K): the gate is the A-line's tunable "
+   "coupler, the degree is left empty, and first deliveries are dated to 2028 by the release of 2025 and the whitepaper of 2026. Records: lines per qubit gains 2.25 (Tenor-D64) and 2.38 "
+   "(Contralto-D21), both derived from the lines installed in Naples; the figure 4 stays, named as the ratio of two announced capacities. QuantWare's 99.7% for its Generation-D processors "
+   "(29 Feb 2024) and its 99.4% between chips (whitepaper) name no protocol and are not ranked. Texts: the briefs ct_vio, ic_mcm and cx_lr, the description of the transmon architecture, the "
+   "fact chip on VIO-40K and the technology card of vertical wiring (works 1115–1119). Corrected on the way: cx_lr set 10,000 qubits of degree six equal to VIO-40K's 40,000 lines, where its "
+   "own assumption gives 50,000–60,000; ct_vio and ic_mcm spoke of the plant KiloFab as open, and it was still being built in November 2026; ct_vio named Intel Capital and In-Q-Tel as leads "
+   "of a round whose release names no lead, and called the vertical wiring of OQC's Toshiko and GENESIS verified, which the register has not done since 17 Dec 2026. No hypothesis changed "
+   "its verdict and no forecast range moved."),
   ('2026-12-29', "the editor's word of 29 Dec 2026 on the rows that review R4 proposed: the five machines and the gap of the map that its third pass had filed as doubt items, each entered as its item recommends (data/reviews/R4-2026-12-18.json; data/changes/2026-12-29.json)",
    "Register: five machines enter it, each as its doubt item recommends. ARQUE Systems' five-qubit quantum computer at JUNIQ: deployed by the report of Forschungszentrum Jülich of 24 Nov 2026; the date of "
    "the integration, any gate or readout figure and the terms of access are unpublished; ten cells, none verified; gate, readout and fabrication undisclosed. QuTech's five-qubit spin-shuttling processor: "
