@@ -64,7 +64,7 @@ var HL=!!(window.CSS&&CSS.highlights&&window.Highlight);
 // ---------- the walk: runs of text with a map back to the nodes
 var SKIP={SCRIPT:1,STYLE:1,TEMPLATE:1,NOSCRIPT:1,CANVAS:1,SELECT:1,OPTION:1,TEXTAREA:1,INPUT:1,IFRAME:1,OBJECT:1};
 var BLOCK={P:1,DIV:1,LI:1,UL:1,OL:1,TABLE:1,THEAD:1,TBODY:1,TFOOT:1,TR:1,TD:1,TH:1,H1:1,H2:1,H3:1,H4:1,H5:1,H6:1,SECTION:1,ARTICLE:1,ASIDE:1,DL:1,DT:1,DD:1,DETAILS:1,SUMMARY:1,FIGURE:1,FIGCAPTION:1,BLOCKQUOTE:1,PRE:1,NAV:1,HEADER:1,FOOTER:1,MAIN:1,FORM:1,FIELDSET:1,LABEL:1,BUTTON:1,HR:1,BR:1,svg:1,SVG:1,text:1,g:1,tspan:1};
-var EXCL='#findbar,#insp,#maptip,nav.toc,#tocdrawer,#tocbackdrop,.fbkpop,.langwait,#gtip,.tip,.floatlang';
+var EXCL='#findbar,#insp,#maptip,#lists,#listsw,nav.toc,#tocdrawer,#tocbackdrop,.fbkpop,.langwait,#gtip,.tip,.floatlang';
 function langOf(el){ var c=el.classList; if(!c) return null; for(var i=0;i<LANGS.length;i++){ if(c.contains('lang-'+LANGS[i])) return LANGS[i]; } return null; }   // any language of the page (29 Sep 2026)
 var LANGSEL=LANGS.map(function(l){ return '.lang-'+l; }).join(',');
 function walkInto(root,lg,runs,metas,card){

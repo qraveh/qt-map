@@ -56,7 +56,7 @@ const lang=()=>app.getAttribute('data-lang')||'en';
 // a string in the page's language: T(English, Russian[, Hebrew]) — a missing language reads English (29 Sep 2026: any language of window.__LANGS)
 const T=(a,b,c)=>{ const L=lang(); return L==='en'?a:(L==='ru'?b:(c!=null?c:a)); };
 // a name of the data in the page's language, English where the language has none: N(node), N(path), N(layer), N(n.desc) …
-const N=o=>o?(o[lang()]??o.en):'';
+const PGL=app.getAttribute('data-page-lang')||'en', N=o=>o?(o[lang()]??o.en??o[PGL]):'';   // the long texts of another language come with its fragment (LANG_JS); until then the page's own
 const LIX=Object.fromEntries((((window.__LANGS||{}).list)||['en','ru']).map((l,i)=>[l,i]));   // a language's position in an (en, ru, he) list
 const SL=id=>{ const s=SHORT[id]; return s?(s[LIX[lang()]]||s[0]):id; };   // a technology's short map label
 const FAMC={SC:'var(--sc)',ION:'var(--ion)',ATOM:'var(--atom)',PHOTON:'var(--photon)',SPIN:'var(--spin)',DEFECT:'var(--defect)',TOPO:'var(--topo)',ANNEAL:'var(--anneal)'};
@@ -773,7 +773,7 @@ function setView(v){ v=(v==='table')?'table':'map'; const was=state.view; state.
   if(v==='map'&&was!=='map'){ if(window.__refit)window.__refit(); if(window.__refitTall)window.__refitTall(); if(window.__placeZoom)window.__placeZoom(); if(state.focus&&NODE[state.focus])scrollToNode(NODE[state.focus]); }
   if(v==='table'&&state.focus)scrollRow(state.focus);
   writeFragment(); }
-window.__setView=setView; window.__getView=()=>state.view; window.__togglePin=togglePin; window.__pins=()=>state.cmp.slice();
+window.__setView=setView; window.__getView=()=>state.view; window.__mapFrag=()=>fragState(); window.__togglePin=togglePin; window.__pins=()=>state.cmp.slice();
 if(vsw){ vsw.querySelectorAll('[data-view]').forEach(b=>{ b.addEventListener('click',()=>setView(b.dataset.view));
   b.addEventListener('keydown',ev=>{ if(['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(ev.key)){ ev.preventDefault(); const other=b.dataset.view==='map'?'table':'map'; setView(other); const nb=vsw.querySelector(`[data-view="${other}"]`); if(nb)nb.focus(); } }); }); }
 // ---- the address: the whole view state in a #map: fragment, read at load and on every change of the hash, written on every change of the state
@@ -785,7 +785,7 @@ function fragState(){ const q=[]; if(state.view==='table')q.push('view=table'); 
   return q.length?'#map:'+q.join('&'):''; }
 let applying=false, lastFrag=null;
 function writeFragment(){ if(applying||!mapBooted)return;   // never before the deep link has been read (the first render's default state would erase a #map: address)
-  const h=location.hash||'', want=fragState(); if(want===lastFrag)return; if(h.indexOf('#brief-')===0)return;   // an open brief owns the address; an unchanged state writes nothing (a late relabel must not overwrite a section anchor)
+  const h=location.hash||'', want=fragState(); if(want===lastFrag)return; if(h.indexOf('#brief-')===0||/^#(machines|companies)\b/.test(h))return;   // an open brief, an open list own the address; an unchanged state writes nothing (a late relabel must not overwrite a section anchor)
   lastFrag=want; if(want===h)return; if(!want&&h.indexOf('#map:')!==0)return;   // a section anchor stays until the map has a state of its own
   try{ history.replaceState(history.state,'',location.pathname+location.search+want); }catch(e){} }
 function applyFragment(h){ const m=/^#map:(.*)$/.exec(h||''); if(!m)return false; applying=true;

@@ -17,7 +17,7 @@ import datetime, hashlib, html, json, os, re, sys, unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'build')); sys.path.insert(0, os.path.join(ROOT, 'data'))
-import cards, media, orgs, regvocab
+import cards, lists, media, orgs, org_card, regvocab
 from editions import EDITIONS, CONCEPT_DOI, SITE, REPO
 from langs import LANGS, NATIVE, FOLDER, pick, direction, others, up
 
@@ -257,8 +257,9 @@ class Site:
     # ---------- organisation pages
     def organisation(self, lang):
         t = pick(lang, T); base = self.base(lang)
+        if not hasattr(self, 'card'): self.card = org_card.Card(self.orgs, self.mach, self.node, self.path, self.G['layers'])
         for o in self.orgs:
-            prof = re.sub(r'<h2>.*?</h2>', '', orgs.profile_html(o, lang, base, self.mach, self.node, self.path), count=1)   # the page's h1 carries the name
+            prof = self.card.html(o, lang, base)   # the page's h1 carries the name
             pics = ''.join(media.gallery_html('machine:' + mid, lang, self.rel(lang), n=1) for mid in o.get('machines', [])[:6])
             if pics: pics = f'<section class="pictures"><h3>{t["pictures"]}</h3>{pics}</section>'
             desc = ' · '.join(x for x in [o.get('tier', ''), o.get('segment', ''), o.get('country', '')] if x) + (' — %d %s' % (len(o.get('machines', [])), t['mach'].lower()) if o.get('machines') else '')
@@ -295,11 +296,11 @@ class Site:
                     (', %s q' % m['physical_qubits_num']) if m.get('physical_qubits_num') else '', ('; %s' % html.escape(acc)) if acc and acc != 'n/a' else '',
                     evc_tip, ec.get('verified', 0), ec.get('total', 0))
             rows.append('<h3>%s · %d</h3><ul>%s</ul>' % (html.escape(f), len(ms), ''.join(mrow(m) for m in sorted(ms, key=lambda m: m['name']))))
-        self.write('machine', 'index', lang, t['mach'], t['mach'] + ' — Quantum Technology Atlas', f'<h1 class="rectitle">{t["mach"]} · {len(self.mach)}</h1>' + ''.join(rows))
+        self.write('machine', 'index', lang, t['mach'], t['mach'] + ' — Quantum Technology Atlas', f'<h1 class="rectitle">{t["mach"]} · {len(self.mach)}</h1>' + lists.page('machines', self.rel(lang), '../', ''.join(rows), self.CSS))
         rows = ''.join('<li><a href="%s">%s</a>%s</li>' % (self.href('architecture', p['id'], lang), html.escape(pick(lang, p)), (' — %s' % html.escape(t['chip'] % pick(lang, p.get('short') or {}))) if pick(lang, p.get('short') or {}) else '') for p in self.G['paths'])
         self.write('architecture', 'index', lang, t['arch'], t['arch'] + ' — Quantum Technology Atlas', f'<h1 class="rectitle">{t["arch"]} · {len(self.G["paths"])}</h1><ul>{rows}</ul>')
         rows = ''.join('<li><a href="%s">%s</a> — %s%s</li>' % (self.href('organisation', o['slug'], lang), html.escape(o['name']), html.escape(o.get('country', '') or ''), (' · %d %s' % (len(o['machines']), t['mach'].lower())) if o.get('machines') else '') for o in self.orgs)
-        self.write('organisation', 'index', lang, t['org'], t['org'] + ' — Quantum Technology Atlas', f'<h1 class="rectitle">{t["org"]} · {len(self.orgs)}</h1><ul>{rows}</ul>')
+        self.write('organisation', 'index', lang, t['org'], t['org'] + ' — Quantum Technology Atlas', f'<h1 class="rectitle">{t["org"]} · {len(self.orgs)}</h1>' + lists.page('companies', self.rel(lang), '../', f'<ul>{rows}</ul>', self.CSS))
 
     def sitemap(self):
         """every page with its alternates in every language of langs.LANGS (hreflang) and x-default = English"""
@@ -358,7 +359,7 @@ class Site:
         d = os.path.join(self.dist, 'assets'); os.makedirs(d, exist_ok=True)
         open(os.path.join(d, 'atlas.css'), 'w', encoding='utf-8', newline='\n').write(self.CSS)
         open(os.path.join(d, 'cards.css'), 'w', encoding='utf-8', newline='\n').write(cards_css(self.CSS))
-        open(os.path.join(d, 'record.css'), 'w', encoding='utf-8', newline='\n').write(RECORD_CSS)
+        open(os.path.join(d, 'record.css'), 'w', encoding='utf-8', newline='\n').write(RECORD_CSS + org_card.ORG_CSS)
         open(os.path.join(d, 'tips.js'), 'w', encoding='utf-8', newline='\n').write('window.__TIPS=%s;\n' % self.tips)   # the hints' texts, one shared file
 
     def build(self, langs=tuple(LANGS)):
@@ -393,7 +394,7 @@ RECORD_CSS = """
 body.record{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Golos Text",system-ui,sans-serif}
 .recbar{display:flex;gap:14px;align-items:center;flex-wrap:wrap;padding:10px 20px;border-bottom:1px solid var(--line);font-size:14px;position:sticky;top:0;background:var(--bg);z-index:5}
 .recbar .rb-home{font-weight:600;text-decoration:none;color:var(--ink)} .recbar .rb-kinds a{margin-inline-end:2px} .recbar .rb-sp{flex:1} .recbar .rb-lang{text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:2px 10px}
-.recmain{max-width:1080px;margin:0 auto;padding:18px 20px 60px}
+.recmain{max-width:1080px;margin:0 auto;padding:18px 20px 60px} .recmain:has(>[data-lists]){max-width:1640px}
 .rectitle{font:700 30px/1.15 "Unbounded","Golos Text",sans-serif;margin:14px 0 6px} .rectitle .recid{font:500 13px "JetBrains Mono",monospace;color:var(--ink2);margin-inline-start:10px;vertical-align:middle}
 .reclead{font-size:17px;color:var(--ink2);margin:0 0 18px} .recorg{margin:0 0 14px;font-size:15px}
 .card{border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0;background:var(--surface)}
