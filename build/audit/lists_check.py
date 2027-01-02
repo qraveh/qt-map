@@ -96,6 +96,21 @@ def data_checks():
             page = open(os.path.join(DIST, FOLDER[L], 'organisation', slug + '.html'), encoding='utf-8').read(); card = flat(page[page.index('class="orgcard'):])
             lost += [(L, slug + at, w[:60]) for at, x in said(p) for w in [org_card.words(x, L)] if at not in ('.facts.founded.v', '.facts.kind.v') and flat(w) not in card]
     check('a card prints every word of its company\'s profile, in every language', not lost, lost[:8])
+    import org_knowledge
+    K = org_knowledge.Knowledge(orgs.load()['organisations'], LANGS); lost = []
+    for o in orgs.load()['organisations']:
+        want = K.who(o['slug'])
+        for L in LANGS:
+            page = open(os.path.join(DIST, FOLDER[L], 'organisation', o['slug'] + '.html'), encoding='utf-8').read(); tabs = ''.join(re.findall(r'<table class="oc-t oc-who">.*?</table>', page, re.S))
+            lost += [(L, o['slug'], x['brief']) for x in want if flat(x['what'][L]) not in flat(tabs)] + ([(L, o['slug'], tabs.count('scope="row"'), len(want))] if tabs.count('scope="row"') != len(want) else [])
+    check('every row of the briefs\' tables of actors stands on the card of its organisation, in every language', not lost, lost[:8])
+    lost = []; seen = 0
+    for L in LANGS:
+        ids = set(re.findall(r'\bid="(%s-s[\w-]+)"' % L, open(os.path.join(DIST, FOLDER[L], 'index.html'), encoding='utf-8').read()))
+        for o in orgs.load()['organisations']:
+            at = re.findall(r'href="[^"#]*index\.html#([^"]+)"', open(os.path.join(DIST, FOLDER[L], 'organisation', o['slug'] + '.html'), encoding='utf-8').read()); seen += len(at)
+            lost += [(L, o['slug'], x) for x in at if x not in ids] + ([(L, o['slug'], len(at), len(K.chapters(o['slug'])))] if len(at) != len(K.chapters(o['slug'])) else [])
+    check('a card leads to every chapter of the report that names its organisation, and each of these places exists', not lost and seen, lost[:8] or seen)
     by = orgs.by_slug(); lost = []
     for u, owner in W.UNIT_OF.items():      # a subsidiary's machines: on its own card, and apart on the owner's
         ms = lists.machines_of(by[u])[0]; mixed = set(ms) & {i for x in lists.machines_of(by[owner]) for i in x}
@@ -218,6 +233,17 @@ def order_ok(vals, neg):
     return all(v is None for v in vals[k:]) and vals[:k] == sorted(vals[:k], reverse=neg)
 
 
+def chapter_link(p, L, T, phone):
+    """a chapter of the report named on a card in the panel: the link goes to the chapter on this very page, «back» brings the card again"""
+    a = '#%s-s2-3' % L; p.evaluate("()=>window.__lists.list().restore('companies','')"); p.evaluate("()=>{const r=document.querySelector('#lists'); if(r)r.scrollIntoView()}")
+    p.evaluate("()=>{const l=[...document.querySelectorAll('#lists .lx-row')].find(x=>x.dataset.id==='ionq'); l.scrollIntoView({block:'center'}); l.querySelector('.lx-n').click();}"); p.wait_for_selector('#lists .lx-card a[href="%s"]' % a, state='attached')
+    p.evaluate("(a)=>document.querySelector('#lists .lx-card a[href=\"'+a+'\"]').click()", a); time.sleep(0.7)
+    r = p.evaluate("(a)=>{const e=document.querySelector(a), b=e.getBoundingClientRect(); return {hash:location.hash, top:Math.round(b.top), high:innerHeight, shown:e.checkVisibility(), lock:document.documentElement.classList.contains('lx-lock'), card:!!document.querySelector('#lists .lx-card .lx-cb')}}", a)
+    check(T + 'a chapter named on a card opens on this page%s' % (', and the card no longer covers it' if phone else ''), r['hash'] == a and r['shown'] and -5 <= r['top'] < r['high'] / 2 and not r['lock'] and r['card'] != phone, r)
+    p.go_back(); time.sleep(0.7); r = p.evaluate("()=>({hash:location.hash, card:(document.querySelector('#lists .lx-card .rectitle')||{}).textContent||''})")
+    check(T + '«back» from the chapter brings the card again', r['hash'] == '#companies:open=ionq' and 'IonQ' in r['card'], r); p.evaluate("()=>window.__lists.list().restore('companies','')")
+
+
 def desktop_part(br, base, L):
     d, M, O = rows(); nm, nf = len(M), len(firms(O))
     for o in O: o['_ms'] = sum(1 for m in M if m['os'] == o['id'])
@@ -229,6 +255,13 @@ def desktop_part(br, base, L):
     check(T + 'the page opens on the map, no list loaded', s['on'] == '' and s['map'] and not s['lists'] and not p.evaluate("!!window.__Lists"), s); zoom = p.evaluate("(document.querySelector('#zoomlvl')||{}).value")
     p.click('#listsw [data-list=machines]'); p.wait_for_selector('#lists .lx-row'); wait(0.6); s = st()
     check(T + 'the button «machines» shows the list in the map\'s place', s['on'] == 'machines' and s['lists'] and not s['map'] and s['n'] == nm and s['hash'] == '#machines' and s['press'] == 'true,false' and -2 <= s['bar'] < 120, s)
+    over = p.evaluate("""async () => { const y0 = scrollY, bad = []; let shown = 0;
+        for (let y = y0; y < y0 + innerHeight + 500; y += 45) { scrollTo(0, y); await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
+            const f = document.querySelector('#floatlang.show'); if (!f) continue; shown++; const r = f.getBoundingClientRect();
+            for (const e of document.querySelectorAll('#lists button, #lists input, #lists select, #lists a, #mapbar button')) { const q = e.getBoundingClientRect();
+                if (q.width && q.left < r.right && q.right > r.left && q.top < r.bottom && q.bottom > r.top && e.checkVisibility()) { bad.push([y - y0, (e.textContent || e.placeholder || '').trim().slice(0, 20)]); break; } } }
+        scrollTo(0, y0); return { bad, shown }; }""")
+    check(T + 'the floating language switch never lies over a control of the lists, and shows again below them', not over['bad'] and over['shown'], over); wait(0.3)
     p.keyboard.type('ibm heron'); wait(); s = st()
     check(T + 'typing searches at once, without a click into the field', s['n'] == p.evaluate("Object.keys(window.__Lists._.answer('machines','ibm heron').hit).length") and 2 < s['n'] < 9 and s['hash'] == '#machines:q=ibm heron', s)
     p.click('#listsw [data-list=companies]'); wait(0.4); s = st(); check(T + 'the button «companies»', s['on'] == 'companies' and s['n'] == nf and s['press'] == 'false,true', s)
@@ -297,6 +330,7 @@ def desktop_part(br, base, L):
     check(T + 'a machine\'s card leads to the map with that machine', s['on'] == '' and s['map'] and 'Heron r2' in t, (s, t))
     p.evaluate("()=>window.__lists.open('companies','')"); wait(0.3); p.evaluate("()=>{const a=[...document.querySelectorAll('nav.toc a[href$=\"s3\"]')].find(x=>x.offsetParent); a.click();}"); wait(0.8); s = st()
     check(T + 'a chapter chosen in the contents keeps the list on the stage', s['on'] == 'companies' and s['y'] > 2000, s)
+    chapter_link(p, L, T, False)
     check(T + 'no script errors', not errs, errs[:4]); ctx.close()
 
 
@@ -321,7 +355,7 @@ def phone_part(br, base, L):
     p.tap('#listsw [data-list=companies]'); wait(0.7); s = st(); check(T + 'the companies', s['on'] == 'companies' and s['wide'] <= 0, s)
     # every company's card, its width on a phone
     wide = p.evaluate("""async()=>{const X=window.__lists.list(), out=[]; for(const id of X.rows().slice(0,12)){ X.restore('companies','open='+id); for(let i=0;i<60&&document.querySelector('#lists .lx-card .lx-wait');i++)await new Promise(r=>setTimeout(r,25)); const b=document.querySelector('#lists .lx-cb'); if(b.scrollWidth>b.clientWidth)out.push([id,b.scrollWidth-b.clientWidth]); } X.restore('companies',''); return out;}""")
-    check(T + 'twelve company cards fit the screen', not wide, wide); check(T + 'no script errors', not errs, errs[:4]); ctx.close()
+    check(T + 'twelve company cards fit the screen', not wide, wide); chapter_link(p, L, T, True); check(T + 'no script errors', not errs, errs[:4]); ctx.close()
 
 
 def pages_part(br, base, L):

@@ -11,7 +11,7 @@ An organisation is recognised by orgs.Matcher on the English text; the same row 
 (the three files of a brief have the same rows by rule, and a brief whose tables differ stops the build). The marks of evidence and the
 reference numbers are left out: they belong to the brief, which the card links.
 """
-import csv, json, os, re
+import collections, csv, json, os, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REF = re.compile(r'\s*(?:\[[A-Z](?:/[A-Z])?\]\s*)?\[(?:G:[A-Z0-9-]+|\d+(?:[-–]\d+)?)\](?:\s*[,;]?\s*(?:\[[A-Z](?:/[A-Z])?\]\s*)?\[(?:G:[A-Z0-9-]+|\d+(?:[-–]\d+)?)\])*')
@@ -38,10 +38,29 @@ def _economics(text, pos):
     return table[1:], lines
 
 
+def _chapters(slugs, langs):
+    """organisation → the chapters that name it. Left out: the tables that the build makes from the register and the map (their lines stand on the card
+    themselves) and §8.3, whose texts are the pages of the architectures"""
+    text = {L: open(os.path.join(ROOT, 'report', 'report_%s.md' % L.upper()), encoding='utf-8').read() for L in langs}
+    heads = {L: [(m.group(1).rstrip('.'), m.group(2)) for m in re.finditer(r'^#{2,3} (\d+(?:\.\d+)?\.?) (.+)$', text[L], re.M)] for L in langs}
+    if len({tuple(n for n, _ in h) for h in heads.values()}) != 1: raise SystemExit('org_knowledge: the chapters of the report differ between the languages')
+    title = {n: {L: plain(heads[L][i][1]) for L in langs} for i, (n, _) in enumerate(heads['en'])}
+    out, n = {}, None
+    for ln in text['en'].split('\n'):
+        m = re.match(r'#{2,3} (?:(\d+(?:\.\d+)?)\.? )?', ln)
+        if m: n = m.group(1); continue
+        if not n or not ln.strip() or (n[0] not in '0123456' and n not in ('7.4', '7.5', '7.6', '8.4', '8.5', '8.7')): continue
+        for sl in slugs(ln):
+            c = out.setdefault(sl, []); x = next((x for x in c if x['n'] == n), None)
+            if x: x['times'] += 1
+            else: c.append({'n': n, 'title': title[n], 'times': 1})
+    return out
+
+
 class Knowledge:
     def __init__(self, organisations, langs):
         import orgs
-        mt = orgs.Matcher(organisations); called = {o['slug']: {str(x).lower() for x in [o['name']] + list(o.get('aliases') or [])} for o in organisations}; self.langs = langs; self._who, self._money, self._facts = {}, {}, {}
+        mt = orgs.Matcher(organisations); called = {o['slug']: {str(x).lower() for x in [o['name']] + list(o.get('aliases') or [])} for o in organisations}; self.langs = langs; self.name = {o['slug']: o['name'] for o in organisations}; self._who, self._money, self._facts = {}, {}, {}
 
         def slugs(s):
             out = []
@@ -57,32 +76,55 @@ class Knowledge:
             P = {L: _economics(T[L], pos[0]) for L in langs}
             if len({(len(t), len(m)) for t, m in P.values()}) != 1: raise SystemExit('org_knowledge: the economics section of %s differs between the languages' % bid)
             for i, r in enumerate(P['en'][0]):
-                for sl in slugs(r[0]): self._who.setdefault(sl, []).append({'brief': bid, 'role': {L: plain(P[L][0][i][1]) for L in langs}, 'what': {L: plain(P[L][0][i][3]) for L in langs},
+                for sl in slugs(r[0]): self._who.setdefault(sl, []).append({'brief': bid, 'role': {L: plain(P[L][0][i][1]) for L in langs}, 'what': {L: plain(P[L][0][i][3]) for L in langs}, 'name': {L: plain(P[L][0][i][0]) for L in langs},
                                                                           'as': {L: plain(P[L][0][i][0]) for L in langs} if plain(r[0]).lower() not in called[sl] else None})   # the row's own name, where it is not the organisation's: a laboratory of it, or several together
             for i, ln in enumerate(P['en'][1]):
                 for sl in slugs(' · '.join(ln.split(' · ')[:3])): self._money.setdefault(sl, []).append({'brief': bid, 'text': {L: plain(P[L][1][i]) for L in langs}})
         for k, v in json.load(open(os.path.join(ROOT, 'data', 'facts.json'), encoding='utf-8')).items():
             for sl in slugs(v['text']): self._facts.setdefault(sl, []).append({'key': k, 'date': v['date'], 'text': plain(v['text']), 'url': v['url']})
+        self._chap, self._arch = _chapters(slugs, langs), {}
+        d = os.path.join(ROOT, 'report', 'paths')
+        for f in sorted(os.listdir(d)):
+            if f.endswith('.en.md'):
+                for sl in slugs(open(os.path.join(d, f), encoding='utf-8').read()): self._arch.setdefault(sl, []).append(f[:-6])
         self._roads = {}
         for r in csv.DictReader(open(os.path.join(ROOT, 'data', 'register', 'roadmap-feasibility.csv'), encoding='utf-8')):
             self._roads.setdefault(r['machine_id'], {}).setdefault(r['roadmap_id'], []).append(r)
 
-    def who(self, slug): return self._who.get(slug, [])
+    def who(self, slug, use=None, layer=None):
+        """its rows in the briefs' tables of actors. The technologies that most of its own machines use stand first (`use`: technology → machines), then the
+        others by layer. Where one technology has several rows (a company and the one it bought), each carries the name that the brief gives it"""
+        rows = self._who.get(slug, []); n = collections.Counter(x['brief'] for x in rows); use = use or {}; layer = layer or {}
+        rows = [dict(x, **{'as': x['as'] or (x['name'] if n[x['brief']] > 1 and x['name']['en'].lower() != self.name[slug].lower() else None)}) for x in rows]
+        return sorted(rows, key=lambda x: (-use.get(x['brief'], 0), layer.get(x['brief'], 99), x['brief']))
 
-    def money(self, slug, skip=()):
-        """the money lines, newest first, one per event: the same date in several briefs is one event, its longest line is kept; `skip`:
-        dates the card's own timeline already tells"""
-        by = {}
+    def money(self, slug, told=()):
+        """the money lines, newest first, one per event. The same date in several briefs is one event, its longest line is kept. `told`: (date, words)
+        of each event of the card's own timeline: a line of the same date is left out, and so is a line that gives only the month or the year of an
+        event told with its day, here or there, and names the same party"""
+        by, told = {}, list(told); days = {d for d, _ in told}; own = set(re.findall(r'\w+', self.name[slug]))
+        party = lambda t: set(re.findall(r"\b[A-Z][\w&'’-]{2,}", t)) - own - {'Series', 'Stage', 'Phase', 'Inc', 'Ltd', 'The', 'Quantum', 'Computing', 'USD', 'EUR', 'GBP', 'IPO'}
         for x in self._money.get(slug, []):
-            t = x['text']['en']; m = re.match(r'(\d{4}(?:-\d\d){0,2})\b', t); key = m.group(1) if m else re.sub(r'\W+', ' ', t.lower())[:48]
-            if key in skip: continue
+            t = x['text']['en']; m = re.match(r'(\d{4}-[QH]\d|\d{4}(?:-\d\d){0,2})\b', t); key = m.group(1) if m else re.sub(r'\W+', ' ', t.lower())[:48]
+            if key in days: continue
             if key not in by or len(t) > len(by[key]['text']['en']): by[key] = dict(x, date=m.group(1) if m else '')
-        return sorted(by.values(), key=lambda x: (x['date'] or '0', x['text']['en']), reverse=True)
+        known = [(d, party(w)) for d, w in told] + [(x['date'], party(x['text']['en'])) for x in by.values()]
+        rows = [x for x in by.values() if not (x['date'] and any(d.startswith(x['date'] + '-') and w & party(x['text']['en']) for d, w in known))]
+        when = lambda d: re.sub(r'-([QH])(\d)$', lambda m: '-%02d' % (int(m.group(2)) * (3 if m.group(1) == 'Q' else 6)), d)      # a quarter stands at its last month
+        return sorted(rows, key=lambda x: (when(x['date']) or '0', x['text']['en']), reverse=True)
 
     def facts(self, slug):
         """its dated facts, newest first; an entry whose date field holds something else than a date is printed without one, last"""
         rows = [dict(f, date=f['date'] if re.fullmatch(r'\d{4}((-\d\d){0,2}|-[QH]\d)', str(f['date'])) else '') for f in self._facts.get(slug, [])]
         return sorted(rows, key=lambda f: (f['date'], f['key']), reverse=True)
+
+    def chapters(self, slug):
+        """the chapters of the report that name it, in the report's order: n («2.3»), title in every language, times (the paragraphs, list items and table rows)"""
+        return self._chap.get(slug, [])
+
+    def narratives(self, slug):
+        """the architectures whose description in the report (§8.3) names it"""
+        return self._arch.get(slug, [])
 
     def roads(self, machine_ids):
         out = []

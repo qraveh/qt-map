@@ -30543,12 +30543,13 @@ window.__keepPlace=function(L,O){var rec=record(L,O),my=++gen,moved=false,y1=nul
 /* the floating language switch shows once the masthead's own switch has scrolled out of view, so the page never
    carries two switches at once (the editor, 29 Sep 2026); absent when the build's floating_lang_switch is off. */
 (function(){
-  var f=document.getElementById('floatlang'), s=document.querySelector('.mast .controls .seg'), mb=document.getElementById('mapbar'); if(!f) return;
+  var f=document.getElementById('floatlang'), s=document.querySelector('.mast .controls .seg'), under=[document.getElementById('mapbar'),document.getElementById('lists')]; if(!f) return;
   var away=!s||!('IntersectionObserver' in window), clear=true;
   function paint(){ f.classList.toggle('show', away&&clear); }
   if(!away) new IntersectionObserver(function(es){ es.forEach(function(e){ away=!e.isIntersecting; }); paint(); },{threshold:0}).observe(s);
-  /* the map's controls bar carries the zoom buttons at its right end: while it passes under the pill's corner the pill steps aside */
-  var t=null; function look(){ if(t) return; t=requestAnimationFrame(function(){ t=null; if(mb){ var r=mb.getBoundingClientRect(); clear=!(r.top<64&&r.bottom>0); } paint(); }); }
+  /* the map's controls bar carries the zoom buttons at its right end, and the lists of machines and companies carry their filters, their view and the
+     buttons of an open card there: while either passes under the pill's corner the pill steps aside (a list that is not shown has no height) */
+  var t=null; function look(){ if(t) return; t=requestAnimationFrame(function(){ t=null; clear=!under.some(function(e){ var r=e&&e.getBoundingClientRect(); return r&&r.top<64&&r.bottom>0; }); paint(); }); }
   window.addEventListener('scroll',look,{passive:true}); window.addEventListener('resize',look); look();
 })();
 </script>
@@ -31714,7 +31715,7 @@ try{ var __th=function(){ if(window.__mapTheme)window.__mapTheme(); };
 <script>(function(){
 var box=document.getElementById('lists'), sw=document.getElementById('listsw'), vsw=document.getElementById('viewsw'), bar=document.getElementById('mapbar');
 if(!box||!sw||!bar)return;
-var full=bar.parentNode, UP='', V='1fc6e7784f', RX=/^#(machines|companies)(?::(.*))?$/, on='', X=null, wait=null, seen='', at=0, LG=window.__LANGS||{folder:{en:''}};
+var full=bar.parentNode, UP='', V='840c89d4ad', RX=/^#(machines|companies)(?::(.*))?$/, on='', X=null, wait=null, seen='', at=0, LG=window.__LANGS||{folder:{en:''}};
 function lang(){ return document.documentElement.lang||'en'; }
 function T(a,b,c){ var l=lang(); return l==='ru'?b:l==='he'?c:a; }
 function href(kind,id){ return UP+((LG.folder||{})[lang()]||'')+(kind==='machines'?'machine/':'organisation/')+id+'.html'; }

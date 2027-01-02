@@ -104,7 +104,8 @@ def staff(L, f): return qn(L, f['n']) + ('+' if more(f) else '')
 
 
 def dates(L, s):
-    """the ISO dates inside a brief's line in words: 2026-06-17 → 17 Jun 2026, 2026-01-19/20 → 19–20 Jan 2026"""
+    """a brief's line as the card prints it: its ISO dates in words (2026-06-17 → 17 Jun 2026, 2026-01-19/20 → 19–20 Jan 2026, 2026-Q2 → Q2 2026), its empty cells (« · — · ») left out"""
+    s = re.sub(r'(?: · [—–-](?= · |$))+', '', s); s = re.sub(r'\b((?:19|20)\d\d)-([QH]\d)\b', r'\2 \1', s)
     s = re.sub(r'\b((?:19|20)\d\d-\d\d-)(\d\d)/(\d\d)\b', lambda m: '%d–%s' % (int(m.group(2)), day(L, m.group(1) + m.group(3))), s)
     return re.sub(r'\b(?:19|20)\d\d-\d\d(?:-\d\d)?\b', lambda m: day(L, m.group(0)), s)
 
@@ -225,14 +226,17 @@ class Card:
         out = []; sl = o['slug']; own, co, hosted = ([i for i in x if i in self.row] for x in self.lists.machines_of(o))
         tech = lambda i: '<a href="%stechnology/%s.html">%s</a>' % (b, ea(i), esc(pick(L, self.node[i]) if i in self.node else i))
         sec = lambda t, body: out.append('<h3>%s</h3>%s' % (esc(T(L, *t)), body))
-        who = self.K.who(sl)
-        if who:
-            sec(('Work by technology', 'Работы по технологиям', 'עבודה לפי טכנולוגיה'), '<div class="oc-tw"><table class="oc-t oc-who"><thead><tr><th scope="col">%s</th><th scope="col">%s</th><th scope="col">%s</th></tr></thead><tbody>%s</tbody></table></div>' % (
-                tuple(esc(T(L, *t)) for t in (('Technology', 'Технология', 'טכנולוגיה'), ('Role', 'Роль', 'תפקיד'), ('What exactly', 'Что именно', 'מה בדיוק'))) + (''.join('<tr><th scope="row">%s%s</th><td>%s</td><td>%s</td></tr>' % (tech(x['brief']) if x['brief'] in self.node else '<a href="%sarchitecture/%s.html">%s</a>' % (b, ea(x['brief']), esc(pick(L, self.path.get(x['brief'], {})) or x['brief'])), '<small>%s</small>' % name(x['as'][L]) if x['as'] else '', esc(x['role'][L].lower()), esc(x['what'][L])) for x in who),)))
-        have = {e['date'] for e in p.get('events') or []}
-        mon = self.K.money(sl, skip=have)
-        if mon: sec(('Money and promises named in the briefs', 'Деньги и обещания, названные в обзорах', 'כסף והבטחות שנזכרו בסקירות'), '<ul class="oc-l">%s</ul>' % ''.join('<li>%s <span class="oc-src">%s</span></li>' % (esc(dates(L, x['text'][L])), tech(x['brief']) if x['brief'] in self.node else '') for x in mon))
         st, use = {}, collections.Counter(n for i in own or co or hosted for n in {c['node'] for cs in self.mach[i]['layers'].values() for c in cs if c.get('state', 'station') == 'station'} if n in self.node)
+        who = self.K.who(sl, use, {n: v['layer'] for n, v in self.node.items()})
+        if who:
+            head = '<thead><tr>%s</tr></thead>' % ''.join('<th scope="col">%s</th>' % esc(T(L, *t)) for t in (('Technology', 'Технология', 'טכנולוגיה'), ('Role', 'Роль', 'תפקיד'), ('What exactly', 'Что именно', 'מה בדיוק')))
+            link = lambda x: tech(x['brief']) if x['brief'] in self.node else '<a href="%sarchitecture/%s.html">%s</a>' % (b, ea(x['brief']), esc(pick(L, self.path.get(x['brief'], {})) or x['brief']))
+            rows = ['<tr><th scope="row">%s%s</th><td>%s</td><td>%s</td></tr>' % (link(x), '<small>%s</small>' % name(x['as'][L]) if x['as'] else '', esc(x['role'][L].lower()), esc(x['what'][L])) for x in who]
+            tab = lambda rr: '<div class="oc-tw"><table class="oc-t oc-who">%s<tbody>%s</tbody></table></div>' % (head, ''.join(rr))
+            cut = 10 if len(rows) > 14 else len(rows)      # the technologies of its own machines stand first; a long rest opens at a click
+            sec(('Work by technology', 'Работы по технологиям', 'עבודה לפי טכנולוגיה'), tab(rows[:cut]) + ('<details class="oc-d"><summary>%s <small>%d</small></summary>%s</details>' % (esc(T(L, 'Show the others', 'Показать остальные', 'להציג את השאר')), len(rows) - cut, tab(rows[cut:])) if rows[cut:] else ''))
+        mon = self.K.money(sl, [(e['date'], event_text('en', e)) for e in p.get('events') or []])
+        if mon: sec(('Money and promises named in the briefs', 'Деньги и обещания, названные в обзорах', 'כסף והבטחות שנזכרו בסקירות'), '<ul class="oc-l">%s</ul>' % ''.join('<li>%s <span class="oc-src">%s</span></li>' % (esc(dates(L, x['text'][L])), tech(x['brief']) if x['brief'] in self.node else '') for x in mon))
         for n, k in sorted(use.items(), key=lambda x: (-x[1], x[0])): st.setdefault(self.node[n]['layer'], []).append({'id': n, 'machines': k})
         if st: sec(('Technologies of these machines, by layer', 'Технологии этих машин, по слоям', 'הטכנולוגיות של המכונות האלה, לפי שכבה'), '<dl class="oc-lay">%s</dl>' % ''.join('<div><dt>%s</dt><dd>%s</dd></div>' % (esc(pick(L, l)), ', '.join('%s\u00a0<small>%d</small>' % (tech(s['id']), s['machines']) for s in st[l['n']])) for l in self.layers if l['n'] in st))
         if o.get('architectures'): sec(('Architectures', 'Архитектуры', 'ארכיטקטורות'), '<ul class="oc-l">%s</ul>' % ''.join('<li><a href="%sarchitecture/%s.html">%s</a></li>' % (b, ea(a), esc(pick(L, self.path.get(a, {})) or a)) for a in o['architectures']))
@@ -256,6 +260,10 @@ class Card:
         if fs: sec(('Dated facts of the Atlas', 'Датированные факты Атласа', 'עובדות מתוארכות באטלס'), '<details class="oc-d"><summary>%s <small>%d</small></summary><ul class="oc-l" lang="en" dir="ltr">%s</ul></details>' % (esc(T(L, 'Show all', 'Показать все, на английском', 'הצגת הכול, באנגלית')), len(fs), ''.join('<li>%s%s <span class="oc-src"><a href="%s" target="_blank" rel="noopener">%s</a></span></li>' % ('<b>%s</b> ' % esc(day('en', f['date'])) if f['date'] else '', esc(f['text']), ea(f['url']), esc(host(f['url']))) for f in fs)))
         named = [i for i in (o.get('mentions') or {}).get('briefs') or [] if i not in {x['brief'] for x in who}]
         if named: sec(('Also named in the briefs', 'Ещё названа в обзорах', 'נזכרת גם בסקירות'), '<p class="oc-in">%s</p>' % ', '.join(tech(i) for i in named))
+        more = [a for a in self.K.narratives(sl) if a not in (o.get('architectures') or [])]
+        if more: sec(('Named in the descriptions of other architectures', 'Названа в описаниях других архитектур', 'נזכרת בתיאורי ארכיטקטורות אחרות'), '<p class="oc-in">%s</p>' % ', '.join('<a href="%sarchitecture/%s.html">%s</a>' % (b, ea(a), esc(pick(L, self.path.get(a, {})) or a)) for a in more))
+        chap = self.K.chapters(sl)
+        if chap: sec(('Named in the chapters of the report', 'Названа в главах отчёта', 'נזכרת בפרקי הדוח'), '<ul class="oc-l oc-2">%s</ul>' % ''.join('<li><a href="%sindex.html#%s-s%s">%s %s</a>\u00a0<small>%d</small></li>' % (b, L, c['n'].replace('.', '-'), c['n'], esc(c['title'][L]), c['times']) for c in chap))
         return ''.join(out)
 
     # ---------- the card
@@ -300,12 +308,12 @@ ORG_CSS = """
 .oc .oc-id{margin:2px 0 6px;color:var(--ink2);font-size:15.5px} .oc .oc-links{display:flex;flex-wrap:wrap;gap:4px 14px;margin:0 0 12px} .oc .oc-about{margin:0 0 16px;font-size:16.5px;line-height:1.5;max-width:72ch}
 .oc .oc-h{margin:28px 0 8px;padding-top:12px;border-top:1px solid var(--rule);font:600 20px/1.25 "Golos Text",system-ui,sans-serif} .oc h3,.oc h4{margin:18px 0 6px;font-size:15.5px;font-weight:600}
 .oc .oc-kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(128px,1fr));gap:1px;margin:0 0 6px;border:1px solid var(--rule);border-radius:10px;overflow:hidden;background:var(--rule)} .oc .oc-kpi>div{display:flex;flex-direction:column;gap:2px;padding:10px 13px;background:var(--surface)} .oc .oc-kpi dd{margin:0;font-size:21px;font-weight:600;line-height:1.15;font-variant-numeric:tabular-nums} .oc .oc-kpi dt{color:var(--ink2);font-size:13px;line-height:1.3} .oc .oc-kpi small{display:block;overflow-wrap:anywhere}
-.oc .oc-tw{overflow-x:auto;margin:0 0 6px} .oc .oc-t{border-collapse:collapse;width:100%;font-size:14px} .oc .oc-t th,.oc .oc-t td{padding:7px 10px 7px 0;padding-inline:0 12px;border:0;border-bottom:1px solid var(--rule2);text-align:start;vertical-align:top;font-weight:400} .oc .oc-t th{background:none;white-space:normal} .oc .oc-st{white-space:nowrap} .oc .oc-who th{width:36%} .oc .oc-who td:last-child{width:50%} .oc .oc-t thead th{position:static;color:var(--ink2);font-size:13px;font-weight:500;border-bottom-color:var(--rule);white-space:nowrap} .oc .oc-t tbody th a{font-weight:600} .oc .oc-t tbody th small{display:block} .oc .oc-t .num{text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums} .oc .oc-who tbody th{width:32%} .oc .oc-who tbody th a{font-weight:500}
+.oc .oc-tw{overflow-x:auto;margin:0 0 6px} .oc .oc-t{border-collapse:collapse;width:100%;font-size:14px} .oc .oc-t th,.oc .oc-t td{padding:7px 10px 7px 0;padding-inline:0 12px;border:0;border-bottom:1px solid var(--rule2);text-align:start;vertical-align:top;font-weight:400} .oc .oc-t th{background:none;white-space:normal} .oc .oc-st{white-space:nowrap} .oc .oc-who th:nth-child(2),.oc .oc-who td:nth-child(2){width:15%} .oc .oc-t thead th{position:static;color:var(--ink2);font-size:13px;font-weight:500;border-bottom-color:var(--rule);white-space:nowrap} .oc .oc-t tbody th a{font-weight:600} .oc .oc-t tbody th small{display:block} .oc .oc-t .num{text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums} .oc .oc-who th:first-child{width:33%} .oc .oc-who tbody th a{font-weight:500}
 .oc .oc-dot{display:inline-block;width:8px;height:8px;margin-inline-end:7px;border-radius:50%;background:var(--mid)} .oc .oc-s0{background:var(--atom)} .oc .oc-s1{background:var(--fab)} .oc .oc-s2{background:var(--warn)} .oc .oc-s4{background:var(--topo)} .oc .oc-s5{background:var(--photon)}
 .oc .oc-facts{margin:0} .oc .oc-f{display:grid;grid-template-columns:minmax(120px,26%) minmax(0,1fr);gap:2px 16px;padding:7px 0;border-bottom:1px solid var(--rule2)} .oc .oc-f dt{color:var(--ink2)} .oc .oc-f dd{margin:0;min-width:0;overflow-wrap:anywhere} .oc .oc-f dd>small{display:block;margin-top:2px} .oc .oc-f dd>.oc-src{display:block;margin-top:1px}
 .oc .oc-src{color:var(--muted);font-size:13px} .oc .oc-src a{color:var(--ink2)} .oc .oc-not{color:var(--ink2)} .oc .oc-chk{margin:10px 0 0}
 .oc .oc-ev{list-style:none;margin:0;padding:0} .oc .oc-ev li{display:grid;grid-template-columns:104px 104px minmax(0,1fr);gap:2px 12px;padding:7px 0;border-bottom:1px solid var(--rule2)} .oc .oc-ev time{font-variant-numeric:tabular-nums;color:var(--ink2);white-space:nowrap} .oc .oc-k{color:var(--ink2);font-size:13.5px}
-.oc .oc-l{margin:0;padding:0;list-style:none} .oc .oc-l li{padding:5px 0;border-bottom:1px solid var(--rule2);overflow-wrap:anywhere} .oc .oc-in{margin:0}
+.oc .oc-l{margin:0;padding:0;list-style:none} .oc .oc-l li{padding:5px 0;border-bottom:1px solid var(--rule2);overflow-wrap:anywhere} .oc .oc-in{margin:0} .oc .oc-2{columns:2 300px;column-gap:28px} .oc .oc-2 li{break-inside:avoid}
 .oc .oc-lay{margin:0} .oc .oc-lay>div{display:grid;grid-template-columns:minmax(120px,26%) minmax(0,1fr);gap:2px 16px;padding:5px 0;border-bottom:1px solid var(--rule2)} .oc .oc-lay dt{color:var(--ink2)} .oc .oc-lay dd{margin:0}
 .oc .oc-d{border-bottom:1px solid var(--rule2)} .oc .oc-d>summary{padding:6px 0;cursor:pointer} .oc .oc-rec{margin:0 0 10px;padding:0;border:0} .oc .oc-rec .space{margin:0}
 @container (max-width:640px){.oc .oc-f,.oc .oc-lay>div{grid-template-columns:minmax(0,1fr)} .oc .oc-ev li{grid-template-columns:auto minmax(0,1fr)} .oc .oc-ev li>div{grid-column:1/-1} .oc .oc-t thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)} .oc .oc-t tr{display:block;padding:8px 0;border-bottom:1px solid var(--rule2)} .oc .oc-t th,.oc .oc-t td{display:block;width:auto!important;padding:1px 0;border:0;text-align:start!important} .oc .oc-t:not(.oc-who) td{display:inline-block;margin-inline-end:14px;direction:inherit;unicode-bidi:isolate} .oc .oc-t td.oc-no{display:none!important} .oc .oc-t td[data-l]::before{content:attr(data-l) " ";color:var(--ink2);unicode-bidi:isolate}}

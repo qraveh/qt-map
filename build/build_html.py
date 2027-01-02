@@ -875,12 +875,13 @@ NAVJS = r"""
 /* the floating language switch shows once the masthead's own switch has scrolled out of view, so the page never
    carries two switches at once (the editor, 29 Sep 2026); absent when the build's floating_lang_switch is off. */
 (function(){
-  var f=document.getElementById('floatlang'), s=document.querySelector('.mast .controls .seg'), mb=document.getElementById('mapbar'); if(!f) return;
+  var f=document.getElementById('floatlang'), s=document.querySelector('.mast .controls .seg'), under=[document.getElementById('mapbar'),document.getElementById('lists')]; if(!f) return;
   var away=!s||!('IntersectionObserver' in window), clear=true;
   function paint(){ f.classList.toggle('show', away&&clear); }
   if(!away) new IntersectionObserver(function(es){ es.forEach(function(e){ away=!e.isIntersecting; }); paint(); },{threshold:0}).observe(s);
-  /* the map's controls bar carries the zoom buttons at its right end: while it passes under the pill's corner the pill steps aside */
-  var t=null; function look(){ if(t) return; t=requestAnimationFrame(function(){ t=null; if(mb){ var r=mb.getBoundingClientRect(); clear=!(r.top<64&&r.bottom>0); } paint(); }); }
+  /* the map's controls bar carries the zoom buttons at its right end, and the lists of machines and companies carry their filters, their view and the
+     buttons of an open card there: while either passes under the pill's corner the pill steps aside (a list that is not shown has no height) */
+  var t=null; function look(){ if(t) return; t=requestAnimationFrame(function(){ t=null; clear=!under.some(function(e){ var r=e&&e.getBoundingClientRect(); return r&&r.top<64&&r.bottom>0; }); paint(); }); }
   window.addEventListener('scroll',look,{passive:true}); window.addEventListener('resize',look); look();
 })();
 """

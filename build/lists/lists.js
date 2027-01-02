@@ -389,7 +389,7 @@ function mount(root,opts){
     return (pages[abs]=fetch(abs,{credentials:'same-origin'}).then(function(r){ if(!r.ok)throw new Error('HTTP '+r.status); return r.text(); }).then(function(t){ var d=new DOMParser().parseFromString(t,'text/html'), m=d.querySelector('main.recmain'), each=function(q,f){ Array.prototype.forEach.call(m.querySelectorAll(q),f); }; if(!m)throw new Error('no card');
       each('script,style,link',function(x){ x.parentNode.removeChild(x); });
       each('[id]',function(x){ x.id='lxc-'+x.id; });
-      each('[href]',function(x){ var h=x.getAttribute('href'); x.setAttribute('href',h[0]==='#'?'#lxc-'+h.slice(1):new URL(h,abs).href); });
+      each('[href]',function(x){ var h=x.getAttribute('href'); var v=h[0]!=='#'&&new URL(h,abs); x.setAttribute('href',!v?'#lxc-'+h.slice(1):!o.page&&v.hash&&/\/index\.html$/.test(v.pathname)&&document.getElementById(v.hash.slice(1))?v.hash:v.href); });   // a chapter of the report is a place on this very page
       each('[src]',function(x){ x.setAttribute('src',new URL(x.getAttribute('src'),abs).href); }); each('[srcset]',function(x){ x.removeAttribute('srcset'); });
       each('h1',function(x){ var n=d.createElement('h2'); n.className=x.className; n.innerHTML=x.innerHTML; x.parentNode.replaceChild(n,x); });
       var h1=m.querySelector('.rectitle'), h3=m.querySelector('.card h3'); if(h1&&h3&&h3.textContent.trim()===h1.textContent.trim())h3.parentNode.removeChild(h3);   // the page's title and the card's own heading are one name: the panel shows it once
@@ -447,7 +447,8 @@ function mount(root,opts){
   root.addEventListener('click',function(e){ var t=e.target, s=S(), a=t.closest?t:t.parentNode, x; if(!a.closest('.lx-menu'))closeMenus();
     if((x=a.closest('summary'))&&x.parentNode.classList.contains('lx-menu')){ closeMenus(x.parentNode); return; }
     if((x=a.closest('a[href]'))){ if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||e.button)return; if(x.dataset.open){ e.preventDefault(); openCard(x.dataset.kind,x.dataset.open,x.classList.contains('lx-n')?'row':S().open?'in':'other'); return; }
-      if(E.card.contains(x)&&!x.classList.contains('lx-b')){ var h=x.getAttribute('href'); if(h[0]==='#'){ e.preventDefault(); var y=document.getElementById(h.slice(1)); if(y&&E.card.contains(y)){ var d=y.closest('details'); if(d)d.open=true; y.scrollIntoView({block:'start'}); } return; }
+      if(E.card.contains(x)&&!x.classList.contains('lx-b')){ var h=x.getAttribute('href'); if(h[0]==='#'){ var y=document.getElementById(h.slice(1)); if(y&&!E.card.contains(y)){ if(!PL.side){ e.preventDefault(); takeOff('card'); update(true); drawCard(); location.hash=h; } return; }   // a chapter of this page: a card that covers the screen makes way for it, and «back» brings the card again
+        e.preventDefault(); if(y){ var d=y.closest('details'); if(d)d.open=true; y.scrollIntoView({block:'start'}); } return; }
         if(o.map&&x.classList.contains('maplink')&&(s.openKind||s.kind)==='machines'){ e.preventDefault(); o.map(s.open); return; }
         var m=/\/(machine|organisation)\/([^\/?#]+)\.html(?:[?#].*)?$/.exec(x.href); if(m){ var kd=m[1]==='machine'?'machines':'companies'; if(row(kd,m[2])&&x.href.split('#')[0]===new URL(HREF(kd,m[2]),document.baseURI).href){ e.preventDefault(); openCard(kd,m[2],'in'); } } } return; }
     if((x=a.closest('button'))){ var v=x.dataset; if(v.act){ if(x.closest('.lx-menu'))closeMenus(); act(v.act,x); } else if(v.sort){ var c=COLS[s.kind][v.sort], f=c.desc?'-'+v.sort:v.sort, g=c.desc?v.sort:'-'+v.sort; s.sort=s.sort===f?g:s.sort===g?'':f; update(); } else if(v.view){ s.view=v.view; layout(true); update(); } else if(v.scope){ s.scope=v.scope; update(); top0(); }
