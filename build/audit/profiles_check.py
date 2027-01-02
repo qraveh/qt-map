@@ -31,15 +31,22 @@ def figures(s):
     return sorted(x.replace(',', '.') for x in re.findall(r'\d+(?:[.,]\d+)?', s))
 
 
+UNIT = {'billion': 1e9, 'bn': 1e9, 'b': 1e9, 'mrd': 1e9, 'milliard': 1e9, 'miljard': 1e9, 'million': 1e6, 'miljoen': 1e6, 'millon': 1e6, 'mn': 1e6, 'mio': 1e6, 'm': 1e6, 'thousand': 1e3, 'k': 1e3,
+        '億': 1e8, '亿': 1e8, '万': 1e4, '萬': 1e4, '百万': 1e6, '千万': 1e7}
+
+
 def quoted(n, qs):
-    """does the figure n stand in the quoted words: 320000000 as «320 million», «$320M», «320,000,000», «0.32 billion»"""
-    t = ' '.join(qs).replace('\u00a0', ' '); vals = set()
-    for m in re.finditer(r'(\d[\d,. ]*\d|\d)\s*(billion|bn|B\b|million|mn|M\b|m\b|thousand|k\b|K\b|Mrd|Mio|milliard\w*|million\w*|Millionen|Milliarden|億|亿|万|萬)?', t):
-        a = m.group(1).replace(' ', ''); u = (m.group(2) or '').lower()
-        mult = 1e9 if u[:1] == 'b' or u.startswith(('mrd', 'milliard')) else 1e8 if u in ('億', '亿') else 1e4 if u in ('万', '萬') else 1e6 if u[:1] == 'm' else 1e3 if u in ('k', 'thousand') else 1
+    """does the figure n stand in the quoted words: 320000000 as «320 million», «$320M», «320,000,000», «0.32 billion», «320 miljoen»;
+    24018 as «24.018,00»; 85100 as «85.1» in a table whose quoted heading says «in thousands»"""
+    t = ' '.join(qs).replace('\u00a0', ' ').replace('\u202f', ' '); vals = set()
+    table = 1e3 if re.search(r'\bin thousands\b', t, re.I) else 1e6 if re.search(r'\bin millions\b', t, re.I) else None
+    for m in re.finditer(r'(\d{1,3}(?: \d{3})+(?:[.,]\d+)?(?!\d)|\d[\d,.]*\d|\d)\s*(百万|千万|billion|bn|milliard|miljard|mrd|million|miljoen|mill[oó]n|mio|mn|thousand|[億亿万萬]|[bmk]\b)?', t, re.I):
+        a = m.group(1).replace(' ', ''); u = (m.group(2) or '').lower().replace('ó', 'o')
         for x in {a.replace(',', ''), a.replace('.', '').replace(',', '.'), a.replace(',', '.')}:
-            try: vals.add(round(float(x) * mult, 2))
-            except ValueError: pass
+            try: v = float(x)
+            except ValueError: continue
+            vals.add(v * UNIT.get(u, 1))
+            if table and not u: vals.add(v * table)
     for w, v in WORDNUM.items():
         if re.search(r'\b%s\b' % w, t, re.I): vals.add(float(v)); vals.add(v * 1e6) if re.search(r'\b%s million' % w, t, re.I) else None
     return any(abs(v - n) <= abs(n) * 0.005 for v in vals)
@@ -50,6 +57,7 @@ def check(data):
     slugs = {o['slug'] for o in __import__('orgs').load()['organisations']}
     for s, p in P.items():
         say = lambda at, what: out.append('%s: %s: %s' % (s, at, what))
+        own = [x for x in ((p.get('facts') or {}).get('products') or {}).get('v') or [] if isinstance(x, str)]
 
         def text(at, v, need=True):
             """a text of the card: one string, or the same sentence in every language"""
@@ -66,7 +74,9 @@ def check(data):
                 vs = list(v.values())
             else: say(at, 'not a text: %r' % (v,)); return
             for x in vs:
-                if ADVERT.search(x): say(at, 'an advertising word: %r' % ADVERT.search(x).group(0))
+                y = x
+                for w in own: y = y.replace(w, '')   # a product may be called «Alloy Pioneer»
+                if ADVERT.search(y): say(at, 'an advertising word: %r' % ADVERT.search(y).group(0))
                 if '—' in x or ' - ' in x: say(at, 'a dash inside the text: %r' % x[:80])
                 if x != x.strip() or '  ' in x: say(at, 'stray spaces')
 
@@ -85,7 +95,9 @@ def check(data):
         if s not in slugs and not p.get('name'): say('slug', 'not in organisations.json and without a name of its own')
         if p.get('kind') not in lists.KINDS: say('kind', repr(p.get('kind')))
         if p.get('cc') not in lists.COUNTRIES: say('cc', repr(p.get('cc')))
-        text('city', p.get('city')); text('about', p.get('about'))
+        if p.get('city'): text('city', p['city'])
+        elif 'hq' not in (p.get('gaps') or []): say('city', 'empty, and the head office is not named as not found')
+        text('about', p.get('about'))
         if not DATE.match(str(p.get('checked'))): say('checked', repr(p.get('checked')))
         for k in p.get('links') or {}:
             if k not in org_card.LINK_T and k != 'site': say('links', k)

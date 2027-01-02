@@ -5,6 +5,7 @@ turns organisation names in a page into links to their cards (spec of 27 Sep 202
 day). Python 3.11, stdlib only.
 
     python3 build/orgs.py --import    read the register and the Atlas data, write data/orgs/organisations.json
+    python3 build/orgs.py --mentions  count the briefs' mentions anew for the organisations of that file; the register is not needed
     python3 build/orgs.py --check     print counts: organisations by tier, machines resolved by each rule, the names that
                                       resolved to no register row, path actors matched / unmatched; exits 0
 
@@ -113,6 +114,9 @@ ALIASES = {
 EQUIV = {'chinese academy of sciences': 'cas'}          # one body under two names, for the host rule
 NOTE_REMARKS = ('UNMATCHED ORG', 'org-alignment', 'body_id', 'must be carried', 'duplicate of')
 GUARD_WORDS = ('Computation', 'Computing', 'computing', 'computation')
+# longer names that hold an organisation's short name and are somebody else's: the quantum initiative of the German Aerospace Center, a camera of
+# Hamamatsu, the sister laboratory of Google Quantum AI (2 Jan 2027: «DLR QCI» was linked to D-Wave, whose unit Quantum Circuits is QCI)
+NOT_THEM = re.compile(r'\bDLR[ -]QCI\b|\bORCA-Quest\b|\bGoogle DeepMind\b')
 
 HEAD = {'en': ('Machines in the Atlas', 'Technologies its machines use', 'Architectures', 'Mentioned in the briefs of'),
         'ru': ('Машины в Атласе', 'Технологии её машин', 'Архитектуры', 'Упоминается в обзорах'),
@@ -340,14 +344,14 @@ class Matcher:
 
     def spans(self, s):
         """(start, end, slug) of every organisation name in s, left to right."""
-        pos = 0
+        pos = 0; others = [m.span() for m in NOT_THEM.finditer(s)] if s else []
         while self.rx is not None and s:
             m = self.rx.search(s, pos)
             if m is None:
                 return
             k = _norm(m.group(0))
             slug = self.owner.get(k)
-            if slug is None or (len(k) < 4 and not _exact_token(s, m.start(), m.end())):
+            if slug is None or (len(k) < 4 and not _exact_token(s, m.start(), m.end())) or any(a <= m.start() < b for a, b in others):
                 pos = m.start() + 1
                 continue
             yield m.start(), m.end(), slug
@@ -481,6 +485,29 @@ def _opening_org(org, known):
 
 
 # ------------------------------------------------------------------------------------------------------------------- build
+
+def count_mentions(recs, node_layer, node_ix):
+    """{slug: its `mentions`} over the English briefs, and the phrases the Computation / Computing guard keeps out"""
+    mt, bare = Matcher(recs), Matcher(recs, guard=False)
+    per, guarded = defaultdict(Counter), defaultdict(lambda: [0, set()])
+    for fn in sorted(f for f in os.listdir(BRIEFS) if f.endswith('.md')):
+        with open(os.path.join(BRIEFS, fn), encoding='utf-8') as fh:
+            text = fh.read()
+        kept, starts = set(), set()
+        for a, b, slug in mt.spans(text):
+            per[slug][fn[:-3]] += 1
+            kept.add((a, b, slug))
+            starts.add((a, slug))
+        for a, b, slug in bare.spans(text):
+            if (a, b, slug) not in kept:
+                nxt = re.match(r'\s*(\S+)', text[b:])
+                phrase = _ws(text[a:b]) + (' ' + nxt.group(1).strip('.,;:)"”’\'') if nxt else '')
+                g = guarded[(phrase, slug, 'shortened' if (a, slug) in starts else 'removed')]
+                g[0] += 1
+                g[1].add(fn[:-3])
+    return {rec['slug']: {'briefs': sorted(per.get(rec['slug'], ()), key=lambda b, c=per.get(rec['slug'], {}): (-c[b], node_layer.get(b, 99), node_ix.get(b, 10 ** 6), b)),
+                          'count': sum(per.get(rec['slug'], {}).values())} for rec in recs}, guarded
+
 
 def build(reg_dir=None):
     """→ (snapshot, diagnostics). Deterministic: the same inputs give the same snapshot."""
@@ -647,27 +674,8 @@ def build(reg_dir=None):
         rec['slug'] = slug
 
     # brief mentions (and the phrases the Computation / Computing guard keeps out)
-    mt, bare = Matcher(recs), Matcher(recs, guard=False)
-    per, guarded = defaultdict(Counter), defaultdict(lambda: [0, set()])
-    for fn in sorted(f for f in os.listdir(BRIEFS) if f.endswith('.md')):
-        with open(os.path.join(BRIEFS, fn), encoding='utf-8') as fh:
-            text = fh.read()
-        kept, starts = set(), set()
-        for a, b, slug in mt.spans(text):
-            per[slug][fn[:-3]] += 1
-            kept.add((a, b, slug))
-            starts.add((a, slug))
-        for a, b, slug in bare.spans(text):
-            if (a, b, slug) not in kept:
-                nxt = re.match(r'\s*(\S+)', text[b:])
-                phrase = _ws(text[a:b]) + (' ' + nxt.group(1).strip('.,;:)"”’\'') if nxt else '')
-                g = guarded[(phrase, slug, 'shortened' if (a, slug) in starts else 'removed')]
-                g[0] += 1
-                g[1].add(fn[:-3])
-    for rec in recs:
-        c = per.get(rec['slug'], Counter())
-        rec['mentions'] = {'briefs': sorted(c, key=lambda b: (-c[b], node_layer.get(b, 99), node_ix.get(b, 10 ** 6), b)),
-                           'count': sum(c.values())}
+    ment, guarded = count_mentions(recs, node_layer, node_ix)
+    for rec in recs: rec['mentions'] = ment[rec['slug']]
     # co-developers: every organisation the register names in a machine's org string beside the builder the machine is filed
     # under ("Harvard / MIT / QuEra", "RIKEN with AIST, NICT, …") — the machine is listed on their pages too (27 Sep 2026)
     slug_of_machine = {i: rec['slug'] for rec in recs for i in rec['machines']}
@@ -993,6 +1001,14 @@ def main(argv):
         write(snap)
         print('wrote %s: %d organisations (register imported %s)'
               % (os.path.relpath(OUT, ROOT), snap['source']['organisations'], snap['source']['imported']))
+        return 0
+    if '--mentions' in argv:
+        snap = json.load(open(OUT, encoding='utf-8')); G = json.load(open(os.path.join(ROOT, 'data', 'graph.json'), encoding='utf-8'))
+        new, _ = count_mentions(snap['organisations'], {n['id']: n.get('layer', 99) for n in G['nodes']}, {n['id']: i for i, n in enumerate(G['nodes'])})
+        moved = [o['slug'] for o in snap['organisations'] if o['mentions'] != new[o['slug']]]
+        for o in snap['organisations']: o['mentions'] = new[o['slug']]
+        write(snap)
+        print('mentions counted anew: %d of %d organisations changed: %s' % (len(moved), len(snap['organisations']), ', '.join(moved)))
         return 0
     if '--check' in argv:
         snap_file = None

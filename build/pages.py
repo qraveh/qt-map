@@ -225,6 +225,8 @@ class Site:
             card = cards.machine_card_html(mid, lang, base)
             oslug = self.org_of.get(mid)
             orgline = (f'<p class="recorg"><a href="{self.href("organisation", oslug, lang)}">{html.escape(m["org"])}</a></p>' if oslug else f'<p class="recorg">{html.escape(m["org"])}</p>')
+            mk = lists.W.MADE_BY.get(mid)          # filed under the centre that runs it: the maker stands first, as in the list
+            if mk: orgline = f'<p class="recorg"><a href="{self.href("organisation", mk, lang)}">{html.escape(next(o["name"] for o in self.orgs if o["slug"] == mk))}</a> · {cards.T(lang, "at ", "на площадке: ", "באתר: ")}' + orgline[len('<p class="recorg">'):]
             pics = self.gallery('machine:' + mid, lang)
             name = m['name']; p = self.path.get(m['map_path'])
             q = m.get('physical_qubits_num')
@@ -260,12 +262,13 @@ class Site:
         if not hasattr(self, 'card'): self.card = org_card.Card(self.orgs, self.mach, self.node, self.path, self.G['layers'])
         for o in self.orgs:
             prof = self.card.html(o, lang, base)   # the page's h1 carries the name
-            pics = ''.join(media.gallery_html('machine:' + mid, lang, self.rel(lang), n=1) for mid in o.get('machines', [])[:6])
+            own = lists.machines_of(o)[0]
+            pics = ''.join(media.gallery_html('machine:' + mid, lang, self.rel(lang), n=1) for mid in own[:6])
             if pics: pics = f'<section class="pictures"><h3>{t["pictures"]}</h3>{pics}</section>'
-            desc = ' · '.join(x for x in [o.get('tier', ''), o.get('segment', ''), o.get('country', '')] if x) + (' — %d %s' % (len(o.get('machines', [])), t['mach'].lower()) if o.get('machines') else '')
+            desc = org_card.about(o, lang) or ' · '.join(x for x in [cards.T(lang, *lists.KINDS[lists.kind_of(o)]), lists.place_of(o, lang)] if x) + (' — %d %s' % (len(own), t['mach'].lower()) if own else '')
             body = f'<h1 class="rectitle">{html.escape(o["name"])}</h1>{prof}{pics}'
             img = None
-            for mid in o.get('machines', []):
+            for mid in own:
                 img = self.first_image('machine:' + mid)
                 if img: break
             self.write('organisation', o['slug'], lang, o['name'], desc, body, image=img)
@@ -299,7 +302,7 @@ class Site:
         self.write('machine', 'index', lang, t['mach'], t['mach'] + ' — Quantum Technology Atlas', f'<h1 class="rectitle">{t["mach"]} · {len(self.mach)}</h1>' + lists.page('machines', self.rel(lang), '../', ''.join(rows), self.CSS))
         rows = ''.join('<li><a href="%s">%s</a>%s</li>' % (self.href('architecture', p['id'], lang), html.escape(pick(lang, p)), (' — %s' % html.escape(t['chip'] % pick(lang, p.get('short') or {}))) if pick(lang, p.get('short') or {}) else '') for p in self.G['paths'])
         self.write('architecture', 'index', lang, t['arch'], t['arch'] + ' — Quantum Technology Atlas', f'<h1 class="rectitle">{t["arch"]} · {len(self.G["paths"])}</h1><ul>{rows}</ul>')
-        rows = ''.join('<li><a href="%s">%s</a> — %s%s</li>' % (self.href('organisation', o['slug'], lang), html.escape(o['name']), html.escape(o.get('country', '') or ''), (' · %d %s' % (len(o['machines']), t['mach'].lower())) if o.get('machines') else '') for o in self.orgs)
+        rows = ''.join('<li><a href="%s">%s</a> — %s%s</li>' % (self.href('organisation', o['slug'], lang), html.escape(o['name']), html.escape(lists.place_of(o, lang)), (' · %d %s' % (len(lists.machines_of(o)[0]), t['mach'].lower())) if lists.machines_of(o)[0] else '') for o in self.orgs)
         self.write('organisation', 'index', lang, t['org'], t['org'] + ' — Quantum Technology Atlas', f'<h1 class="rectitle">{t["org"]} · {len(self.orgs)}</h1>' + lists.page('companies', self.rel(lang), '../', f'<ul>{rows}</ul>', self.CSS))
 
     def sitemap(self):

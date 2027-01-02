@@ -13,7 +13,7 @@ What it prints and where each part comes from:
 An organisation without a profile prints the parts the Atlas has. Headings stand one level under the page's title; the class names
 begin with `oc-`, their styles are ORG_CSS, a part of record.css.
 """
-import html, json, os, re
+import collections, html, json, os, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 import regvocab
@@ -53,13 +53,14 @@ def words(v, L):
     return pick(L, v) if isinstance(v, dict) and 'en' in v else str(v)
 
 
-def money(L, n, cur):
-    """«EUR 545000000» → €545M, €545 млн; kept left to right inside Hebrew"""
-    u, x = '', float(n)
-    for lim, w in ((1e9, ('B', '\u00a0млрд', 'B')), (1e6, ('M', '\u00a0млн', 'M')), (1e3, ('K', '\u00a0тыс.', 'K'))):
-        if x >= lim: x /= lim; u = T(L, *w); break
-    s = '%g' % (round(x) if x >= 1000 else float('%.4g' % x))
-    return '\u2066%s%s%s\u2069' % (CUR.get(cur, cur + ' '), s.replace('.', ',') if L == 'ru' else s, u)
+def money(L, n, cur, short=False):
+    """«EUR 545000000» → €545 million, €545 млн, €545 מיליון; short: €545M, for a tile or a table's cell. Four significant digits, the decimal point in
+    every language (as in the briefs), an amount under a million in full; kept left to right inside Hebrew"""
+    u, x = '', float(n); c = CUR.get(cur, cur + ' ')
+    for lim, a, w in ((1e9, ('B', '\u00a0млрд', 'B'), ('billion', 'млрд', 'מיליארד')), (1e6, ('M', '\u00a0млн', 'M'), ('million', 'млн', 'מיליון'))) + (((1e3, ('K', '\u00a0тыс.', 'K'), None),) if short else ()):
+        if x >= lim: x /= lim; u = T(L, *a) if short else '\u00a0' + T(L, *w); break
+    s = '{:,}'.format(int(x)) if x >= 1000 else '%g' % float('%.4g' % x)
+    return '\u2066%s%s%s\u2069' % (c, s, u) if short or L != 'he' or not u else '\u2066%s%s\u2069%s' % (c, s, u)
 
 
 def event_text(L, e):
@@ -84,21 +85,41 @@ def day(L, d):
 def name(s): return '<bdi>%s</bdi>' % esc(s)   # a name of a machine, a company or a person keeps its own direction inside Hebrew
 
 
-def staff(L, f): return qn(L, f['n']) + ('+' if f.get('over') or str(words(f.get('v', ''), 'en')).strip().endswith('+') else '')
+def more(f): return bool(f.get('over')) or str(words(f.get('v', ''), 'en')).strip().endswith('+')   # the source says "more than"
 
 
-def dates(L, s): return re.sub(r'\b(?:19|20)\d\d-\d\d(?:-\d\d)?\b', lambda m: day(L, m.group(0)), s)   # the ISO dates inside a brief's line
+def staff(L, f): return qn(L, f['n']) + ('+' if more(f) else '')
+
+
+def dates(L, s):
+    """the ISO dates inside a brief's line in words: 2026-06-17 → 17 Jun 2026, 2026-01-19/20 → 19–20 Jan 2026"""
+    s = re.sub(r'\b((?:19|20)\d\d-\d\d-)(\d\d)/(\d\d)\b', lambda m: '%d–%s' % (int(m.group(2)), day(L, m.group(1) + m.group(3))), s)
+    return re.sub(r'\b(?:19|20)\d\d-\d\d(?:-\d\d)?\b', lambda m: day(L, m.group(0)), s)
 
 
 def host(u):
     m = re.match(r'https?://(?:www\.)?([^/]+)', u); return m.group(1) if m else u
 
 
-def qn(L, q): return '{:,}'.format(int(q)).replace(',', '\u00a0' if L == 'ru' else ',') if int(q) >= 10000 or L == 'en' else str(int(q))
+def qn(L, q): return '{:,}'.format(int(q))   # «1,121» in every language, as the Atlas writes its numbers
 
 
 def qubits(L, q):
     return T(L, '%s qubit%s' % (qn(L, q), '' if int(q) == 1 else 's'), '%s %s' % (qn(L, q), regvocab.ru_plural(q, regvocab.PLURAL['qubits'])), regvocab.he_count(qn(L, q), regvocab.PLURAL_HE['qubits']))
+
+
+ROAD_Y = {'no date': ('no date given', 'срок не назван', 'ללא תאריך'), 'within the decade': ('within the decade', 'до конца десятилетия', 'עד סוף העשור')}
+
+
+def promised(q):
+    """the logical qubits a roadmap promises, as the register's text gives them before its remark: «10 / 100», «40,000–80,000», «1,000+»; '' where none are published"""
+    m = re.match(r'hundreds \(([\d,]+-[\d,]+)\)', q); q = m.group(1) if m else re.sub(r'\s*(?:\(.*|logical.*)$', '', q)
+    return q.replace('-', '–') if re.match(r'\d', q) else ''
+
+
+def about(o, L):
+    """the opening sentences of the card, for the page's description in search engines; '' without a profile"""
+    return words((profiles()['profiles'].get(o['slug']) or {}).get('about') or '', L)
 
 
 class Card:
@@ -106,7 +127,7 @@ class Card:
         import lists, org_knowledge
         self.lists, self.mach, self.node, self.path, self.layers = lists, machines, nodes, paths, layers
         self.by = {o['slug']: o for o in organisations}; self.K = org_knowledge.Knowledge(organisations, LANGS)
-        self.row = {r[0]: dict(zip(lists.M_COLS, r)) for r in lists.machine_rows()}
+        self.row = {r[0]: dict(zip(lists.M_COLS, r)) for r in lists.machine_rows()}; self.code = {lists.code_name(c): lists.code_names(c) for m in machines.values() for c in m.get('codes_run') or []}
 
     # ---------- parts
     def src(self, L, f):
@@ -126,7 +147,7 @@ class Card:
         if k in ('funding_total', 'valuation', 'revenue') and f.get('n'):
             s = '<b>%s</b>' % esc(money(L, f['n'], f['cur']))
             if f.get('over'): s = esc(T(L, 'over ', 'более ', 'מעל ')) + s
-            if f.get('period'): s += ' ' + esc(T(L, 'in ', 'за ', 'ב־') + words(f['period'], L))
+            if f.get('period'): w = words(f['period'], L); s += ' ' + esc(T(L, 'in ', 'за ', 'ב' if re.match('[א-ת]', w) else 'ב-') + w)
             return s + ('<small>%s</small>' % esc(words(f['covers'], L)) if f.get('covers') else '')
         if k == 'employees': return '<b>%s</b>%s' % (esc(staff(L, f) if f.get('n') else words(v, L)), '<small>%s</small>' % esc(words(f['covers'], L)) if f.get('covers') else '')
         if k == 'ceo': return name(v) + (', ' + esc(words(f['title'], L)) if f.get('title') else '') + (', ' + esc(T(L, 'since ', 'с ', 'מאז ') + day(L, f['since'])) if f.get('since') else '')
@@ -144,7 +165,7 @@ class Card:
             if g is not group: out.append('%s<h3>%s</h3><dl class="oc-facts">' % ('</dl>' if group else '', esc(T(L, *g[0])))); group = g
             note = ('<small class="oc-not">%s</small>' % esc(words(f['note'], L)) if f.get('note') else '') + (
                 '<small class="oc-not">%s: %s <span class="oc-src">%s</span></small>' % (esc(T(L, 'Elsewhere', 'В другом источнике', 'במקור אחר')), esc(words(f['conflict'], L)), self.src(L, {'src': f.get('conflict_src')})) if f.get('conflict') else '')
-            meta = ' · '.join(x for x in (esc(T(L, 'as of ', 'на ', 'נכון ל־') + day(L, f['asof'])) if f.get('asof') and k not in ('founded', 'founders', 'origin') else '', self.src(L, f)) if x)
+            meta = ' · '.join(x for x in (esc(T(L, 'as of ', 'на ', 'נכון ל-') + day(L, f['asof'])) if f.get('asof') and k not in ('founded', 'founders', 'origin') else '', self.src(L, f)) if x)
             out.append('<div class="oc-f"><dt>%s</dt><dd>%s%s<span class="oc-src">%s%s</span></dd></div>' % (esc(T(L, *t)), self.value(L, k, f, p), note, meta,
                        '' if f.get('chk', 2) >= 2 else ' · ' + esc(T(L, 'read once', 'прочитано один раз', 'נקרא פעם אחת'))))
         return ''.join(out) + '</dl>' if out else ''
@@ -163,7 +184,7 @@ class Card:
         for r in rows:
             y, m = r['d'] // 10000, r['d'] // 100 % 100
             out.append('<tr><th scope="row"><a href="%smachine/%s.html">%s</a><small>%s%s</small></th><td class="oc-st"><span class="oc-dot oc-s%d"></span>%s</td><td class="num%s" data-l="%s">%s</td><td class="num%s" data-l="%s"><span dir="ltr">%s</span></td><td>%s</td><td class="num%s">%s</td></tr>' % (
-                b, ea(r['id']), name(r['name']), esc(T(L, *FAMN[r['fam']])), (' · ' + name(r['org'])) if org else '', r['st'], esc(T(L, *self.lists.STATUS_N[self.lists.STATUS[r['st']]])),
+                b, ea(r['id']), name(r['name']), esc(T(L, *FAMN[r['fam']])), (' · ' + name(r['org'])) if org else (esc(T(L, ' · at ', ' · на площадке: ', ' · באתר: ')) + name(r['at'][1])) if r['at'] else '', r['st'], esc(T(L, *self.lists.STATUS_N[self.lists.STATUS[r['st']]])),
                 '' if r['q'] else ' oc-no', ea(T(L, 'qubits', 'кубиты', 'קיוביטים')), esc(qn(L, r['q'])) if r['q'] else '—', '' if r['e2'] else ' oc-no', ea(T(L, '2Q error', 'ошибка 2Q', 'שגיאת 2Q')), (self.err(r['e2']) + ('*' if r['e2c'] else '')) if r['e2'] else '—', esc(', '.join(T(L, *self.lists.ACCESS_CLASSES[a]) for a in r['acc'])),
                 '' if y else ' oc-no', esc(day(L, '%d-%02d' % (y, m) if m else str(y))) if y else '—'))
         star = any(r['e2c'] for r in rows)
@@ -174,46 +195,46 @@ class Card:
         m, e = ('%.1e' % x).split('e'); return '%s×10%s' % (m, ('⁻' if int(e) < 0 else '') + ''.join('⁰¹²³⁴⁵⁶⁷⁸⁹'[int(c)] for c in str(abs(int(e)))))
 
     def kpi(self, L, o, p):
-        F = p.get('facts') or {}; ms = [self.row[i] for i in o.get('machines') or [] if i in self.row]; out = []
+        F = p.get('facts') or {}; ms = [self.row[i] for i in self.lists.machines_of(o)[0] if i in self.row]; out = []
         if ms:
             on = sum(1 for m in ms if m['st'] == 0)
-            out.append((T(L, 'machines in the Atlas', 'машин в Атласе' if len(ms) % 10 != 1 or len(ms) % 100 == 11 else 'машина в Атласе', 'מכונות באטלס'), str(len(ms)), T(L, '%d in operation' % on, '%d в эксплуатации' % on, '%d בהפעלה' % on) if on else ''))
+            out.append((T(L, 'machine%s in the Atlas' % ('' if len(ms) == 1 else 's'), regvocab.ru_plural(len(ms), regvocab.PLURAL['machines']) + ' в Атласе', ('מכונה' if len(ms) == 1 else 'מכונות') + ' באטלס'), str(len(ms)), T(L, '%d in operation' % on, '%d в эксплуатации' % on, '%d בהפעלה' % on) if on else ''))
             big = [m for m in ms if m['st'] < 2 and m['q']]
             if big: x = max(big, key=lambda m: m['q']); out.append((T(L, 'qubits in the largest built', 'кубитов в крупнейшей построенной', 'קיוביטים בגדולה שנבנתה'), qn(L, x['q']), x['name']))
-        when = lambda f: T(L, 'as of ', 'на ', 'נכון ל־') + day(L, f['asof']) if f.get('asof') else ''
+        cov = lambda f: words(f['covers'], L) if (f.get('covers') or {}) and len(words(f['covers'], 'en')) <= 24 else ''   # «the whole corporation» stands on the tile, a longer note in the table below
+        when = lambda f: ', '.join(x for x in (cov(f), T(L, 'as of ', 'на ', 'נכון ל-') + day(L, f['asof']) if f.get('asof') else '') if x)
         if F.get('employees') and F['employees'].get('n'): out.append((T(L, 'staff', 'сотрудников', 'עובדים'), staff(L, F['employees']), when(F['employees'])))
-        if F.get('funding_total') and F['funding_total'].get('n'): out.append((T(L, 'raised', 'привлечено', 'גויסו'), money(L, F['funding_total']['n'], F['funding_total']['cur']) + ('+' if F['funding_total'].get('over') else ''), when(F['funding_total'])))
-        if F.get('revenue') and F['revenue'].get('n'): out.append((T(L, 'revenue', 'выручка', 'הכנסות'), money(L, F['revenue']['n'], F['revenue']['cur']), words(F['revenue'].get('period', ''), L)))
+        if F.get('funding_total') and F['funding_total'].get('n'): out.append((T(L, 'raised', 'привлечено', 'גויסו'), money(L, F['funding_total']['n'], F['funding_total']['cur'], True) + ('+' if F['funding_total'].get('over') else ''), when(F['funding_total'])))
+        if F.get('revenue') and F['revenue'].get('n', 0) >= 1e6: out.append((T(L, 'revenue', 'выручка', 'הכנסות'), money(L, F['revenue']['n'], F['revenue']['cur'], True), ', '.join(x for x in (words(F['revenue'].get('period', ''), L), cov(F['revenue'])) if x)))   # a smaller sum needs the words beside it
         return '<dl class="oc-kpi">%s</dl>' % ''.join('<div><dd>%s</dd><dt>%s%s</dt></div>' % (esc(v), esc(t), '<small>%s</small>' % name(s) if s else '') for t, v, s in out) if len(out) > 1 else ''
 
     def atlas(self, L, o, b, p):
         """everything the Atlas says about it, each line with a link to where it stands"""
-        out = []; sl = o['slug']; own = o.get('machines') or []
+        out = []; sl = o['slug']; own, co, hosted = ([i for i in x if i in self.row] for x in self.lists.machines_of(o))
         tech = lambda i: '<a href="%stechnology/%s.html">%s</a>' % (b, ea(i), esc(pick(L, self.node[i]) if i in self.node else i))
         sec = lambda t, body: out.append('<h3>%s</h3>%s' % (esc(T(L, *t)), body))
         who = self.K.who(sl)
         if who:
             sec(('Work by technology', 'Работы по технологиям', 'עבודה לפי טכנולוגיה'), '<div class="oc-tw"><table class="oc-t oc-who"><thead><tr><th scope="col">%s</th><th scope="col">%s</th><th scope="col">%s</th></tr></thead><tbody>%s</tbody></table></div>' % (
-                tuple(esc(T(L, *t)) for t in (('Technology', 'Технология', 'טכנולוגיה'), ('Role', 'Роль', 'תפקיד'), ('What exactly', 'Что именно', 'מה בדיוק'))) + (''.join('<tr><th scope="row">%s</th><td>%s</td><td>%s</td></tr>' % (tech(x['brief']) if x['brief'] in self.node else '<a href="%sarchitecture/%s.html">%s</a>' % (b, ea(x['brief']), esc(pick(L, self.path.get(x['brief'], {})) or x['brief'])), esc(x['role'][L].lower()), esc(x['what'][L])) for x in who),)))
+                tuple(esc(T(L, *t)) for t in (('Technology', 'Технология', 'טכנולוגיה'), ('Role', 'Роль', 'תפקיד'), ('What exactly', 'Что именно', 'מה בדיוק'))) + (''.join('<tr><th scope="row">%s%s</th><td>%s</td><td>%s</td></tr>' % (tech(x['brief']) if x['brief'] in self.node else '<a href="%sarchitecture/%s.html">%s</a>' % (b, ea(x['brief']), esc(pick(L, self.path.get(x['brief'], {})) or x['brief'])), '<small>%s</small>' % name(x['as'][L]) if x['as'] else '', esc(x['role'][L].lower()), esc(x['what'][L])) for x in who),)))
         have = {e['date'] for e in p.get('events') or []}
         mon = self.K.money(sl, skip=have)
         if mon: sec(('Money and promises named in the briefs', 'Деньги и обещания, названные в обзорах', 'כסף והבטחות שנזכרו בסקירות'), '<ul class="oc-l">%s</ul>' % ''.join('<li>%s <span class="oc-src">%s</span></li>' % (esc(dates(L, x['text'][L])), tech(x['brief']) if x['brief'] in self.node else '') for x in mon))
-        st = {}
-        for s in o.get('stations') or []:
-            if s['id'] in self.node: st.setdefault(self.node[s['id']]['layer'], []).append(s)
+        st, use = {}, collections.Counter(n for i in own or co or hosted for n in {c['node'] for cs in self.mach[i]['layers'].values() for c in cs if c.get('state', 'station') == 'station'} if n in self.node)
+        for n, k in sorted(use.items(), key=lambda x: (-x[1], x[0])): st.setdefault(self.node[n]['layer'], []).append({'id': n, 'machines': k})
         if st: sec(('Technologies of these machines, by layer', 'Технологии этих машин, по слоям', 'הטכנולוגיות של המכונות האלה, לפי שכבה'), '<dl class="oc-lay">%s</dl>' % ''.join('<div><dt>%s</dt><dd>%s</dd></div>' % (esc(pick(L, l)), ', '.join('%s\u00a0<small>%d</small>' % (tech(s['id']), s['machines']) for s in st[l['n']])) for l in self.layers if l['n'] in st))
         if o.get('architectures'): sec(('Architectures', 'Архитектуры', 'ארכיטקטורות'), '<ul class="oc-l">%s</ul>' % ''.join('<li><a href="%sarchitecture/%s.html">%s</a></li>' % (b, ea(a), esc(pick(L, self.path.get(a, {})) or a)) for a in o['architectures']))
         codes = {}
         for i in own:
             for c in (self.row.get(i) or {}).get('codes') or []: codes.setdefault(c, []).append(i)
-        if codes: sec(('Error-correcting codes run on these machines', 'Коды коррекции ошибок, запущенные на этих машинах', 'קודים לתיקון שגיאות שהורצו על המכונות האלה'), '<ul class="oc-l">%s</ul>' % ''.join('<li><bdi>%s</bdi> <span class="oc-src">%s</span></li>' % (esc(c), ', '.join('<a href="%smachine/%s.html">%s</a>' % (b, ea(i), esc(self.mach[i]['name'])) for i in ids)) for c, ids in sorted(codes.items(), key=lambda kv: (-len(kv[1]), kv[0].lower()))))
+        if codes: sec(('Error-correcting codes run on these machines', 'Коды коррекции ошибок, запущенные на этих машинах', 'קודים לתיקון שגיאות שהורצו על המכונות האלה'), '<ul class="oc-l">%s</ul>' % ''.join('<li><bdi>%s</bdi> <span class="oc-src">%s</span></li>' % (esc(T(L, *self.code.get(c, (c, c, c)))), ', '.join('<a href="%smachine/%s.html">%s</a>' % (b, ea(i), esc(self.mach[i]['name'])) for i in ids)) for c, ids in sorted(codes.items(), key=lambda kv: (-len(kv[1]), kv[0].lower()))))
         roads = self.K.roads(own)
         if roads:
             li = []
             for r in roads:
                 R = r['rows']; ok = [x for x in R if x['verdict'] == 'FEASIBLE']; no = [x for x in R if x['verdict'] == 'SHORT']; nm = lambda xs: ', '.join(T(L, *ALGO[x['algorithm_id']]) for x in xs)
-                num = re.match(r'[\d,]+', R[0]['q_r']); s = '<a href="%smachine/%s.html">%s</a>, %s' % (b, ea(r['machine']), esc(self.mach[r['machine']]['name']), esc(R[0]['year']))
-                if num: s += ': ' + esc(T(L, '%s logical qubits promised', 'обещано логических кубитов: %s', 'הובטחו %s קיוביטים לוגיים') % num.group(0))
+                num = promised(R[0]['q_r']); s = '<a href="%smachine/%s.html">%s</a>, %s' % (b, ea(r['machine']), esc(self.mach[r['machine']]['name']), esc(T(L, *ROAD_Y[R[0]['year']]) if R[0]['year'] in ROAD_Y else '\u2066%s\u2069' % R[0]['year'].replace('-', '–').replace('~', '≈')))
+                if num: s += ': ' + esc(T(L, '%s logical qubits promised', 'обещано логических кубитов: %s', 'הובטחו \u2066%s\u2069 קיוביטים לוגיים') % num)
                 s += '. ' + (esc(T(L, 'Enough for: %s.', 'Хватит для: %s.', 'מספיק עבור: %s.') % nm(ok)) + ' ' if ok else '') + (esc(T(L, 'Short for: %s.', 'Не хватит для: %s.', 'לא מספיק עבור: %s.') % nm(no)) if no else '') + (esc(T(L, 'The published plan gives too little to compute.', 'Опубликованный план даёт слишком мало, чтобы посчитать.', 'התוכנית שפורסמה נותנת מעט מכדי לחשב.')) if not ok and not no else '')
                 li.append('<li>%s</li>' % s)
             sec(('The roadmap against the target algorithms', 'Дорожная карта и целевые алгоритмы', 'מפת הדרכים מול אלגוריתמי היעד'), '<ul class="oc-l">%s</ul>' % ''.join(li))
@@ -234,25 +255,23 @@ class Card:
             by = {}
             for x in F['listing']['v']: by.setdefault(x['ticker'], []).append(x['exchange'])
             ident.append('; '.join('%s: %s' % (', '.join(v), k) for k, v in by.items()))
-        ident.append(lists.place_of(o, L)); ident += ([T(L, 'founded in %s', 'основана в %s', 'הוקמה ב־%s') % str(F['founded']['v'])[:4]] if F.get('founded') else [])
+        ident.append(lists.place_of(o, L)); ident += ([T(L, 'founded in %s', 'основана в %s', 'הוקמה ב-%s') % str(F['founded']['v'])[:4]] if F.get('founded') else [])
         out.append('<p class="oc-id">%s</p>' % ' · '.join(esc(x) for x in ident if x))
         ln = p.get('links') or {}; site = ln.get('site') or o.get('url')
         links = (['<a href="%s" target="_blank" rel="noopener">%s</a>' % (ea(site if re.match('https?://', site) else 'https://' + site), esc(host(site if re.match('https?://', site) else 'https://' + site)))] if site else []) + ['<a href="%s" target="_blank" rel="noopener">%s</a>' % (ea(ln[k]), esc(T(L, *t))) for k, t in LINK_T.items() if ln.get(k)]
         if links: out.append('<p class="oc-links">%s</p>' % ''.join(links))
         if p.get('about'): out.append('<p class="oc-about">%s</p>' % esc(words(p['about'], L)))
-        elif o.get('note'): out.append('<p class="oc-about" lang="en">%s</p>' % esc(o['note']))
         out.append(self.kpi(L, o, p))
         h2 = lambda t, n=None: '<h2 class="oc-h">%s%s</h2>' % (esc(T(L, *t)), ' <small>%d</small>' % n if n else '')
-        own, co = [i for i in o.get('machines') or [] if i in self.row], [i for i in o.get('co_machines') or [] if i in self.row]
-        hosted = [h['machine'] for h in o.get('hosts') or [] if h['machine'] in self.row and h['machine'] not in own + co]
+        own, co, hosted = ([i for i in x if i in self.row] for x in lists.machines_of(o))
         if own: out.append(h2(('Quantum computers', 'Квантовые компьютеры', 'מחשבים קוונטיים'), len(own)) + self.mtable(L, b, own))
         if co: out.append(h2(('Built with others', 'Построены вместе с другими', 'נבנו עם אחרים'), len(co)) + self.mtable(L, b, co, org=True))
-        if hosted: out.append(h2(('Machines of others on its site', 'Чужие машины на этой площадке', 'מכונות של אחרים באתר הזה'), len(set(hosted))) + self.mtable(L, b, sorted(set(hosted)), org=True))
+        if hosted: out.append(h2(('Machines of others on its site', 'Чужие машины на этой площадке', 'מכונות של אחרים באתר הזה'), len(hosted)) + self.mtable(L, b, hosted, org=True))
         fx = self.facts(L, p)
         if fx: out.append(h2(('About the company', 'О компании', 'על החברה') if lists.is_company(o) else ('About it', 'Об организации', 'על הארגון')) + fx)
         gaps = [T(L, *t).lower() for k, t in FACT_T if k in (p.get('gaps') or []) and k not in F]
         if p.get('checked'):
-            out.append('<p class="oc-src oc-chk">%s%s</p>' % (esc(T(L, 'Every line above was read at its source twice, by two independent readings, on %s.', 'Каждая строка выше прочитана в своём источнике дважды, двумя независимыми чтениями, %s.', 'כל שורה למעלה נקראה במקורה פעמיים, בשתי קריאות בלתי תלויות, ב־%s.') % day(L, p['checked'])) if p.get('double') else '',
+            out.append('<p class="oc-src oc-chk">%s%s</p>' % (esc(T(L, 'Every line above was read at its source twice, by two independent readings, on %s.', 'Каждая строка выше прочитана в своём источнике дважды, двумя независимыми чтениями, %s.', 'כל שורה למעלה נקראה במקורה פעמיים, בשתי קריאות בלתי תלויות, ב-%s.') % day(L, p['checked'])) if all(x.get('chk', 0) >= 2 for x in list(F.values()) + list(p.get('events') or [])) else '',
                        (' ' + esc(T(L, 'Looked for and not found: %s.', 'Искали и не нашли: %s.', 'חיפשנו ולא מצאנו: %s.') % ', '.join(gaps))) if gaps else ''))
         ev = self.events(L, p)
         if ev: out.append(h2(('History', 'История', 'היסטוריה')) + ev)

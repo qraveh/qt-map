@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """The words the two lists of the main page understand beside the names the register prints (2 Jan 2027, build/lists.py).
 
-Only for search, except CITY: nothing here states a fact about a machine or a company.
+Only for search, except CITY, CODE and MADE_BY: nothing else here states a fact about a machine or a company.
   CITY    a city as Russian and Hebrew write it; the lists and the cards print it in the page's language
   SAID    how an organisation's name is said or typed in Russian and in Hebrew, its usual abbreviations
   TYPED   the same for the words of the machines' names («виллоу» is Willow)
@@ -9,6 +9,9 @@ Only for search, except CITY: nothing here states a fact about a machine or a co
   REGION  the part of the world a country is looked for under
   FAM     the other names of a hardware family
   SKIP    words of a question that name no row («машины из Германии» asks for Germany)
+  STATE   the other words for a status («запланированные», «работающие», «retired»)
+  CODE    an error-correcting code as the lists and the cards print it in Russian and in Hebrew; a code written [[n,k,d]] needs no entry
+  MADE_BY the maker of a machine that the register files under the centre that runs it; the register's own text of the row names the maker
 """
 CITY = {
     'Albuquerque': ('Альбукерке', 'אלבקרקי'), 'Ann Arbor': ('Анн-Арбор', 'אן ארבור'), 'Barcelona': ('Барселона', 'ברצלונה'), 'Beijing': ('Пекин', 'בייג׳ינג'),
@@ -74,4 +77,26 @@ FAM = {
     'DEFECT': 'nv diamond colour color centre center алмаз алмазные вакансии центры окраски יהלום', 'TOPO': 'majorana майорана топологический מיורנה', 'ANNEAL': 'annealing annealer отжиг аннилер הרפיה'}
 SKIP = ('the a an of in on at from by with and or for to all list quantum computer computers machine machines company companies firm firms startup startups vendor vendors '
         'из в во на от по с со у и или для все всё список квантовый квантовые квантовая компьютер компьютеры компьютеров машина машины машин компания компании компаний фирма фирмы стартап стартапы '
+        'year years founded established год года году годы годах лет основана основаны основанные основанная созданы созданные שנה שנת שנים הוקמה הוקמו '
         'את של על עם או כל רשימה רשימת קוונטי קוונטית קוונטיים מחשב מחשבים מכונה מכונות חברה חברות סטארטאפ')
+STATE = {
+    'DEPLOYED': 'running operational operating installed deployed live working работает работающие работающая действующие действующая установлена установленные эксплуатируемые פועל פועלת פועלות מותקנת מותקנות',
+    'DEMONSTRATED': 'demonstrated shown lab продемонстрированные показана показанные лабораторные הודגמו מודגמת',
+    'ANNOUNCED': 'announced анонсированные анонс объявлена объявленные הוכרזו מוכרזת',
+    'PLANNED': 'planned future plan plans roadmap запланированные запланированная планируемые планируется план планы будущие מתוכננת מתוכננות מתוכננים עתידית עתידיות',
+    'RETIRED': 'retired decommissioned past old выведенные выведенная списанные старые закрытые הוצאה הוצאו ישנות'}
+CODE = {
+    'quantum_repetition': ('код с повторением', 'קוד חזרה'), 'rotated_surface': ('повёрнутый поверхностный', 'משטח מסובב'), 'surface': ('поверхностный', 'משטח'), 'surface-17': ('поверхностный на 17 кубитах', 'משטח על 17 קיוביטים'),
+    'steane': ('код Стина', 'Steane'), 'concatenated_steane': ('каскадный код Стина', 'Steane משורשר'), 'toric': ('торический', 'טורי'), 'dual_rail': ('двухрельсовый', 'מסילה כפולה'),
+    'google_dynamic_surface': ('динамический поверхностный', 'משטח דינמי'), 'triangular_color': ('треугольный цветовой', 'צבע משולש'), '488_color': ('цветовой 4.8.8', 'צבע 4.8.8'), 'floquet_color': ('цветовой код Флоке', 'צבע פלוקה'),
+    'honeycomb_floquet': ('сотовый код Флоке', 'חלת דבש פלוקה'), 'two-legged-cat': ('двухкомпонентный кошачий', 'חתול דו-רגלי'), 'cat_repetition': ('код с повторением на кошачьих кубитах', 'קוד חזרה על קיוביטי חתול'),
+    'qcga': ('квазициклический (qLDPC)', 'קוואזי-מחזורי (qLDPC)'), 'bacon_shor': ('код Бэкона–Шора', 'Bacon–Shor'), 'generalized_shor': ('обобщённый код Шора', 'Shor מוכלל'), 'shor_nine': ('код Шора [[9,1,3]]', 'Shor [[9,1,3]]'),
+    'spacetime_circuit': ('пространственно-временной код схемы', 'מרחב-זמן של המעגל'), 'hagiwara_nakayama_deletion': ('код удалений Хагивары–Накаямы', 'Hagiwara–Nakayama נגד השמטות'), 'holographic': ('голографический', 'הולוגרפי'),
+    'qac': ('коррекция квантового отжига', 'תיקון להרפיה קוונטית'), 'twist_defect_surface': ('поверхностный с дефектами скручивания', 'משטח עם פגמי פיתול'), 'dynamic_compass': ('динамический компасный', 'מצפן דינמי'),
+    'multimodegkp': ('многомодовый GKP', 'GKP רב-אופני'), 'tesseract_gkp': ('GKP на тессеракте', 'GKP טסרקט'), 'gkp-cluster-state': ('кластерное состояние GKP', 'מצב אשכול GKP'), 'fock_0n': ('фоковский 0–N', 'פוק 0–N'),
+    'dfs_qec_10_1_4': ('[[10,1,4]] в подпространстве без декогеренции', '[[10,1,4]] בתת-מרחב חסין דה-קוהרנטיות'), '4d_surface': ('четырёхмерный поверхностный', 'משטח ארבע-ממדי'),
+    'lr_enhanced_surface': ('поверхностный с дальними связями', 'משטח עם קישורים ארוכי טווח'), 'quantum_double': ('квантовый дубль', 'quantum double'), 'qubit_golay': ('код Голея', 'Golay'),
+    'stellated_dodecahedron_css': ('CSS-код звёздчатого додекаэдра', 'CSS של דודקהדרון מכוכב'), 'yb_erasure': ('код со стиранием на Yb', 'מחיקה ב-Yb'),
+    'xzzx': ('XZZX', 'XZZX'), 'gkp': ('GKP', 'GKP'), 'heavy_hex': ('heavy hex', 'heavy hex'), 'iceberg': ('iceberg', 'iceberg'), 'matching': ('matching', 'matching'), 'generalized_bicycle': ('generalized bicycle', 'generalized bicycle'),
+    'carbon': ('carbon', 'carbon'), 'many_hypercube': ('many-hypercube', 'many-hypercube'), 'c4_helix': ('C4 helix', 'C4 helix')}
+MADE_BY = {'psnc-piast-q': 'alpine-quantum-technologies', 'it4i-vlq': 'iqm', 'fraunhofer-ehningen': 'ibm', 'basq-system-two': 'ibm'}

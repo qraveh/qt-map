@@ -24,7 +24,7 @@ function go(f){ try{ history.pushState(null,'',f||location.pathname+location.sea
 function open(kind,str,push){ if(window.__expandMap)window.__expandMap(); on=kind; paint(); if(push)go('#'+kind);
   need(function(){ if(!on)return; if(!X){ box.textContent=''; X=window.__Lists.mount(box,{kind:on,href:href,map:toMap,find:toFind,changed:function(k){ on=k; paint(); }}); }
     if(str==null)X.show(on); else X.restore(on,str); if(push)X.focus(); }); }
-function leave(push){ if(!on)return; on=''; document.documentElement.classList.remove('lx-lock'); paint(); if(push)go(window.__mapFrag?window.__mapFrag():''); if(window.__setView)window.__setView(window.__getView()); }
+function leave(push){ if(!on)return; on=''; document.documentElement.classList.remove('lx-lock'); box.classList.remove('lx-facon'); paint(); if(push)go(window.__mapFrag?window.__mapFrag():''); if(window.__setView)window.__setView(window.__getView()); }
 function toMap(id){ leave(true); if(window.__showMachine)window.__showMachine(id); }
 function toFind(q){ if(window.__find){ window.__find.open(null); window.__find.search(q,{scope:'this'}).then(function(n){ if(n)window.__find.go(0); }); } }
 function address(){ if(location.href===seen&&Date.now()-at<120)return; seen=location.href; at=Date.now(); var m=RX.exec(location.hash||''); if(m){ var was=on, r=box.getBoundingClientRect(); open(m[1],m[2]||''); if(!was||r.bottom<barH()+80||r.top>window.innerHeight-80)reveal(); } else if(on&&/^#?$|^#(map|map:.*|station-.*|machine-.*|architecture-.*)$/.test(location.hash||''))leave(); }   // another anchor of the page: the list stays on the stage

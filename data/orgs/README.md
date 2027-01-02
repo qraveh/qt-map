@@ -30,7 +30,7 @@ and not found is named in `gaps`, and the card says so.
  "usd": {"asof", "src", "per_eur": {"USD": 1.0585, …}},            the rates by which the list orders sums in different currencies; the sums themselves are printed in the currency of the source
  "profiles": {"<slug>": {
    "kind":   public | private | subsidiary | division | state | university | laboratory | computing-centre
-   "city":   {"en","ru","he"}, "cc": "FI"                           the head office; for a unit of a corporation, the unit's
+   "city":   {"en","ru","he"}, "cc": "FI"                           the head office; for a unit of a corporation, the unit's; an empty city: no source read names the head office, `hq` stands in `gaps`
    "about":  {"en","ru","he"}                                       two or three sentences, nothing the facts below do not carry
    "links":  {"site","news","investors","docs","roadmap"}
    "checked": "2027-01-02"                                          the day the pages were read

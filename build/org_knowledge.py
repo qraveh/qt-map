@@ -15,7 +15,7 @@ import csv, json, os, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REF = re.compile(r'\s*(?:\[[A-Z](?:/[A-Z])?\]\s*)?\[(?:G:[A-Z0-9-]+|\d+(?:[-–]\d+)?)\](?:\s*[,;]?\s*(?:\[[A-Z](?:/[A-Z])?\]\s*)?\[(?:G:[A-Z0-9-]+|\d+(?:[-–]\d+)?)\])*')
-GRADE = re.compile(r'\s*\[[A-Z](?:/[A-Z])?\](?=[\s.,;)]|$)')
+GRADE = re.compile(r'\s*\[[A-Z](?:/[A-Z])?\](?=[\s.,;)\[]|$)')
 
 
 def plain(s):
@@ -41,7 +41,7 @@ def _economics(text, pos):
 class Knowledge:
     def __init__(self, organisations, langs):
         import orgs
-        mt = orgs.Matcher(organisations); self.langs = langs; self._who, self._money, self._facts = {}, {}, {}
+        mt = orgs.Matcher(organisations); called = {o['slug']: {str(x).lower() for x in [o['name']] + list(o.get('aliases') or [])} for o in organisations}; self.langs = langs; self._who, self._money, self._facts = {}, {}, {}
 
         def slugs(s):
             out = []
@@ -57,11 +57,12 @@ class Knowledge:
             P = {L: _economics(T[L], pos[0]) for L in langs}
             if len({(len(t), len(m)) for t, m in P.values()}) != 1: raise SystemExit('org_knowledge: the economics section of %s differs between the languages' % bid)
             for i, r in enumerate(P['en'][0]):
-                for sl in slugs(r[0]): self._who.setdefault(sl, []).append({'brief': bid, 'role': {L: plain(P[L][0][i][1]) for L in langs}, 'what': {L: plain(P[L][0][i][3]) for L in langs}})
+                for sl in slugs(r[0]): self._who.setdefault(sl, []).append({'brief': bid, 'role': {L: plain(P[L][0][i][1]) for L in langs}, 'what': {L: plain(P[L][0][i][3]) for L in langs},
+                                                                          'as': {L: plain(P[L][0][i][0]) for L in langs} if plain(r[0]).lower() not in called[sl] else None})   # the row's own name, where it is not the organisation's: a laboratory of it, or several together
             for i, ln in enumerate(P['en'][1]):
                 for sl in slugs(' · '.join(ln.split(' · ')[:3])): self._money.setdefault(sl, []).append({'brief': bid, 'text': {L: plain(P[L][1][i]) for L in langs}})
         for k, v in json.load(open(os.path.join(ROOT, 'data', 'facts.json'), encoding='utf-8')).items():
-            for sl in slugs(v['text']): self._facts.setdefault(sl, []).append({'key': k, 'date': v['date'], 'text': v['text'], 'url': v['url']})
+            for sl in slugs(v['text']): self._facts.setdefault(sl, []).append({'key': k, 'date': v['date'], 'text': plain(v['text']), 'url': v['url']})
         self._roads = {}
         for r in csv.DictReader(open(os.path.join(ROOT, 'data', 'register', 'roadmap-feasibility.csv'), encoding='utf-8')):
             self._roads.setdefault(r['machine_id'], {}).setdefault(r['roadmap_id'], []).append(r)

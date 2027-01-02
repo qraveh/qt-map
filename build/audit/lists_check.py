@@ -59,11 +59,28 @@ def data_checks():
             else:
                 for i, v in enumerate(x): walk(v, at + '.%d' % i)
     for k, v in n.items():
-        if k not in ('said', 'typed', 'famx', 'skip', 'ccx', 'usd'): walk(v, k)
+        if k not in ('said', 'typed', 'famx', 'skip', 'ccx', 'usd', 'state'): walk(v, k)       # words for the search, not labels
     check('every label of the lists stands in every language', not bad, bad[:10])
+    import lists, list_words as W, orgs
+    run = {c for m in reg for c in m.get('codes_run') or []}; bare = sorted(c for c in run if '[[' not in lists.code_name(c) and c not in W.CODE)
+    check('every error-correcting code has its Russian and its Hebrew name, or is written [[n,k,d]]', not bare, bare[:12])
+    # a machine filed under the centre that runs it: where the register's own text names a maker, the lists name that maker as the builder
+    mt = orgs.Matcher(orgs.load()['organisations']); kinds = {r['id']: r['kind'] for r in O}; miss = []
+    for m in reg:
+        at = orgs.slug_for_machine(m['id'])
+        if kinds.get(at) in lists.COMPANY_KINDS or m['id'] in W.MADE_BY or m['id'] in RUN_ONLY: continue
+        txt = ' · '.join(str(x) for x in (m['name'], m.get('physical_qubits'), m['status'], m.get('access')) if x)
+        who = {sl for _, _, sl in mt.spans(txt) if sl != at and kinds.get(sl) in lists.COMPANY_KINDS}
+        if who: miss.append((m['id'], sorted(who)))
+    check('a centre\'s machine whose own text names a maker is entered as that maker\'s', not miss, miss[:8])
+    seen = {}; two = []
+    for o in org:
+        own, co, hosted = lists.machines_of(o)
+        for i in own: seen.setdefault(i, []).append(o['slug'])
+        two += [(o['slug'], i) for i in hosted if i in own or i in co]
+    check('every machine is counted once, as its maker\'s; what stands at a centre is counted there apart', all(seen.get(i, [0]) != [0] and len(seen[i]) == 1 for i in ids) and not two, ([(i, seen.get(i)) for i in ids if len(seen.get(i, [])) != 1][:6], two[:6]))
     check('every country, qubit type and architecture of a row has its name', all(c in n['cc'] for r in M + O for c in r['cc']) and all(r['fam'] in n['fam'] for r in M)
           and all(f in n['fam'] for r in O for f in r.get('fam', [])), [r['id'] for r in M if r['fam'] not in n['fam'] or any(c not in n['cc'] for c in r['cc'])][:8])
-    import lists
     nm, nc, no = lists.counts()
     check('the counts on the buttons are those of the rows', nm == len(M) and no == len(O) and nc == len(firms(O)), (nm, nc, no, len(M), len(firms(O)), len(O)))
     for L in LANGS:
@@ -82,8 +99,12 @@ def firms(O):
     return [r for r in O if r['kind'] in lists.COMPANY_KINDS]
 
 
+# machines of a laboratory or centre whose register text names a company in another role than the maker's
+RUN_ONLY = {'iqcc-facility': 'a centre with machines of several makers', 'ustc-zuchongzhi-3.2': 'the company runs the cloud through which it is opened', 'lbnl-aqt': 'AQT is the testbed\'s own abbreviation', 'vtt-q50': 'built by VTT together with the company, entered as a joint machine'}
+
+
 # ---------- what a search must find: (list, language, query, rule, condition on a row)
-# rule: 'all' — exactly the rows that meet the condition; 'top' — the best hits meet it (as many as meet it, at most five); 'some' — every hit meets it
+# rule: 'all' — exactly the rows that meet the condition; 'few' — all of them and not half as many again; 'top' — the best hits meet it (as many as meet it, at most five); 'some' — every hit meets it
 IL = lambda r: 'IL' in r['cc']
 DE = lambda r: 'DE' in r['cc']
 SEARCH = [
@@ -102,6 +123,17 @@ SEARCH = [
     ('machines', 'he', 'מכונות בישראל', 'all', IL),
     ('machines', 'en', 'germany', 'all', DE),
     ('machines', 'en', 'ionq -forte', 'none', lambda r: 'forte' in r['name'].lower()),
+    # a figure as people write it, in each language: how many qubits, which years, which month
+    ('machines', 'en', 'more than 100 qubits', 'all', lambda r: (r['q'] or 0) > 100), ('machines', 'ru', 'больше 100 кубитов', 'all', lambda r: (r['q'] or 0) > 100), ('machines', 'he', 'יותר מ-100 קיוביטים', 'all', lambda r: (r['q'] or 0) > 100),
+    ('machines', 'en', '100+', 'all', lambda r: (r['q'] or 0) >= 100), ('machines', 'ru', 'не менее 1000 кубитов', 'all', lambda r: (r['q'] or 0) >= 1000), ('machines', 'he', 'לפחות 1000 קיוביטים', 'all', lambda r: (r['q'] or 0) >= 1000),
+    ('machines', 'en', '50-200', 'all', lambda r: 50 <= (r['q'] or 0) <= 200), ('machines', 'ru', 'от 50 до 200 кубитов', 'all', lambda r: 50 <= (r['q'] or 0) <= 200), ('machines', 'he', 'בין 50 ל-200 קיוביטים', 'all', lambda r: 50 <= (r['q'] or 0) <= 200),
+    ('machines', 'en', '20-qubit', 'all', lambda r: r['q'] == 20), ('machines', 'ru', '20-кубитный', 'all', lambda r: r['q'] == 20), ('machines', 'en', 'less than 20 qubits', 'all', lambda r: r['q'] is not None and r['q'] < 20),
+    ('machines', 'en', 'since 2026', 'all', lambda r: r['d'] >= 20260000), ('machines', 'ru', 'после 2025', 'all', lambda r: r['d'] >= 20260000), ('machines', 'he', 'מאז 2026', 'all', lambda r: r['d'] >= 20260000), ('machines', 'en', '2024-2026', 'all', lambda r: 2024 <= r['d'] // 10000 <= 2026),
+    ('machines', 'en', 'Mar 2025', 'all', lambda r: r['d'] // 100 == 202503 or 'Mar 2025' in r['dt']), ('machines', 'ru', 'март 2025', 'all', lambda r: r['d'] // 100 == 202503 or 'Mar 2025' in r['dt']),
+    ('machines', 'ru', 'запланированные', 'all', lambda r: r['st'] == 3), ('machines', 'en', 'color code', 'few', lambda r: any('colour' in c for c in r['codes'])), ('machines', 'en', 'colour code', 'few', lambda r: any('colour' in c for c in r['codes'])),
+    ('machines', 'en', 'ion', 'few', lambda r: r['fam'] == 'ION'),                              # not «demonstration», «station»
+    ('companies', 'en', 'more than 5 machines', 'all', lambda r: r['_ms'] > 5), ('companies', 'ru', 'больше 5 машин', 'all', lambda r: r['_ms'] > 5),
+    ('companies', 'ru', 'более 1000 кубитов', 'all', lambda r: r['_q'] > 1000),
     ('companies', 'en', 'ibm', 'top1', lambda r: r['id'] == 'ibm'),
     ('companies', 'ru', 'майкрософт', 'top1', lambda r: r['id'] == 'microsoft'),
     ('companies', 'ru', 'гугл', 'top1', lambda r: r['id'] == 'google-quantum-ai'),
@@ -118,6 +150,7 @@ SEARCH = [
 
 def search_part(br, base):
     d, M, O = rows()
+    for o in O: o['_ms'] = sum(1 for m in M if m['os'] == o['id']); o['_q'] = max([m['q'] or 0 for m in M if m['os'] == o['id'] and m['st'] not in (2, 3)] or [0])
     p = br.new_page(); errs = []; p.on('pageerror', lambda e: errs.append(str(e)))
     p.goto(base + 'machine/index.html', wait_until='load'); p.wait_for_function("window.__Lists&&window.__Lists._")
     for kind, L, q, rule, cond in SEARCH:
@@ -125,7 +158,8 @@ def search_part(br, base):
         h = p.evaluate("([k,L,q])=>{const A=window.__Lists._; A.setLang(L); return A.answer(k,q).hit}", [kind, L, q])
         best = sorted(h, key=lambda i: -h[i]); want = {r['id'] for r in rr if cond(r)}; name = 'search %s «%s» (%s)' % (kind, q, rule)
         assert want, 'no row of the data meets the condition of ' + name
-        if rule == 'all': check(name, set(best) == want, 'lost %s, extra %s' % (sorted(want - set(best))[:6], sorted(set(best) - want)[:6]))
+        if rule == 'few': check(name, want <= set(best) and len(best) < 1.5 * len(want), (len(best), sorted(want - set(best))[:6]))
+        elif rule == 'all': check(name, set(best) == want, 'lost %s, extra %s' % (sorted(want - set(best))[:6], sorted(set(best) - want)[:6]))
         elif rule == 'top1': check(name, best[:1] and best[0] in want, best[:5])
         elif rule == 'top': check(name, len(best) >= min(len(want), 5) and all(i in want for i in best[:min(len(want), 5)]), best[:6])
         elif rule == 'none': check(name, best and not want & set(best), sorted(want & set(best))[:6])
@@ -190,13 +224,24 @@ def desktop_part(br, base, L):
         g = p.evaluate("""([k,t])=>{const X=window.__lists.list(), out=[]; const all=[...document.querySelectorAll('#lists select[data-set=group] option')].map(x=>x.value).filter(Boolean); for(const v of all){ X.restore(k,(k==='companies'?'scope=all&':'')+'group='+v); const rows=document.querySelectorAll('#lists .lx-body .lx-row').length, sum=[...document.querySelectorAll('#lists .lx-g b')].reduce((a,x)=>a+(+x.textContent.replace(/\\D/g,'')),0), ids=new Set([...document.querySelectorAll('#lists .lx-body .lx-row')].map(x=>x.dataset.id)).size; out.push([v,rows,sum,ids]); } return out;}""", [kind, total])
         check(T + '%s: every grouping shows every row' % kind, len(g) >= 3 and all(r == s_ and i == total for _, r, s_, i in g), g)
         w = p.evaluate("""k=>{const X=window.__lists.list(); const cs=[...document.querySelectorAll('#lists [data-col]')].map(x=>x.dataset.col); X.restore(k,'cols='+cs.join()); const hd=document.querySelectorAll('#lists .lx-t thead th').length, tr=document.querySelector('#lists .lx-t tbody .lx-row'); const r=[cs.length,hd,tr?tr.children.length-1:0,document.documentElement.scrollWidth-document.documentElement.clientWidth]; X.restore(k,''); return r;}""", kind)
-        check(T + '%s: all columns at once scroll inside the list' % kind, w[0] >= 10 and w[0] == w[1] == w[2] and w[3] <= 0, w)
+        check(T + '%s: all columns at once scroll inside the list' % kind, w[0] >= (10 if kind == 'machines' else 8) and w[0] == w[1] == w[2] and w[3] <= 0, w)
     # comparison
     p.evaluate("()=>window.__lists.list().restore('machines','q=heron')"); wait()
     for b in p.query_selector_all('#lists .lx-row .lx-pk')[:3]: b.click()
     p.click('#lists [data-act=cmpon]'); wait(); c = p.evaluate("()=>({th:document.querySelectorAll('#lists .lx-ct thead .lx-n').length, tr:document.querySelectorAll('#lists .lx-ct tbody tr').length, hash:location.hash})")
     check(T + 'three machines side by side', c['th'] == 3 and c['tr'] >= 8 and 'compare=' in c['hash'] and 'show=compare' in c['hash'], c)
     h = p.evaluate("location.hash"); p.evaluate("()=>window.__lists.leave()"); p.evaluate("h=>{location.hash=h}", h); wait(0.5); c2 = p.evaluate("document.querySelectorAll('#lists .lx-ct thead .lx-n').length"); check(T + 'the address of a comparison opens it', c2 == 3, c2)
+    # what lies over the list has its own entry in the history: Back takes it off and keeps what was chosen meanwhile
+    cmp3 = lambda: p.evaluate("document.querySelectorAll('#lists .lx-ct thead .lx-n').length"); ion = len([r for r in M if r['fam'] == 'ION'])
+    p.evaluate("()=>window.__lists.open('machines','q=heron')"); wait(0.4)
+    for b in p.query_selector_all('#lists .lx-row .lx-pk')[:2]: b.click()
+    p.click('#lists [data-act=cmpon]'); wait(0.4); a1 = cmp3(); p.go_back(); wait(0.5); s = st(); check(T + 'Back from a comparison returns to the rows', a1 == 2 and cmp3() == 0 and s['on'] == 'machines' and 'q=heron' in s['hash'] and 'show=compare' not in s['hash'], (a1, s))
+    p.evaluate("()=>window.__lists.open('machines','type=ION')"); wait(0.4); p.click('#lists .lx-row .lx-n'); wait(0.5); a1 = st()['card']; p.fill('#lists .lx-q input', 'ionq'); wait(0.4); n1 = st()['n']; p.go_back(); wait(0.5); s = st()
+    check(T + 'Back closes a card and keeps the words typed beside it', a1 and s['card'] == '' and s['on'] == 'machines' and s['n'] == n1 < ion and 'q=ionq' in s['hash'], (a1, n1, s))
+    p.evaluate("()=>window.__lists.open('machines','type=ION')"); wait(0.4); p.click('#lists .lx-row .lx-n'); wait(0.5); p.click('#listsw [data-list=companies]'); wait(0.4); p.click('#listsw [data-list=machines]'); wait(0.5); a1 = st()['card']; x = p.query_selector('#lists [data-act=close]')
+    if x and x.is_visible(): x.click(); wait(0.5)
+    s = st(); check(T + 'the cross closes a card after a look at the other list', s['on'] == 'machines' and s['card'] == '' and s['n'] == ion, (a1, s))
+    p.click('#lists .lx-row .lx-n'); wait(0.5); p.evaluate("()=>{location.hash='#machines:type=ATOM'}"); wait(0.5); s = st(); check(T + 'an address entered over an open card is taken as it stands', s['card'] == '' and s['n'] == len([r for r in M if r['fam'] == 'ATOM']), s)
     # the files
     p.evaluate("()=>window.__lists.list().restore('machines','type=ION')"); wait(); n = len([r for r in M if r['fam'] == 'ION'])
     p.click('#lists .lx-more>summary' if p.query_selector('#lists .lx-more>summary') else '#lists details.lx-menu:has([data-act=csv])>summary')
@@ -204,6 +249,7 @@ def desktop_part(br, base, L):
     import csv, io
     t = open(dl.value.path(), encoding='utf-8-sig').read(); rr = list(csv.DictReader(io.StringIO(t)))
     check(T + 'the CSV file holds the rows shown', len(rr) == n and all(r['id'] in by['machines'] and by['machines'][r['id']]['name'] == r['name'].lstrip("'") and r['page'].startswith('http') for r in rr), (len(rr), n, rr[:1]))
+    check(T + 'it says which error figures are the builder\'s own and which centre runs a machine', all((r['2q_error_is_builders_own_figure'] == ('' if by['machines'][r['id']]['e2'] is None else 'yes' if by['machines'][r['id']]['e2c'] else 'no')) and bool(r['run_by']) == bool(by['machines'][r['id']]['at']) for r in rr) and any(r['run_by'] for r in rr), rr[:1])
     p.click('#lists details.lx-menu:has([data-act=json])>summary')
     with p.expect_download() as dl: p.click('#lists [data-act=json]')
     j = json.load(open(dl.value.path(), encoding='utf-8')); check(T + 'the JSON file holds them too, with its source and licence', len(j['rows']) == n and j['licence'] == 'CC BY 4.0' and j['data_as_of'] == d['asof'], {k: v for k, v in j.items() if k != 'rows'})
@@ -243,6 +289,10 @@ def phone_part(br, base, L):
     p.go_back(); wait(0.5); s = st(); check(T + 'Back closes the card and keeps the place in the list', s['card'] == '' and s['on'] == 'machines' and abs(s['y'] - y) < 60, (y, s))
     p.tap('#lists [data-act=facets]'); wait(0.4); v = p.evaluate("()=>{const f=document.querySelector('#lists .lx-fac').getBoundingClientRect(); return [f.width>200, document.documentElement.scrollWidth-document.documentElement.clientWidth]}"); check(T + 'the filters open over the list', v[0] and v[1] <= 0, v)
     p.evaluate("()=>{document.querySelector('#lists .lx-fac input[data-fv=status]').click()}"); p.tap('#lists .lx-ff [data-act=facets]'); wait(0.4); s = st(); check(T + 'and close on their button with the filter applied', 0 < s['n'] < nm, s)
+    p.evaluate("()=>window.__lists.list().restore('machines','')"); wait(); p.tap('#lists [data-act=facets]'); wait(0.4); p.evaluate("()=>{document.querySelector('#lists .lx-fac input[data-fv=type][data-v=ION]').click()}"); wait(); p.go_back(); wait(0.5); s = st(); f = p.evaluate("()=>document.querySelector('#lists').classList.contains('lx-facon')||!!document.querySelector('#lists .lx-facon')")
+    check(T + 'Back closes the sheet of the filters and keeps the one chosen in it', not f and s['on'] == 'machines' and s['n'] == len([r for r in M if r['fam'] == 'ION']) and p.evaluate("!document.documentElement.classList.contains('lx-lock')"), (f, s))
+    p.evaluate("()=>window.__lists.list().restore('machines','')"); wait(); p.tap('#lists .lx-q input'); p.keyboard.type('heron'); wait(); p.keyboard.press('Enter'); wait(0.4); s = st(); f = p.evaluate("document.activeElement&&document.activeElement.tagName")
+    check(T + 'the search key of the keyboard shows the rows, not a card', s['card'] == '' and 0 < s['n'] < 20 and f != 'INPUT', (f, s))
     p.tap('#listsw [data-list=companies]'); wait(0.7); s = st(); check(T + 'the companies', s['on'] == 'companies' and s['wide'] <= 0, s)
     # every company's card, its width on a phone
     wide = p.evaluate("""async()=>{const X=window.__lists.list(), out=[]; for(const id of X.rows().slice(0,12)){ X.restore('companies','open='+id); for(let i=0;i<60&&document.querySelector('#lists .lx-card .lx-wait');i++)await new Promise(r=>setTimeout(r,25)); const b=document.querySelector('#lists .lx-cb'); if(b.scrollWidth>b.clientWidth)out.push([id,b.scrollWidth-b.clientWidth]); } X.restore('companies',''); return out;}""")

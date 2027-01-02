@@ -90,11 +90,13 @@ def access_classes(a):
 _MON = {m: i + 1 for i, m in enumerate('jan feb mar apr may jun jul aug sep oct nov dec'.split())}
 
 
-def date_key(s):
+def date_key(s, last=False):
     """(year, month, day) of the first date in the register's status_date, 0 where the register gives none: «21 Jul 2025 (LRZ …)» →
-    (2025, 7, 21); «Mar 2024 / Apr 2026» → (2024, 3, 0); «late 2023» → (2023, 0, 0)"""
-    m = re.search(r'(?:(\d{1,2})\s+)?(?:\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s+)?(20\d\d)', s or '')
-    if not m: return (0, 0, 0)
+    (2025, 7, 21); «Mar 2024 / Apr 2026» → (2024, 3, 0); «late 2023» → (2023, 0, 0). last: of the last one, for a plan, whose row tells
+    its steps in order («Nov 2025 (register milestone); Mar 2027 (project end)»)"""
+    ms = list(re.finditer(r'(?:(\d{1,2})\s+)?(?:\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s+)?(20\d\d)', s or ''))
+    if not ms: return (0, 0, 0)
+    m = ms[-1 if last else 0]
     mon = _MON.get((m.group(2) or '').lower(), 0)
     return (int(m.group(3)), mon, int(m.group(1)) if m.group(1) and mon else 0)
 
@@ -139,7 +141,21 @@ _CODE_N = {'steane': 'Steane', 'xzzx': 'XZZX', 'gkp': 'GKP', 'multimodegkp': 'mu
            'many_hypercube': 'many-hypercube', 'lr_enhanced_surface': 'long-range-enhanced surface', 'spacetime_circuit': 'space-time circuit', '4d_surface': '4D surface', 'c4_helix': 'C4 helix'}
 
 
+def code_names(c):
+    """[en, ru, he]; a code this file does not know in Russian and Hebrew keeps its English name (build/audit/lists_check.py names such codes)"""
+    e = code_name(c); return [e] + list(W.CODE.get(c) or (e, e))
+
+
 # ---------- organisations
+def machines_of(o):
+    """(its own, those built with others, those of others on its site) of an organisation: ids of machines. A machine that the register files under
+    the centre that runs it (list_words.MADE_BY) counts as its maker's, and stands with the centre as a machine of another's on its site"""
+    ids = lambda k: [x if isinstance(x, str) else x['id'] for x in o.get(k) or []]; sl = o['slug']; reg = ids('machines')
+    own = [i for i in reg if W.MADE_BY.get(i, sl) == sl] + [i for i, m in W.MADE_BY.items() if m == sl and i not in reg]; co = [i for i in ids('co_machines') if i not in own]
+    host = [i for i in reg if i not in own] + [h['machine'] for h in o.get('hosts') or []]
+    return own, co, [i for i in dict.fromkeys(host) if i not in own + co]
+
+
 KINDS = {   # what an organisation is; the first five are companies
     'public': ('public company', 'публичная компания', 'חברה ציבורית'), 'private': ('private company', 'частная компания', 'חברה פרטית'),
     'subsidiary': ('subsidiary', 'дочерняя компания', 'חברת בת'), 'division': ('unit of a corporation', 'подразделение корпорации', 'יחידה בתאגיד'),
@@ -157,7 +173,9 @@ def profiles():
 
 def where(o):
     """([city en, ru, he], [country codes]) of an organisation: the head office of its profile, or the register's city and country"""
-    p = profiles()['profiles'].get(o['slug']) or {}; c = p.get('city') or re.split(r'[,/(]', o['city'] or '')[0].strip()
+    p = profiles()['profiles'].get(o['slug']) or {}
+    # a profile whose «city» is empty says that no source names the head office: only its country is printed
+    c = (p['city'] or '') if 'city' in p else re.split(r'[,/(]', o['city'] or '')[0].strip()
     if isinstance(c, str): c = [c] + list(W.CITY.get(c) or (c, c)) if c else ['', '', '']
     else: c = [pick(L, c) for L in LANGS]
     return c, [p['cc']] if p.get('cc') else country_codes(o['country'])
@@ -182,7 +200,7 @@ def is_company(o): return kind_of(o) in COMPANY_KINDS
 
 
 # ---------- the rows
-M_COLS = ('id', 'name', 'org', 'os', 'fam', 'arch', 'st', 'stt', 'd', 'dt', 'q', 'e2', 'e2c', 'acc', 'acct', 'cc', 'tech', 'codes', 'dec', 'ev', 'u', 'rec')
+M_COLS = ('id', 'name', 'org', 'os', 'at', 'fam', 'arch', 'st', 'stt', 'd', 'dt', 'q', 'e2', 'e2c', 'acc', 'acct', 'cc', 'tech', 'codes', 'dec', 'ev', 'u', 'rec')
 O_COLS = ('id', 'name', 'al', 'kind', 'city', 'cc', 'fam', 'arch', 'co', 'host', 'nb', 'fy', 'fo', 'ceo', 'emp', 'fund', 'rev', 'lst', 'par', 'up', 'ab', 'nf', 'url')
 
 
@@ -192,9 +210,10 @@ def _machines():
 
 def machine_rows():
     import orgs
-    rows = []
+    rows = []; called = {o['slug']: o['name'] for o in orgs.load()['organisations']}
     for m in _machines():
-        p = m.get('profile') or {}; y, mo, da = date_key(m.get('status_date'))
+        p = m.get('profile') or {}; y, mo, da = date_key(m.get('status_date'), status_class(m['status']) == 'PLANNED')
+        at, mk = orgs.slug_for_machine(m['id']) or '', W.MADE_BY.get(m['id'])
         tech = []
         for k in sorted(m['layers'], key=int):
             for c in m['layers'][k]:
@@ -202,7 +221,7 @@ def machine_rows():
         e2 = p.get('err_2q_median_num'); txt = str(p.get('err_2q_median') or '')
         claim = 1 if e2 and ((set(p.get('flags') or []) & CLAIM_FLAGS) or 'claim' in txt.lower()) else 0
         ec = m.get('evidence_counts') or {}; u = m.get('units') or {}
-        rows.append([m['id'], m['name'], m['org'], orgs.slug_for_machine(m['id']) or '', m['family'], m['map_path'], STATUS.index(status_class(m['status'])),
+        rows.append([m['id'], m['name'], called[mk] if mk else m['org'], mk or at, [at, m['org']] if mk else '', m['family'], m['map_path'], STATUS.index(status_class(m['status'])),
                      m['status'], y * 10000 + mo * 100 + da, m.get('status_date') or '', m.get('physical_qubits_num'), e2, claim,
                      access_classes(m.get('access')), m.get('access') or '', country_codes(m['country']), tech, [code_name(c) for c in m.get('codes_run') or []],
                      p.get('decoder_mode') or 'none', [ec.get('verified', 0), ec.get('total', 0)], str(u.get('built') or ''), len(m.get('records') or [])])
@@ -210,11 +229,20 @@ def machine_rows():
 
 
 def _num(f):
-    """[the figure, its currency or '', the date it is of] of a researched fact, or None"""
-    return [f['n'], f.get('cur', ''), f.get('asof', '')] if f and isinstance(f.get('n'), (int, float)) else None
+    """[the figure, its currency or '', the date it is of, 1 where the source says «more than»] of a researched fact, or None"""
+    import org_card
+    return [f['n'], f.get('cur', ''), f.get('asof', ''), 1 if org_card.more(f) else 0] if f and isinstance(f.get('n'), (int, float)) else None
 
 
 def _tri(v): return [pick(L, v) for L in LANGS] if isinstance(v, dict) else [str(v)] * len(LANGS)
+
+
+JOINT = re.compile(r'\bwith\b| \+ |\(\+| / |\bconsortium\b|, for ')
+
+
+def own_names(o):
+    """the other names of an organisation, for the search; an alias that is the register's line for a joint machine («X with Y») names the partners too and is left out"""
+    return [a for a in o.get('aliases', []) if a != o['name'] and not JOINT.search(a)][:12]
 
 
 def org_rows():
@@ -223,10 +251,10 @@ def org_rows():
     for o in orgs.load()['organisations']:
         p = P.get(o['slug']) or {}; f = p.get('facts') or {}
         city, cc = where(o)
-        ids = [x if isinstance(x, str) else x['id'] for x in o['machines']]
+        own, co, hosted = machines_of(o)
         last = max(p['events'], key=lambda e: e['date']) if p.get('events') else None
-        rows.append([o['slug'], o['name'], [a for a in o.get('aliases', []) if a != o['name']][:12], kind_of(o), city, cc, o.get('families', []), o.get('architectures', []),
-                     [x if isinstance(x, str) else x['id'] for x in o.get('co_machines', [])], len({h['machine'] for h in o.get('hosts', [])}), len(o.get('mentions', {}).get('briefs', [])) if isinstance(o.get('mentions'), dict) else 0,
+        rows.append([o['slug'], o['name'], own_names(o), kind_of(o), city, cc, o.get('families', []), o.get('architectures', []),
+                     co, len(hosted), len(o.get('mentions', {}).get('briefs', [])) if isinstance(o.get('mentions'), dict) else 0,
                      int(str(f['founded']['v'])[:4]) if f.get('founded') else None, list((f.get('founders') or {}).get('v') or []), (f.get('ceo') or {}).get('v') or '',
                      _num(f.get('employees')), _num(f.get('funding_total')), _num(f.get('revenue')),
                      ['%s: %s' % (x['exchange'], x['ticker']) for x in (f.get('listing') or {}).get('v') or []], _tri(f['parent']['v']) if f.get('parent') else '',
@@ -235,7 +263,7 @@ def org_rows():
 
 
 FAM_S = {   # the qubit types in a word or two, for a table's cell; the full names are machines_chapter.FAMN
-    'SC': ('superconducting', 'сверхпроводники', 'מוליכי־על'), 'ION': ('trapped ions', 'ионы', 'יונים'), 'ATOM': ('neutral atoms', 'атомы', 'אטומים'), 'PHOTON': ('photons', 'фотоны', 'פוטונים'),
+    'SC': ('superconducting', 'сверхпроводники', 'מוליכי-על'), 'ION': ('trapped ions', 'ионы', 'יונים'), 'ATOM': ('neutral atoms', 'атомы', 'אטומים'), 'PHOTON': ('photons', 'фотоны', 'פוטונים'),
     'SPIN': ('dot spins', 'спины', 'ספינים'), 'DEFECT': ('defect spins', 'дефекты', 'פגמים'), 'TOPO': ('topological', 'топологические', 'טופולוגיים'), 'ANNEAL': ('annealers', 'отжиг', 'חישול')}
 
 
@@ -247,7 +275,7 @@ def names():
             'st': [list(STATUS_N[s]) for s in STATUS], 'acc': {k: [list(v), list(ACCESS_DEF[k])] for k, v in ACCESS_CLASSES.items()},
             'cc': {k: list(v) for k, v in COUNTRIES.items()}, 'kind': {k: list(v) for k, v in KINDS.items()},
             'tech': {n['id']: tri(n) + [layer[n['id']]] for n in G['nodes']}, 'layer': [tri(l) for l in G['layers']],   # a technology's fourth value: its layer, 1…
-            'usd': usd()}
+            'code': {code_name(c): code_names(c) for m in _machines() for c in m.get('codes_run') or []}, 'state': [W.STATE.get(s, '') for s in STATUS], 'usd': usd()}
 
 
 def usd():
