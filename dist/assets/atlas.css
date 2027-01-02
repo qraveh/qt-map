@@ -837,6 +837,11 @@ details.tblfold:not([open])>summary:dir(rtl)::before{content:"◂"}
 .viewsw .vsb[aria-checked="true"]{background:var(--ink);color:var(--bg)}
 .viewsw .vsb:focus-visible{outline:2px solid var(--focus);outline-offset:-3px}
 .mapbar.tableview .zoomwin{display:none}
+/* the lists of machines and companies (2 Jan 2027): two buttons beside the switch; a list takes the map's place, and the map's own controls step aside */
+.viewsw .vsb[aria-pressed="true"]{background:var(--ink);color:var(--bg)} .listsw .vsb small{margin-inline-start:4px;font-weight:500;font-size:12px;opacity:.72;font-variant-numeric:tabular-nums}
+.mapbar.listview>:not(.chipsrow),.mapbar.listview .chipsrow>:not(.viewsw),.lists-on>.mapgrid,.lists-on>.legend,.lists-on>.maplead,.lists-on>.cmptray{display:none!important}
+.lists{min-width:0;min-height:max(540px,82vh);min-height:max(540px,82dvh);border:1px solid var(--rule);border-top:0;border-radius:0 0 10px 10px;overflow:clip} .lists-note{margin:0;padding:28px 18px;color:var(--ink2)}
+#mapbody.fs .lists-on{display:flex;flex-direction:column;height:100%} #mapbody.fs .lists-on>.lists{flex:1 1 auto;min-height:0;height:100%}
 .maptable{position:relative;max-height:82vh;display:flex;flex-direction:column;min-width:0;min-height:240px}
 .maptable{max-height:82dvh}
 .maptable .thead{flex:0 0 auto;padding:6px 10px 4px;border-bottom:1px solid var(--rule);background:var(--surface)}
@@ -930,4 +935,7 @@ details.tblfold:not([open])>summary:dir(rtl)::before{content:"◂"}
 @media (max-width:1024px){.maptable{max-height:70vh}.maptable{max-height:70dvh}}
 @media (max-width:600px){.viewsw .vsb{height:32px;padding:0 9px}.mapbar .chipsrow > .lbl{display:none}}   /* a phone: the chips speak for themselves — the row held "Управление", the switch and «архитектуры» 22 px past the screen */
 #mapbody.fs .maptable{max-height:none}
+/* a phone: the switch and the two lists stand on the first line, the controls and the architectures on the second (2 Jan 2027) */
+@media (max-width:600px){.mapbar .chipsrow,.mapbar.collapsed .chipsrow{flex-wrap:wrap}.mapbar .chipsrow>.viewsw{order:-2;margin-inline-end:0}.mapbar .chipsrow>.listsw{order:-1}.mapbar .chipsrow::after{top:auto;height:34px}.mapbar .chipsrow #pathchips{flex:1 1 0}}
+@media (max-width:430px){.viewsw .vsb{padding:0 6px}.listsw .vsb small{margin-inline-start:3px}}
 @media print{.viewsw,.cmptray .ctop button{display:none}}

@@ -12,6 +12,7 @@ from brief_js import BRIEF_JS
 from find_js import FIND_JS, FIND_HTML, FIND_HINT
 from labels import SHORT
 import langs as LG   # the languages (29 Sep 2026: en, ru, he) — every per-language loop below reads LG.LANGS
+import lists as LISTS   # the lists of machines and companies on the map's stage (2 Jan 2027)
 import course as COURSE   # the ways to the courses on the architectures: the masthead's card, the contents' entry, the map's cards (2 Jan 2027)
 import node_table   # the node table's rows for the map's Table view (ticket 20261106-1)
 from langs import LANGS, NATIVE, FOLDER, pick, spans, fb_attrs, direction
@@ -70,6 +71,8 @@ def mach_slim():
     readout); plus by_node restricted to graph nodes. Field order fixed, so the same input gives identical bytes."""
     if not os.path.exists(MACH_PATH): return {'machines':[],'by_node':{},'families':MACH_FAMILIES,'urls':MACH_URLS}
     M=json.load(open(MACH_PATH,encoding='utf-8'))
+    import parties
+    told={r['machine_id'] for r in parties.rows()}; names={}   # by: who made, owns, runs and hosts a machine, for those with a statement in data/register/machine-parties.csv; names: of these organisations
     out=[]
     for m in M['machines']:
         layers={}; gaps={}; na={}
@@ -86,9 +89,11 @@ def mach_slim():
                     'q':m.get('physical_qubits_num'),'u':[(m.get('units') or {}).get('built',''),(m.get('units') or {}).get('in_service','')],'layers':layers,'gaps':gaps,'na':na,'ev':[ec.get('verified',0),ec.get('total',0)],
                     'prof':[str((m.get('profile') or {}).get(k) or '') for k in ('qubit_type','gate_mechanism','connectivity','control','control_placement','readout')],
                     'refs':[[r['kind'],r['url'],r['title']] for r in (m.get('refs') or [])[:3]]})   # up to three attribution-verified links per machine
+        if m['id'] in told:
+            out[-1]['by']=[parties.holders(m['id'],k) for k in ('maker','owner','operator','site')]; names.update({o:parties.name(o) for l in out[-1]['by'] for o in l})
     by_node={k:{'primary':list(v.get('primary',[])),'alternate':list(v.get('alternate',[]))} for k,v in M['by_node'].items() if not str(k).startswith('∅')}
     import regvocab
-    return {'machines':out,'by_node':by_node,'families':MACH_FAMILIES,'urls':MACH_URLS,'t':regvocab.TABLES}   # t: the register's enumerations per language, {lang: table} (build/regvocab.py); a language without a table prints the register's English
+    return {'machines':out,'names':dict(sorted(names.items())),'by_node':by_node,'families':MACH_FAMILIES,'urls':MACH_URLS,'t':regvocab.TABLES}   # t: the register's enumerations per language, {lang: table} (build/regvocab.py); a language without a table prints the register's English
 
 MACH_PACK=((1,3,4,5),(0,1))   # the positions packed by mach_packed(): a layer cell's role, evidence type, source URL and locator; a reference's kind and URL
 def mach_packed(M=None):
@@ -373,6 +378,20 @@ def tips_page(pl):
     miss={k:v for k,v in d['en'].items() if k not in d[pl]} if pl!='en' else {}
     if miss: out['en']=miss
     return out
+# The long texts of the graph (2 Jan 2027): a technology's description and its state of the art, the price and the mitigation of a conflict.
+# The main page of language pl carries them in its own language (in English where that language has none); another language's come with its
+# fragment (dist/lang/<L>.js sets window.__GTEXT[L]; LANG_JS puts them into window.__GRAPH) and until then the cards show this page's text.
+# In three languages they were 244 KB of every main page; the Russian one stood 20 KB under the 10,000,000 bytes up to which CloudFront
+# compresses an object.
+GTEXT_NODE=('desc','attrs'); GTEXT_EDGE=('price','mitig')
+def graph_page(pl):
+    own=lambda o:({pl:o[pl]} if o.get(pl) else {'en':o['en']}) if isinstance(o,dict) and o.get('en') is not None else o
+    return dict(G,nodes=[dict(n,**{k:own(n[k]) for k in GTEXT_NODE if n.get(k)}) for n in G['nodes']],
+                edges=[dict(e,**{k:own(e[k]) for k in GTEXT_EDGE if e.get(k)}) for e in G['edges']])
+def graph_text(L):
+    """{n: {technology id: [description, state of the art]}, e: [[price, mitigation] of every edge that has a price, in the order of the edges]}"""
+    return {'n':{n['id']:[(n.get(k) or {}).get(L) for k in GTEXT_NODE] for n in G['nodes']},
+            'e':[[(e.get(k) or {}).get(L) for k in GTEXT_EDGE] for e in G['edges'] if e.get('price')]}
 def _gforms(e,L): return e.get('match' if L=='en' else 'match_'+L) or []   # the words a hint is attached to, in the text's language
 def _grx(e,L): return e.get('re' if L=='en' else 're_'+L)
 def variant_key(e,secnum):
@@ -726,7 +745,7 @@ def map_lead(gsec='7'):
             +''.join('<p class="lead lang-%s"%s>%s</p>'%(L,fb_attrs(L,not LG.has(L,MAP_LEAD)),link(pick(L,MAP_LEAD).replace('{N}',numword(L if LG.has(L,MAP_LEAD) else 'en',n)),L)) for L in LANGS)
             +'</details></div>')
 MAPUI='''<div class="mapbar" id="mapbar">
- <div class="grp chipsrow"><button type="button" class="bartog" id="bartog" aria-expanded="true" aria-controls="mapbar" title="show or hide the map controls: lens, edges, reset, zoom, legend — the view switch, the architectures and the machine stay in view"><svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="6" cy="4" r="1.9" fill="var(--surface)" stroke="currentColor" stroke-width="1.4"/><circle cx="11" cy="8" r="1.9" fill="var(--surface)" stroke="currentColor" stroke-width="1.4"/><circle cx="5" cy="12" r="1.9" fill="var(--surface)" stroke="currentColor" stroke-width="1.4"/></svg><span class="lang-en">Controls</span><span class="lang-ru">Управление</span><span class="lang-he">פקדים</span><span class="when-open">▾</span><span class="when-closed" hidden>▸</span></button><div class="viewsw" id="viewsw" role="radiogroup" aria-label="view"><button type="button" class="vsb" role="radio" aria-checked="true" data-view="map"><span class="lang-en">Map</span><span class="lang-ru">Карта</span><span class="lang-he">מפה</span></button><button type="button" class="vsb" role="radio" aria-checked="false" data-view="table" tabindex="-1"><span class="lang-en">Table</span><span class="lang-ru">Таблица</span><span class="lang-he">טבלה</span></button></div><span class="lbl lang-en">architectures</span><span class="lbl lang-ru">архитектуры</span><span class="lbl lang-he">ארכיטקטורות</span><span class="barsum" id="barsum" hidden></span><span id="pathchips" class="grp"></span></div>
+ <div class="grp chipsrow"><button type="button" class="bartog" id="bartog" aria-expanded="true" aria-controls="mapbar" title="show or hide the map controls: lens, edges, reset, zoom, legend — the view switch, the architectures and the machine stay in view"><svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="6" cy="4" r="1.9" fill="var(--surface)" stroke="currentColor" stroke-width="1.4"/><circle cx="11" cy="8" r="1.9" fill="var(--surface)" stroke="currentColor" stroke-width="1.4"/><circle cx="5" cy="12" r="1.9" fill="var(--surface)" stroke="currentColor" stroke-width="1.4"/></svg><span class="lang-en">Controls</span><span class="lang-ru">Управление</span><span class="lang-he">פקדים</span><span class="when-open">▾</span><span class="when-closed" hidden>▸</span></button><div class="viewsw" id="viewsw" role="radiogroup" aria-label="view"><button type="button" class="vsb" role="radio" aria-checked="true" data-view="map"><span class="lang-en">Map</span><span class="lang-ru">Карта</span><span class="lang-he">מפה</span></button><button type="button" class="vsb" role="radio" aria-checked="false" data-view="table" tabindex="-1"><span class="lang-en">Table</span><span class="lang-ru">Таблица</span><span class="lang-he">טבלה</span></button></div>{LISTSW}<span class="lbl lang-en">architectures</span><span class="lbl lang-ru">архитектуры</span><span class="lbl lang-he">ארכיטקטורות</span><span class="barsum" id="barsum" hidden></span><span id="pathchips" class="grp"></span></div>
  <div class="grp"><span class="lbl lang-en">lens</span><span class="lbl lang-ru">линза</span><span class="lbl lang-he">עדשה</span><select id="lens" class="sel" aria-label="colour lens"></select></div>
  <div class="grp machgrp"><span class="lbl lang-en">machine</span><span class="lbl lang-ru">машина</span><span class="lbl lang-he">מכונה</span><select id="machine" class="sel" aria-label="machine — one more term of the lit set" title="light only the technologies this machine uses (its register cell per layer); intersects with the isolated architecture, the focused technology and the lens value"><option value="">—</option></select> <button type="button" class="chip" id="machcard" hidden title="open the chosen machine's card again"><span class="lang-en">card</span><span class="lang-ru">карточка</span><span class="lang-he">כרטיס</span></button></div>
  <div class="grp"><span class="lbl lang-en">edges</span><span class="lbl lang-ru">рёбра</span><span class="lbl lang-he">קשתות</span>
@@ -749,7 +768,7 @@ MAPUI='''<div class="mapbar" id="mapbar">
  </details>
  <div class="grp lenslegend" id="lenslegend"></div>
 </div>
-<div class="mapgrid"><div class="mapwrap" id="mapwrap"><div class="zoombar"></div><div class="tip" id="maptip"></div></div><div class="maptable" id="maptable" hidden></div><aside class="insp" id="insp" hidden></aside></div><div class="cmptray" id="cmptray" hidden></div>
+<div class="mapgrid"><div class="mapwrap" id="mapwrap"><div class="zoombar"></div><div class="tip" id="maptip"></div></div><div class="maptable" id="maptable" hidden></div><aside class="insp" id="insp" hidden></aside></div><div class="lists" id="lists" hidden></div><div class="cmptray" id="cmptray" hidden></div>
 <div class="legend">
  <span class="k"><svg viewBox="0 0 26 16"><rect x="1" y="2" width="24" height="12" rx="4" fill="var(--surface)" stroke="var(--sc)" stroke-width="1.5"/></svg><span class="lang-en">demonstrated</span><span class="lang-ru">продемонстрировано</span><span class="lang-he">הודגם</span></span>
  <span class="k"><svg viewBox="0 0 26 16"><rect x="1" y="2" width="24" height="12" rx="4" fill="var(--surface)" stroke="var(--mid)" stroke-width="1.5" stroke-dasharray="3 2"/></svg><span class="lang-en">emerging</span><span class="lang-ru">формируется</span><span class="lang-he">מתהווה</span></span>
@@ -768,7 +787,7 @@ def toc_html(toc,lang,gsec='8',fallback=False):
         return '<li'+sty+'><a href="#'+i+'"><span class="n">'+num+'</span><span'+(fb_attrs(lang,fallback and i!='briefs' and not i.startswith('changelog-')))+'>'+html.escape(t)+'</span></a></li>'
     subs=(gsec+'.',str(int(gsec)+1)+'.')   # level-3 entries for the graph section and the machines chapter that follows it
     items=''.join(li(i,num,t,lvl) for i,num,t,lvl in toc if lvl==2 or num.startswith(subs))
-    return f'<ol><li class="mapl"><a href="#map"><span class="n">◎</span><span>{pick(lang,("Technology map","Карта технологий","מפת הטכנולוגיות"))}</span></a></li>{items}</ol>'
+    return f'<ol><li class="mapl"><a href="#map"><span class="n">◎</span><span>{pick(lang,("Technology map","Карта технологий","מפת הטכנולוגיות"))}</span></a></li>{"".join('<li class="mapl"><a href="#%s"><span class="n">%s</span><span>%s</span></a></li>'%(k,g,pick(lang,LISTS.LIST_N[k])) for k,g in (("machines","▦"),("companies","▤")))}{items}</ol>'
 # find split point: before <h2 id="s3"> in each
 def split_after_s2(h,lang):
     i=h.find(f'<h2 id="{lang}-s1">'); return h[:i],h[i:]   # the map block goes in before section 1
@@ -861,12 +880,13 @@ NAVJS = r"""
 /* the floating language switch shows once the masthead's own switch has scrolled out of view, so the page never
    carries two switches at once (the editor, 29 Sep 2026); absent when the build's floating_lang_switch is off. */
 (function(){
-  var f=document.getElementById('floatlang'), s=document.querySelector('.mast .controls .seg'), mb=document.getElementById('mapbar'); if(!f) return;
+  var f=document.getElementById('floatlang'), s=document.querySelector('.mast .controls .seg'), under=[document.getElementById('mapbar'),document.getElementById('lists')]; if(!f) return;
   var away=!s||!('IntersectionObserver' in window), clear=true;
   function paint(){ f.classList.toggle('show', away&&clear); }
   if(!away) new IntersectionObserver(function(es){ es.forEach(function(e){ away=!e.isIntersecting; }); paint(); },{threshold:0}).observe(s);
-  /* the map's controls bar carries the zoom buttons at its right end: while it passes under the pill's corner the pill steps aside */
-  var t=null; function look(){ if(t) return; t=requestAnimationFrame(function(){ t=null; if(mb){ var r=mb.getBoundingClientRect(); clear=!(r.top<64&&r.bottom>0); } paint(); }); }
+  /* the map's controls bar carries the zoom buttons at its right end, and the lists of machines and companies carry their filters, their view and the
+     buttons of an open card there: while either passes under the pill's corner the pill steps aside (a list that is not shown has no height) */
+  var t=null; function look(){ if(t) return; t=requestAnimationFrame(function(){ t=null; clear=!under.some(function(e){ var r=e&&e.getBoundingClientRect(); return r&&r.top<64&&r.bottom>0; }); paint(); }); }
   window.addEventListener('scroll',look,{passive:true}); window.addEventListener('resize',look); look();
 })();
 """
@@ -901,14 +921,14 @@ TITLE_L={'en':'Quantum Technology Atlas','ru':'Атлас квантовых т�
 def masthead(cfg):
     # The page is the publication artefact and names the work by its concept DOI whatever the repository's release stamp
     # (editions.STATUS governs CITATION.cff and the README only — the editor's word of 27 Sep 2026: no "beta", no "reserved").
-    doi=cfg['doi_concept']; doiurl='https://doi.org/'+doi; NN,NM=_counts()
+    doi=cfg['doi_concept']; doiurl='https://doi.org/'+doi; NN,NM=_counts(); NM='<a href="#machines">%d</a>'%NM; NC='<a href="#companies">%d</a>'%LISTS.counts()[1]
     doi_html=f'<a href="{doiurl}" target="_blank" rel="noopener">{doi}</a>'
     return f'''<header class="mast">
  <div>
   <div class="eyebrow">{spans(('Edition','Издание','מהדורה'))} {cfg['edition']} · {' / '.join('<span lang="%s" dir="%s">%s</span>'%(L,direction(L),NATIVE[L]) for L in LANGS)}</div>
   <h1 class="title">{TITLE_L[cfg.get('page_lang','en')]}</h1>{('<p class="citename">Quantum Technology Atlas</p>' if cfg.get('page_lang','en')!='en' else '')}
   <p class="author">{spans(('Author','Автор','מחבר'))} · <b>{cfg['author']}</b> <a class="orcid" href="https://orcid.org/0000-0001-7362-9529" target="_blank" rel="noopener author" title="ORCID iD: https://orcid.org/0000-0001-7362-9529" aria-label="ORCID iD 0000-0001-7362-9529"><svg class="orcid-id" viewBox="0 0 256 256" width="16" height="16" aria-hidden="true"><path fill="#A6CE39" d="M256 128c0 70.7-57.3 128-128 128S0 198.7 0 128 57.3 0 128 0s128 57.3 128 128z"/><path fill="#FFF" d="M86.3 186.2H70.9V79.1h15.4v107.1zM108.9 79.1h41.6c39.6 0 57 28.3 57 53.6 0 27.5-21.5 53.6-56.8 53.6h-41.8V79.1zm15.4 93.3h24.5c34.9 0 42.9-26.5 42.9-39.7 0-21.5-13.7-39.7-43.7-39.7h-23.7v79.4zM88.7 56.8c0 5.5-4.5 10.1-10.1 10.1s-10.1-4.6-10.1-10.1c0-5.6 4.5-10.1 10.1-10.1s10.1 4.6 10.1 10.1z"/></svg></a></p>
-  <p class="subtitle"><span class="lang-en">Every quantum-computing technology ({NN}) and every quantum machine built, announced or planned ({NM}): analysed and summarised, partitioned by seven stable design attributes, compared and combined in dozens of ways — with a brief on every technology and a card on every machine.</span><span class="lang-ru">Все технологии квантовых вычислений ({NN}) и все построенные, объявленные или запланированные квантовые машины ({NM}): проанализированы и сведены, разбиты по семи устойчивым атрибутам конструкции, сопоставлены и скомбинированы десятками способов — с обзором на каждую технологию и карточкой на каждую машину.</span><span class="lang-he">כל טכנולוגיות המחשוב הקוונטי ({NN}) וכל המכונות הקוונטיות שנבנו, הוכרזו או תוכננו ({NM}): מנותחות ומסוכמות, מחולקות לפי שבע תכונות תכן יציבות, מושוות ומשולבות בעשרות דרכים — עם תקציר לכל טכנולוגיה וכרטיס לכל מכונה.</span></p>
+  <p class="subtitle"><span class="lang-en">Every quantum-computing technology ({NN}) and every quantum machine built, announced or planned ({NM}): analysed and summarised, partitioned by seven stable design attributes, compared and combined in dozens of ways — with a brief on every technology and a card on every machine and company ({NC}).</span><span class="lang-ru">Все технологии квантовых вычислений ({NN}) и все построенные, объявленные или запланированные квантовые машины ({NM}): проанализированы и сведены, разбиты по семи устойчивым атрибутам конструкции, сопоставлены и скомбинированы десятками способов — с обзором каждой технологии и карточкой каждой машины и компании ({NC}).</span><span class="lang-he">כל טכנולוגיות המחשוב הקוונטי ({NN}) וכל המכונות הקוונטיות שנבנו, הוכרזו או תוכננו ({NM}): מנותחות ומסוכמות, מחולקות לפי שבע תכונות תכן יציבות, מושוות ומשולבות בעשרות דרכים — עם תקציר לכל טכנולוגיה וכרטיס לכל מכונה ולכל חברה ({NC}).</span></p>
  </div>
  {COURSE.door(cfg.get('page_lang','en'))}
  <div class="controls">
@@ -1117,7 +1137,9 @@ var loaded={},loading={};loaded[PL]=true;
 // the hints (window.__TIPS, 29 Dec 2026): this page carries its own language's; another language's come with its fragment (dist/lang/<L>.js
 // sets window.__TIPS[L]), and until then a hint of that language shows this page's text — the entry inherits from this page's hints
 var TP=window.__TIPS=window.__TIPS||{};for(var ti=0;ti<OTHERS.length;ti++){TP[OTHERS[ti]]=Object.assign(Object.create(TP[PL]||null),TP[OTHERS[ti]]||{});}
-function fill(L){var F=(window.__LANGFRAG||{})[L];if(!F)return false;var h=location.hash||'',hid=h.length>1?decodeURIComponent(h.slice(1)):'',had=!!(hid&&document.getElementById(hid));var slots=document.querySelectorAll('[data-lang-slot^="'+L+':"]');for(var i=0;i<slots.length;i++){var ph=slots[i];var html=F[ph.getAttribute('data-lang-slot').slice(L.length+1)];if(html==null)continue;var t=document.createElement('template');t.innerHTML=html;var nodes=[].slice.call(t.content.childNodes);ph.replaceWith.apply(ph,nodes);for(var k=0;k<nodes.length;k++){if(nodes[k].nodeType===1&&window.__hydrate)window.__hydrate(nodes[k]);}}loaded[L]=true;document.documentElement.classList.remove('lang-loading');if(window.__relabelMap)window.__relabelMap();if(hid&&!had&&h.indexOf('#brief-')!==0&&document.getElementById(hid)&&window.__revealHash)window.__revealHash(h);return true;}   // the hash's target only if it came with this fragment: a late fragment never pulls the reader back to a target that was already there (30 Sep 2026)
+// the long texts of the graph (window.__GTEXT, 2 Jan 2027): likewise; the cards and the Find list read them from window.__GRAPH
+function graphText(L){var t=(window.__GTEXT||{})[L],G=window.__GRAPH;if(!t||!G)return;G.nodes.forEach(function(n){var x=t.n[n.id]||[];if(n.desc&&x[0]!=null)n.desc[L]=x[0];if(n.attrs&&x[1]!=null)n.attrs[L]=x[1];});var k=0;G.edges.forEach(function(e){if(!e.price)return;var x=t.e[k++]||[];if(x[0]!=null)e.price[L]=x[0];if(e.mitig&&x[1]!=null)e.mitig[L]=x[1];});if(window.__findInvalidate)window.__findInvalidate();}
+function fill(L){graphText(L);var F=(window.__LANGFRAG||{})[L];if(!F)return false;var h=location.hash||'',hid=h.length>1?decodeURIComponent(h.slice(1)):'',had=!!(hid&&document.getElementById(hid));var slots=document.querySelectorAll('[data-lang-slot^="'+L+':"]');for(var i=0;i<slots.length;i++){var ph=slots[i];var html=F[ph.getAttribute('data-lang-slot').slice(L.length+1)];if(html==null)continue;var t=document.createElement('template');t.innerHTML=html;var nodes=[].slice.call(t.content.childNodes);ph.replaceWith.apply(ph,nodes);for(var k=0;k<nodes.length;k++){if(nodes[k].nodeType===1&&window.__hydrate)window.__hydrate(nodes[k]);}}loaded[L]=true;document.documentElement.classList.remove('lang-loading');if(window.__relabelMap)window.__relabelMap();if(hid&&!had&&h.indexOf('#brief-')!==0&&document.getElementById(hid)&&window.__revealHash)window.__revealHash(h);return true;}   // the hash's target only if it came with this fragment: a late fragment never pulls the reader back to a target that was already there (30 Sep 2026)
 function load(L,cb){if(loaded[L]||OTHERS.indexOf(L)<0){if(cb)cb();return;}if(loading[L]){loading[L].push(cb);return;}loading[L]=[cb];var s=document.createElement('script');s.src=BASE+L+'.js';s.async=true;s.onload=function(){fill(L);var q=loading[L]||[];delete loading[L];for(var i=0;i<q.length;i++){if(q[i])q[i]();}};s.onerror=function(){var q=loading[L]||[];delete loading[L];document.documentElement.classList.remove('lang-loading');failed(L);for(var i=0;i<q.length;i++){if(q[i])q[i]();}};document.head.appendChild(s);}
 // the fragment did not arrive (offline copy without lang/, a blocked request): every waiting slot says so once and points at the page
 // that carries this language in full; a retry link tries the fragment again (27 Sep 2026)
@@ -1194,7 +1216,7 @@ def compose(cfg,page_lang,prose,briefs_page,tocs,mapsecs,B,others,lang_base,fall
  <nav class="toc" aria-label="contents"><button type="button" class="findopen tocfind" data-findopen="1" title="{FIND_HINT[dl]}"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><circle cx="6.5" cy="6.5" r="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 10l4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> {spans(('Find in the Atlas','Поиск по Атласу','חיפוש באטלס'))} <kbd>/</kbd></button>{each(lambda L:'<div class="lang-%s">%s</div>'%(L,COURSE.into_toc(toc_html(tocs[L],L,cfg['graph_sec'],fallback=fallback.get(L)),L,dl)))}</nav>
  <main>
   <div id="map">{each(lambda L:'<div class="lang-%s">%s</div>'%(L,mapsecs[L]))}</div>
-  <div id="mapbody"><div class="mapfull">{MAPUI.replace("{MAPLEAD}",map_lead(cfg["graph_sec"]))}</div></div>
+  <div id="mapbody"><div class="mapfull">{MAPUI.replace("{LISTSW}",LISTS.stage_buttons()).replace("{MAPLEAD}",map_lead(cfg["graph_sec"]))}</div></div>
   {each(lambda L:prose[(L,'a')])}
   {each(lambda L:prose[(L,'b1')])}
   {briefs_page}
@@ -1207,7 +1229,7 @@ def compose(cfg,page_lang,prose,briefs_page,tocs,mapsecs,B,others,lang_base,fall
 <script>window.__LANGS={LG.js_config()};
 // the page's scripts write a UI string as one span per language: __LS(English, Russian[, Hebrew]) — a missing language shows the English text, marked (29 Sep 2026)
 window.__LS=function(){{var a=arguments,G=window.__LANGS;return G.list.map(function(L,i){{var x=a[i],fb=(x==null||x==='');return '<span class="lang-'+L+'"'+(fb&&i?' lang="en"'+(G.dir[L]==='rtl'?' dir="ltr"':''):'')+'>'+(fb?a[0]:x)+'</span>';}}).join('');}};</script>
-<script>window.__GRAPH={json.dumps(G,ensure_ascii=False,separators=(',',':'))};window.__MACH={json.dumps(mach_packed(),ensure_ascii=False,separators=(',',':'))};{MACH_UNPACK_JS}window.__SHORT={json.dumps(SHORT,ensure_ascii=False,separators=(',',':'))};window.__TABLE={json.dumps(node_table.table_json(G),ensure_ascii=False,separators=(',',':'))};window.__KEYREFS={json.dumps(BR.key_refs_slim(BR.key_refs_all(B)),ensure_ascii=False,separators=(',',':'))}</script>
+<script>window.__GRAPH={json.dumps(graph_page(dl),ensure_ascii=False,separators=(',',':'))};window.__MACH={json.dumps(mach_packed(),ensure_ascii=False,separators=(',',':'))};{MACH_UNPACK_JS}window.__SHORT={json.dumps(SHORT,ensure_ascii=False,separators=(',',':'))};window.__TABLE={json.dumps(node_table.table_json(G),ensure_ascii=False,separators=(',',':'))};window.__KEYREFS={json.dumps(BR.key_refs_slim(BR.key_refs_all(B)),ensure_ascii=False,separators=(',',':'))}</script>
 <script>window.__PICS={json.dumps(pics_slim(),ensure_ascii=False,separators=(',',':'))};window.__ORGS={json.dumps(orgs_slim(),ensure_ascii=False,separators=(',',':'))}</script>
 <script>window.__SECTITLES={json.dumps(sectitles,ensure_ascii=False,separators=(',',':'))};window.__COURSE={COURSE.js()};</script>
 <script>{D3}</script>
@@ -1229,6 +1251,7 @@ window.__LS=function(){{var a=arguments,G=window.__LANGS;return G.list.map(funct
 </script>
 <script>{NAVJS}</script>
 <script>{JS}</script>
+<script>{LISTS.stage_js(LG.up(dl),CSS)}</script>
 <script>{BRIEF_JS}</script>
 <script>{FIND_JS}</script>
 <script>window.__GTIPS={json.dumps(BR.GTIPS,ensure_ascii=False,separators=(',',':'),sort_keys=True)};</script>
@@ -1296,6 +1319,7 @@ def build(cfg=PUBLIC):
     for L,F in fragments(blocks,briefs_block,fallback).items():
         open(os.path.join(ROOT,'dist','lang',L+'.js'),'w',encoding='utf-8',newline='\n').write(
             'window.__TIPS=window.__TIPS||{};window.__TIPS[%s]=%s;\n'%(json.dumps(L),json.dumps(TIPS[L],ensure_ascii=False,separators=(',',':')))+
+            'window.__GTEXT=window.__GTEXT||{};window.__GTEXT[%s]=%s;\n'%(json.dumps(L),json.dumps(graph_text(L),ensure_ascii=False,separators=(',',':')))+
             'window.__LANGFRAG=window.__LANGFRAG||{};window.__LANGFRAG[%s]=%s;\n'%(json.dumps(L),json.dumps(F,ensure_ascii=False,separators=(',',':'))))
     sizes=[]; page_html={}
     for pl in PAGE_LANGS:
@@ -1322,6 +1346,7 @@ def build(cfg=PUBLIC):
     site=pages.Site(dict(cfg,og_image=OG_IMAGE_URL),G,json.load(open(MACH_PATH,encoding='utf-8')),B,BR,brief_md2html,colours,page_html,CSS,
                     json.dumps(tips_dict(),ensure_ascii=False,separators=(',',':')),GTIP_JS,TAG_JS,BR.key_refs_all(B))
     npages=site.build(PAGE_LANGS)
+    LISTS.write(os.path.join(ROOT,'dist'))   # the two lists: assets/lists.js, assets/lists-data.js (2 Jan 2027); after the record pages' styles, which the card in the list shares
     if cfg['mode']=='public': sync_readme(TXT['en'])
     print('built', cfg['mode'], '; '.join(sizes),';',len(B),'briefs; briefs still in English:',pending,';',npages,'record pages (%s)'%' · '.join('%s %d'%(L,site.written_by.get(L,0)) for L in PAGE_LANGS))
     print('organisation links: report %s; briefs %s; record pages %d'%(' · '.join('%s %d'%(L,norg[L][0]) for L in LANGS),' · '.join('%s %d'%(L,norg[L][1]) for L in LANGS),site.org_links))

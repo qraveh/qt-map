@@ -18,7 +18,7 @@ import datetime, hashlib, html, json, os, re, sys, unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'build')); sys.path.insert(0, os.path.join(ROOT, 'data'))
-import cards, media, orgs, regvocab
+import cards, lists, media, orgs, org_card, parties, regvocab
 from editions import EDITIONS, CONCEPT_DOI, SITE, REPO
 from langs import LANGS, NATIVE, FOLDER, pick, direction, others, up
 import course
@@ -91,9 +91,7 @@ class Site:
         self.mach = {m['id']: m for m in MACH['machines']}
         self.bmap = {b['id']: b for b in B}
         cards.load(keyrefs); media.load(); orgs.load()
-        self.orgs = orgs.load()['organisations']; self.org_of = {}
-        for o in self.orgs:
-            for mid in o.get('machines', []): self.org_of[mid] = o['slug']
+        self.orgs = orgs.load()['organisations']
         self.edition = cfg['edition']; self.site = cfg.get('site', SITE)
         self.dist = os.path.join(ROOT, 'dist'); self.urls = []   # (lang, path) for the sitemap
         self.written = 0; self.org_links = 0; self.written_by = {}; self.sha = {}   # sitemap path → sha256 of the bytes written
@@ -204,17 +202,21 @@ class Site:
             self.write('technology', nid, lang, name, desc, body, image=self.first_image('node:' + nid))
 
     # ---------- machine pages
+    def made_by(self, mid):
+        """the makers' names in one line, as the lists print them"""
+        if not hasattr(self, 'maker'): self.maker = {r[0]: r[lists.M_COLS.index('org')] for r in lists.machine_rows()}
+        return self.maker[mid]
+
     def machine(self, lang):
         t = pick(lang, T); base = self.base(lang)
         for mid, m in sorted(self.mach.items()):
             card = cards.machine_card_html(mid, lang, base)
-            oslug = self.org_of.get(mid)
-            orgline = (f'<p class="recorg"><a href="{self.href("organisation", oslug, lang)}">{html.escape(m["org"])}</a></p>' if oslug else f'<p class="recorg">{html.escape(m["org"])}</p>')
+            roles = parties.html(lang, mid, base)          # who made it, who owns it, who runs it: the first thing under the title
             pics = self.gallery('machine:' + mid, lang)
             name = m['name']; p = self.path.get(m['map_path'])
             q = m.get('physical_qubits_num')
-            desc = '%s — %s; %s; %s' % (m['org'], (pick(lang, p.get('short') or {}) or pick(lang, p)) if p else m['map_path'], m['status'].lower(), ('%s %s' % (q, pick(lang, ('qubits', 'кубитов', 'קיוביטים')))) if q else '')
-            body = f'<h1 class="rectitle">{html.escape(name)}</h1>{orgline}{card}{pics}'
+            desc = '%s — %s; %s; %s' % (self.made_by(mid), (pick(lang, p.get('short') or {}) or pick(lang, p)) if p else m['map_path'], m['status'].lower(), ('%s %s' % (q, pick(lang, ('qubits', 'кубитов', 'קיוביטים')))) if q else '')
+            body = f'<h1 class="rectitle">{html.escape(name)}</h1>{roles}{card}{pics}'
             self.write('machine', mid, lang, name, desc.strip('; '), body, image=self.first_image('machine:' + mid))
 
     # ---------- architecture pages
@@ -242,14 +244,16 @@ class Site:
     # ---------- organisation pages
     def organisation(self, lang):
         t = pick(lang, T); base = self.base(lang)
-        for o in self.orgs:
-            prof = re.sub(r'<h2>.*?</h2>', '', orgs.profile_html(o, lang, base, self.mach, self.node, self.path), count=1)   # the page's h1 carries the name
-            pics = ''.join(media.gallery_html('machine:' + mid, lang, self.rel(lang), n=1) for mid in o.get('machines', [])[:6])
+        if not hasattr(self, 'card'): self.card = org_card.Card(lists.everyone(), self.mach, self.node, self.path, self.G['layers'])
+        for o in lists.everyone():
+            prof = self.card.html(o, lang, base)   # the page's h1 carries the name
+            own = lists.machines_of(o)[0]
+            pics = ''.join(media.gallery_html('machine:' + mid, lang, self.rel(lang), n=1) for mid in own[:6])
             if pics: pics = f'<section class="pictures"><h3>{t["pictures"]}</h3>{pics}</section>'
-            desc = ' · '.join(x for x in [o.get('tier', ''), o.get('segment', ''), o.get('country', '')] if x) + (' — %d %s' % (len(o.get('machines', [])), t['mach'].lower()) if o.get('machines') else '')
+            desc = org_card.about(o, lang) or ' · '.join(x for x in [cards.T(lang, *lists.KINDS[lists.kind_of(o)]), lists.place_of(o, lang)] if x) + (' — %d %s' % (len(own), t['mach'].lower()) if own else '')
             body = f'<h1 class="rectitle">{html.escape(o["name"])}</h1>{prof}{pics}'
             img = None
-            for mid in o.get('machines', []):
+            for mid in own:
                 img = self.first_image('machine:' + mid)
                 if img: break
             self.write('organisation', o['slug'], lang, o['name'], desc, body, image=img)
@@ -276,15 +280,15 @@ class Site:
                 st = regvocab.status_l(m['status'], lang)
                 acc = regvocab.access_l(m.get('access') or '', lang)
                 return '<li><a href="%s">%s</a> — %s; %s%s%s <span class="recid" title="%s">✅ %s/%s</span></li>' % (
-                    self.href('machine', m['id'], lang), html.escape(m['name']), html.escape(m['org']), html.escape(st.lower()),
+                    self.href('machine', m['id'], lang), html.escape(m['name']), html.escape(self.made_by(m['id'])), html.escape(st.lower()),
                     (', %s q' % m['physical_qubits_num']) if m.get('physical_qubits_num') else '', ('; %s' % html.escape(acc)) if acc and acc != 'n/a' else '',
                     evc_tip, ec.get('verified', 0), ec.get('total', 0))
             rows.append('<h3>%s · %d</h3><ul>%s</ul>' % (html.escape(f), len(ms), ''.join(mrow(m) for m in sorted(ms, key=lambda m: m['name']))))
-        self.write('machine', 'index', lang, t['mach'], t['mach'] + ' — Quantum Technology Atlas', f'<h1 class="rectitle">{t["mach"]} · {len(self.mach)}</h1>' + ''.join(rows))
+        self.write('machine', 'index', lang, t['mach'], t['mach'] + ' — Quantum Technology Atlas', f'<h1 class="rectitle">{t["mach"]} · {len(self.mach)}</h1>' + lists.page('machines', self.rel(lang), '../', ''.join(rows), self.CSS))
         rows = ''.join('<li><a href="%s">%s</a>%s</li>' % (self.href('architecture', p['id'], lang), html.escape(pick(lang, p)), ((' — %s' % html.escape(t['chip'] % pick(lang, p.get('short') or {}))) if pick(lang, p.get('short') or {}) else '') + course.mark(p['id'], lang, self.base(lang))) for p in self.G['paths'])
         self.write('architecture', 'index', lang, t['arch'], t['arch'] + ' — Quantum Technology Atlas', f'<h1 class="rectitle">{t["arch"]} · {len(self.G["paths"])}</h1><ul>{rows}</ul>')
-        rows = ''.join('<li><a href="%s">%s</a> — %s%s</li>' % (self.href('organisation', o['slug'], lang), html.escape(o['name']), html.escape(o.get('country', '') or ''), (' · %d %s' % (len(o['machines']), t['mach'].lower())) if o.get('machines') else '') for o in self.orgs)
-        self.write('organisation', 'index', lang, t['org'], t['org'] + ' — Quantum Technology Atlas', f'<h1 class="rectitle">{t["org"]} · {len(self.orgs)}</h1><ul>{rows}</ul>')
+        rows = ''.join('<li><a href="%s">%s</a> — %s%s</li>' % (self.href('organisation', o['slug'], lang), html.escape(o['name']), html.escape(lists.place_of(o, lang)), (' · %d %s' % (len(lists.machines_of(o)[0]), t['mach'].lower())) if lists.machines_of(o)[0] else '') for o in lists.everyone())
+        self.write('organisation', 'index', lang, t['org'], t['org'] + ' — Quantum Technology Atlas', f'<h1 class="rectitle">{t["org"]} · {len(lists.everyone())}</h1>' + lists.page('companies', self.rel(lang), '../', f'<ul>{rows}</ul>', self.CSS))
 
     def courses(self, lang):
         """course/index.html: the page of the courses on the architectures (build/course.py)"""
@@ -348,7 +352,7 @@ class Site:
         d = os.path.join(self.dist, 'assets'); os.makedirs(d, exist_ok=True)
         open(os.path.join(d, 'atlas.css'), 'w', encoding='utf-8', newline='\n').write(self.CSS)
         open(os.path.join(d, 'cards.css'), 'w', encoding='utf-8', newline='\n').write(cards_css(self.CSS))
-        open(os.path.join(d, 'record.css'), 'w', encoding='utf-8', newline='\n').write(RECORD_CSS)
+        open(os.path.join(d, 'record.css'), 'w', encoding='utf-8', newline='\n').write(RECORD_CSS + org_card.ORG_CSS + parties.PARTY_CSS)
         open(os.path.join(d, 'tips.js'), 'w', encoding='utf-8', newline='\n').write('window.__TIPS=%s;\n' % self.tips)   # the hints' texts, one shared file
 
     def build(self, langs=tuple(LANGS)):
@@ -383,9 +387,9 @@ RECORD_CSS = """
 body.record{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Golos Text",system-ui,sans-serif}
 .recbar{display:flex;gap:14px;align-items:center;flex-wrap:wrap;padding:10px 20px;border-bottom:1px solid var(--line);font-size:14px;position:sticky;top:0;background:var(--bg);z-index:5}
 .recbar .rb-home{font-weight:600;text-decoration:none;color:var(--ink)} .recbar .rb-kinds a{margin-inline-end:2px} .recbar .rb-sp{flex:1} .recbar .rb-lang{text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:2px 10px}
-.recmain{max-width:1080px;margin:0 auto;padding:18px 20px 60px}
+.recmain{max-width:1080px;margin:0 auto;padding:18px 20px 60px} .recmain:has(>[data-lists]){max-width:1640px}
 .rectitle{font:700 30px/1.15 "Unbounded","Golos Text",sans-serif;margin:14px 0 6px} .rectitle .recid{font:500 13px "JetBrains Mono",monospace;color:var(--ink2);margin-inline-start:10px;vertical-align:middle}
-.reclead{font-size:17px;color:var(--ink2);margin:0 0 18px} .recorg{margin:0 0 14px;font-size:15px}
+.reclead{font-size:17px;color:var(--ink2);margin:0 0 18px}
 .card{border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0;background:var(--surface)}
 .card h3{margin:0 0 4px;font-size:20px} .card .meta{font-size:13px;color:var(--ink2)} .card .mlinks{margin:6px 0 10px;font-size:14px} .card .maplink{font-weight:600}
 .pictures{margin:18px 0} .pictures h3{margin:0 0 6px} .pictures .empty{margin:0 0 8px}

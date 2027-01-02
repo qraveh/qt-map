@@ -13,6 +13,9 @@ const PICS=window.__PICS||{node:{},machine:{}};   // one hosted picture per tech
 const MEDIA_BASE=(function(){ const app=document.getElementById('app'); const lb=(app&&app.dataset.langBase)||'lang/'; return lb.replace(/lang\/?$/,'')+'media/'; })();   // 'media/' at the root, '../media/' one level down
 const ORG_SLUG={}; (MACH.machines||[]).forEach(m=>{ if(m.oslug&&m.org&&!ORG_SLUG[m.org])ORG_SLUG[m.org]=m.oslug; });   // organisation name → its page (organisation/<slug>.html), from the machines (29 Sep 2026)
 function orgLink(name){ const sl=ORG_SLUG[name]; return sl?`<a class="org" href="organisation/${sl}.html" title="${T('the organisation\'s page','страница организации','דף הארגון')}">${esc(name)}</a>`:linkOrgs(esc(name)); }
+// who made, owns, runs and hosts a machine (3 Jan 2027), where data/register/machine-parties.csv says it: m.by = [makers, owners, operators, hosts], slugs of MACH.names
+const BY_T=[['Maker','Изготовитель','יצרן'],['Owner','Владелец','בעלים'],['Operator','Оператор','מפעיל'],['Where it stands','Где стоит','היכן היא עומדת']];
+function byLine(m){ const x=(m.by||[]).map((l,i)=>l.length?`<span class="empty">${T(...(i||l.length<2?BY_T[i]:['Makers','Изготовители','יצרנים']))}:</span> `+l.map(s=>`<a class="org" href="organisation/${s}.html">${esc(MACH.names[s]||s)}</a>`).join(', '):'').filter(Boolean); return x.length?`<div class="meta">${x.join(' · ')}</div>`:''; }
 // organisation names in the cards link to their pages (the editor, 29 Sep 2026: "links to organizations … everywhere"). window.__ORGS: [name or
 // alias, slug], longest first (build_html.orgs_slim, orgs.py's matcher). linkOrgs wraps EVERY occurrence in the text of an HTML string — never
 // inside a tag, a link, code, a heading or a button; orgs.py's rules: case-sensitive whole words, the longest name first, a name under 4
@@ -56,7 +59,7 @@ const lang=()=>app.getAttribute('data-lang')||'en';
 // a string in the page's language: T(English, Russian[, Hebrew]) — a missing language reads English (29 Sep 2026: any language of window.__LANGS)
 const T=(a,b,c)=>{ const L=lang(); return L==='en'?a:(L==='ru'?b:(c!=null?c:a)); };
 // a name of the data in the page's language, English where the language has none: N(node), N(path), N(layer), N(n.desc) …
-const N=o=>o?(o[lang()]??o.en):'';
+const PGL=app.getAttribute('data-page-lang')||'en', N=o=>o?(o[lang()]??o.en??o[PGL]):'';   // the long texts of another language come with its fragment (LANG_JS); until then the page's own
 const LIX=Object.fromEntries((((window.__LANGS||{}).list)||['en','ru']).map((l,i)=>[l,i]));   // a language's position in an (en, ru, he) list
 const SL=id=>{ const s=SHORT[id]; return s?(s[LIX[lang()]]||s[0]):id; };   // a technology's short map label
 const FAMC={SC:'var(--sc)',ION:'var(--ion)',ATOM:'var(--atom)',PHOTON:'var(--photon)',SPIN:'var(--spin)',DEFECT:'var(--defect)',TOPO:'var(--topo)',ANNEAL:'var(--anneal)'};
@@ -435,7 +438,7 @@ function inspectMachineHTML(m){ const L=lang(); const gaps=m.gaps||{}, na=m.na||
     return `<tr><td class="ln">${l.n} ${esc(N(l))}</td><td>${cellHTML+gapHTML+naHTML||`<span class="empty">—</span>`}</td></tr>`; }).join('');
   const prof=(m.prof||[]).map((v,i)=>v?`<div class="mc"><span class="empty">${T(...PROF_T[i])}:</span> ${linkOrgs(esc(v))}</div>`:'').join('');
   const ev=m.ev||[0,0]; const q=(m.q!=null&&m.q!=='')?qubitsT(m.q):T('qubits not published','число кубитов не опубликовано','מספר הקיוביטים לא פורסם');
-  return `${gripHTML()}<h3><i class="sw" style="--c:${FAMC[m.family]||'var(--mid)'}"></i> ${esc(m.name)}</h3><div class="meta">${orgLink(m.org)} · ${T(...(FAMN[m.family]||[m.family,m.family]))} · ${esc(statusT(m.status))}${m.status_date?' ('+esc(m.status_date)+')':''} · ${q}${m.u&&m.u[0]?' · '+unitsT(m.u):''}</div>
+  return `${gripHTML()}<h3><i class="sw" style="--c:${FAMC[m.family]||'var(--mid)'}"></i> ${esc(m.name)}</h3><div class="meta">${orgLink(m.org)} · ${T(...(FAMN[m.family]||[m.family,m.family]))} · ${esc(statusT(m.status))}${m.status_date?' ('+esc(m.status_date)+')':''} · ${q}${m.u&&m.u[0]?' · '+unitsT(m.u):''}</div>${byLine(m)}
   <div class="mlinks">${pageLink('machine',m.id)} <span class="empty">${T('architecture','архитектура','ארכיטקטורה')}:</span> <a href="#" class="archlink" data-arch="${esc(m.path)}" title="${T('isolate this architecture on the map','выделить эту архитектуру на карте','בידוד הארכיטקטורה הזו במפה')}">${PATH[m.path]?esc(N(PATH[m.path])):esc(m.path)}</a></div>
   ${picHTML('machine',m.id)}${prof?`<div class="space"><h4>${T('Register profile — the machine\'s variant of its architecture','Профиль реестра — вариант архитектуры у этой машины (поля реестра — на английском)','פרופיל המרשם — הגרסה של המכונה לארכיטקטורה שלה (שדות המרשם באנגלית)')}</h4>${prof}</div>`:''}
   <div class="space"><h4>${T('Technologies by layer — the machine\'s cell per layer','Технологии по слоям — ячейка машины на каждом слое','טכנולוגיות לפי שכבה — התא של המכונה בכל שכבה')}</h4><table class="ptab mtab">${rows}</table>
@@ -775,7 +778,7 @@ function setView(v){ v=(v==='table')?'table':'map'; const was=state.view; state.
   if(v==='map'&&was!=='map'){ if(window.__refit)window.__refit(); if(window.__refitTall)window.__refitTall(); if(window.__placeZoom)window.__placeZoom(); if(state.focus&&NODE[state.focus])scrollToNode(NODE[state.focus]); }
   if(v==='table'&&state.focus)scrollRow(state.focus);
   writeFragment(); }
-window.__setView=setView; window.__getView=()=>state.view; window.__togglePin=togglePin; window.__pins=()=>state.cmp.slice();
+window.__setView=setView; window.__getView=()=>state.view; window.__mapFrag=()=>fragState(); window.__togglePin=togglePin; window.__pins=()=>state.cmp.slice();
 if(vsw){ vsw.querySelectorAll('[data-view]').forEach(b=>{ b.addEventListener('click',()=>setView(b.dataset.view));
   b.addEventListener('keydown',ev=>{ if(['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(ev.key)){ ev.preventDefault(); const other=b.dataset.view==='map'?'table':'map'; setView(other); const nb=vsw.querySelector(`[data-view="${other}"]`); if(nb)nb.focus(); } }); }); }
 // ---- the address: the whole view state in a #map: fragment, read at load and on every change of the hash, written on every change of the state
@@ -787,7 +790,7 @@ function fragState(){ const q=[]; if(state.view==='table')q.push('view=table'); 
   return q.length?'#map:'+q.join('&'):''; }
 let applying=false, lastFrag=null;
 function writeFragment(){ if(applying||!mapBooted)return;   // never before the deep link has been read (the first render's default state would erase a #map: address)
-  const h=location.hash||'', want=fragState(); if(want===lastFrag)return; if(h.indexOf('#brief-')===0)return;   // an open brief owns the address; an unchanged state writes nothing (a late relabel must not overwrite a section anchor)
+  const h=location.hash||'', want=fragState(); if(want===lastFrag)return; if(h.indexOf('#brief-')===0||/^#(machines|companies)\b/.test(h))return;   // an open brief, an open list own the address; an unchanged state writes nothing (a late relabel must not overwrite a section anchor)
   lastFrag=want; if(want===h)return; if(!want&&h.indexOf('#map:')!==0)return;   // a section anchor stays until the map has a state of its own
   try{ history.replaceState(history.state,'',location.pathname+location.search+want); }catch(e){} }
 function applyFragment(h){ const m=/^#map:(.*)$/.exec(h||''); if(!m)return false; applying=true;

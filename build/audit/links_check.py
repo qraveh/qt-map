@@ -99,7 +99,7 @@ def main():
     frags = re.findall(r'href="#([^"]*)"', h)
     missing = collections.Counter(f for f in frags if f and f not in idset)
     # a few fragments are handled by scripts, not by ids
-    script_frags = {'map', 'briefs', 'top'}
+    script_frags = {'map', 'briefs', 'top', 'machines', 'companies'}   # the last two open a list on the map's stage (build/lists/stage.js, 2 Jan 2027)
     for f in list(missing):
         if f in script_frags or f in idset or f.startswith('map:'): del missing[f]   # #map:view=table… is the map's view state (ticket 20261106-1)
     if missing: fails.append('href="#…" without a target (%d distinct): %s' % (len(missing), list(missing.items())[:25]))
