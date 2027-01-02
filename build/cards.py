@@ -23,7 +23,7 @@ undisclosed cells; the architecture's machines. cards.EXTRAS = False renders the
     cards.architecture_card_html(path_id, lang, base)
 """
 import html, json, math, os, re, sys
-import regvocab
+import course, regvocab
 from langs import LANGS, pick   # 29 Sep 2026: every text is a (en, ru[, he]) tuple; a missing language reads English
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -606,7 +606,7 @@ def architecture_card_html(pid, lang, base=''):
         '<h3><i class="sw" style="--c:%s"></i> %s</h3>' % (FAMC.get(p['family']), esc(pick(L, p))),
         '<div class="meta">%s · %s · %s</div>' % (t('architecture', 'архитектура', 'ארכיטקטורה'), esc(pid), T(L, '10 layers · %d technologies counting alternates' % len(members), '10 слоёв · %d %s с учётом альтернатив' % (len(members), regvocab.ru_plural(len(members), regvocab.PLURAL['stations'])),
                                                                          '10 שכבות · %s כולל החלופיות' % regvocab.he_count(len(members), regvocab.PLURAL_HE['stations']))),
-        '<div class="mlinks">%s</div>' % _maplink(base, 'architecture', pid, L),
+        '<div class="mlinks">%s</div>' % (_maplink(base, 'architecture', pid, L) + course.card_link(pid, L, base)),
         '<div class="space"><h4>%s</h4><div>%s</div><div class="empty">%s: %s</div></div>' % (t(*ACTORS_GOALS), esc(p.get('actors')), t('goals', 'цели', 'יעדים'), esc(p.get('goals'))),
         '<div class="space"><h4>%s</h4><dl>%s</dl><div class="empty" style="margin-top:4px">%s</div></div>' % (t('Derived clocks', 'Выведенные такты', 'שעונים נגזרים'), clocks, t(
             "t_round = d₂·(t_2Q + t_move) + d₁·t_1Q + t_meas + t_reset — a sum of the round's phases, from the code node, the attributes and the standard records; the measured cycle is the check.",

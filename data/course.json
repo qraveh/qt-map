@@ -1,6 +1,16 @@
-{"note": "Course modules published as a preview beside the Atlas (not part of an edition); the pages are built in the course's own repository and uploaded to <site>/course/ at deploy (build/DEPLOY.md).",
+{"note": "The courses published beside the Atlas as a preview (not part of an edition), one per architecture. The chapters are built in the course's own repository (qt-course) and uploaded to <site>/course/<module>/ at the deploy; the page of all courses, <site>/course/, and every way to it are built here by build/course.py from this file (build/DEPLOY.md, step 9). The fields of a chapter are read from its built page by the course's build/site_export.py --facts, and its export compares them with this file (--atlas): cutoff = the day up to which the evidence was read; minutes = reading time of the essentials, with the worked numbers, figures and tables, with every full treatment open; lean = statements machine-checked in Lean. question.ru and question.he are translations made here. planned = the chapters a module will have.",
  "base": "https://qodeh.com/publications/quantum-technology-atlas/course/",
- "modules": {"sc": {"title": "Transmon lattice with tunable couplers", "status": "preview", "language": "en", "index": "sc/index.html",
-   "chapters": [{"n": 1, "title": "The carrier: transmon and fluxonium", "href": "sc/01-carrier.html", "cutoff": "2026-11-07"},
-                {"n": 2, "title": "The encoding: two levels of a ladder", "href": "sc/02-encoding.html", "cutoff": "2026-11-11"},
-                {"n": 3, "title": "The gate: microwave rotations, the coupler's CZ, cross-resonance", "href": "sc/03-gate.html", "cutoff": "2026-11-10"}]}}}
+ "modules": {"sc": {"title": "Transmon lattice with tunable couplers", "status": "preview", "language": "en", "index": "sc/index.html", "planned": 17,
+   "chapters": [
+    {"n": 1, "title": "The carrier: transmon and fluxonium", "href": "sc/01-carrier.html", "cutoff": "2026-11-07", "minutes": [16, 58, 291], "figures": 18, "equations": 131, "problems": 13, "lean": 67,
+     "question": {"en": "What physical object holds one qubit in a superconducting quantum computer, and which errors does it bring with it?",
+                  "ru": "Какой физический объект хранит один кубит в сверхпроводниковом квантовом компьютере и какие ошибки он приносит с собой?",
+                  "he": "איזה עצם פיזי נושא קיוביט אחד במחשב קוונטי מוליך-על, ואילו שגיאות הוא מביא עמו?"}},
+    {"n": 2, "title": "The encoding: two levels of a ladder", "href": "sc/02-encoding.html", "cutoff": "2026-11-11", "minutes": [18, 45, 177], "figures": 16, "equations": 49, "problems": 12, "lean": 42,
+     "question": {"en": "Where, in the circuit of chapter 1, is the qubit — and when that circuit fails, what does an error-correcting code receive?",
+                  "ru": "Где в схеме из главы 1 находится кубит и что получает код коррекции ошибок, когда эта схема даёт сбой?",
+                  "he": "היכן במעגל של פרק 1 נמצא הקיוביט, ומה מקבל קוד תיקון השגיאות כאשר המעגל נכשל?"}},
+    {"n": 3, "title": "The gate: microwave rotations, the coupler's CZ, cross-resonance", "href": "sc/03-gate.html", "cutoff": "2026-11-10", "minutes": [16, 40, 222], "figures": 16, "equations": 72, "problems": 14, "lean": 33,
+     "question": {"en": "How does a classical microwave pulse turn one transmon and entangle two, and which kinds of error does each gate hand to the code?",
+                  "ru": "Как классический СВЧ-импульс поворачивает один трансмон, как он запутывает два и какие виды ошибок каждый вентиль передаёт коду?",
+                  "he": "כיצד פולס מיקרוגל קלאסי מסובב טרנסמון אחד ושוזר שניים, ואילו סוגי שגיאות מעביר כל שער לקוד?"}}]}}}

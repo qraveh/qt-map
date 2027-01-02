@@ -12,6 +12,7 @@ from brief_js import BRIEF_JS
 from find_js import FIND_JS, FIND_HTML, FIND_HINT
 from labels import SHORT
 import langs as LG   # the languages (29 Sep 2026: en, ru, he) — every per-language loop below reads LG.LANGS
+import course as COURSE   # the ways to the courses on the architectures: the masthead's card, the contents' entry, the map's cards (2 Jan 2027)
 import node_table   # the node table's rows for the map's Table view (ticket 20261106-1)
 from langs import LANGS, NATIVE, FOLDER, pick, spans, fb_attrs, direction
 # shared tooltip for .tt terms: hover, keyboard focus or a tap shows the explanation below the term, kept inside the viewport
@@ -909,6 +910,7 @@ def masthead(cfg):
   <p class="author">{spans(('Author','Автор','מחבר'))} · <b>{cfg['author']}</b> <a class="orcid" href="https://orcid.org/0000-0001-7362-9529" target="_blank" rel="noopener author" title="ORCID iD: https://orcid.org/0000-0001-7362-9529" aria-label="ORCID iD 0000-0001-7362-9529"><svg class="orcid-id" viewBox="0 0 256 256" width="16" height="16" aria-hidden="true"><path fill="#A6CE39" d="M256 128c0 70.7-57.3 128-128 128S0 198.7 0 128 57.3 0 128 0s128 57.3 128 128z"/><path fill="#FFF" d="M86.3 186.2H70.9V79.1h15.4v107.1zM108.9 79.1h41.6c39.6 0 57 28.3 57 53.6 0 27.5-21.5 53.6-56.8 53.6h-41.8V79.1zm15.4 93.3h24.5c34.9 0 42.9-26.5 42.9-39.7 0-21.5-13.7-39.7-43.7-39.7h-23.7v79.4zM88.7 56.8c0 5.5-4.5 10.1-10.1 10.1s-10.1-4.6-10.1-10.1c0-5.6 4.5-10.1 10.1-10.1s10.1 4.6 10.1 10.1z"/></svg></a></p>
   <p class="subtitle"><span class="lang-en">Every quantum-computing technology ({NN}) and every quantum machine built, announced or planned ({NM}): analysed and summarised, partitioned by seven stable design attributes, compared and combined in dozens of ways — with a brief on every technology and a card on every machine.</span><span class="lang-ru">Все технологии квантовых вычислений ({NN}) и все построенные, объявленные или запланированные квантовые машины ({NM}): проанализированы и сведены, разбиты по семи устойчивым атрибутам конструкции, сопоставлены и скомбинированы десятками способов — с обзором на каждую технологию и карточкой на каждую машину.</span><span class="lang-he">כל טכנולוגיות המחשוב הקוונטי ({NN}) וכל המכונות הקוונטיות שנבנו, הוכרזו או תוכננו ({NM}): מנותחות ומסוכמות, מחולקות לפי שבע תכונות תכן יציבות, מושוות ומשולבות בעשרות דרכים — עם תקציר לכל טכנולוגיה וכרטיס לכל מכונה.</span></p>
  </div>
+ {COURSE.door(cfg.get('page_lang','en'))}
  <div class="controls">
   <div class="seg" role="group" aria-label="language">{lang_buttons(cfg.get('page_lang','en'))}</div>
   <div class="pubmeta">
@@ -1189,7 +1191,7 @@ def compose(cfg,page_lang,prose,briefs_page,tocs,mapsecs,B,others,lang_base,fall
 {navchrome(dict(cfg,default_lang=dl))}
 {masthead(dict(cfg,page_lang=dl))}
 <div class="page">
- <nav class="toc" aria-label="contents"><button type="button" class="findopen tocfind" data-findopen="1" title="{FIND_HINT[dl]}"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><circle cx="6.5" cy="6.5" r="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 10l4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> {spans(('Find in the Atlas','Поиск по Атласу','חיפוש באטלס'))} <kbd>/</kbd></button>{each(lambda L:'<div class="lang-%s">%s</div>'%(L,toc_html(tocs[L],L,cfg['graph_sec'],fallback=fallback.get(L))))}</nav>
+ <nav class="toc" aria-label="contents"><button type="button" class="findopen tocfind" data-findopen="1" title="{FIND_HINT[dl]}"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><circle cx="6.5" cy="6.5" r="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 10l4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> {spans(('Find in the Atlas','Поиск по Атласу','חיפוש באטלס'))} <kbd>/</kbd></button>{each(lambda L:'<div class="lang-%s">%s</div>'%(L,COURSE.into_toc(toc_html(tocs[L],L,cfg['graph_sec'],fallback=fallback.get(L)),L,dl)))}</nav>
  <main>
   <div id="map">{each(lambda L:'<div class="lang-%s">%s</div>'%(L,mapsecs[L]))}</div>
   <div id="mapbody"><div class="mapfull">{MAPUI.replace("{MAPLEAD}",map_lead(cfg["graph_sec"]))}</div></div>
@@ -1207,7 +1209,7 @@ def compose(cfg,page_lang,prose,briefs_page,tocs,mapsecs,B,others,lang_base,fall
 window.__LS=function(){{var a=arguments,G=window.__LANGS;return G.list.map(function(L,i){{var x=a[i],fb=(x==null||x==='');return '<span class="lang-'+L+'"'+(fb&&i?' lang="en"'+(G.dir[L]==='rtl'?' dir="ltr"':''):'')+'>'+(fb?a[0]:x)+'</span>';}}).join('');}};</script>
 <script>window.__GRAPH={json.dumps(G,ensure_ascii=False,separators=(',',':'))};window.__MACH={json.dumps(mach_packed(),ensure_ascii=False,separators=(',',':'))};{MACH_UNPACK_JS}window.__SHORT={json.dumps(SHORT,ensure_ascii=False,separators=(',',':'))};window.__TABLE={json.dumps(node_table.table_json(G),ensure_ascii=False,separators=(',',':'))};window.__KEYREFS={json.dumps(BR.key_refs_slim(BR.key_refs_all(B)),ensure_ascii=False,separators=(',',':'))}</script>
 <script>window.__PICS={json.dumps(pics_slim(),ensure_ascii=False,separators=(',',':'))};window.__ORGS={json.dumps(orgs_slim(),ensure_ascii=False,separators=(',',':'))}</script>
-<script>window.__SECTITLES={json.dumps(sectitles,ensure_ascii=False,separators=(',',':'))};</script>
+<script>window.__SECTITLES={json.dumps(sectitles,ensure_ascii=False,separators=(',',':'))};window.__COURSE={COURSE.js()};</script>
 <script>{D3}</script>
 <script>window.__TIPS={json.dumps(tips_page(dl),ensure_ascii=False,separators=(',',':'))};</script>
 <script>{LANG_JS}</script>

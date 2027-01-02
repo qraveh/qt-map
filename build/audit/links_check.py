@@ -21,27 +21,38 @@ def records():
     """Every record page of every language (dist/<kind>/*.html and the same below each language's folder; the languages are those
     of build/langs.py): each relative link resolves to a file of the dist tree, each link into a main page names an anchor that
     page has (after its language fragments), each record has its twin in every language. Until 28 Dec 2026 the English and the
-    Russian pages were read and the Hebrew ones were not, and no twin was compared (review R4, finding CORE-08)."""
+    Russian pages were read and the Hebrew ones were not, and no twin was compared (review R4, finding CORE-08). Since 2 Jan 2027 the
+    main pages' own links into the tree are followed too, and each main page must lead to the page of courses from its masthead and
+    from its contents, in every language."""
     import glob
     dist = os.path.join(ROOT, 'dist')
     import briefs
     from langs import LANGS, FOLDER
-    main_ids = {}
+    import course
+    main_ids = {}; main_links = {}
     for lang in LANGS:
         p = os.path.join(dist, os.path.normpath(FOLDER[lang]) if FOLDER[lang] else '', 'Quantum-Technology-Atlas-2026.09.html')
         if os.path.exists(p):
             h = briefs.expand_page(open(p, encoding='utf-8').read(), p)
             main_ids[os.path.normpath(p)] = set(re.findall(r'\sid="([^"]+)"', h)) | {'map', 'briefs', 'top'}
+            main_links[(lang, p)] = re.findall(r'href="((?!https?:|mailto:|data:|#)[^"]+)"', re.sub(r'<script.*?</script>', '', h, flags=re.S))
     files = []; names = {}
-    for kind in ('technology', 'machine', 'architecture', 'organisation'):
+    from pages import KINDS   # the record pages' folders, the page of courses among them (2 Jan 2027)
+    for kind in KINDS:
         for lang in LANGS:
             got = glob.glob(os.path.join(dist, os.path.normpath(FOLDER[lang]) if FOLDER[lang] else '', kind, '*.html'))
             files += got; names[(kind, lang)] = {os.path.basename(f) for f in got}
     fails = collections.Counter(); nlinks = 0; nfiles = 0
-    for kind in ('technology', 'machine', 'architecture', 'organisation'):   # the twins: one set of records in every language
+    for kind in KINDS:   # the twins: one set of records in every language
         every = set().union(*(names[(kind, lang)] for lang in LANGS))
         for lang in LANGS:
             for n in sorted(every - names[(kind, lang)]): fails['no %s twin of %s/%s' % (lang, kind, n)] += 1
+    for (lang, p), hrefs in main_links.items():
+        nlinks += len(hrefs)
+        for path in sorted({x.partition('#')[0] for x in hrefs}):
+            if not os.path.exists(os.path.normpath(os.path.join(os.path.dirname(p), path))): fails['missing file: %s (from the %s main page)' % (path, lang)] += 1
+        for L in LANGS:   # the masthead's card and the entry of the contents
+            if course.data()['open'] and hrefs.count(course.address(lang, L)) < 2: fails['the %s main page has lost a way to the page of courses in %s' % (lang, L)] += 1
     for f in sorted(files):
         nfiles += 1
         h = open(f, encoding='utf-8').read()
@@ -61,7 +72,7 @@ def records():
                 continue
             if frag and target in main_ids and frag not in main_ids[target] and not re.match(r'(station|machine|architecture)-', frag):
                 fails['anchor missing on the main page: #%s (from %s)' % (frag, os.path.relpath(f, dist))] += 1
-    print('record pages: %d files in %d languages, %d links checked' % (nfiles, len(LANGS), nlinks))
+    print('record pages: %d files in %d languages; with the %d main pages %d links checked' % (nfiles, len(LANGS), len(main_links), nlinks))
     for k, n in fails.most_common(30):
         if 'media file' in k: print('note', k, n)
         else: print('FAIL', k, n)

@@ -58,6 +58,16 @@ h1.title{font-family:"Unbounded","Golos Text",system-ui,sans-serif;font-weight:7
 .mast .citename{margin:-.2em 0 .4em;font-family:"Unbounded","Golos Text",system-ui,sans-serif;font-weight:500;font-size:clamp(14px,1.4vw,18px);letter-spacing:.01em;color:var(--mid)}
 .subtitle{font-size:17px;color:var(--ink2);max-width:62ch;margin:0;text-wrap:pretty}
 .controls{display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+/* the courses (2 Jan 2027, build/course.py): a quiet card, the whole of it one link: in the masthead's far corner, above the language switch; on a
+   tablet beside the publisher's lines; on a phone under the subtitle */
+.cdoor{position:relative;display:flex;align-items:center;gap:12px;padding:10px 14px;border:1px solid var(--rule);border-radius:10px;background:var(--surface);color:var(--ink2);line-height:1.35}
+.cdoor svg{flex:none;width:26px;height:26px;color:var(--accent)} .cdoor>div{flex:1} .cdoor p{margin:2px 0 0;font-size:12.5px}
+.cdoor a{font-size:15px;font-weight:600;text-decoration:none} .cdoor a::after{content:"";position:absolute;inset:0;border-radius:9px}
+.cdoor::after{content:"→";color:var(--accent);font-size:17px} .cdoor:dir(rtl)::after{content:"←"}
+.cdoor:hover{border-color:var(--accent)} .cdoor:hover a{text-decoration:underline} .cdoor:has(a:focus-visible){outline:2px solid var(--focus);outline-offset:2px} .cdoor a:focus-visible{outline:none}
+@media (min-width:1025px){.mast{grid-template-rows:auto 1fr}.mast>:first-child{grid-row:1/span 2}.mast>.cdoor{grid-area:1/2;justify-self:end;align-self:start}.mast>.controls{grid-area:2/2}}
+@media (min-width:701px) and (max-width:1024px){header.mast{grid-template-columns:minmax(0,1fr) auto}.mast>:first-child{grid-column:1/3}.mast>.cdoor{grid-area:2/2;align-self:center}}
+@media print{.cdoor{display:none}}
 .seg{display:inline-flex;border:1px solid var(--rule);border-radius:8px;overflow:hidden;background:var(--surface)}
 .seg button{appearance:none;border:0;background:transparent;color:var(--ink2);font:inherit;font-weight:500;padding:7px 14px;cursor:pointer}
 .seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
