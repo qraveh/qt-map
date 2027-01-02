@@ -180,6 +180,12 @@ def changelog_missing():
 
 ERRATA = {
  '2026.09': [
+  ('2027-01-02', "the editor's request of 2 Jan 2027 that the courses be seen from the main page (data/changes/2027-01-02.json, item 17)",
+   "The courses on the architectures had one way in, a block at the foot of architecture/sc.html, the transmon lattice. They now have a card in the far corner of the main page's masthead, an "
+   "entry of its contents right after the map's, and a page of their own in three languages (course/index.html): what a course is, the open chapters with the question each answers, its reading "
+   "time at three levels of detail and what it holds, and the state of the course on each of the 17 architectures. «Courses» stands in the bar of every record page; an architecture whose course "
+   "is open links it from its card, on the map and on its own page, and carries a mark in the index of architectures. On a desktop the map keeps its place and its scale. The chapters stay a "
+   "preview in English, outside the edition."),
   ('2027-01-02', "review R5, a package on QuantWare's VIO-40K prepared with ChatGPT (1 Jan 2027, fourteen records), on the editor's word of 2 Jan 2027, each record checked at its primary source (data/reviews/R5-2027-01-01.json; data/changes/2027-01-02.json)",
    "Register: QuantWare Bass-D18K enters as PLANNED (18,000 qubits; the D-line page as read on 2 Jan 2027 prints no date). The gate cell of the four D-line rows reads undisclosed; on "
    "Soprano-D5, Contralto-D21 and Tenor-D64 it read tunable couplers (g_tc), while the D-line page names fixed ones. Tenor-D64, Contralto-D21 and Soprano-D5 become DEPLOYED: the first two "

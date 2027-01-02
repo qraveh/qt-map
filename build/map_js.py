@@ -364,6 +364,8 @@ function applySnapshot(s){ state.focus=s.focus; state.isolate=s.isolate; state.m
   const sel=document.getElementById('lens'); if(sel)sel.value=state.lens; applyLens(); drawEdges(); dimming();
   if(state.focus){ inspect(NODE[state.focus]); insp.hidden=false; } else if(state.machine){ inspectMachine(MBY[state.machine]); } else if(state.isolate){ inspectPath(PATH[state.isolate]); } else inspectEmpty(); sheetRoom(); }
 function goBack(){ const s=HIST.pop(); if(s)applySnapshot(s); } window.__goBack=goBack;
+const COURSE=window.__COURSE||{};   // architecture → the open chapters of its course (build/course.py, 2 Jan 2027)
+function courseLink(id){ const c=COURSE[id]; return c?` <a class="pagelink" href="course/index.html#${id}" title="${T('the course on this architecture, open chapters: ','курс по этой архитектуре, открыты главы: ','הקורס על ארכיטקטורה זו, פרקים פתוחים: ')+c}">${T('course ↗','курс ↗','קורס ↗')}</a>`:''; }
 function pageLink(kind,id){ return `<a class="pagelink" href="${kind}/${id}.html" title="${T('this record at its own address','эта запись на своём адресе','הרשומה הזו בכתובת משלה')}">${T('page ↗','страница ↗','דף ↗')}</a>`; }
 function gripHTML(){ const sheet=insp.classList.contains('sheet-max');
   return '<div class="grip" data-grip="1">⠿ <span class="sp"></span>'+
@@ -385,7 +387,7 @@ function inspectPathHTML(p){ const L=lang();
       ?`<div class="rel requires">${nm(e.dst)} <span class="empty">${e.strength==='soft'?T('is the usual route for','обычно служит технологии','היא הדרך המקובלת עבור'):T('is needed by','требуется технологии','נחוצה עבור')}</span> ${nm(e.src)}${e.any?' <span class="empty">('+T('or an alternative','или альтернатива','או חלופה')+')</span>':''}</div>`
       :`<div class="rel ${e.type}">${nm(e.src)} <span class="empty">${type==='replaces'?T('alternative to','альтернатива для','חלופה עבור'):T('conflicts with','конфликтует с','מתנגשת עם')}</span> ${nm(e.dst)}${type==='conflicts'&&e.status?' <span class="empty">· '+esc(vt('CONSTAT',e.status))+'</span>':''}</div>`).join(''); };
   const relHTML=rel.length?relRows('requires',T('dependencies','зависимости','תלויות'),'→')+relRows('conflicts',T('conflicts','конфликты','התנגשויות'),'✕')+relRows('replaces',T('alternatives','альтернативы','חלופות'),'⇄'):`<div class="empty">${T('no recorded relations among these technologies','между этими технологиями связей не записано','לא נרשמו קשרים בין הטכנולוגיות האלה')}</div>`;
-  return `${gripHTML()}<h3><i class="sw" style="--c:${FAMC[p.family]}"></i> ${esc(N(p))}</h3><div class="meta">${T('architecture','архитектура','ארכיטקטורה')} · ${p.id} · ${stationsT(members.size)} · ${pageLink('architecture',p.id)}</div>
+  return `${gripHTML()}<h3><i class="sw" style="--c:${FAMC[p.family]}"></i> ${esc(N(p))}</h3><div class="meta">${T('architecture','архитектура','ארכיטקטורה')} · ${p.id} · ${stationsT(members.size)} · ${pageLink('architecture',p.id)}${courseLink(p.id)}</div>
   <div class="space"><h4>${T('Actors & goals','Участники и цели','שחקנים ויעדים')}</h4><div>${linkOrgs(esc(p.actors))}</div><div class="empty">${T('goals','цели','יעדים')}: ${esc(p.goals)}</div></div>
   <div class="space"><h4>${T('Derived clocks','Выведенные такты','שעונים נגזרים')}</h4><dl>
    <dt>${T('syndrome round','раунд синдрома','סבב סינדרום')}</dt><dd><b>${(MS.length?'≥ ':'')+fS(R.total)}</b>${R.total?` · ${T('limiter','ограничитель','גורם מגביל')}: ${T(...(PN[R.limiter]||[R.limiter,R.limiter]))} · ${T('round of','раунд кода','סבב של הקוד')} ${esc(R.code||'')}${R.d2?' (d₂ = '+R.d2+(R.d1?', d₁ = '+R.d1:'')+')':''}`:''}</dd>

@@ -6,6 +6,7 @@ Built by build_html.build() after the main pages, from the same data and rendere
   dist/machine/<id>.html         the machine card (the register's profile, cells, records) + its pictures
   dist/architecture/<pid>.html   the architecture card + the §8.3 narrative and register block + machines
   dist/organisation/<slug>.html  the organisation's profile: machines, technologies, architectures, mentions
+  dist/course/index.html         the page of the courses on the architectures (build/course.py, 2 Jan 2027; their chapters are another repository's)
   dist/<kind>/index.html         one index per kind; dist/sitemap.xml; dist/assets/atlas.css, cards.css
 Every language of build/langs.py has its pages in its folder (dist/ru/<kind>/…, dist/he/<kind>/… since 29 Sep 2026); every page names
 its twins in the other languages (hreflang, and links by the languages' own names) and the main page
@@ -20,8 +21,9 @@ sys.path.insert(0, os.path.join(ROOT, 'build')); sys.path.insert(0, os.path.join
 import cards, lists, media, orgs, org_card, regvocab
 from editions import EDITIONS, CONCEPT_DOI, SITE, REPO
 from langs import LANGS, NATIVE, FOLDER, pick, direction, others, up
+import course
 
-KINDS = ('technology', 'machine', 'architecture', 'organisation')
+KINDS = ('technology', 'machine', 'architecture', 'organisation', 'course')   # the last is one page, course/index.html
 # the sitemap's <lastmod> per page (8 Oct 2026: every URL carried the edition date, so a later change looked like none to a search engine)
 LASTMOD = os.path.join(ROOT, 'data', 'vv', 'page-lastmod.json')
 LASTMOD_DOC = ("Ledger of the sitemap's <lastmod>, one entry per sitemap page, keyed by the page's path under dist/ (the language roots by their "
@@ -34,44 +36,27 @@ LASTMOD_DOC = ("Ledger of the sitemap's <lastmod>, one entry per sitemap page, k
                "commit that changed it in dist/ (the three main pages: 2026-10-07), else 2026-10-04 (the record pages, which are not committed).")
 T = {
  'en': dict(atlas='Quantum Technology Atlas', back='← Quantum Technology Atlas', map='Open on the map', tech='Technologies', mach='Machines',
-            arch='Architectures', org='Organisations', brief='Brief', pictures='Pictures', cite='Cite as',
+            arch='Architectures', org='Organisations', course=course.NAME[0], brief='Brief', pictures='Pictures', cite='Cite as',
             index='Index', edition='Edition', part='part of the', licence='CC BY 4.0', prev='← previous', next='next →',
             tech_one='technology', mach_one='machine', arch_one='architecture', org_one='organisation',
             narrative='The architecture in the report (§8.3)', machines_of='Machines of this architecture', by_layer='by layer',
             no_pictures='No picture in the media register yet.', story_note='Every picture carries the story of what it shows and its credit line.',
             chip='on the map bar: %s'),
  'ru': dict(atlas='Quantum Technology Atlas', back='← Quantum Technology Atlas', map='Открыть на карте', tech='Технологии', mach='Машины',
-            arch='Архитектуры', org='Организации', brief='Обзор', pictures='Иллюстрации', cite='Как цитировать',
+            arch='Архитектуры', org='Организации', course=course.NAME[1], brief='Обзор', pictures='Иллюстрации', cite='Как цитировать',
             index='Указатель', edition='Издание', part='часть издания', licence='CC BY 4.0', prev='← предыдущая', next='следующая →',
             tech_one='технология', mach_one='машина', arch_one='архитектура', org_one='организация',
             narrative='Архитектура в отчёте (§8.3)', machines_of='Машины этой архитектуры', by_layer='по слоям', chip='на панели карты: %s',
             no_pictures='В медиа-реестре пока нет иллюстрации.', story_note='У каждой иллюстрации — рассказ о том, что на ней, и строка авторства.'),
  # Hebrew (29 Sep 2026; the terms of data/i18n/he-terms.md): the arrows point the reader's way in a right-to-left line
  'he': dict(atlas='Quantum Technology Atlas', back='→ Quantum Technology Atlas', map='פתח במפה', tech='טכנולוגיות', mach='מכונות',
-            arch='ארכיטקטורות', org='ארגונים', brief='תקציר', pictures='תמונות', cite='כיצד לצטט',
+            arch='ארכיטקטורות', org='ארגונים', course=course.NAME[2], brief='תקציר', pictures='תמונות', cite='כיצד לצטט',
             index='מפתח', edition='מהדורה', part='חלק מן', licence='CC BY 4.0', prev='→ הקודמת', next='הבאה ←',
             tech_one='טכנולוגיה', mach_one='מכונה', arch_one='ארכיטקטורה', org_one='ארגון',
             narrative='הארכיטקטורה בדוח (§8.3)', machines_of='מכונות בארכיטקטורה זו', by_layer='לפי שכבה', chip='בסרגל המפה: %s',
             no_pictures='במרשם המדיה אין עדיין תמונה.', story_note='כל תמונה מלווה בתיאור של מה שהיא מראה ובשורת הקרדיט שלה.'),
 }
-COURSE = os.path.join(ROOT, 'data', 'course.json')   # course modules published as a preview beside the Atlas (not part of an edition)
-COURSE_T = {
- 'en': dict(h='Course (preview, in English)', p='A course on this architecture, written alongside the Atlas: chapters %s of the module, a working draft published for reading; not part of edition %s.', cut='cut-off', open='Open the module'),
- 'ru': dict(h='Курс (предварительная версия, на английском)', p='Курс по этой архитектуре, написанный вместе с Атласом: главы %s модуля, рабочий черновик для чтения; не входит в издание %s.', cut='срез данных', open='Открыть модуль'),
- 'he': dict(h='קורס (גרסה מקדימה, באנגלית)', p='קורס על ארכיטקטורה זו, שנכתב לצד האטלס: פרקים %s של המודול, טיוטת עבודה שפורסמה לקריאה; אינו חלק מהמהדורה %s.', cut='הקפאת נתונים', open='פתח את המודול'),
-}
-def course_block(pid, lang, edition):
-    """the course module of an architecture (data/course.json), linked by absolute URL; titles are English, so they are wrapped in other languages"""
-    if not os.path.exists(COURSE): return ''
-    C = json.load(open(COURSE, encoding='utf-8')); mod = C['modules'].get(pid)
-    if not mod: return ''
-    c = pick(lang, COURSE_T); base = C['base']; ns = [ch['n'] for ch in mod['chapters']]
-    en = (lambda x: html.escape(x)) if lang == 'en' else (lambda x: '<span lang="en" dir="ltr">%s</span>' % html.escape(x))
-    rng = ('%d–%d' % (min(ns), max(ns))) if len(ns) > 1 else '%d' % ns[0]
-    lis = ''.join('<li>%d. <a href="%s">%s</a> — %s %s</li>' % (ch['n'], html.escape(base + ch['href']), en(ch['title']), c['cut'], html.escape(ch['cutoff'])) for ch in mod['chapters'])
-    return (f'<section class="recnarr reccourse"><h2>{c["h"]}</h2><p>{html.escape(c["p"] % (rng, edition))}</p><ol>{lis}</ol>'
-            f'<p><a href="{html.escape(base + mod["index"])}">{c["open"]}: {en(mod["title"])}</a></p></section>')
-KIND_T = {'technology': 'tech', 'machine': 'mach', 'architecture': 'arch', 'organisation': 'org'}
+KIND_T = {'technology': 'tech', 'machine': 'mach', 'architecture': 'arch', 'organisation': 'org', 'course': 'course'}
 ORG_LINKS = None   # build_html.link_org_blocks, injected at build time: organisation names link to their pages, block by block (29 Sep 2026)
 TABLES = None      # build_html's table numbering, injected at build time: a page's tables numbered from 1, the report's {{TBL:key}} resolved (20261123-2)
 def AG(L): return '<h4>%s</h4><div>' % cards.esc(cards.T(L, *cards.ACTORS_GOALS))   # the architecture card's actors line (a block for ORG_LINKS), in the card's own words
@@ -255,7 +240,7 @@ class Site:
                 narr = f'<section class="recnarr"><h2>{t["narrative"]}</h2>{block}</section>'
             name = pick(lang, p); short = pick(lang, p.get('short') or {}) or ''      # one name per architecture: the full one; the map bar's short label is a note
             desc = '%s — %s' % (name, p.get('actors', ''))
-            body = f'<h1 class="rectitle">{html.escape(name)}' + (f' <span class="recid">{html.escape(t["chip"] % short)}</span>' if short and short != name else '') + f'</h1>{card}{narr}{course_block(pid, lang, self.edition)}'
+            body = f'<h1 class="rectitle">{html.escape(name)}' + (f' <span class="recid">{html.escape(t["chip"] % short)}</span>' if short and short != name else '') + f'</h1>{card}{narr}{course.block(pid, lang, self.edition, base)}'
             self.write('architecture', pid, lang, name, desc[:300], body)
 
     # ---------- organisation pages
@@ -302,10 +287,15 @@ class Site:
                     evc_tip, ec.get('verified', 0), ec.get('total', 0))
             rows.append('<h3>%s · %d</h3><ul>%s</ul>' % (html.escape(f), len(ms), ''.join(mrow(m) for m in sorted(ms, key=lambda m: m['name']))))
         self.write('machine', 'index', lang, t['mach'], t['mach'] + ' — Quantum Technology Atlas', f'<h1 class="rectitle">{t["mach"]} · {len(self.mach)}</h1>' + lists.page('machines', self.rel(lang), '../', ''.join(rows), self.CSS))
-        rows = ''.join('<li><a href="%s">%s</a>%s</li>' % (self.href('architecture', p['id'], lang), html.escape(pick(lang, p)), (' — %s' % html.escape(t['chip'] % pick(lang, p.get('short') or {}))) if pick(lang, p.get('short') or {}) else '') for p in self.G['paths'])
+        rows = ''.join('<li><a href="%s">%s</a>%s</li>' % (self.href('architecture', p['id'], lang), html.escape(pick(lang, p)), ((' — %s' % html.escape(t['chip'] % pick(lang, p.get('short') or {}))) if pick(lang, p.get('short') or {}) else '') + course.mark(p['id'], lang, self.base(lang))) for p in self.G['paths'])
         self.write('architecture', 'index', lang, t['arch'], t['arch'] + ' — Quantum Technology Atlas', f'<h1 class="rectitle">{t["arch"]} · {len(self.G["paths"])}</h1><ul>{rows}</ul>')
         rows = ''.join('<li><a href="%s">%s</a> — %s%s</li>' % (self.href('organisation', o['slug'], lang), html.escape(o['name']), html.escape(lists.place_of(o, lang)), (' · %d %s' % (len(lists.machines_of(o)[0]), t['mach'].lower())) if lists.machines_of(o)[0] else '') for o in self.orgs)
         self.write('organisation', 'index', lang, t['org'], t['org'] + ' — Quantum Technology Atlas', f'<h1 class="rectitle">{t["org"]} · {len(self.orgs)}</h1>' + lists.page('companies', self.rel(lang), '../', f'<ul>{rows}</ul>', self.CSS))
+
+    def courses(self, lang):
+        """course/index.html: the page of the courses on the architectures (build/course.py)"""
+        title, desc, body, ld = course.landing(lang, self.base(lang), self.edition, cards.FAMN, cards.FAMC)
+        self.write('course', 'index', lang, title, desc, body, jsonld_extra=ld)
 
     def sitemap(self):
         """every page with its alternates in every language of langs.LANGS (hreflang) and x-default = English"""
@@ -345,7 +335,7 @@ class Site:
         return {k: v['lastmod'] for k, v in new.items()}
 
     # ---------- write
-    def write(self, kind, ident, lang, title, desc, body, image=None, twin=True):
+    def write(self, kind, ident, lang, title, desc, body, image=None, twin=True, jsonld_extra=None):
         if TABLES:
             body = TABLES(body, lang)
             if desc and '{{TBL:' in desc:
@@ -354,7 +344,7 @@ class Site:
             n0 = body.count('<a class="org" href="')
             body = ORG_LINKS(body, self.base(lang), own=(ident,) if kind == 'organisation' else ())
             self.org_links += body.count('<a class="org" href="') - n0
-        page = self.shell(kind, ident, lang, title, desc, body, image=image, twin=twin)
+        page = self.shell(kind, ident, lang, title, desc, body, image=image, twin=twin, jsonld_extra=jsonld_extra)
         p = self.out_path(kind, ident, lang); os.makedirs(os.path.dirname(p), exist_ok=True)
         open(p, 'w', encoding='utf-8', newline='\n').write(page); self.sha[os.path.relpath(p, self.dist).replace(os.sep, '/')] = hashlib.sha256(page.encode('utf-8')).hexdigest(); self.written += 1; self.written_by[lang] = self.written_by.get(lang, 0) + 1
         self.urls.append((lang, kind, ident))
@@ -370,12 +360,12 @@ class Site:
     def build(self, langs=tuple(LANGS)):
         self.assets(); self.media_used = set()
         for lang in langs:
-            self.technology(lang); self.machine(lang); self.architecture(lang); self.organisation(lang); self.indexes(lang)
+            self.technology(lang); self.machine(lang); self.architecture(lang); self.organisation(lang); self.indexes(lang); self.courses(lang)
         # a row that left the data (merged, removed) must not leave its page behind in dist/: a clean clone never had it, a reused
         # working tree kept it and would deploy it (equal1-bell-1 and google-fluxonium were still there on 30 Sep 2026)
         written = set(self.urls); stale = []
         for lang in langs:
-            for kind in ('technology', 'machine', 'architecture', 'organisation'):
+            for kind in KINDS:
                 d = os.path.join(self.dist, FOLDER[lang], kind)
                 if not os.path.isdir(d): continue
                 for f in sorted(os.listdir(d)):
@@ -425,3 +415,4 @@ body.record .card dl{grid-template-columns:fit-content(42%) minmax(0,1fr)} body.
 body.record .card .pathtag{display:block}}
 @media (max-width:480px){body.record .card dl{display:block} body.record .card dt{margin-top:5px} body.record .card .ptab td{overflow-wrap:anywhere}}
 """
+RECORD_CSS += course.CSS   # the page of courses

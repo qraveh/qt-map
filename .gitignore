@@ -10,15 +10,18 @@ dist/technology/
 dist/machine/
 dist/architecture/
 dist/organisation/
+dist/course/
 dist/ru/technology/
 dist/ru/machine/
 dist/ru/architecture/
 dist/ru/organisation/
+dist/ru/course/
 dist/he/index.html
 dist/he/technology/
 dist/he/machine/
 dist/he/architecture/
 dist/he/organisation/
+dist/he/course/
 dist/media/
 # the site zip build/site_zip.py writes beside dist/ (30 Sep 2026)
 quantum-technology-atlas-site.zip

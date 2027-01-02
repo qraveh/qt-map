@@ -17,6 +17,7 @@ import editions
 
 DIST = os.path.join(ROOT, 'dist')
 KINDS = ('technology', 'machine', 'architecture', 'organisation')   # the record-page folders, as build/pages.py writes them
+FOLDERS = KINDS + ('course',)   # course/ holds the page of courses and no record (2 Jan 2027)
 
 
 def sha256(path):
@@ -34,10 +35,11 @@ def manifest():
         folder = FOLDER[L]; page = os.path.join(DIST, folder, main)
         if not os.path.exists(page): raise SystemExit('manifest: %s missing — run build/build.py first' % os.path.relpath(page, ROOT))
         records = {}; npages = 0
-        for k in KINDS:   # one page per record and an index.html per kind; record_pages counts both, as the build's own line does
+        for k in FOLDERS:   # one page per record, an index.html per kind and the page of courses; record_pages counts them all, as the build's own line does
             d = os.path.join(DIST, folder, k)
             html = [f for f in os.listdir(d) if f.endswith('.html')] if os.path.isdir(d) else []
-            records[k] = sum(1 for f in html if f != 'index.html'); npages += len(html)
+            npages += len(html)
+            if k in KINDS: records[k] = sum(1 for f in html if f != 'index.html')
         langs[L] = {'folder': folder, 'path': folder + main, 'sha256': sha256(page), 'bytes': os.path.getsize(page),
                     'dir': direction(L), 'fragment': 'lang/%s.js' % L, 'record_pages': npages, 'records': records}
     mf = os.path.join(DIST, 'media-files.txt')
